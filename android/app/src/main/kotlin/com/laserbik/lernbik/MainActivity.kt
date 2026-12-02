@@ -36,7 +36,11 @@ class MainActivity : FlutterActivity() {
                 }
                 "say" -> {
                     val text = call.argument<String>("text") ?: ""
-                    if (ready && text.isNotBlank()) tts?.speak(text, TextToSpeech.QUEUE_FLUSH, null, "lb")
+                    val slow = call.argument<Boolean>("slow") ?: false
+                    if (ready && text.isNotBlank()) {
+                        tts?.setSpeechRate(if (slow) 0.55f else 0.95f)
+                        tts?.speak(text, TextToSpeech.QUEUE_FLUSH, null, "lb")
+                    }
                     result.success(null)
                 }
                 else -> result.notImplemented()

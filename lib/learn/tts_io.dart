@@ -13,7 +13,7 @@ Future<void> init() async {
 
 bool available() => _ok;
 
-void say(String text) {
+void say(String text, bool slow) {
   if (!_ok) return;
-  _ch.invokeMethod('say', {'text': text}).catchError((_) => null);
+  _ch.invokeMethod('say', {'text': text, 'slow': slow}).catchError((_) => null);
 }

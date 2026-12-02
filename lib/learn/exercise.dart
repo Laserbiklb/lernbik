@@ -572,8 +572,8 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
                   ),
                   if (voice)
                     IconButton(
-                      tooltip: l('Anhören', 'Послушать', 'Listen'),
-                      onPressed: () => Tts.say(t.spoken),
+                      tooltip: l('Anhören · noch einmal = langsam', 'Послушать · ещё раз — медленно', 'Listen · again = slowly'),
+                      onPressed: () => Tts.tap(t.spoken),
                       icon: const Icon(Icons.volume_up_outlined, color: L.der),
                     ),
                 ],

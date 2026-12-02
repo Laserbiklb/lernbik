@@ -35,14 +35,14 @@ Future<void> init() async {
 
 bool available() => (_voice ??= _pick()) != null;
 
-void say(String text) {
+void say(String text, bool slow) {
   final v = _voice ??= _pick();
   if (v == null) return;
   try {
     final u = web.SpeechSynthesisUtterance(text);
     u.lang = 'de-DE';
     u.voice = v;
-    u.rate = .95;
+    u.rate = slow ? .55 : .95;
     web.window.speechSynthesis.cancel();
     web.window.speechSynthesis.speak(u);
   } catch (_) {}

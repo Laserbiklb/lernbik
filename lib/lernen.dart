@@ -369,8 +369,8 @@ class RuleScreen extends StatelessWidget {
                     Expanded(child: RuleHtml(r.ex.replaceAll(RegExp(r'<[^>]+>'), ''), size: 14, marks: ruleMarks(s.learn, r))),
                     if (Tts.available)
                       IconButton(
-                        tooltip: l('Anhören', 'Послушать', 'Listen'),
-                        onPressed: () => Tts.say(r.ex.replaceAll(RegExp(r'<[^>]+>'), '').split(' · ').first),
+                        tooltip: l('Anhören · noch einmal = langsam', 'Послушать · ещё раз — медленно', 'Listen · again = slowly'),
+                        onPressed: () => Tts.tap(r.ex.replaceAll(RegExp(r'<[^>]+>'), '').split(' · ').first),
                         icon: const Icon(Icons.volume_up_outlined, color: L.der, size: 20),
                       ),
                   ],
@@ -695,8 +695,8 @@ class _DictScreenState extends State<DictScreen> {
                         ),
                         if (Tts.available)
                           IconButton(
-                            tooltip: l('Anhören', 'Послушать', 'Listen'),
-                            onPressed: () => Tts.say(say(w)),
+                            tooltip: l('Anhören · noch einmal = langsam', 'Послушать · ещё раз — медленно', 'Listen · again = slowly'),
+                            onPressed: () => Tts.tap(say(w)),
                             icon: const Icon(Icons.volume_up_outlined, color: L.der, size: 20),
                           ),
                         IconButton(

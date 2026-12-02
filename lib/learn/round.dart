@@ -199,7 +199,7 @@ class _RoundScreenState extends State<RoundScreen> {
             spacing: 8,
             runSpacing: 8,
             children: [
-              GhostButton(l('▶ Noch einmal', '▶ Ещё раз', '▶ Again'), onTap: () => Tts.say(say(w))),
+              GhostButton(l('▶ Noch einmal', '▶ Ещё раз', '▶ Again'), onTap: () => Tts.tap(say(w))),
               GhostButton(l('Übersetzen', 'Перевести', 'Translate'), color: L.muted, onTap: () => openGoogle(say(w))),
             ],
           ),
@@ -666,7 +666,7 @@ class _RoundScreenState extends State<RoundScreen> {
               runSpacing: 8,
               alignment: WrapAlignment.center,
               children: [
-                GhostButton(l('▶ Noch einmal', '▶ Ещё раз', '▶ Again'), onTap: () => Tts.say(say(w))),
+                GhostButton(l('▶ Noch einmal', '▶ Ещё раз', '▶ Again'), onTap: () => Tts.tap(say(w))),
                 GhostButton(l('Wort zeigen', 'Показать слово', 'Show word'), color: L.muted, onTap: () => setState(() => revealed = true)),
               ],
             ),
@@ -866,7 +866,7 @@ class _RoundScreenState extends State<RoundScreen> {
           partsOf(w),
         ].whereType<String>().join('\n'),
         onNext: wait ? () => setState(_nextQ) : null,
-        onSay: voice ? () => Tts.say(say(w)) : null,
+        onSay: voice ? () => Tts.tap(say(w)) : null,
         onTranslate: say(w),
       ),
     );
@@ -994,8 +994,8 @@ class _RoundScreenState extends State<RoundScreen> {
                           ),
                           if (voice)
                             IconButton(
-                              tooltip: l('Anhören', 'Послушать', 'Listen'),
-                              onPressed: () => Tts.say(say(w)),
+                              tooltip: l('Anhören · noch einmal = langsam', 'Послушать · ещё раз — медленно', 'Listen · again = slowly'),
+                              onPressed: () => Tts.tap(say(w)),
                               icon: const Icon(Icons.volume_up_outlined, color: L.der, size: 20),
                             ),
                           IconButton(

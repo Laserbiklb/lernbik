@@ -290,7 +290,7 @@ class Verdict extends StatelessWidget {
                     ),
                   if (onSay != null)
                     IconButton(
-                      tooltip: l3(lang, 'Anhören', 'Послушать', 'Listen'),
+                      tooltip: l3(lang, 'Anhören · noch einmal = langsam', 'Послушать · ещё раз — медленно', 'Listen · again = slowly'),
                       onPressed: onSay,
                       icon: const Icon(Icons.volume_up_outlined, color: L.der),
                     ),
