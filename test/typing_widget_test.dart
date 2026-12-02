@@ -76,4 +76,44 @@ void main() {
     await t.pumpAndSettle();
     expect(find.textContaining('Мимо', findRichText: true), findsOneWidget);
   });
+
+  testWidgets('a new word is guessed first; a wrong guess is no mistake', (t) async {
+    await t.binding.setSurfaceSize(const Size(420, 1400));
+    Fx.on = false;
+    await t.runAsync(LearnData.load);
+    Word.lang = 'ru';
+    final w = LearnData.i.words.firstWhere((x) => x.d == 'Zeitung');
+    final p = Progress()..voice = false;
+    await t.pumpWidget(MaterialApp(home: RoundScreen(p: p, pool: [w], mode: 'new', lang: 'ru')));
+    await t.pumpAndSettle();
+    expect(find.text('Новое слово — попробуйте угадать'), findsOneWidget); // no intro list
+    // Tap a wrong translation.
+    final wrong = t.widgetList<Text>(find.byType(Text)).map((x) => x.data).whereType<String>().firstWhere((x) => RegExp(r'^[а-яё]').hasMatch(x) && x != w.r && !x.startsWith('выб'));
+    await t.tap(find.text(wrong).last);
+    await t.pumpAndSettle();
+    expect(find.textContaining('Запомните', findRichText: true), findsOneWidget);
+    expect(find.textContaining('Мимо', findRichText: true), findsNothing);
+    expect(find.textContaining('Слова на -ung — всегда die'), findsOneWidget);
+    await t.tap(find.text('ДАЛЬШЕ'));
+    await t.pumpAndSettle();
+    // The word comes again; now it is a normal question.
+    expect(find.text('Новое слово — попробуйте угадать'), findsNothing);
+    await t.tap(find.text(w.r).last);
+    await t.pumpAndSettle();
+    expect(find.textContaining('Верно', findRichText: true), findsOneWidget);
+  });
+
+  test('ease stretches and shortens the intervals', () {
+    final p = Progress();
+    final a = Word('', 'leicht', 'лёгкий', 'A1 · 1'), b = Word('', 'schwer', 'тяжёлый', 'A1 · 1');
+    for (var i = 0; i < 4; i++) {
+      p.applyRound([a, b], {if (i < 2) b.k}, 0, 0);
+    }
+    expect(p.prog[a.k]!.e, 160);
+    expect(p.prog[b.k]!.e, 80);
+    expect(p.prog[a.k]!.b, 4);
+    final now = DateTime.now().millisecondsSinceEpoch;
+    expect((p.prog[a.k]!.due - now) / iv[4].inMilliseconds, closeTo(1.6, .01));
+    expect((p.prog[b.k]!.due - now) / iv[p.prog[b.k]!.b].inMilliseconds, closeTo(.8, .01));
+  });
 }

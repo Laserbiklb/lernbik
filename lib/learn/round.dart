@@ -13,6 +13,7 @@ import 'progress.dart';
 import 'tts.dart';
 import 'typo.dart';
 import 'widgets.dart';
+import 'wordinfo.dart';
 
 /// Games of a word round, in the order Wortkreis plays them.
 const _games = {
@@ -87,6 +88,8 @@ class _RoundScreenState extends State<RoundScreen> {
   int? picked; // chosen option
   String? fbMsg; // feedback line
   bool? fbOk;
+  bool fbGuess = false; // a wrong first guess at a new word: no blame
+  final guessed = <String>{}; // new words that already had their free guess
   String phase = 'intro'; // intro | q | pairs | done | empty
   // letters
   List<int> lPool = [], lPick = [];
@@ -153,11 +156,14 @@ class _RoundScreenState extends State<RoundScreen> {
     missed.clear();
     seen.clear();
     answered.clear();
+    guessed.clear();
     right = combo = bonus = 0;
     results = [];
     if (batch.isEmpty) {
       phase = 'empty';
-    } else if (fresh.isNotEmpty) {
+    } else if (fresh.isNotEmpty && noTr) {
+      // With translations new words are guessed first (trying to recall helps memory more than
+      // reading a list); without them there is nothing to guess, so they are shown.
       phase = 'intro';
     } else {
       _nextStage();
@@ -271,6 +277,7 @@ class _RoundScreenState extends State<RoundScreen> {
     picked = null;
     fbMsg = null;
     fbOk = null;
+    fbGuess = false;
     fbNote = null;
     typoUsed = false;
     typoPos = null;
@@ -288,8 +295,12 @@ class _RoundScreenState extends State<RoundScreen> {
       }
       opts = shuffled(op);
     } else if (g == 'wahl' || g == 'hoeren') {
+      // Wrong options of the same kind (noun or not, word or phrase) first, so that the answer
+      // can't be told by its looks.
+      bool phrase(Word x) => x.d.trim().contains(' ');
+      final oth = shuffled(all.where((x) => x.r != w.r && x.hasTr));
       final op = <String>[w.r];
-      for (final x in shuffled(all.where((x) => x.r != w.r))) {
+      for (final x in [...oth.where((x) => x.a.isEmpty == w.a.isEmpty && phrase(x) == phrase(w)), ...oth]) {
         if (op.length < 4 && !op.contains(x.r)) op.add(x.r);
       }
       opts = shuffled(op);
@@ -332,7 +343,16 @@ class _RoundScreenState extends State<RoundScreen> {
     locked = true;
     final g = stages[si];
     if (voice && !(g == 'hoeren' && !ok)) Tts.say(say(w));
-    if (ok) {
+    final firstGuess = _isGuess(w);
+    if (firstGuess) guessed.add(w.k);
+    if (!ok && firstGuess) {
+      // Never seen before: a wrong guess is no mistake. The word comes again in this game.
+      queue.add(w);
+      wait = true;
+      fbOk = false;
+      fbGuess = true;
+      fbMsg = '';
+    } else if (ok) {
       right++;
       doneN++;
       _bump();
@@ -350,6 +370,9 @@ class _RoundScreenState extends State<RoundScreen> {
     }
     setState(() {});
   }
+
+  /// The first "pick the translation" for a new word is a guess.
+  bool _isGuess(Word w) => si >= 0 && si < stages.length && stages[si] == 'wahl' && fresh.contains(w.k) && !guessed.contains(w.k);
 
   void _pairTap(bool left, int i) {
     if (pbad != null) return;
@@ -626,6 +649,13 @@ class _RoundScreenState extends State<RoundScreen> {
         );
       }
     } else if (g == 'wahl' || g == 'rueck' || g == 'hoeren') {
+      if (g == 'wahl' && !locked && _isGuess(w)) {
+        kids.add(
+          Center(
+            child: Pill(l('Neues Wort – rate mal!', 'Новое слово — попробуйте угадать', 'New word – take a guess!'), color: L.sign),
+          ),
+        );
+      }
       if (g == 'wahl') kids.add(_sign(w, sub: w.c));
       if (g == 'rueck') kids.add(Ask(w.r, l('das deutsche Wort wählen', 'выберите немецкое слово', 'pick the German word')));
       if (g == 'hoeren') {
@@ -812,11 +842,12 @@ class _RoundScreenState extends State<RoundScreen> {
       padding: const EdgeInsets.only(top: 16),
       child: Verdict(
         ok: fbOk!,
+        neutral: fbGuess,
         lang: widget.lang,
         text: TextSpan(
           children: [
             if (!fbOk!) TextSpan(text: fbMsg ?? ''),
-            if (!fbOk!) TextSpan(text: '${l('Richtig', 'Правильно', 'Correct')}: '),
+            if (!fbOk! && !fbGuess) TextSpan(text: '${l('Richtig', 'Правильно', 'Correct')}: '),
             if (w.a.isNotEmpty)
               TextSpan(
                 text: '${w.a} ',
@@ -829,7 +860,11 @@ class _RoundScreenState extends State<RoundScreen> {
             if (w.hasTr) TextSpan(text: ' — ${w.r}'),
           ],
         ),
-        why: fbOk! ? fbNote : null,
+        why: [
+          if (fbOk!) fbNote,
+          articleHint(w, widget.lang),
+          partsOf(w),
+        ].whereType<String>().join('\n'),
         onNext: wait ? () => setState(_nextQ) : null,
         onSay: voice ? () => Tts.say(say(w)) : null,
         onTranslate: say(w),

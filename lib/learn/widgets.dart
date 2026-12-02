@@ -245,10 +245,13 @@ class Verdict extends StatelessWidget {
   final VoidCallback? onNext, onSay;
   final String? onTranslate;
   final String? why;
-  const Verdict({super.key, required this.ok, required this.text, required this.lang, this.onNext, this.onSay, this.onTranslate, this.why});
+
+  /// A wrong guess at a word never seen before: no blame, just "remember".
+  final bool neutral;
+  const Verdict({super.key, required this.ok, required this.text, required this.lang, this.onNext, this.onSay, this.onTranslate, this.why, this.neutral = false});
   @override
   Widget build(BuildContext context) {
-    final c = ok ? L.das : L.die;
+    final c = ok ? L.das : (neutral ? L.sign : L.die);
     return Appear(
       child: Container(
         padding: const EdgeInsets.all(14),
@@ -264,7 +267,11 @@ class Verdict extends StatelessWidget {
               TextSpan(
                 children: [
                   TextSpan(
-                    text: ok ? '${l3(lang, 'Richtig!', 'Верно!', 'Correct!')} ' : '${l3(lang, 'Leider nicht.', 'Мимо.', 'Not quite.')} ',
+                    text: ok
+                        ? '${l3(lang, 'Richtig!', 'Верно!', 'Correct!')} '
+                        : neutral
+                        ? '${l3(lang, 'Merk dir:', 'Запомните:', 'Remember:')} '
+                        : '${l3(lang, 'Leider nicht.', 'Мимо.', 'Not quite.')} ',
                     style: L.b(15, c),
                   ),
                   text,
@@ -279,7 +286,7 @@ class Verdict extends StatelessWidget {
                 children: [
                   if (onNext != null)
                     Expanded(
-                      child: GlowButton(l3(lang, 'Weiter', 'Дальше', 'Next'), color: ok ? L.das : L.die, textColor: ok ? L.bg : null, size: 16, onTap: onNext),
+                      child: GlowButton(l3(lang, 'Weiter', 'Дальше', 'Next'), color: c, textColor: ok || neutral ? L.bg : null, size: 16, onTap: onNext),
                     ),
                   if (onSay != null)
                     IconButton(

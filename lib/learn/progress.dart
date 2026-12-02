@@ -30,9 +30,15 @@ String levelName(int b, String lang) {
 class Box {
   int b;
   int due; // ms since epoch
-  Box(this.b, this.due);
-  Map<String, dynamic> toJson() => {'b': b, 'due': due};
+
+  /// How easy this word is for this learner, in percent: stretches or shortens the time until the
+  /// next review. Grows with every clean round, drops with every miss.
+  int e;
+  Box(this.b, this.due, [this.e = 100]);
+  Map<String, dynamic> toJson() => {'b': b, 'due': due, if (e != 100) 'e': e};
 }
+
+const easeMin = 50, easeMax = 250;
 
 String dayStr(DateTime d) => '${d.year}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';
 
@@ -103,7 +109,7 @@ class Progress extends ChangeNotifier {
   void _fromJson(Map<String, dynamic> o) {
     prog = {};
     (o['prog'] as Map? ?? {}).forEach((k, v) {
-      if (v is Map && v['b'] is num) prog[k as String] = Box((v['b'] as num).toInt(), (v['due'] as num? ?? 0).toInt());
+      if (v is Map && v['b'] is num) prog[k as String] = Box((v['b'] as num).toInt(), (v['due'] as num? ?? 0).toInt(), (v['e'] as num? ?? 100).toInt().clamp(easeMin, easeMax));
     });
     int n(String k) => (o[k] as num? ?? 0).toInt();
     xp = n('xp');
@@ -376,7 +382,9 @@ class Progress extends ChangeNotifier {
       final g = prog[w.k] ?? Box(0, 0);
       final miss = missed.contains(w.k);
       final b = miss ? max(0, g.b - 1) : min(5, g.b + 1);
-      prog[w.k] = Box(b, miss ? now : now + iv[b].inMilliseconds);
+      // Words that keep slipping come back sooner, words that never do come back later.
+      final e = miss ? max(easeMin, g.e - 25) : min(easeMax, g.e + 15);
+      prog[w.k] = Box(b, miss ? now : now + (iv[b].inMilliseconds * e / 100).round(), e);
       n++;
     }
     xp += right + bonus;
