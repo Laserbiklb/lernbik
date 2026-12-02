@@ -11,6 +11,7 @@ import 'data.dart';
 import 'pieces.dart';
 import 'progress.dart';
 import 'tts.dart';
+import 'typo.dart';
 import 'widgets.dart';
 
 /// Games of a word round, in the order Wortkreis plays them.
@@ -91,6 +92,11 @@ class _RoundScreenState extends State<RoundScreen> {
   List<int> lPool = [], lPick = [];
   List<String> lChars = [];
   // typing
+  bool typoUsed = false; // the one free second try was already given for this word
+  int? typoPos; // where the slip is in [typoText]
+  String typoText = '';
+  String? fbNote; // a remark under a right answer (capital letters)
+  Set<String>? _dictFolded;
   final typeC = TextEditingController();
   final typeF = FocusNode();
   // listening
@@ -265,6 +271,9 @@ class _RoundScreenState extends State<RoundScreen> {
     picked = null;
     fbMsg = null;
     fbOk = null;
+    fbNote = null;
+    typoUsed = false;
+    typoPos = null;
     revealed = false;
     final g = stages[si];
     final all = p.allWords;
@@ -380,6 +389,32 @@ class _RoundScreenState extends State<RoundScreen> {
     final vs = variants(w);
     final fv = fold(v);
     final ok = fv == fold(w.k) || vs.any((x) => fv == fold((x.$1.isNotEmpty ? '${x.$1} ' : '') + x.$2));
+    if (!ok && !typoUsed) {
+      // A slip of one letter in a longer word: show where and give one more try, no penalty.
+      final dict = _dictFolded ??= {
+        for (final x in p.allWords)
+          for (final y in variants(x)) fold(y.$2),
+      };
+      final at = typoAt(v, vs, dict.contains);
+      if (at != null) {
+        setState(() {
+          typoUsed = true;
+          typoPos = at;
+          typoText = v;
+        });
+        typeF.requestFocus();
+        return;
+      }
+    }
+    typoPos = null;
+    if (ok) {
+      final right = caseSlip(v, vs);
+      if (right != null) {
+        fbNote = w.a.isNotEmpty
+            ? '${l('Nomen schreibt man groß', 'Существительные пишутся с большой буквы', 'Nouns are written with a capital letter')}: $right'
+            : '${l('Achte auf Groß- und Kleinschreibung', 'Обратите внимание на большие и маленькие буквы', 'Mind the capital and small letters')}: $right';
+      }
+    }
     var msg = '';
     if (!ok && w.a.isNotEmpty) {
       final m = RegExp(r'^(der|die|das) (.+)$').firstMatch(fv);
@@ -713,6 +748,7 @@ class _RoundScreenState extends State<RoundScreen> {
           },
         ),
       );
+      if (typoPos != null && !locked) kids.add(_typoNote());
       kids.add(const SizedBox(height: 10));
       kids.add(
         Row(
@@ -726,6 +762,48 @@ class _RoundScreenState extends State<RoundScreen> {
     }
     kids.add(_feedback(w));
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: kids);
+  }
+
+  /// "Almost": the typed text with the slipped letter marked, and one more try.
+  Widget _typoNote() {
+    final t = typoText, i = typoPos!.clamp(0, t.isEmpty ? 0 : t.length - 1);
+    return Appear(
+      child: Container(
+        margin: const EdgeInsets.only(top: 10),
+        padding: const EdgeInsets.all(12),
+        decoration: BoxDecoration(
+          color: L.sign.withValues(alpha: .1),
+          borderRadius: BorderRadius.circular(12),
+          border: Border.all(color: L.sign.withValues(alpha: .5)),
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(l('Fast! Ein Tippfehler – hier:', 'Почти! Опечатка в одной букве — здесь:', 'Almost! One typo – here:'), style: L.b(14, L.sign)),
+            const SizedBox(height: 6),
+            if (t.isNotEmpty)
+              Text.rich(
+                TextSpan(
+                  children: [
+                    TextSpan(text: t.substring(0, i)),
+                    TextSpan(
+                      text: t.substring(i, i + 1),
+                      style: TextStyle(color: L.bg, backgroundColor: L.sign, fontWeight: FontWeight.w700),
+                    ),
+                    TextSpan(text: t.substring(i + 1)),
+                  ],
+                ),
+                style: L.b(20),
+              ),
+            const SizedBox(height: 6),
+            Text(
+              l('Korrigiere und prüfe noch einmal – das zählt nicht als Fehler.', 'Исправьте и проверьте ещё раз — ошибкой это не считается.', 'Fix it and check again – this does not count as a mistake.'),
+              style: L.t(13, c: L.ink2),
+            ),
+          ],
+        ),
+      ),
+    );
   }
 
   Widget _feedback(Word w) {
@@ -751,6 +829,7 @@ class _RoundScreenState extends State<RoundScreen> {
             if (w.hasTr) TextSpan(text: ' — ${w.r}'),
           ],
         ),
+        why: fbOk! ? fbNote : null,
         onNext: wait ? () => setState(_nextQ) : null,
         onSay: voice ? () => Tts.say(say(w)) : null,
         onTranslate: say(w),

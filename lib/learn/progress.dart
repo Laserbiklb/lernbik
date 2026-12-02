@@ -386,6 +386,19 @@ class Progress extends ChangeNotifier {
     }
   }
 
+  /// "I know these already": words answered right in the quick check count as known (box 2) and
+  /// come back for review in a week. No XP — it is a check, not learning.
+  void markKnown(Iterable<Word> ws) {
+    final due = DateTime.now().add(const Duration(days: 7)).millisecondsSinceEpoch;
+    var n = 0;
+    for (final w in ws) {
+      if (prog[w.k] != null) continue;
+      prog[w.k] = Box(2, due);
+      n++;
+    }
+    if (n > 0) save();
+  }
+
   // ---------- rules ----------
   /// One run of a rule's exercises, as words: a run without mistakes moves the rule up a level and
   /// it comes back later (iv); a run with a mistake keeps the level and the rule is due again at once.

@@ -5,6 +5,7 @@ import 'i18n.dart';
 import 'learn/data.dart';
 import 'learn/exercise.dart';
 import 'learn/html.dart';
+import 'learn/know.dart';
 import 'learn/progress.dart';
 import 'learn/round.dart';
 import 'learn/tasks.dart';
@@ -163,6 +164,25 @@ class LernenScreen extends StatelessWidget {
                   ),
                 ],
               ),
+              // A quick check instead of learning from zero (needs translations, so not in German).
+              if (fresh >= 4 && Word.lang != 'de')
+                Align(
+                  alignment: Alignment.centerLeft,
+                  child: TextButton.icon(
+                    style: TextButton.styleFrom(padding: const EdgeInsets.only(top: 6), visualDensity: VisualDensity.compact),
+                    onPressed: () => Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (_) => KnowScreen(p: p, words: ws, lang: s.lang),
+                      ),
+                    ),
+                    icon: const Icon(Icons.bolt, size: 18, color: L.das),
+                    label: Text(
+                      '${l('Kenne ich schon? Kurzer Test', 'Уже знаю эти слова? Быстрая проверка', 'Know these already? Quick check')} · $fresh',
+                      style: L.b(13, L.das),
+                    ),
+                  ),
+                ),
             ],
           ),
         ),
