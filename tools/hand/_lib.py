@@ -61,7 +61,8 @@ def parse(bank, text, els=None):
         if len(f) == 7 and f[0] in "TO":
             f.insert(5, "")
         if f[0] == "T" and len(f) == 8 and f[4] == "":
-            f[4] = f[1].capitalize() if f[3].startswith("___") else f[1]
+            import re
+            f[4] = f[1][0].upper() + f[1][1:] if re.search(r"(^|[.!?—–]\s*)___", f[3]) else f[1]
         if len(f) != 8:
             raise ValueError(f"needs 8 fields: {line}")
         k, el, verb, a, b, c, ru, en = f
