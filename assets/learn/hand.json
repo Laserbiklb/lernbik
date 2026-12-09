@@ -10075,6 +10075,3077 @@
    }
   ]
  },
+ "A1.4.0": {
+  "b": {
+   "ru": "<p><b>Правило</b></p><p>Притяжательные слова (мой, твой, его …) зависят от того, <b>чьё</b> (ich → mein, du → dein, er → sein, sie → <b>ihr</b>, wir → unser, ihr → euer, Sie → Ihr), а окончание — от <b>слова после них</b>: как у ein — der/das-слово без окончания, die-слово и множественное число → <b>-e</b>, Akkusativ мужского рода → <b>-en</b>.</p><div class=\"tw\"><table><tr><th></th><th>der / das</th><th>die / Plural</th><th>den (Akk)</th></tr><tr><td>ich</td><td><b>mein</b></td><td><b>meine</b></td><td><b>meinen</b></td></tr><tr><td>du</td><td>dein</td><td>deine</td><td>deinen</td></tr><tr><td>er / es</td><td>sein</td><td>seine</td><td>seinen</td></tr><tr><td>sie</td><td><b>ihr</b></td><td>ihre</td><td>ihren</td></tr><tr><td>wir</td><td><b>unser</b></td><td>unsere</td><td>unseren</td></tr><tr><td>ihr</td><td>euer</td><td><b>eure</b></td><td>euren</td></tr><tr><td>sie / Sie</td><td>ihr / Ihr</td><td>ihre / Ihre</td><td>ihren / Ihren</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>Чей? → выбираем слово: mein, dein, sein, ihr, unser, euer, Ihr.</li><li>Чего? → окончание: Bruder → mein, Schwester → mein<b>e</b>, Eltern → mein<b>e</b>.</li><li>Его → <b>sein</b>, её → <b>ihr</b> (не путать!).</li><li>Кого? (мужской род) → mein<b>en</b>: Ich besuche meinen Bruder.</li></ul><p><b>Примеры</b></p><ul><li>mein Bruder · meine Schwester<br><i>мой брат · моя сестра</i></li><li>Anna und ihr Mann<br><i>Анна и её муж</i></li><li>Unsere Kinder sind groß.<br><i>Наши дети большие.</i></li><li>Ich besuche meinen Bruder.<br><i>Я навещаю брата.</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ <b>mein</b> Eltern → ✓ <b>meine</b> Eltern</li><li>✗ Lisa ruft <b>sein</b> Vater an → ✓ <b>ihren</b> Vater</li><li>✗ <b>euer</b> Wohnung → ✓ <b>eure</b> Wohnung</li><li>✗ Ich liebe <b>mein</b> Mann → ✓ <b>meinen</b> Mann</li></ul>",
+   "de": "<p><b>Regel</b></p><p>Possessivartikel: Wem gehört es? ich → mein, du → dein, er → sein, sie → <b>ihr</b>, wir → <b>unser</b>, ihr → euer, Sie → Ihr. Endung wie bei ein: die / Plural → -e, Akkusativ maskulin → -en.</p><div class=\"tw\"><table><tr><th></th><th>der / das</th><th>die / Plural</th><th>den (Akk)</th></tr><tr><td>ich</td><td><b>mein</b></td><td><b>meine</b></td><td><b>meinen</b></td></tr><tr><td>du</td><td>dein</td><td>deine</td><td>deinen</td></tr><tr><td>er / es</td><td>sein</td><td>seine</td><td>seinen</td></tr><tr><td>sie</td><td><b>ihr</b></td><td>ihre</td><td>ihren</td></tr><tr><td>wir</td><td><b>unser</b></td><td>unsere</td><td>unseren</td></tr><tr><td>ihr</td><td>euer</td><td><b>eure</b></td><td>euren</td></tr><tr><td>sie / Sie</td><td>ihr / Ihr</td><td>ihre / Ihre</td><td>ihren / Ihren</td></tr></table></div><p><b>Einfach gesagt</b></p><ul><li>Wem? → mein, dein, sein, ihr, unser, euer, Ihr.</li><li>die / Plural → <b>-e</b>.</li><li>er → sein, sie → <b>ihr</b>.</li><li>Akk. maskulin → <b>meinen</b>.</li></ul><p><b>Beispiele</b></p><ul><li>mein Bruder · meine Schwester</li><li>Anna und ihr Mann</li><li>Unsere Kinder sind groß.</li><li>Ich besuche meinen Bruder.</li></ul><p><b>Typischer Fehler</b></p><ul><li>✗ <b>mein</b> Eltern → ✓ <b>meine</b> Eltern</li><li>✗ Lisa ruft <b>sein</b> Vater an → ✓ <b>ihren</b> Vater</li><li>✗ <b>euer</b> Wohnung → ✓ <b>eure</b> Wohnung</li><li>✗ Ich liebe <b>mein</b> Mann → ✓ <b>meinen</b> Mann</li></ul>",
+   "en": "<p><b>Rule</b></p><p>Possessives (my, your, his …) depend on <b>whose</b> it is (ich → mein, du → dein, er → sein, sie → <b>ihr</b>, wir → unser, ihr → euer, Sie → Ihr), and the ending depends on the <b>noun after them</b>, like ein: der/das noun no ending, die noun and plural → <b>-e</b>, masculine accusative → <b>-en</b>.</p><div class=\"tw\"><table><tr><th></th><th>der / das</th><th>die / Plural</th><th>den (Akk)</th></tr><tr><td>ich</td><td><b>mein</b></td><td><b>meine</b></td><td><b>meinen</b></td></tr><tr><td>du</td><td>dein</td><td>deine</td><td>deinen</td></tr><tr><td>er / es</td><td>sein</td><td>seine</td><td>seinen</td></tr><tr><td>sie</td><td><b>ihr</b></td><td>ihre</td><td>ihren</td></tr><tr><td>wir</td><td><b>unser</b></td><td>unsere</td><td>unseren</td></tr><tr><td>ihr</td><td>euer</td><td><b>eure</b></td><td>euren</td></tr><tr><td>sie / Sie</td><td>ihr / Ihr</td><td>ihre / Ihre</td><td>ihren / Ihren</td></tr></table></div><p><b>Put simply</b></p><ul><li>Whose? → pick the word: mein, dein, sein, ihr, unser, euer, Ihr.</li><li>Which noun? → the ending: Bruder → mein, Schwester → mein<b>e</b>, Eltern → mein<b>e</b>.</li><li>His → <b>sein</b>, her → <b>ihr</b> (don't mix them up!).</li><li>Masculine object → mein<b>en</b>: Ich besuche meinen Bruder.</li></ul><p><b>Examples</b></p><ul><li>mein Bruder · meine Schwester<br><i>my brother · my sister</i></li><li>Anna und ihr Mann<br><i>Anna and her husband</i></li><li>Unsere Kinder sind groß.<br><i>Our children are grown up.</i></li><li>Ich besuche meinen Bruder.<br><i>I'm visiting my brother.</i></li></ul><p><b>Common mistake</b></p><ul><li>✗ <b>mein</b> Eltern → ✓ <b>meine</b> Eltern</li><li>✗ Lisa ruft <b>sein</b> Vater an → ✓ <b>ihren</b> Vater</li><li>✗ <b>euer</b> Wohnung → ✓ <b>eure</b> Wohnung</li><li>✗ Ich liebe <b>mein</b> Mann → ✓ <b>meinen</b> Mann</li></ul>"
+  },
+  "ex": "mein Bruder · meine Schwester",
+  "els": {
+   "mein": {
+    "ru": "ich → <b>mein</b>, du → <b>dein</b>. der/das-слово → mein, die-слово и мн. ч. → mein<b>e</b>: mein Bruder, meine Schwester.",
+    "de": "ich → <b>mein</b>, du → dein; die / Plural → meine.",
+    "en": "ich → <b>mein</b>, du → <b>dein</b>. der/das noun → mein, die noun and plural → mein<b>e</b>: mein Bruder, meine Schwester."
+   },
+   "ihr": {
+    "ru": "er / es → <b>sein</b>, sie → <b>ihr</b>: Tom und sein Hund, Anna und <b>ihr</b> Hund.",
+    "de": "er / es → sein, sie → <b>ihr</b>.",
+    "en": "er / es → <b>sein</b>, sie (she) → <b>ihr</b>: Tom und sein Hund, Anna und <b>ihr</b> Hund."
+   },
+   "unser": {
+    "ru": "wir → <b>unser</b>, ihr → <b>euer</b> (eure!), sie → ihr, Sie → <b>Ihr</b>.",
+    "de": "wir → <b>unser</b>, ihr → euer / eure, Sie → Ihr.",
+    "en": "wir → <b>unser</b>, ihr → <b>euer</b> (eure!), sie (they) → ihr, Sie → <b>Ihr</b>."
+   },
+   "meinen": {
+    "ru": "Akkusativ, мужской род → <b>-en</b>: Ich besuche <b>meinen</b> Bruder.",
+    "de": "Akkusativ maskulin → <b>-en</b>: Ich besuche <b>meinen</b> Bruder.",
+    "en": "Accusative, masculine → <b>-en</b>: Ich besuche <b>meinen</b> Bruder."
+   }
+  },
+  "tasks": [
+   {
+    "id": "1",
+    "k": "pick",
+    "e": "mein",
+    "v": "ich → mein",
+    "tr": {
+     "ru": "Это мой дядя.",
+     "en": "This is my uncle."
+    },
+    "t": "Das hier ist ___ Onkel.",
+    "a": "mein",
+    "o": [
+     "meine",
+     "meinen",
+     "meiner"
+    ]
+   },
+   {
+    "id": "2",
+    "k": "pick",
+    "e": "mein",
+    "v": "ich → meine",
+    "tr": {
+     "ru": "Это моя сестра.",
+     "en": "This is my sister."
+    },
+    "t": "Das ist ___ Schwester.",
+    "a": "meine",
+    "o": [
+     "mein",
+     "meinen",
+     "meiner"
+    ]
+   },
+   {
+    "id": "3",
+    "k": "type",
+    "e": "mein",
+    "v": "du → dein",
+    "tr": {
+     "ru": "Это твой телефон?",
+     "en": "Is this your phone?"
+    },
+    "t": "Ist das ___ Handy? (du)",
+    "a": "dein"
+   },
+   {
+    "id": "4",
+    "k": "error",
+    "e": "mein",
+    "v": "ich → meine",
+    "tr": {
+     "ru": "Это мои родители.",
+     "en": "These are my parents."
+    },
+    "t": "Das sind mein Eltern.",
+    "o": [
+     "mein"
+    ],
+    "a": "meine"
+   },
+   {
+    "id": "5",
+    "k": "pick",
+    "e": "mein",
+    "v": "du → deine",
+    "tr": {
+     "ru": "Как зовут твою маму?",
+     "en": "What's your mother's name?"
+    },
+    "t": "Wie heißt ___ Mutter?",
+    "a": "deine",
+    "o": [
+     "dein",
+     "deinen",
+     "deiner"
+    ]
+   },
+   {
+    "id": "6",
+    "k": "type",
+    "e": "mein",
+    "v": "ich → mein",
+    "tr": {
+     "ru": "Это мой ребёнок.",
+     "en": "This is my child."
+    },
+    "t": "Das ist ___ Kind. (ich, das Kind)",
+    "a": "mein"
+   },
+   {
+    "id": "7",
+    "k": "order",
+    "e": "mein",
+    "v": "ich → meine",
+    "tr": {
+     "ru": "Семья — дочь — я — зваться Леа. — Мою дочь зовут Леа.",
+     "en": "Family — the daughter — I — be called Lea. — My daughter is called Lea."
+    },
+    "c": "Familie — die Tochter — ich — heißen Lea",
+    "a": "Meine Tochter heißt Lea."
+   },
+   {
+    "id": "8",
+    "k": "error",
+    "e": "mein",
+    "v": "du → dein",
+    "tr": {
+     "ru": "Где живёт твой брат?",
+     "en": "Where does your brother live?"
+    },
+    "t": "Wo wohnt deine Bruder?",
+    "o": [
+     "deine"
+    ],
+    "a": "dein"
+   },
+   {
+    "id": "9",
+    "k": "pick",
+    "e": "mein",
+    "v": "ich → meine",
+    "tr": {
+     "ru": "Мои дети уже большие.",
+     "en": "My children are already grown up."
+    },
+    "t": "___ Kinder sind schon groß.",
+    "a": "Meine",
+    "o": [
+     "Mein",
+     "Meinen",
+     "Meiner"
+    ]
+   },
+   {
+    "id": "10",
+    "k": "type",
+    "e": "mein",
+    "v": "du → deine",
+    "tr": {
+     "ru": "Это твои туфли?",
+     "en": "Are these your shoes?"
+    },
+    "t": "Sind das ___ Schuhe? (du)",
+    "a": "deine"
+   },
+   {
+    "id": "11",
+    "k": "pick",
+    "e": "mein",
+    "v": "du → dein",
+    "tr": {
+     "ru": "Сколько лет твоему дедушке?",
+     "en": "How old is your grandad?"
+    },
+    "t": "Wie alt ist ___ Opa?",
+    "a": "dein",
+    "o": [
+     "deine",
+     "deinen",
+     "deiner"
+    ]
+   },
+   {
+    "id": "12",
+    "k": "order",
+    "e": "mein",
+    "v": "ich → mein",
+    "tr": {
+     "ru": "Муж — я — работать — на железной дороге. — Мой муж работает на железной дороге.",
+     "en": "The husband — I — work — for the railway. — My husband works for the railway."
+    },
+    "c": "der Mann — ich — arbeiten — bei der Bahn",
+    "a": "Mein Mann arbeitet bei der Bahn."
+   },
+   {
+    "id": "13",
+    "k": "pick",
+    "e": "mein",
+    "v": "ich → meine",
+    "tr": {
+     "ru": "Это моя квартира.",
+     "en": "This is my flat."
+    },
+    "t": "Das ist ___ Wohnung.",
+    "a": "meine",
+    "o": [
+     "mein",
+     "meinen",
+     "meinem"
+    ]
+   },
+   {
+    "id": "14",
+    "k": "pick",
+    "e": "ihr",
+    "v": "er → sein",
+    "tr": {
+     "ru": "Том и его жена живут в Люнебурге.",
+     "en": "Tom and his wife live in Lüneburg."
+    },
+    "t": "Tom und ___ Frau wohnen in Lüneburg.",
+    "a": "seine",
+    "o": [
+     "sein",
+     "ihre",
+     "ihr"
+    ]
+   },
+   {
+    "id": "15",
+    "k": "pick",
+    "e": "ihr",
+    "v": "sie → ihr",
+    "tr": {
+     "ru": "Анна и её муж придут сегодня.",
+     "en": "Anna and her husband are coming today."
+    },
+    "t": "Anna und ___ Mann kommen heute.",
+    "a": "ihr",
+    "o": [
+     "ihre",
+     "sein",
+     "seine"
+    ]
+   },
+   {
+    "id": "16",
+    "k": "type",
+    "e": "ihr",
+    "v": "sie → ihre",
+    "tr": {
+     "ru": "Мария ищет свои очки.",
+     "en": "Maria is looking for her glasses."
+    },
+    "t": "Maria sucht ___ Brille. (sie)",
+    "a": "ihre"
+   },
+   {
+    "id": "17",
+    "k": "error",
+    "e": "ihr",
+    "v": "sie → ihr",
+    "tr": {
+     "ru": "Лиза звонит своему папе.",
+     "en": "Lisa calls her father."
+    },
+    "t": "Lisa ruft sein Vater an.",
+    "o": [
+     "sein"
+    ],
+    "a": "ihren"
+   },
+   {
+    "id": "18",
+    "k": "pick",
+    "e": "ihr",
+    "v": "er → sein",
+    "tr": {
+     "ru": "Петер играет со своей собакой.",
+     "en": "Peter is playing with his dog."
+    },
+    "t": "Peter spielt mit ___ Hund.",
+    "a": "seinem",
+    "o": [
+     "ihrem",
+     "sein",
+     "seinen"
+    ]
+   },
+   {
+    "id": "19",
+    "k": "type",
+    "e": "ihr",
+    "v": "er → sein",
+    "tr": {
+     "ru": "Это господин Кляйн, а это его машина.",
+     "en": "This is Mr Klein and this is his car."
+    },
+    "t": "Das ist Herr Klein und das ist ___ Auto. (er)",
+    "a": "sein"
+   },
+   {
+    "id": "20",
+    "k": "order",
+    "e": "ihr",
+    "v": "sie → ihre",
+    "tr": {
+     "ru": "Госпожа Берг — дочь — учиться — в Гамбурге. — Её дочь учится в Гамбурге.",
+     "en": "Mrs Berg — the daughter — study — in Hamburg. — Her daughter studies in Hamburg."
+    },
+    "c": "Frau Berg — die Tochter — studieren — in Hamburg",
+    "a": "Ihre Tochter studiert in Hamburg."
+   },
+   {
+    "id": "21",
+    "k": "error",
+    "e": "ihr",
+    "v": "er → seine",
+    "tr": {
+     "ru": "Макс любит свою кошку.",
+     "en": "Max loves his cat."
+    },
+    "t": "Max liebt ihre Katze.",
+    "o": [
+     "ihre"
+    ],
+    "a": "seine"
+   },
+   {
+    "id": "22",
+    "k": "pick",
+    "e": "ihr",
+    "v": "sie → ihr",
+    "tr": {
+     "ru": "Девочка и её брат играют.",
+     "en": "The girl and her brother are playing."
+    },
+    "t": "Das Mädchen und ___ Bruder spielen.",
+    "a": "ihr",
+    "o": [
+     "sein",
+     "ihre",
+     "seine"
+    ]
+   },
+   {
+    "id": "23",
+    "k": "type",
+    "e": "ihr",
+    "v": "er → seine",
+    "tr": {
+     "ru": "Бен навещает свою бабушку.",
+     "en": "Ben visits his grandma."
+    },
+    "t": "Ben besucht ___ Oma. (er)",
+    "a": "seine"
+   },
+   {
+    "id": "24",
+    "k": "order",
+    "e": "ihr",
+    "v": "er → sein",
+    "tr": {
+     "ru": "Ян — велосипед — он — новый. — Его велосипед новый.",
+     "en": "Jan — the bike — he — is new. — His bike is new."
+    },
+    "c": "Jan — das Fahrrad — er — ist neu",
+    "a": "Sein Fahrrad ist neu."
+   },
+   {
+    "id": "25",
+    "k": "pick",
+    "e": "ihr",
+    "v": "sie → ihre",
+    "tr": {
+     "ru": "Где дети Анны? — Её дети в школе.",
+     "en": "Where are Anna's children? — Her children are at school."
+    },
+    "t": "Wo sind Annas Kinder? — ___ Kinder sind in der Schule.",
+    "a": "Ihre",
+    "o": [
+     "Seine",
+     "Ihr",
+     "Sein"
+    ]
+   },
+   {
+    "id": "26",
+    "k": "pick",
+    "e": "ihr",
+    "v": "es → sein",
+    "tr": {
+     "ru": "Ребёнок ищет свой мяч.",
+     "en": "The child is looking for its ball."
+    },
+    "t": "Das Kind sucht ___ Ball.",
+    "a": "seinen",
+    "o": [
+     "ihren",
+     "sein",
+     "seiner"
+    ]
+   },
+   {
+    "id": "27",
+    "k": "pick",
+    "e": "unser",
+    "v": "wir → unser",
+    "tr": {
+     "ru": "Это наш дом.",
+     "en": "This is our house."
+    },
+    "t": "Das ist ___ Haus.",
+    "a": "unser",
+    "o": [
+     "unsere",
+     "unseren",
+     "euer"
+    ]
+   },
+   {
+    "id": "28",
+    "k": "pick",
+    "e": "unser",
+    "v": "wir → unsere",
+    "tr": {
+     "ru": "Наши дети ходят в школу.",
+     "en": "Our children go to school."
+    },
+    "t": "___ Kinder gehen in die Schule.",
+    "a": "Unsere",
+    "o": [
+     "Unser",
+     "Unseren",
+     "Eure"
+    ]
+   },
+   {
+    "id": "29",
+    "k": "type",
+    "e": "unser",
+    "v": "ihr → euer",
+    "tr": {
+     "ru": "Это ваша машина?",
+     "en": "Is this your car?"
+    },
+    "t": "Ist das ___ Auto? (ihr)",
+    "a": "euer"
+   },
+   {
+    "id": "30",
+    "k": "error",
+    "e": "unser",
+    "v": "ihr → eure",
+    "tr": {
+     "ru": "Где ваша квартира?",
+     "en": "Where's your flat?"
+    },
+    "t": "Wo ist euer Wohnung?",
+    "o": [
+     "euer"
+    ],
+    "a": "eure"
+   },
+   {
+    "id": "31",
+    "k": "pick",
+    "e": "unser",
+    "v": "Sie → Ihr",
+    "tr": {
+     "ru": "Господин Вольф, это ваш чемодан?",
+     "en": "Mr Wolf, is this your suitcase?"
+    },
+    "t": "Herr Wolf, ist das ___ Koffer?",
+    "a": "Ihr",
+    "o": [
+     "Ihre",
+     "Sein",
+     "Euer"
+    ]
+   },
+   {
+    "id": "32",
+    "k": "type",
+    "e": "unser",
+    "v": "Sie → Ihre",
+    "tr": {
+     "ru": "Какой у вас адрес, госпожа Курц?",
+     "en": "What's your address, Mrs Kurz?"
+    },
+    "t": "Wie ist ___ Adresse, Frau Kurz? (Sie)",
+    "a": "Ihre"
+   },
+   {
+    "id": "33",
+    "k": "order",
+    "e": "unser",
+    "v": "wir → unsere",
+    "tr": {
+     "ru": "Квартира — мы — быть — маленькая. — Наша квартира маленькая.",
+     "en": "The flat — we — be — small. — Our flat is small."
+    },
+    "c": "die Wohnung — wir — sein — klein",
+    "a": "Unsere Wohnung ist klein."
+   },
+   {
+    "id": "34",
+    "k": "error",
+    "e": "unser",
+    "v": "ihr → eure",
+    "tr": {
+     "ru": "Дети, где ваши куртки?",
+     "en": "Kids, where are your jackets?"
+    },
+    "t": "Kinder, wo sind euer Jacken?",
+    "o": [
+     "euer"
+    ],
+    "a": "eure"
+   },
+   {
+    "id": "35",
+    "k": "pick",
+    "e": "unser",
+    "v": "sie → ihr",
+    "tr": {
+     "ru": "Соседи продают свою машину.",
+     "en": "The neighbours are selling their car."
+    },
+    "t": "Die Nachbarn verkaufen ___ Auto.",
+    "a": "ihr",
+    "o": [
+     "ihre",
+     "sein",
+     "euer"
+    ]
+   },
+   {
+    "id": "36",
+    "k": "type",
+    "e": "unser",
+    "v": "wir → unser",
+    "tr": {
+     "ru": "Нашего учителя зовут господин Шмидт.",
+     "en": "Our teacher is called Mr Schmidt."
+    },
+    "t": "___ Lehrer heißt Herr Schmidt. (wir)",
+    "a": "Unser"
+   },
+   {
+    "id": "37",
+    "k": "order",
+    "e": "unser",
+    "v": "Sie → Ihr",
+    "tr": {
+     "ru": "Имя — вы — как. — Как ваше имя?",
+     "en": "The name — you — how. — What's your name?"
+    },
+    "c": "der Name — Sie — wie",
+    "a": "Wie ist Ihr Name?"
+   },
+   {
+    "id": "38",
+    "k": "pick",
+    "e": "unser",
+    "v": "ihr → eure",
+    "tr": {
+     "ru": "Где живут ваши родители, Анна и Бен?",
+     "en": "Where do your parents live, Anna and Ben?"
+    },
+    "t": "Wo wohnen ___ Eltern, Anna und Ben?",
+    "a": "eure",
+    "o": [
+     "euer",
+     "euren",
+     "eurer"
+    ]
+   },
+   {
+    "id": "39",
+    "k": "pick",
+    "e": "unser",
+    "v": "Sie → Ihre",
+    "tr": {
+     "ru": "Ваша квартира красивая, госпожа Ланг.",
+     "en": "Your flat is nice, Mrs Lang."
+    },
+    "t": "Ihre ___ ist schön, Frau Lang.",
+    "a": "Wohnung",
+    "o": [
+     "Haus",
+     "Garten",
+     "Zimmer"
+    ]
+   },
+   {
+    "id": "40",
+    "k": "pick",
+    "e": "meinen",
+    "v": "Akk: meinen",
+    "tr": {
+     "ru": "Завтра я навещу двоюродного брата.",
+     "en": "Tomorrow I'm visiting my cousin."
+    },
+    "t": "Morgen besuche ich ___ Cousin.",
+    "a": "meinen",
+    "o": [
+     "mein",
+     "meine",
+     "meinem"
+    ]
+   },
+   {
+    "id": "41",
+    "k": "pick",
+    "e": "meinen",
+    "v": "Akk: deinen",
+    "tr": {
+     "ru": "У тебя есть твой ключ?",
+     "en": "Have you got your key?"
+    },
+    "t": "Hast du ___ Schlüssel?",
+    "a": "deinen",
+    "o": [
+     "dein",
+     "deine",
+     "deinem"
+    ]
+   },
+   {
+    "id": "42",
+    "k": "type",
+    "e": "meinen",
+    "v": "Akk: seinen",
+    "tr": {
+     "ru": "Он ищет свой паспорт.",
+     "en": "He's looking for his passport."
+    },
+    "t": "Er sucht ___ Pass. (er)",
+    "a": "seinen"
+   },
+   {
+    "id": "43",
+    "k": "error",
+    "e": "meinen",
+    "v": "Akk: meinen",
+    "tr": {
+     "ru": "Я очень скучаю по сыну.",
+     "en": "I miss my son a lot."
+    },
+    "t": "Ich vermisse mein Sohn sehr.",
+    "o": [
+     "mein"
+    ],
+    "a": "meinen"
+   },
+   {
+    "id": "44",
+    "k": "pick",
+    "e": "meinen",
+    "v": "Akk: meine",
+    "tr": {
+     "ru": "Я звоню маме.",
+     "en": "I'm calling my mother."
+    },
+    "t": "Ich rufe ___ Mutter an.",
+    "a": "meine",
+    "o": [
+     "meinen",
+     "mein",
+     "meinem"
+    ]
+   },
+   {
+    "id": "45",
+    "k": "type",
+    "e": "meinen",
+    "v": "Akk: unseren",
+    "tr": {
+     "ru": "Мы продаём наш стол.",
+     "en": "We're selling our table."
+    },
+    "t": "Wir verkaufen ___ Tisch. (wir)",
+    "a": "unseren"
+   },
+   {
+    "id": "46",
+    "k": "order",
+    "e": "meinen",
+    "v": "Akk: meinen",
+    "tr": {
+     "ru": "Я — пальто — не — найти. — Я не могу найти своё пальто.",
+     "en": "I — the coat — not — find. — I can't find my coat."
+    },
+    "c": "ich — der Mantel — nicht — finden",
+    "a": "Ich finde meinen Mantel nicht."
+   },
+   {
+    "id": "47",
+    "k": "error",
+    "e": "meinen",
+    "v": "Akk: ihren",
+    "tr": {
+     "ru": "Она навещает своего папу.",
+     "en": "She's visiting her father."
+    },
+    "t": "Sie besucht ihr Vater.",
+    "o": [
+     "ihr"
+    ],
+    "a": "ihren"
+   },
+   {
+    "id": "48",
+    "k": "pick",
+    "e": "meinen",
+    "v": "Akk: das bleibt",
+    "tr": {
+     "ru": "Я продаю свою машину.",
+     "en": "I'm selling my car."
+    },
+    "t": "Ich verkaufe ___ Auto.",
+    "a": "mein",
+    "o": [
+     "meinen",
+     "meine",
+     "meinem"
+    ]
+   },
+   {
+    "id": "49",
+    "k": "type",
+    "e": "meinen",
+    "v": "Akk: deinen",
+    "tr": {
+     "ru": "Ты знаешь своего соседа?",
+     "en": "Do you know your neighbour?"
+    },
+    "t": "Kennst du ___ Nachbarn? (du, der Nachbar)",
+    "a": "deinen"
+   },
+   {
+    "id": "50",
+    "k": "order",
+    "e": "meinen",
+    "v": "Akk: ihren",
+    "tr": {
+     "ru": "Лиза — друг — позвонить. — Лиза звонит своему парню.",
+     "en": "Lisa — the boyfriend — call. — Lisa calls her boyfriend."
+    },
+    "c": "Lisa — der Freund — anrufen",
+    "a": "Lisa ruft ihren Freund an."
+   },
+   {
+    "id": "51",
+    "k": "pick",
+    "e": "meinen",
+    "v": "Akk: euren",
+    "tr": {
+     "ru": "Вы взяли с собой свою собаку?",
+     "en": "Have you got your dog with you?"
+    },
+    "t": "Habt ihr ___ Hund dabei?",
+    "a": "euren",
+    "o": [
+     "euer",
+     "eure",
+     "eurem"
+    ]
+   }
+  ]
+ },
+ "A1.4.1": {
+  "b": {
+   "ru": "<p><b>Правило</b></p><p>Чтобы рассказать по порядку: <b>zuerst</b> (сначала), <b>dann</b> (потом), <b>danach</b> (после этого), <b>zum Schluss</b> (в конце). Эти слова стоят на 1-м месте, поэтому глагол идёт сразу за ними, а подлежащее — после глагола.</p><div class=\"tw\"><table><tr><th>1</th><th>2</th><th>3</th></tr><tr><td><b>Zuerst</b></td><td>frühstücke</td><td>ich.</td></tr><tr><td><b>Dann</b></td><td>gehe</td><td>ich zur Arbeit.</td></tr><tr><td><b>Danach</b></td><td>kaufe</td><td>ich ein.</td></tr><tr><td><b>Zum Schluss</b></td><td>sehe</td><td>ich fern.</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>zuerst → dann → danach → zum Schluss.</li><li>Слово порядка + <b>глагол</b> + подлежащее: Dann <b>gehe ich</b> …</li><li>Глагол спрягается как обычно: Dann <b>geht</b> er, Dann <b>gehen</b> wir.</li><li>Можно и без них в начале: Ich frühstücke zuerst.</li></ul><p><b>Примеры</b></p><ul><li>Zuerst frühstücke ich.<br><i>Сначала я завтракаю.</i></li><li>Dann gehe ich zur Arbeit.<br><i>Потом я иду на работу.</i></li><li>Danach kaufe ich ein.<br><i>После этого я делаю покупки.</i></li><li>Zum Schluss sehe ich fern.<br><i>В конце я смотрю телевизор.</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ Dann <b>ich gehe</b> → ✓ Dann <b>gehe ich</b></li><li>✗ Danach <b>wir trinken</b> → ✓ Danach <b>trinken wir</b></li><li>✗ Zuerst <b>machst</b> ich → ✓ Zuerst <b>mache</b> ich</li><li>✗ zum <b>Ende</b> → ✓ zum <b>Schluss</b> / am Ende</li></ul>",
+   "de": "<p><b>Regel</b></p><p>Reihenfolge: <b>zuerst</b>, <b>dann</b>, <b>danach</b>, zum <b>Schluss</b>. Sie stehen auf Position 1, dann kommt das Verb, dann das Subjekt.</p><div class=\"tw\"><table><tr><th>1</th><th>2</th><th>3</th></tr><tr><td><b>Zuerst</b></td><td>frühstücke</td><td>ich.</td></tr><tr><td><b>Dann</b></td><td>gehe</td><td>ich zur Arbeit.</td></tr><tr><td><b>Danach</b></td><td>kaufe</td><td>ich ein.</td></tr><tr><td><b>Zum Schluss</b></td><td>sehe</td><td>ich fern.</td></tr></table></div><p><b>Einfach gesagt</b></p><ul><li>zuerst → dann → danach → zum Schluss.</li><li>Wort + <b>Verb</b> + Subjekt.</li><li>Verb normal konjugieren.</li><li>Auch: Ich frühstücke zuerst.</li></ul><p><b>Beispiele</b></p><ul><li>Zuerst frühstücke ich.</li><li>Dann gehe ich zur Arbeit.</li><li>Danach kaufe ich ein.</li><li>Zum Schluss sehe ich fern.</li></ul><p><b>Typischer Fehler</b></p><ul><li>✗ Dann <b>ich gehe</b> → ✓ Dann <b>gehe ich</b></li><li>✗ Danach <b>wir trinken</b> → ✓ Danach <b>trinken wir</b></li><li>✗ Zuerst <b>machst</b> ich → ✓ Zuerst <b>mache</b> ich</li><li>✗ zum <b>Ende</b> → ✓ zum <b>Schluss</b> / am Ende</li></ul>",
+   "en": "<p><b>Rule</b></p><p>To tell things in order: <b>zuerst</b> (first), <b>dann</b> (then), <b>danach</b> (after that), <b>zum Schluss</b> (finally). These words take position 1, so the verb comes straight after them and the subject after the verb.</p><div class=\"tw\"><table><tr><th>1</th><th>2</th><th>3</th></tr><tr><td><b>Zuerst</b></td><td>frühstücke</td><td>ich.</td></tr><tr><td><b>Dann</b></td><td>gehe</td><td>ich zur Arbeit.</td></tr><tr><td><b>Danach</b></td><td>kaufe</td><td>ich ein.</td></tr><tr><td><b>Zum Schluss</b></td><td>sehe</td><td>ich fern.</td></tr></table></div><p><b>Put simply</b></p><ul><li>zuerst → dann → danach → zum Schluss.</li><li>Sequence word + <b>verb</b> + subject: Dann <b>gehe ich</b> …</li><li>Conjugate the verb as usual: Dann <b>geht</b> er, Dann <b>gehen</b> wir.</li><li>They can also go later: Ich frühstücke zuerst.</li></ul><p><b>Examples</b></p><ul><li>Zuerst frühstücke ich.<br><i>First I have breakfast.</i></li><li>Dann gehe ich zur Arbeit.<br><i>Then I go to work.</i></li><li>Danach kaufe ich ein.<br><i>After that I go shopping.</i></li><li>Zum Schluss sehe ich fern.<br><i>Finally I watch TV.</i></li></ul><p><b>Common mistake</b></p><ul><li>✗ Dann <b>ich gehe</b> → ✓ Dann <b>gehe ich</b></li><li>✗ Danach <b>wir trinken</b> → ✓ Danach <b>trinken wir</b></li><li>✗ Zuerst <b>machst</b> ich → ✓ Zuerst <b>mache</b> ich</li><li>✗ zum <b>Ende</b> → ✓ zum <b>Schluss</b> / am Ende</li></ul>"
+  },
+  "ex": "Zuerst frühstücken wir, dann …",
+  "els": {
+   "zuerst": {
+    "ru": "Сначала → <b>zuerst</b> + глагол + подлежащее: <b>Zuerst</b> frühstücke ich.",
+    "de": "Am Anfang → <b>zuerst</b> + Verb + Subjekt.",
+    "en": "First → <b>zuerst</b> + verb + subject: <b>Zuerst</b> frühstücke ich."
+   },
+   "dann": {
+    "ru": "Потом → <b>dann</b> + глагол + подлежащее: <b>Dann</b> gehe ich zur Arbeit.",
+    "de": "Als Nächstes → <b>dann</b> + Verb + Subjekt.",
+    "en": "Then → <b>dann</b> + verb + subject: <b>Dann</b> gehe ich zur Arbeit."
+   },
+   "danach": {
+    "ru": "После этого → <b>danach</b> + глагол + подлежащее: <b>Danach</b> kaufe ich ein.",
+    "de": "Später → <b>danach</b> + Verb + Subjekt.",
+    "en": "After that → <b>danach</b> + verb + subject: <b>Danach</b> kaufe ich ein."
+   },
+   "Schluss": {
+    "ru": "В конце → <b>zum Schluss</b> / am Ende + глагол + подлежащее: Zum <b>Schluss</b> sehe ich fern.",
+    "de": "Am Ende → zum <b>Schluss</b> + Verb + Subjekt.",
+    "en": "Finally → <b>zum Schluss</b> / am Ende + verb + subject: Zum <b>Schluss</b> sehe ich fern."
+   }
+  },
+  "tasks": [
+   {
+    "id": "1",
+    "k": "pick",
+    "e": "zuerst",
+    "v": "zuerst + Verb",
+    "tr": {
+     "ru": "Сначала я завтракаю.",
+     "en": "First I have breakfast."
+    },
+    "t": "Zuerst ___ ich.",
+    "a": "frühstücke",
+    "o": [
+     "ich frühstücke",
+     "frühstückt",
+     "frühstücken"
+    ]
+   },
+   {
+    "id": "2",
+    "k": "pick",
+    "e": "zuerst",
+    "v": "zuerst + Verb",
+    "tr": {
+     "ru": "Сначала я принимаю душ, потом одеваюсь.",
+     "en": "First I shower, then I get dressed."
+    },
+    "t": "___ dusche ich, dann ziehe ich mich an.",
+    "a": "Zuerst",
+    "o": [
+     "Zuerst ich",
+     "Zum Anfang",
+     "Erste"
+    ]
+   },
+   {
+    "id": "3",
+    "k": "order",
+    "e": "zuerst",
+    "v": "zuerst + Verb",
+    "tr": {
+     "ru": "Сначала — мы — кофе — пить. — Сначала мы пьём кофе.",
+     "en": "First — we — coffee — drink. — First we have a coffee."
+    },
+    "c": "zuerst — wir — Kaffee — trinken",
+    "a": "Zuerst trinken wir Kaffee."
+   },
+   {
+    "id": "4",
+    "k": "type",
+    "e": "zuerst",
+    "v": "zuerst + Verb",
+    "tr": {
+     "ru": "Сначала он чистит зубы.",
+     "en": "First he brushes his teeth."
+    },
+    "t": "Zuerst ___ er die Zähne. (putzen)",
+    "a": "putzt"
+   },
+   {
+    "id": "5",
+    "k": "error",
+    "e": "zuerst",
+    "v": "zuerst + Verb",
+    "tr": {
+     "ru": "Сначала я делаю домашнее задание.",
+     "en": "First I do my homework."
+    },
+    "t": "Zuerst machst ich die Hausaufgaben.",
+    "o": [
+     "machst"
+    ],
+    "a": "mache"
+   },
+   {
+    "id": "6",
+    "k": "pick",
+    "e": "zuerst",
+    "v": "zuerst + Verb",
+    "tr": {
+     "ru": "Сначала мы убираем квартиру.",
+     "en": "First we clean the flat."
+    },
+    "t": "Zuerst ___ wir die Wohnung.",
+    "a": "putzen",
+    "o": [
+     "wir putzen",
+     "putzt",
+     "putze"
+    ]
+   },
+   {
+    "id": "7",
+    "k": "order",
+    "e": "zuerst",
+    "v": "zuerst + Verb",
+    "tr": {
+     "ru": "Сначала — дети — руки — мыть. — Сначала дети моют руки.",
+     "en": "First — the children — hands — wash. — First the children wash their hands."
+    },
+    "c": "zuerst — die Kinder — Hände — waschen",
+    "a": "Zuerst waschen die Kinder die Hände."
+   },
+   {
+    "id": "8",
+    "k": "type",
+    "e": "zuerst",
+    "v": "zuerst + Verb",
+    "tr": {
+     "ru": "Сначала я встаю в семь.",
+     "en": "First I get up at seven."
+    },
+    "t": "Zuerst ___ ich um sieben auf. (stehen)",
+    "a": "stehe"
+   },
+   {
+    "id": "9",
+    "k": "pick",
+    "e": "zuerst",
+    "v": "zuerst + Verb",
+    "tr": {
+     "ru": "Сначала ты режешь лук.",
+     "en": "First you chop the onions."
+    },
+    "t": "Zuerst ___ du die Zwiebeln.",
+    "a": "schneidest",
+    "o": [
+     "du schneidest",
+     "schneidet",
+     "schneide"
+    ]
+   },
+   {
+    "id": "10",
+    "k": "error",
+    "e": "zuerst",
+    "v": "zuerst + Verb",
+    "tr": {
+     "ru": "Сначала он читает газету.",
+     "en": "First he reads the newspaper."
+    },
+    "t": "Zuerst lesen er die Zeitung.",
+    "o": [
+     "lesen"
+    ],
+    "a": "liest"
+   },
+   {
+    "id": "11",
+    "k": "order",
+    "e": "zuerst",
+    "v": "zuerst + Verb",
+    "tr": {
+     "ru": "Сначала — я — маме — позвонить. — Сначала я звоню маме.",
+     "en": "First — I — my mother — call. — First I call my mother."
+    },
+    "c": "zuerst — ich — meine Mutter — anrufen",
+    "a": "Zuerst rufe ich meine Mutter an."
+   },
+   {
+    "id": "12",
+    "k": "pick",
+    "e": "zuerst",
+    "v": "zuerst + Verb",
+    "tr": {
+     "ru": "Сначала заполните анкету.",
+     "en": "First you fill in the form."
+    },
+    "t": "Zuerst ___ Sie das Formular aus.",
+    "a": "füllen",
+    "o": [
+     "Sie füllen",
+     "füllt",
+     "fülle"
+    ]
+   },
+   {
+    "id": "13",
+    "k": "type",
+    "e": "zuerst",
+    "v": "zuerst + Verb",
+    "tr": {
+     "ru": "Сначала я кипячу воду, потом завариваю чай.",
+     "en": "First I boil the water, then I make tea."
+    },
+    "t": "___ koche ich das Wasser, dann mache ich Tee.",
+    "a": "Zuerst"
+   },
+   {
+    "id": "14",
+    "k": "pick",
+    "e": "dann",
+    "v": "dann + Verb",
+    "tr": {
+     "ru": "Потом я еду на работу.",
+     "en": "Then I go to work."
+    },
+    "t": "Dann ___ ich zur Arbeit.",
+    "a": "fahre",
+    "o": [
+     "ich fahre",
+     "fährt",
+     "fahren"
+    ]
+   },
+   {
+    "id": "15",
+    "k": "pick",
+    "e": "dann",
+    "v": "dann + Verb",
+    "tr": {
+     "ru": "Сначала я ем, потом пью кофе.",
+     "en": "First I eat, then I drink coffee."
+    },
+    "t": "Zuerst esse ich, ___ trinke ich Kaffee.",
+    "a": "dann",
+    "o": [
+     "denn",
+     "nach",
+     "dann ich"
+    ]
+   },
+   {
+    "id": "16",
+    "k": "type",
+    "e": "dann",
+    "v": "dann + Verb",
+    "tr": {
+     "ru": "Потом мы идём в парк.",
+     "en": "Then we go to the park."
+    },
+    "t": "Dann ___ wir in den Park. (gehen)",
+    "a": "gehen"
+   },
+   {
+    "id": "17",
+    "k": "error",
+    "e": "dann",
+    "v": "dann + Verb",
+    "tr": {
+     "ru": "Потом я иду домой.",
+     "en": "Then I go home."
+    },
+    "t": "Dann geht ich nach Hause.",
+    "o": [
+     "geht"
+    ],
+    "a": "gehe"
+   },
+   {
+    "id": "18",
+    "k": "order",
+    "e": "dann",
+    "v": "dann + Verb",
+    "tr": {
+     "ru": "Потом — я — письма — читать. — Потом я читаю письма.",
+     "en": "Then — I — the emails — read. — Then I read my emails."
+    },
+    "c": "dann — ich — die E-Mails — lesen",
+    "a": "Dann lese ich die E-Mails."
+   },
+   {
+    "id": "19",
+    "k": "pick",
+    "e": "dann",
+    "v": "dann + Verb",
+    "tr": {
+     "ru": "Потом она забирает детей.",
+     "en": "Then she picks up the children."
+    },
+    "t": "Dann ___ sie die Kinder ab.",
+    "a": "holt",
+    "o": [
+     "sie holt",
+     "abholt",
+     "holen"
+    ]
+   },
+   {
+    "id": "20",
+    "k": "type",
+    "e": "dann",
+    "v": "dann + Verb",
+    "tr": {
+     "ru": "Потом вы закрываете дверь.",
+     "en": "Then you (all) close the door."
+    },
+    "t": "Dann ___ ihr die Tür zu. (machen)",
+    "a": "macht"
+   },
+   {
+    "id": "21",
+    "k": "order",
+    "e": "dann",
+    "v": "dann + Verb",
+    "tr": {
+     "ru": "Потом — мы — обед — есть. — Потом мы обедаем.",
+     "en": "Then — we — lunch — eat. — Then we have lunch."
+    },
+    "c": "dann — wir — zu Mittag — essen",
+    "a": "Dann essen wir zu Mittag."
+   },
+   {
+    "id": "22",
+    "k": "error",
+    "e": "dann",
+    "v": "dann + Verb",
+    "tr": {
+     "ru": "Потом он едет на автобусе.",
+     "en": "Then he takes the bus."
+    },
+    "t": "Dann fährst er mit dem Bus.",
+    "o": [
+     "fährst"
+    ],
+    "a": "fährt"
+   },
+   {
+    "id": "23",
+    "k": "pick",
+    "e": "dann",
+    "v": "dann + Verb",
+    "tr": {
+     "ru": "Потом вы поворачиваете налево.",
+     "en": "Then you (all) turn left."
+    },
+    "t": "Dann ___ ihr links ab.",
+    "a": "biegt",
+    "o": [
+     "ihr biegt",
+     "biegst",
+     "biegen ihr"
+    ]
+   },
+   {
+    "id": "24",
+    "k": "type",
+    "e": "dann",
+    "v": "dann + Verb",
+    "tr": {
+     "ru": "Потом я варю картошку.",
+     "en": "Then I boil the potatoes."
+    },
+    "t": "Dann ___ ich die Kartoffeln. (kochen)",
+    "a": "koche"
+   },
+   {
+    "id": "25",
+    "k": "order",
+    "e": "dann",
+    "v": "dann + Verb",
+    "tr": {
+     "ru": "Потом — автобус — приходить. — Потом приходит автобус.",
+     "en": "Then — the bus — come. — Then the bus comes."
+    },
+    "c": "dann — der Bus — kommen",
+    "a": "Dann kommt der Bus."
+   },
+   {
+    "id": "26",
+    "k": "pick",
+    "e": "dann",
+    "v": "dann + Verb",
+    "tr": {
+     "ru": "Потом кладёшь масло на сковородку.",
+     "en": "Then you put the butter in the pan."
+    },
+    "t": "Dann ___ du die Butter in die Pfanne.",
+    "a": "gibst",
+    "o": [
+     "du gibst",
+     "gibt",
+     "geben"
+    ]
+   },
+   {
+    "id": "27",
+    "k": "pick",
+    "e": "danach",
+    "v": "danach + Verb",
+    "tr": {
+     "ru": "После этого я иду за покупками.",
+     "en": "After that I go shopping."
+    },
+    "t": "Danach ___ ich ein.",
+    "a": "kaufe",
+    "o": [
+     "ich kaufe",
+     "kauft",
+     "kaufen"
+    ]
+   },
+   {
+    "id": "28",
+    "k": "pick",
+    "e": "danach",
+    "v": "danach + Verb",
+    "tr": {
+     "ru": "Я работаю до четырёх. После этого иду в спортзал.",
+     "en": "I work until four. After that I go to the gym."
+    },
+    "t": "Ich arbeite bis vier. ___ gehe ich ins Fitnessstudio.",
+    "a": "Danach",
+    "o": [
+     "Zuerst",
+     "Nach",
+     "Danach ich"
+    ]
+   },
+   {
+    "id": "29",
+    "k": "type",
+    "e": "danach",
+    "v": "danach + Verb",
+    "tr": {
+     "ru": "После этого мы смотрим фильм.",
+     "en": "After that we watch a film."
+    },
+    "t": "Danach ___ wir einen Film. (sehen)",
+    "a": "sehen"
+   },
+   {
+    "id": "30",
+    "k": "error",
+    "e": "danach",
+    "v": "danach + Verb",
+    "tr": {
+     "ru": "После этого мы пьём чай.",
+     "en": "After that we drink tea."
+    },
+    "t": "Danach trinkst wir Tee.",
+    "o": [
+     "trinkst"
+    ],
+    "a": "trinken"
+   },
+   {
+    "id": "31",
+    "k": "order",
+    "e": "danach",
+    "v": "danach + Verb",
+    "tr": {
+     "ru": "После этого — я — гулять — идти. — После этого я иду гулять.",
+     "en": "After that — I — for a walk — go. — After that I go for a walk."
+    },
+    "c": "danach — ich — spazieren — gehen",
+    "a": "Danach gehe ich spazieren."
+   },
+   {
+    "id": "32",
+    "k": "pick",
+    "e": "danach",
+    "v": "danach + Verb",
+    "tr": {
+     "ru": "После этого она навещает подругу.",
+     "en": "After that she visits her friend."
+    },
+    "t": "Danach ___ sie ihre Freundin.",
+    "a": "besucht",
+    "o": [
+     "sie besucht",
+     "besuchen",
+     "besuchst"
+    ]
+   },
+   {
+    "id": "33",
+    "k": "type",
+    "e": "danach",
+    "v": "danach + Verb",
+    "tr": {
+     "ru": "После этого ты ложишься спать.",
+     "en": "After that you go to bed."
+    },
+    "t": "Danach ___ du ins Bett. (gehen)",
+    "a": "gehst"
+   },
+   {
+    "id": "34",
+    "k": "order",
+    "e": "danach",
+    "v": "danach + Verb",
+    "tr": {
+     "ru": "После этого — семья — вместе — есть. — После этого семья ест вместе.",
+     "en": "After that — the family — together — eat. — After that the family eats together."
+    },
+    "c": "danach — die Familie — zusammen — essen",
+    "a": "Danach isst die Familie zusammen."
+   },
+   {
+    "id": "35",
+    "k": "error",
+    "e": "danach",
+    "v": "danach + Verb",
+    "tr": {
+     "ru": "После этого он убирает кухню.",
+     "en": "After that he tidies the kitchen."
+    },
+    "t": "Danach räumen er die Küche auf.",
+    "o": [
+     "räumen"
+    ],
+    "a": "räumt"
+   },
+   {
+    "id": "36",
+    "k": "pick",
+    "e": "danach",
+    "v": "danach + Verb",
+    "tr": {
+     "ru": "После этого мы делаем уроки.",
+     "en": "After that we do homework."
+    },
+    "t": "Danach ___ wir Hausaufgaben.",
+    "a": "machen",
+    "o": [
+     "wir machen",
+     "macht",
+     "machst"
+    ]
+   },
+   {
+    "id": "37",
+    "k": "type",
+    "e": "danach",
+    "v": "danach + Verb",
+    "tr": {
+     "ru": "Мы едим. После этого играем в карты.",
+     "en": "We eat. After that we play cards."
+    },
+    "t": "Wir essen. ___ spielen wir Karten.",
+    "a": "Danach"
+   },
+   {
+    "id": "38",
+    "k": "order",
+    "e": "danach",
+    "v": "danach + Verb",
+    "tr": {
+     "ru": "После этого — я — бельё — стирать. — После этого я стираю бельё.",
+     "en": "After that — I — the laundry — wash. — After that I do the laundry."
+    },
+    "c": "danach — ich — die Wäsche — waschen",
+    "a": "Danach wasche ich die Wäsche."
+   },
+   {
+    "id": "39",
+    "k": "pick",
+    "e": "danach",
+    "v": "danach + Verb",
+    "tr": {
+     "ru": "После этого он выходит с собакой.",
+     "en": "After that he takes the dog out."
+    },
+    "t": "Danach ___ er mit dem Hund raus.",
+    "a": "geht",
+    "o": [
+     "er geht",
+     "gehen",
+     "gehst"
+    ]
+   },
+   {
+    "id": "40",
+    "k": "pick",
+    "e": "Schluss",
+    "v": "zum Schluss + Verb",
+    "tr": {
+     "ru": "В конце я смотрю телевизор.",
+     "en": "Finally I watch TV."
+    },
+    "t": "Zum Schluss ___ ich fern.",
+    "a": "sehe",
+    "o": [
+     "ich sehe",
+     "sieht",
+     "sehen"
+    ]
+   },
+   {
+    "id": "41",
+    "k": "pick",
+    "e": "Schluss",
+    "v": "zum Schluss + Verb",
+    "tr": {
+     "ru": "Сначала готовлю, потом ем, а в конце мою посуду.",
+     "en": "First I cook, then I eat, and finally I wash up."
+    },
+    "t": "Zuerst koche ich, dann esse ich, und zum ___ spüle ich.",
+    "a": "Schluss",
+    "o": [
+     "Ende",
+     "Schlusse",
+     "Letzt"
+    ]
+   },
+   {
+    "id": "42",
+    "k": "type",
+    "e": "Schluss",
+    "v": "zum Schluss + Verb",
+    "tr": {
+     "ru": "В конце мы оплачиваем счёт.",
+     "en": "Finally we pay the bill."
+    },
+    "t": "Zum Schluss ___ wir die Rechnung. (bezahlen)",
+    "a": "bezahlen"
+   },
+   {
+    "id": "43",
+    "k": "error",
+    "e": "Schluss",
+    "v": "zum Schluss + Verb",
+    "tr": {
+     "ru": "В конце я ложусь спать.",
+     "en": "Finally I go to bed."
+    },
+    "t": "Zum Schluss gehst ich schlafen.",
+    "o": [
+     "gehst"
+    ],
+    "a": "gehe"
+   },
+   {
+    "id": "44",
+    "k": "order",
+    "e": "Schluss",
+    "v": "zum Schluss + Verb",
+    "tr": {
+     "ru": "В конце — мы — «пока» — говорить. — В конце мы прощаемся.",
+     "en": "Finally — we — bye — say. — Finally we say goodbye."
+    },
+    "c": "zum Schluss — wir — Tschüss — sagen",
+    "a": "Zum Schluss sagen wir Tschüss."
+   },
+   {
+    "id": "45",
+    "k": "pick",
+    "e": "Schluss",
+    "v": "am Ende + Verb",
+    "tr": {
+     "ru": "В конце все поют вместе.",
+     "en": "At the end everyone sings together."
+    },
+    "t": "Am Ende ___ alle zusammen.",
+    "a": "singen",
+    "o": [
+     "alle singen",
+     "singt",
+     "singst"
+    ]
+   },
+   {
+    "id": "46",
+    "k": "type",
+    "e": "Schluss",
+    "v": "zum Schluss",
+    "tr": {
+     "ru": "В конце мы делаем фото.",
+     "en": "Finally we take a photo."
+    },
+    "t": "___ Schluss machen wir ein Foto.",
+    "a": "Zum"
+   },
+   {
+    "id": "47",
+    "k": "order",
+    "e": "Schluss",
+    "v": "zum Schluss + Verb",
+    "tr": {
+     "ru": "В конце — он — свет — выключить. — В конце он выключает свет.",
+     "en": "Finally — he — the light — turn off. — Finally he turns off the light."
+    },
+    "c": "zum Schluss — er — das Licht — ausmachen",
+    "a": "Zum Schluss macht er das Licht aus."
+   },
+   {
+    "id": "48",
+    "k": "error",
+    "e": "Schluss",
+    "v": "zum Schluss + Verb",
+    "tr": {
+     "ru": "В конце подают десерт.",
+     "en": "Finally the dessert comes."
+    },
+    "t": "Zum Schluss kommen der Nachtisch.",
+    "o": [
+     "kommen"
+    ],
+    "a": "kommt"
+   },
+   {
+    "id": "49",
+    "k": "pick",
+    "e": "Schluss",
+    "v": "zum Schluss + Verb",
+    "tr": {
+     "ru": "В конце вы убираете со столов.",
+     "en": "Finally you (all) clear the tables."
+    },
+    "t": "Zum Schluss ___ ihr die Tische auf.",
+    "a": "räumt",
+    "o": [
+     "ihr räumt",
+     "räumen",
+     "räumst"
+    ]
+   },
+   {
+    "id": "50",
+    "k": "type",
+    "e": "Schluss",
+    "v": "zum Schluss + Verb",
+    "tr": {
+     "ru": "В конце она запирает дверь.",
+     "en": "Finally she locks the door."
+    },
+    "t": "Zum Schluss ___ sie die Tür ab. (schließen, sie Sg.)",
+    "a": "schließt"
+   }
+  ]
+ },
+ "A1.4.2": {
+  "b": {
+   "ru": "<p><b>Правило</b></p><p>У некоторых глаголов в настоящем времени меняется гласная — но <b>только у du и er/sie/es</b>. Три группы: <b>e → i</b> (sprechen → spricht), <b>e → ie</b> (lesen → liest), <b>a → ä</b> (fahren → fährt). У ich, wir, ihr, sie/Sie — как обычно (ich spreche, wir fahren).</p><div class=\"tw\"><table><tr><th></th><th>sprechen (e → i)</th><th>lesen (e → ie)</th><th>fahren (a → ä)</th></tr><tr><td>ich</td><td>spreche</td><td>lese</td><td>fahre</td></tr><tr><td>du</td><td><b>sprichst</b></td><td><b>liest</b></td><td><b>fährst</b></td></tr><tr><td>er / sie / es</td><td><b>spricht</b></td><td><b>liest</b></td><td><b>fährt</b></td></tr><tr><td>wir / sie / Sie</td><td>sprechen</td><td>lesen</td><td>fahren</td></tr><tr><td>ihr</td><td>sprecht</td><td>lest</td><td>fahrt</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>e → i: sprechen, essen, geben, nehmen, helfen → er spricht, isst, gibt, nimmt, hilft.</li><li>e → ie: lesen, sehen → er liest, sieht.</li><li>a → ä: fahren, schlafen, waschen, tragen, laufen → er fährt, schläft, wäscht, trägt, läuft.</li><li>Только du и er/sie/es! ich, wir, ihr — без изменений.</li></ul><p><b>Примеры</b></p><ul><li>Er spricht gut Deutsch.<br><i>Он хорошо говорит по-немецки.</i></li><li>Sie liest die Zeitung.<br><i>Она читает газету.</i></li><li>Fährst du mit dem Bus?<br><i>Ты едешь на автобусе?</i></li><li>Wir fahren nach Polen.<br><i>Мы едем в Польшу.</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ er <b>nehmt</b> → ✓ er <b>nimmt</b></li><li>✗ er <b>seht</b> → ✓ er <b>sieht</b></li><li>✗ sie <b>schlaft</b> → ✓ sie <b>schläft</b></li><li>✗ wir <b>fähren</b> / ich <b>isse</b> → ✓ wir <b>fahren</b> / ich <b>esse</b></li></ul>",
+   "de": "<p><b>Regel</b></p><p>Manche Verben wechseln den Vokal — <b>nur bei du und er/sie/es</b>: <b>e → i</b> (spricht), <b>e → ie</b> (liest), <b>a → ä</b> (fährt). ich, wir, ihr, sie bleiben normal.</p><div class=\"tw\"><table><tr><th></th><th>sprechen (e → i)</th><th>lesen (e → ie)</th><th>fahren (a → ä)</th></tr><tr><td>ich</td><td>spreche</td><td>lese</td><td>fahre</td></tr><tr><td>du</td><td><b>sprichst</b></td><td><b>liest</b></td><td><b>fährst</b></td></tr><tr><td>er / sie / es</td><td><b>spricht</b></td><td><b>liest</b></td><td><b>fährt</b></td></tr><tr><td>wir / sie / Sie</td><td>sprechen</td><td>lesen</td><td>fahren</td></tr><tr><td>ihr</td><td>sprecht</td><td>lest</td><td>fahrt</td></tr></table></div><p><b>Einfach gesagt</b></p><ul><li>e → i: spricht, isst, gibt, nimmt, hilft.</li><li>e → ie: liest, sieht.</li><li>a → ä: fährt, schläft, wäscht, trägt, läuft.</li><li>Nur du und er/sie/es.</li></ul><p><b>Beispiele</b></p><ul><li>Er spricht gut Deutsch.</li><li>Sie liest die Zeitung.</li><li>Fährst du mit dem Bus?</li><li>Wir fahren nach Polen.</li></ul><p><b>Typischer Fehler</b></p><ul><li>✗ er <b>nehmt</b> → ✓ er <b>nimmt</b></li><li>✗ er <b>seht</b> → ✓ er <b>sieht</b></li><li>✗ sie <b>schlaft</b> → ✓ sie <b>schläft</b></li><li>✗ wir <b>fähren</b> / ich <b>isse</b> → ✓ wir <b>fahren</b> / ich <b>esse</b></li></ul>",
+   "en": "<p><b>Rule</b></p><p>Some verbs change their vowel in the present tense — but <b>only for du and er/sie/es</b>. Three groups: <b>e → i</b> (sprechen → spricht), <b>e → ie</b> (lesen → liest), <b>a → ä</b> (fahren → fährt). ich, wir, ihr, sie/Sie are regular (ich spreche, wir fahren).</p><div class=\"tw\"><table><tr><th></th><th>sprechen (e → i)</th><th>lesen (e → ie)</th><th>fahren (a → ä)</th></tr><tr><td>ich</td><td>spreche</td><td>lese</td><td>fahre</td></tr><tr><td>du</td><td><b>sprichst</b></td><td><b>liest</b></td><td><b>fährst</b></td></tr><tr><td>er / sie / es</td><td><b>spricht</b></td><td><b>liest</b></td><td><b>fährt</b></td></tr><tr><td>wir / sie / Sie</td><td>sprechen</td><td>lesen</td><td>fahren</td></tr><tr><td>ihr</td><td>sprecht</td><td>lest</td><td>fahrt</td></tr></table></div><p><b>Put simply</b></p><ul><li>e → i: sprechen, essen, geben, nehmen, helfen → er spricht, isst, gibt, nimmt, hilft.</li><li>e → ie: lesen, sehen → er liest, sieht.</li><li>a → ä: fahren, schlafen, waschen, tragen, laufen → er fährt, schläft, wäscht, trägt, läuft.</li><li>Only du and er/sie/es! ich, wir, ihr — no change.</li></ul><p><b>Examples</b></p><ul><li>Er spricht gut Deutsch.<br><i>He speaks German well.</i></li><li>Sie liest die Zeitung.<br><i>She reads the newspaper.</i></li><li>Fährst du mit dem Bus?<br><i>Are you going by bus?</i></li><li>Wir fahren nach Polen.<br><i>We're going to Poland.</i></li></ul><p><b>Common mistake</b></p><ul><li>✗ er <b>nehmt</b> → ✓ er <b>nimmt</b></li><li>✗ er <b>seht</b> → ✓ er <b>sieht</b></li><li>✗ sie <b>schlaft</b> → ✓ sie <b>schläft</b></li><li>✗ wir <b>fähren</b> / ich <b>isse</b> → ✓ wir <b>fahren</b> / ich <b>esse</b></li></ul>"
+  },
+  "ex": "lesen → er liest · fahren → er fährt",
+  "els": {
+   "spricht": {
+    "ru": "<b>e → i</b>: sprechen → du sprichst, er <b>spricht</b>; essen → isst; geben → gibt; nehmen → nimmt; helfen → hilft.",
+    "de": "<b>e → i</b>: er <b>spricht</b>, isst, gibt, nimmt, hilft.",
+    "en": "<b>e → i</b>: sprechen → du sprichst, er <b>spricht</b>; essen → isst; geben → gibt; nehmen → nimmt; helfen → hilft."
+   },
+   "liest": {
+    "ru": "<b>e → ie</b>: lesen → du liest, er <b>liest</b>; sehen → sieht.",
+    "de": "<b>e → ie</b>: er <b>liest</b>, sieht.",
+    "en": "<b>e → ie</b>: lesen → du liest, er <b>liest</b>; sehen → sieht."
+   },
+   "fährt": {
+    "ru": "<b>a → ä</b> (au → äu): fahren → du fährst, er <b>fährt</b>; schlafen → schläft; waschen → wäscht; laufen → läuft.",
+    "de": "<b>a → ä</b>: er <b>fährt</b>, schläft, wäscht, läuft.",
+    "en": "<b>a → ä</b> (au → äu): fahren → du fährst, er <b>fährt</b>; schlafen → schläft; waschen → wäscht; laufen → läuft."
+   },
+   "wir": {
+    "ru": "Меняются только <b>du</b> и <b>er/sie/es</b>. ich, <b>wir</b>, ihr, sie — без изменения: ich spreche, wir sprechen, ihr sprecht.",
+    "de": "Nur du und er/sie/es. ich, <b>wir</b>, ihr, sie bleiben: wir sprechen.",
+    "en": "Only <b>du</b> and <b>er/sie/es</b> change. ich, <b>wir</b>, ihr, sie stay the same: ich spreche, wir sprechen, ihr sprecht."
+   }
+  },
+  "tasks": [
+   {
+    "id": "1",
+    "k": "pick",
+    "e": "spricht",
+    "v": "e → i",
+    "tr": {
+     "ru": "Он хорошо говорит по-немецки.",
+     "en": "He speaks German well."
+    },
+    "t": "Er ___ gut Deutsch.",
+    "a": "spricht",
+    "o": [
+     "sprecht",
+     "sprechet",
+     "sprech"
+    ]
+   },
+   {
+    "id": "2",
+    "k": "pick",
+    "e": "spricht",
+    "v": "e → i",
+    "tr": {
+     "ru": "Что ты ешь на завтрак?",
+     "en": "What do you have for breakfast?"
+    },
+    "t": "Was ___ du zum Frühstück?",
+    "a": "isst",
+    "o": [
+     "esst",
+     "essest",
+     "ist"
+    ]
+   },
+   {
+    "id": "3",
+    "k": "type",
+    "e": "spricht",
+    "v": "e → i",
+    "tr": {
+     "ru": "Она даёт мне книгу.",
+     "en": "She gives me the book."
+    },
+    "t": "Sie ___ mir das Buch. (geben)",
+    "a": "gibt"
+   },
+   {
+    "id": "4",
+    "k": "error",
+    "e": "spricht",
+    "v": "e → i",
+    "tr": {
+     "ru": "Он едет на автобусе.",
+     "en": "He takes the bus."
+    },
+    "t": "Er nehmt den Bus.",
+    "o": [
+     "nehmt"
+    ],
+    "a": "nimmt"
+   },
+   {
+    "id": "5",
+    "k": "pick",
+    "e": "spricht",
+    "v": "e → i",
+    "tr": {
+     "ru": "Ты мне поможешь?",
+     "en": "Will you help me?"
+    },
+    "t": "___ du mir bitte?",
+    "a": "Hilfst",
+    "o": [
+     "Helfst",
+     "Hilft",
+     "Helft"
+    ]
+   },
+   {
+    "id": "6",
+    "k": "type",
+    "e": "spricht",
+    "v": "e → i",
+    "tr": {
+     "ru": "Мой сын любит пиццу.",
+     "en": "My son likes eating pizza."
+    },
+    "t": "Mein Sohn ___ gern Pizza. (essen)",
+    "a": "isst"
+   },
+   {
+    "id": "7",
+    "k": "order",
+    "e": "spricht",
+    "v": "e → i",
+    "tr": {
+     "ru": "Анна — три языка — говорить. — Анна говорит на трёх языках.",
+     "en": "Anna — three languages — speak. — Anna speaks three languages."
+    },
+    "c": "Anna — drei Sprachen — sprechen",
+    "a": "Anna spricht drei Sprachen."
+   },
+   {
+    "id": "8",
+    "k": "error",
+    "e": "spricht",
+    "v": "e → i",
+    "tr": {
+     "ru": "Ты говоришь очень быстро.",
+     "en": "You speak very fast."
+    },
+    "t": "Du sprechst sehr schnell.",
+    "o": [
+     "sprechst"
+    ],
+    "a": "sprichst"
+   },
+   {
+    "id": "9",
+    "k": "pick",
+    "e": "spricht",
+    "v": "e → i",
+    "tr": {
+     "ru": "Что сегодня есть?",
+     "en": "What is there today?"
+    },
+    "t": "Was ___ es heute?",
+    "a": "gibt",
+    "o": [
+     "gebt",
+     "gebt es",
+     "gibst"
+    ]
+   },
+   {
+    "id": "10",
+    "k": "type",
+    "e": "spricht",
+    "v": "e → i",
+    "tr": {
+     "ru": "Ты будешь кофе?",
+     "en": "Will you have a coffee?"
+    },
+    "t": "___ du einen Kaffee? (nehmen)",
+    "a": "Nimmst"
+   },
+   {
+    "id": "11",
+    "k": "pick",
+    "e": "spricht",
+    "v": "e → i",
+    "tr": {
+     "ru": "Учитель помогает нам с домашним заданием.",
+     "en": "The teacher helps us with our homework."
+    },
+    "t": "Der Lehrer ___ uns bei den Hausaufgaben.",
+    "a": "hilft",
+    "o": [
+     "helft",
+     "helfet",
+     "hilfst"
+    ]
+   },
+   {
+    "id": "12",
+    "k": "order",
+    "e": "spricht",
+    "v": "e → i",
+    "tr": {
+     "ru": "Он — кусок пирога — взять. — Он берёт кусок пирога.",
+     "en": "He — a piece of cake — take. — He takes a piece of cake."
+    },
+    "c": "er — ein Stück Kuchen — nehmen",
+    "a": "Er nimmt ein Stück Kuchen."
+   },
+   {
+    "id": "13",
+    "k": "pick",
+    "e": "wir",
+    "v": "ohne Wechsel",
+    "tr": {
+     "ru": "Где я тебя завтра встречу?",
+     "en": "Where will I meet you tomorrow?"
+    },
+    "t": "Wo ___ ich dich morgen?",
+    "a": "treffe",
+    "o": [
+     "triffe",
+     "trifft",
+     "triffst"
+    ]
+   },
+   {
+    "id": "14",
+    "k": "pick",
+    "e": "spricht",
+    "v": "e → i",
+    "tr": {
+     "ru": "Он встретит тебя завтра на вокзале.",
+     "en": "He'll meet you at the station tomorrow."
+    },
+    "t": "Er ___ dich morgen am Bahnhof.",
+    "a": "trifft",
+    "o": [
+     "treffet",
+     "trefft",
+     "triffst"
+    ]
+   },
+   {
+    "id": "15",
+    "k": "pick",
+    "e": "liest",
+    "v": "e → ie",
+    "tr": {
+     "ru": "Он читает газету.",
+     "en": "He reads the newspaper."
+    },
+    "t": "Er ___ die Zeitung.",
+    "a": "liest",
+    "o": [
+     "lest",
+     "lesst",
+     "lies"
+    ]
+   },
+   {
+    "id": "16",
+    "k": "pick",
+    "e": "liest",
+    "v": "e → ie",
+    "tr": {
+     "ru": "Ты видишь вон тот автобус?",
+     "en": "Can you see the bus over there?"
+    },
+    "t": "___ du den Bus da?",
+    "a": "Siehst",
+    "o": [
+     "Sehst",
+     "Sieht",
+     "Seht"
+    ]
+   },
+   {
+    "id": "17",
+    "k": "type",
+    "e": "liest",
+    "v": "e → ie",
+    "tr": {
+     "ru": "Она каждый вечер читает книгу.",
+     "en": "She reads a book every evening."
+    },
+    "t": "Sie ___ jeden Abend ein Buch. (lesen)",
+    "a": "liest"
+   },
+   {
+    "id": "18",
+    "k": "error",
+    "e": "liest",
+    "v": "e → ie",
+    "tr": {
+     "ru": "Он любит смотреть футбол.",
+     "en": "He likes watching football."
+    },
+    "t": "Er seht gern Fußball.",
+    "o": [
+     "seht"
+    ],
+    "a": "sieht"
+   },
+   {
+    "id": "19",
+    "k": "order",
+    "e": "liest",
+    "v": "e → ie",
+    "tr": {
+     "ru": "Мой дедушка — газета — читать. — Дедушка читает газету.",
+     "en": "My grandad — the newspaper — read. — My grandad reads the newspaper."
+    },
+    "c": "mein Opa — die Zeitung — lesen",
+    "a": "Mein Opa liest die Zeitung."
+   },
+   {
+    "id": "20",
+    "k": "pick",
+    "e": "liest",
+    "v": "e → ie",
+    "tr": {
+     "ru": "Что ты будешь смотреть вечером? — Фильм.",
+     "en": "What are you watching tonight? — A film."
+    },
+    "t": "Was ___ du heute Abend? — Einen Film.",
+    "a": "siehst",
+    "o": [
+     "sehst",
+     "sieht",
+     "sehe"
+    ]
+   },
+   {
+    "id": "21",
+    "k": "type",
+    "e": "liest",
+    "v": "e → ie",
+    "tr": {
+     "ru": "Ты очень хорошо читаешь!",
+     "en": "You read very well!"
+    },
+    "t": "Du ___ sehr gut! (lesen)",
+    "a": "liest"
+   },
+   {
+    "id": "22",
+    "k": "error",
+    "e": "liest",
+    "v": "e → ie",
+    "tr": {
+     "ru": "Ты любишь читать детективы?",
+     "en": "Do you like reading crime novels?"
+    },
+    "t": "Lest du gern Krimis?",
+    "o": [
+     "Lest"
+    ],
+    "a": "Liest"
+   },
+   {
+    "id": "23",
+    "k": "pick",
+    "e": "liest",
+    "v": "e → ie",
+    "tr": {
+     "ru": "Ребёнок смотрит телевизор.",
+     "en": "The child is watching TV."
+    },
+    "t": "Das Kind ___ fern.",
+    "a": "sieht",
+    "o": [
+     "seht",
+     "sehet",
+     "siehst"
+    ]
+   },
+   {
+    "id": "24",
+    "k": "order",
+    "e": "liest",
+    "v": "e → ie",
+    "tr": {
+     "ru": "Ты — уставший — выглядеть. — Ты выглядишь уставшим.",
+     "en": "You — tired — look. — You look tired."
+    },
+    "c": "du — müde — aussehen",
+    "a": "Du siehst müde aus."
+   },
+   {
+    "id": "25",
+    "k": "type",
+    "e": "liest",
+    "v": "e → ie",
+    "tr": {
+     "ru": "Он очень хорошо выглядит.",
+     "en": "He looks very good."
+    },
+    "t": "Er ___ sehr gut aus. (sehen)",
+    "a": "sieht"
+   },
+   {
+    "id": "26",
+    "k": "pick",
+    "e": "liest",
+    "v": "e → ie",
+    "tr": {
+     "ru": "Анна читает письмо?",
+     "en": "Is Anna reading the email?"
+    },
+    "t": "___ Anna die E-Mail?",
+    "a": "Liest",
+    "o": [
+     "Lest",
+     "Lesst",
+     "Lies"
+    ]
+   },
+   {
+    "id": "27",
+    "k": "pick",
+    "e": "fährt",
+    "v": "a → ä",
+    "tr": {
+     "ru": "Он едет на автобусе.",
+     "en": "He goes by bus."
+    },
+    "t": "Er ___ mit dem Bus.",
+    "a": "fährt",
+    "o": [
+     "fahrt",
+     "fahret",
+     "fährst"
+    ]
+   },
+   {
+    "id": "28",
+    "k": "pick",
+    "e": "fährt",
+    "v": "a → ä",
+    "tr": {
+     "ru": "Малыш ещё спит.",
+     "en": "The baby is still asleep."
+    },
+    "t": "Das Baby ___ noch.",
+    "a": "schläft",
+    "o": [
+     "schlaft",
+     "schlafet",
+     "schläfst"
+    ]
+   },
+   {
+    "id": "29",
+    "k": "type",
+    "e": "fährt",
+    "v": "a → ä",
+    "tr": {
+     "ru": "Ты завтра едешь в Берлин?",
+     "en": "Are you going to Berlin tomorrow?"
+    },
+    "t": "___ du morgen nach Berlin? (fahren)",
+    "a": "Fährst"
+   },
+   {
+    "id": "30",
+    "k": "error",
+    "e": "fährt",
+    "v": "a → ä",
+    "tr": {
+     "ru": "Она спит до десяти.",
+     "en": "She sleeps until ten."
+    },
+    "t": "Sie schlaft bis zehn.",
+    "o": [
+     "schlaft"
+    ],
+    "a": "schläft"
+   },
+   {
+    "id": "31",
+    "k": "order",
+    "e": "fährt",
+    "v": "a → ä",
+    "tr": {
+     "ru": "Папа — машина — мыть. — Папа моет машину.",
+     "en": "My dad — the car — wash. — My dad is washing the car."
+    },
+    "c": "mein Vater — das Auto — waschen",
+    "a": "Mein Vater wäscht das Auto."
+   },
+   {
+    "id": "32",
+    "k": "pick",
+    "e": "fährt",
+    "v": "au → äu",
+    "tr": {
+     "ru": "Том каждое утро бегает пять километров.",
+     "en": "Tom runs five kilometres every morning."
+    },
+    "t": "Tom ___ jeden Morgen fünf Kilometer.",
+    "a": "läuft",
+    "o": [
+     "lauft",
+     "laufet",
+     "läufst"
+    ]
+   },
+   {
+    "id": "33",
+    "k": "type",
+    "e": "fährt",
+    "v": "a → ä",
+    "tr": {
+     "ru": "Сколько ты спишь на выходных?",
+     "en": "How long do you sleep at the weekend?"
+    },
+    "t": "Wie lange ___ du am Wochenende? (schlafen)",
+    "a": "schläfst"
+   },
+   {
+    "id": "34",
+    "k": "error",
+    "e": "fährt",
+    "v": "a → ä",
+    "tr": {
+     "ru": "Он ездит очень быстро.",
+     "en": "He drives very fast."
+    },
+    "t": "Er fahrt sehr schnell.",
+    "o": [
+     "fahrt"
+    ],
+    "a": "fährt"
+   },
+   {
+    "id": "35",
+    "k": "order",
+    "e": "fährt",
+    "v": "a → ä",
+    "tr": {
+     "ru": "Она — красная куртка — носить. — На ней красная куртка.",
+     "en": "She — a red jacket — wear. — She's wearing a red jacket."
+    },
+    "c": "sie — eine rote Jacke — tragen",
+    "a": "Sie trägt eine rote Jacke."
+   },
+   {
+    "id": "36",
+    "k": "pick",
+    "e": "fährt",
+    "v": "a → ä",
+    "tr": {
+     "ru": "Ты моешь руки?",
+     "en": "Are you washing your hands?"
+    },
+    "t": "___ du dir die Hände?",
+    "a": "Wäschst",
+    "o": [
+     "Waschst",
+     "Wäscht",
+     "Wascht"
+    ]
+   },
+   {
+    "id": "37",
+    "k": "type",
+    "e": "fährt",
+    "v": "a → ä",
+    "tr": {
+     "ru": "Поезд отправляется в восемь.",
+     "en": "The train leaves at eight."
+    },
+    "t": "Der Zug ___ um acht ab. (fahren)",
+    "a": "fährt"
+   },
+   {
+    "id": "38",
+    "k": "error",
+    "e": "fährt",
+    "v": "au → äu",
+    "tr": {
+     "ru": "Собака бегает в парке.",
+     "en": "The dog is running in the park."
+    },
+    "t": "Der Hund lauft im Park.",
+    "o": [
+     "lauft"
+    ],
+    "a": "läuft"
+   },
+   {
+    "id": "39",
+    "k": "pick",
+    "e": "fährt",
+    "v": "a → ä",
+    "tr": {
+     "ru": "Он несёт сумку за меня.",
+     "en": "He carries the bag for me."
+    },
+    "t": "Er ___ die Tasche für mich.",
+    "a": "trägt",
+    "o": [
+     "tragt",
+     "traget",
+     "trägst"
+    ]
+   },
+   {
+    "id": "40",
+    "k": "pick",
+    "e": "wir",
+    "v": "ohne Wechsel",
+    "tr": {
+     "ru": "Мы говорим по-немецки.",
+     "en": "We speak German."
+    },
+    "t": "Wir ___ Deutsch.",
+    "a": "sprechen",
+    "o": [
+     "sprichen",
+     "spricht",
+     "sprechst"
+    ]
+   },
+   {
+    "id": "41",
+    "k": "pick",
+    "e": "wir",
+    "v": "ohne Wechsel",
+    "tr": {
+     "ru": "Я люблю читать книги.",
+     "en": "I like reading books."
+    },
+    "t": "Ich ___ gern Bücher.",
+    "a": "lese",
+    "o": [
+     "liese",
+     "liest",
+     "lies"
+    ]
+   },
+   {
+    "id": "42",
+    "k": "type",
+    "e": "wir",
+    "v": "ohne Wechsel",
+    "tr": {
+     "ru": "Мы едем на поезде.",
+     "en": "We're going by train."
+    },
+    "t": "Wir ___ mit dem Zug. (fahren)",
+    "a": "fahren"
+   },
+   {
+    "id": "43",
+    "k": "error",
+    "e": "wir",
+    "v": "ohne Wechsel",
+    "tr": {
+     "ru": "Я люблю рыбу.",
+     "en": "I like eating fish."
+    },
+    "t": "Ich isse gern Fisch.",
+    "o": [
+     "isse"
+    ],
+    "a": "esse"
+   },
+   {
+    "id": "44",
+    "k": "order",
+    "e": "wir",
+    "v": "ohne Wechsel",
+    "tr": {
+     "ru": "Вы — много — спать. — Вы много спите.",
+     "en": "You (all) — a lot — sleep. — You sleep a lot."
+    },
+    "c": "ihr — viel — schlafen",
+    "a": "Ihr schlaft viel."
+   },
+   {
+    "id": "45",
+    "k": "pick",
+    "e": "wir",
+    "v": "ohne Wechsel",
+    "tr": {
+     "ru": "Вы сегодня смотрите фильм?",
+     "en": "Are you watching the film today?"
+    },
+    "t": "___ ihr den Film heute?",
+    "a": "Seht",
+    "o": [
+     "Sieht",
+     "Siehst",
+     "Seht ihr"
+    ]
+   },
+   {
+    "id": "46",
+    "k": "type",
+    "e": "wir",
+    "v": "ohne Wechsel",
+    "tr": {
+     "ru": "Сегодня я поеду на автобусе.",
+     "en": "I'm taking the bus today."
+    },
+    "t": "Ich ___ heute den Bus. (nehmen)",
+    "a": "nehme"
+   },
+   {
+    "id": "47",
+    "k": "error",
+    "e": "wir",
+    "v": "ohne Wechsel",
+    "tr": {
+     "ru": "Мы едем в Польшу.",
+     "en": "We're going to Poland."
+    },
+    "t": "Wir fähren nach Polen.",
+    "o": [
+     "fähren"
+    ],
+    "a": "fahren"
+   },
+   {
+    "id": "48",
+    "k": "pick",
+    "e": "wir",
+    "v": "ohne Wechsel",
+    "tr": {
+     "ru": "Я с удовольствием тебе помогу.",
+     "en": "I'm happy to help you."
+    },
+    "t": "Ich ___ dir gern.",
+    "a": "helfe",
+    "o": [
+     "hilfe",
+     "hilft",
+     "helfst"
+    ]
+   },
+   {
+    "id": "49",
+    "k": "order",
+    "e": "wir",
+    "v": "ohne Wechsel",
+    "tr": {
+     "ru": "Дети — уже — читать. — Дети уже читают.",
+     "en": "The children — already — read. — The children can already read."
+    },
+    "c": "die Kinder — schon — lesen",
+    "a": "Die Kinder lesen schon."
+   },
+   {
+    "id": "50",
+    "k": "type",
+    "e": "wir",
+    "v": "ohne Wechsel",
+    "tr": {
+     "ru": "Что вы едите на обед?",
+     "en": "What are you (all) having for lunch?"
+    },
+    "t": "Was ___ ihr zum Mittag? (essen)",
+    "a": "esst"
+   },
+   {
+    "id": "51",
+    "k": "pick",
+    "e": "wir",
+    "v": "ohne Wechsel",
+    "tr": {
+     "ru": "Я бегаю каждое утро.",
+     "en": "I run every morning."
+    },
+    "t": "Ich ___ jeden Morgen.",
+    "a": "laufe",
+    "o": [
+     "läufe",
+     "läuft",
+     "läufst"
+    ]
+   }
+  ]
+ },
+ "A1.4.3": {
+  "b": {
+   "ru": "<p><b>Правило</b></p><p>О прошлом у <b>sein</b> и <b>haben</b> говорят в Präteritum, а не в Perfekt: <b>war</b> (был), <b>hatte</b> (имел, «у меня было»). Как у модальных: ich и er/sie/es — одинаковые, без окончания: ich war, er war; ich hatte, er hatte.</p><div class=\"tw\"><table><tr><th></th><th>sein</th><th>haben</th></tr><tr><td>ich</td><td><b>war</b></td><td><b>hatte</b></td></tr><tr><td>du</td><td>warst</td><td>hattest</td></tr><tr><td>er / sie / es</td><td><b>war</b></td><td><b>hatte</b></td></tr><tr><td>wir / sie / Sie</td><td><b>waren</b></td><td><b>hatten</b></td></tr><tr><td>ihr</td><td>wart</td><td>hattet</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>Был / была → <b>war</b>. Было (у меня) → <b>hatte</b>.</li><li>ich = er: ich <b>war</b>, er <b>war</b>; ich <b>hatte</b>, er <b>hatte</b>.</li><li>wir / sie / Sie → <b>waren</b>, <b>hatten</b>.</li><li>du → warst, hattest; ihr → wart, hattet.</li></ul><p><b>Примеры</b></p><ul><li>Ich war gestern krank.<br><i>Я вчера болел.</i></li><li>Wo warst du?<br><i>Где ты был?</i></li><li>Ich hatte keine Zeit.<br><i>У меня не было времени.</i></li><li>Wir hatten viel Spaß.<br><i>Нам было очень весело.</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ Ich <b>warte</b> gestern beim Arzt → ✓ Ich <b>war</b> …</li><li>✗ Das Essen <b>waren</b> lecker → ✓ Das Essen <b>war</b> lecker</li><li>✗ Wir <b>war</b> am Meer → ✓ Wir <b>waren</b> am Meer</li><li>✗ Maria <b>haben</b> gestern Fieber → ✓ Maria <b>hatte</b> …</li></ul>",
+   "de": "<p><b>Regel</b></p><p>Für die Vergangenheit von <b>sein</b> und <b>haben</b> benutzt man meist das Präteritum: <b>war</b>, <b>hatte</b>. ich und er/sie/es sind gleich und ohne Endung.</p><div class=\"tw\"><table><tr><th></th><th>sein</th><th>haben</th></tr><tr><td>ich</td><td><b>war</b></td><td><b>hatte</b></td></tr><tr><td>du</td><td>warst</td><td>hattest</td></tr><tr><td>er / sie / es</td><td><b>war</b></td><td><b>hatte</b></td></tr><tr><td>wir / sie / Sie</td><td><b>waren</b></td><td><b>hatten</b></td></tr><tr><td>ihr</td><td>wart</td><td>hattet</td></tr></table></div><p><b>Einfach gesagt</b></p><ul><li><b>war</b> / <b>hatte</b>.</li><li>ich = er.</li><li>wir / sie / Sie → waren, hatten.</li><li>du → warst, hattest; ihr → wart, hattet.</li></ul><p><b>Beispiele</b></p><ul><li>Ich war gestern krank.</li><li>Wo warst du?</li><li>Ich hatte keine Zeit.</li><li>Wir hatten viel Spaß.</li></ul><p><b>Typischer Fehler</b></p><ul><li>✗ Ich <b>warte</b> gestern beim Arzt → ✓ Ich <b>war</b> …</li><li>✗ Das Essen <b>waren</b> lecker → ✓ Das Essen <b>war</b> lecker</li><li>✗ Wir <b>war</b> am Meer → ✓ Wir <b>waren</b> am Meer</li><li>✗ Maria <b>haben</b> gestern Fieber → ✓ Maria <b>hatte</b> …</li></ul>",
+   "en": "<p><b>Rule</b></p><p>For the past of <b>sein</b> and <b>haben</b> German uses the Präteritum, not the Perfekt: <b>war</b> (was), <b>hatte</b> (had). As with modal verbs, ich and er/sie/es are the same, with no ending: ich war, er war; ich hatte, er hatte.</p><div class=\"tw\"><table><tr><th></th><th>sein</th><th>haben</th></tr><tr><td>ich</td><td><b>war</b></td><td><b>hatte</b></td></tr><tr><td>du</td><td>warst</td><td>hattest</td></tr><tr><td>er / sie / es</td><td><b>war</b></td><td><b>hatte</b></td></tr><tr><td>wir / sie / Sie</td><td><b>waren</b></td><td><b>hatten</b></td></tr><tr><td>ihr</td><td>wart</td><td>hattet</td></tr></table></div><p><b>Put simply</b></p><ul><li>Was → <b>war</b>. Had → <b>hatte</b>.</li><li>ich = er: ich <b>war</b>, er <b>war</b>; ich <b>hatte</b>, er <b>hatte</b>.</li><li>wir / sie / Sie → <b>waren</b>, <b>hatten</b>.</li><li>du → warst, hattest; ihr → wart, hattet.</li></ul><p><b>Examples</b></p><ul><li>Ich war gestern krank.<br><i>I was ill yesterday.</i></li><li>Wo warst du?<br><i>Where were you?</i></li><li>Ich hatte keine Zeit.<br><i>I didn't have time.</i></li><li>Wir hatten viel Spaß.<br><i>We had a lot of fun.</i></li></ul><p><b>Common mistake</b></p><ul><li>✗ Ich <b>warte</b> gestern beim Arzt → ✓ Ich <b>war</b> …</li><li>✗ Das Essen <b>waren</b> lecker → ✓ Das Essen <b>war</b> lecker</li><li>✗ Wir <b>war</b> am Meer → ✓ Wir <b>waren</b> am Meer</li><li>✗ Maria <b>haben</b> gestern Fieber → ✓ Maria <b>hatte</b> …</li></ul>"
+  },
+  "ex": "Ich war in Berlin. · Ich hatte Zeit.",
+  "els": {
+   "war": {
+    "ru": "sein в прошлом: ich / er / sie / es <b>war</b> (без окончания!): Ich <b>war</b> gestern krank.",
+    "de": "ich / er <b>war</b>: Ich war gestern krank.",
+    "en": "sein in the past: ich / er / sie / es <b>war</b> (no ending!): Ich <b>war</b> gestern krank."
+   },
+   "waren": {
+    "ru": "du <b>warst</b>, wir / sie / Sie <b>waren</b>, ihr <b>wart</b>.",
+    "de": "du warst, wir / sie / Sie <b>waren</b>, ihr wart.",
+    "en": "du <b>warst</b>, wir / sie / Sie <b>waren</b>, ihr <b>wart</b>."
+   },
+   "hatte": {
+    "ru": "haben в прошлом: ich / er / sie / es <b>hatte</b>: Ich <b>hatte</b> keine Zeit.",
+    "de": "ich / er <b>hatte</b>: Ich hatte keine Zeit.",
+    "en": "haben in the past: ich / er / sie / es <b>hatte</b>: Ich <b>hatte</b> keine Zeit."
+   },
+   "hatten": {
+    "ru": "du <b>hattest</b>, wir / sie / Sie <b>hatten</b>, ihr <b>hattet</b>.",
+    "de": "du hattest, wir / sie / Sie <b>hatten</b>, ihr hattet.",
+    "en": "du <b>hattest</b>, wir / sie / Sie <b>hatten</b>, ihr <b>hattet</b>."
+   }
+  },
+  "tasks": [
+   {
+    "id": "1",
+    "k": "pick",
+    "e": "war",
+    "v": "ich war",
+    "tr": {
+     "ru": "Я вчера болел.",
+     "en": "I was ill yesterday."
+    },
+    "t": "Ich ___ gestern krank.",
+    "a": "war",
+    "o": [
+     "bin",
+     "warst",
+     "wart"
+    ]
+   },
+   {
+    "id": "2",
+    "k": "pick",
+    "e": "war",
+    "v": "er war",
+    "tr": {
+     "ru": "Он на прошлой неделе был в Берлине.",
+     "en": "He was in Berlin last week."
+    },
+    "t": "Er ___ letzte Woche in Berlin.",
+    "a": "war",
+    "o": [
+     "wart",
+     "waren",
+     "warst"
+    ]
+   },
+   {
+    "id": "3",
+    "k": "type",
+    "e": "war",
+    "v": "sie war",
+    "tr": {
+     "ru": "Погода вчера была хорошая.",
+     "en": "The weather was nice yesterday."
+    },
+    "t": "Das Wetter ___ gestern schön. (sein)",
+    "a": "war"
+   },
+   {
+    "id": "4",
+    "k": "error",
+    "e": "war",
+    "v": "ich war",
+    "tr": {
+     "ru": "Я вчера был у врача.",
+     "en": "I was at the doctor's yesterday."
+    },
+    "t": "Ich warte gestern beim Arzt.",
+    "o": [
+     "warte"
+    ],
+    "a": "war"
+   },
+   {
+    "id": "5",
+    "k": "pick",
+    "e": "war",
+    "v": "es war",
+    "tr": {
+     "ru": "Как прошёл отпуск?",
+     "en": "How was the holiday?"
+    },
+    "t": "Wie ___ der Urlaub?",
+    "a": "war",
+    "o": [
+     "wart",
+     "waren",
+     "warst"
+    ]
+   },
+   {
+    "id": "6",
+    "k": "type",
+    "e": "war",
+    "v": "ich war",
+    "tr": {
+     "ru": "В прошлом году я был в Испании.",
+     "en": "Last year I was in Spain."
+    },
+    "t": "Letztes Jahr ___ ich in Spanien. (sein)",
+    "a": "war"
+   },
+   {
+    "id": "7",
+    "k": "order",
+    "e": "war",
+    "v": "er war",
+    "tr": {
+     "ru": "Фильм — вчера — скучный — быть. — Фильм вчера был скучным.",
+     "en": "The film — yesterday — boring — be. — The film was boring yesterday."
+    },
+    "c": "der Film — gestern — langweilig — sein",
+    "a": "Der Film war gestern langweilig."
+   },
+   {
+    "id": "8",
+    "k": "error",
+    "e": "war",
+    "v": "es war",
+    "tr": {
+     "ru": "Еда была очень вкусная.",
+     "en": "The food was very tasty."
+    },
+    "t": "Das Essen waren sehr lecker.",
+    "o": [
+     "waren"
+    ],
+    "a": "war"
+   },
+   {
+    "id": "9",
+    "k": "pick",
+    "e": "war",
+    "v": "ich war",
+    "tr": {
+     "ru": "Вчера я был уставшим.",
+     "en": "Yesterday I was tired."
+    },
+    "t": "Gestern ___ ich müde.",
+    "a": "war",
+    "o": [
+     "wart",
+     "waren",
+     "warst"
+    ]
+   },
+   {
+    "id": "10",
+    "k": "type",
+    "e": "war",
+    "v": "er war",
+    "tr": {
+     "ru": "Где был Том вчера?",
+     "en": "Where was Tom yesterday?"
+    },
+    "t": "Wo ___ Tom gestern? (sein)",
+    "a": "war"
+   },
+   {
+    "id": "11",
+    "k": "order",
+    "e": "war",
+    "v": "es war",
+    "tr": {
+     "ru": "Вечеринка — классная — быть. — Вечеринка была классной.",
+     "en": "The party — great — be. — The party was great."
+    },
+    "c": "die Party — toll — sein",
+    "a": "Die Party war toll."
+   },
+   {
+    "id": "12",
+    "k": "pick",
+    "e": "war",
+    "v": "ich war",
+    "tr": {
+     "ru": "Раньше я была учительницей.",
+     "en": "I used to be a teacher."
+    },
+    "t": "Früher ___ ich Lehrerin.",
+    "a": "war",
+    "o": [
+     "warst",
+     "waren",
+     "wart"
+    ]
+   },
+   {
+    "id": "13",
+    "k": "type",
+    "e": "war",
+    "v": "sie war",
+    "tr": {
+     "ru": "Анны вчера не было на курсе.",
+     "en": "Anna wasn't in class yesterday."
+    },
+    "t": "Anna ___ gestern nicht im Kurs. (sein)",
+    "a": "war"
+   },
+   {
+    "id": "14",
+    "k": "pick",
+    "e": "waren",
+    "v": "du warst",
+    "tr": {
+     "ru": "Где ты был вчера?",
+     "en": "Where were you yesterday?"
+    },
+    "t": "Wo ___ du gestern?",
+    "a": "warst",
+    "o": [
+     "war",
+     "wart",
+     "waren"
+    ]
+   },
+   {
+    "id": "15",
+    "k": "pick",
+    "e": "waren",
+    "v": "wir waren",
+    "tr": {
+     "ru": "Мы были в кино.",
+     "en": "We were at the cinema."
+    },
+    "t": "Wir ___ im Kino.",
+    "a": "waren",
+    "o": [
+     "war",
+     "wart",
+     "warst"
+    ]
+   },
+   {
+    "id": "16",
+    "k": "type",
+    "e": "waren",
+    "v": "ihr wart",
+    "tr": {
+     "ru": "Вы уже бывали в Гамбурге?",
+     "en": "Have you (all) been to Hamburg yet?"
+    },
+    "t": "___ ihr schon in Hamburg? (sein)",
+    "a": "Wart"
+   },
+   {
+    "id": "17",
+    "k": "error",
+    "e": "waren",
+    "v": "wir waren",
+    "tr": {
+     "ru": "На выходных мы были на море.",
+     "en": "We were at the seaside at the weekend."
+    },
+    "t": "Wir war am Wochenende am Meer.",
+    "o": [
+     "war"
+    ],
+    "a": "waren"
+   },
+   {
+    "id": "18",
+    "k": "order",
+    "e": "waren",
+    "v": "sie waren",
+    "tr": {
+     "ru": "Дети — вчера — в зоопарке — быть. — Вчера дети были в зоопарке.",
+     "en": "The children — yesterday — at the zoo — be. — The children were at the zoo yesterday."
+    },
+    "c": "die Kinder — gestern — im Zoo — sein",
+    "a": "Die Kinder waren gestern im Zoo."
+   },
+   {
+    "id": "19",
+    "k": "pick",
+    "e": "waren",
+    "v": "Sie waren",
+    "tr": {
+     "ru": "Вы уже бывали в Германии?",
+     "en": "Have you ever been to Germany?"
+    },
+    "t": "___ Sie schon einmal in Deutschland?",
+    "a": "Waren",
+    "o": [
+     "War",
+     "Wart",
+     "Warst"
+    ]
+   },
+   {
+    "id": "20",
+    "k": "type",
+    "e": "waren",
+    "v": "du warst",
+    "tr": {
+     "ru": "Ты вчера был у врача?",
+     "en": "Were you at the doctor's yesterday?"
+    },
+    "t": "___ du gestern beim Arzt? (sein)",
+    "a": "Warst"
+   },
+   {
+    "id": "21",
+    "k": "error",
+    "e": "waren",
+    "v": "du warst",
+    "tr": {
+     "ru": "Тебя вчера не было дома.",
+     "en": "You weren't at home yesterday."
+    },
+    "t": "Du wart gestern nicht zu Hause.",
+    "o": [
+     "wart"
+    ],
+    "a": "warst"
+   },
+   {
+    "id": "22",
+    "k": "order",
+    "e": "waren",
+    "v": "wir waren",
+    "tr": {
+     "ru": "Мы — на прошлой неделе — больные — быть. — На прошлой неделе мы болели.",
+     "en": "We — last week — ill — be. — We were ill last week."
+    },
+    "c": "wir — letzte Woche — krank — sein",
+    "a": "Wir waren letzte Woche krank."
+   },
+   {
+    "id": "23",
+    "k": "pick",
+    "e": "waren",
+    "v": "ihr wart",
+    "tr": {
+     "ru": "Дети, где вы так долго были?",
+     "en": "Kids, where were you so long?"
+    },
+    "t": "Kinder, wo ___ ihr so lange?",
+    "a": "wart",
+    "o": [
+     "wart ihr",
+     "warst",
+     "waren"
+    ]
+   },
+   {
+    "id": "24",
+    "k": "type",
+    "e": "waren",
+    "v": "sie waren",
+    "tr": {
+     "ru": "Мои родители были в отпуске.",
+     "en": "My parents were on holiday."
+    },
+    "t": "Meine Eltern ___ im Urlaub. (sein)",
+    "a": "waren"
+   },
+   {
+    "id": "25",
+    "k": "pick",
+    "e": "waren",
+    "v": "sie waren",
+    "tr": {
+     "ru": "Туфли были очень дорогие.",
+     "en": "The shoes were very expensive."
+    },
+    "t": "Die Schuhe ___ sehr teuer.",
+    "a": "waren",
+    "o": [
+     "war",
+     "wart",
+     "warst"
+    ]
+   },
+   {
+    "id": "26",
+    "k": "type",
+    "e": "waren",
+    "v": "wir waren",
+    "tr": {
+     "ru": "Вчера мы были уставшими.",
+     "en": "We were tired yesterday."
+    },
+    "t": "Gestern ___ wir müde. (sein)",
+    "a": "waren"
+   },
+   {
+    "id": "27",
+    "k": "pick",
+    "e": "hatte",
+    "v": "ich hatte",
+    "tr": {
+     "ru": "Вчера у меня не было времени.",
+     "en": "I didn't have time yesterday."
+    },
+    "t": "Ich ___ gestern keine Zeit.",
+    "a": "hatte",
+    "o": [
+     "habe",
+     "hattest",
+     "hatten"
+    ]
+   },
+   {
+    "id": "28",
+    "k": "pick",
+    "e": "hatte",
+    "v": "er hatte",
+    "tr": {
+     "ru": "На прошлой неделе у него был день рождения.",
+     "en": "It was his birthday last week."
+    },
+    "t": "Er ___ letzte Woche Geburtstag.",
+    "a": "hatte",
+    "o": [
+     "hat",
+     "hattet",
+     "hatten"
+    ]
+   },
+   {
+    "id": "29",
+    "k": "type",
+    "e": "hatte",
+    "v": "sie hatte",
+    "tr": {
+     "ru": "Вчера у неё болела голова.",
+     "en": "She had a headache yesterday."
+    },
+    "t": "Sie ___ gestern Kopfschmerzen. (haben)",
+    "a": "hatte"
+   },
+   {
+    "id": "30",
+    "k": "error",
+    "e": "hatte",
+    "v": "ich hatte",
+    "tr": {
+     "ru": "В понедельник у меня была встреча.",
+     "en": "I had an appointment on Monday."
+    },
+    "t": "Ich hattet am Montag einen Termin.",
+    "o": [
+     "hattet"
+    ],
+    "a": "hatte"
+   },
+   {
+    "id": "31",
+    "k": "order",
+    "e": "hatte",
+    "v": "ich hatte",
+    "tr": {
+     "ru": "Я — вчера — много работы — иметь. — Вчера у меня было много работы.",
+     "en": "I — yesterday — a lot of work — have. — I had a lot of work yesterday."
+    },
+    "c": "ich — gestern — viel Arbeit — haben",
+    "a": "Ich hatte gestern viel Arbeit."
+   },
+   {
+    "id": "32",
+    "k": "pick",
+    "e": "hatte",
+    "v": "es hatte",
+    "tr": {
+     "ru": "В отеле был бассейн.",
+     "en": "The hotel had a pool."
+    },
+    "t": "Das Hotel ___ einen Pool.",
+    "a": "hatte",
+    "o": [
+     "hatten",
+     "hattet",
+     "hattest"
+    ]
+   },
+   {
+    "id": "33",
+    "k": "type",
+    "e": "hatte",
+    "v": "er hatte",
+    "tr": {
+     "ru": "У моего дедушки была собака.",
+     "en": "My grandad had a dog."
+    },
+    "t": "Mein Opa ___ einen Hund. (haben)",
+    "a": "hatte"
+   },
+   {
+    "id": "34",
+    "k": "error",
+    "e": "hatte",
+    "v": "sie hatte",
+    "tr": {
+     "ru": "У Марии вчера была температура.",
+     "en": "Maria had a temperature yesterday."
+    },
+    "t": "Maria haben gestern Fieber.",
+    "o": [
+     "haben"
+    ],
+    "a": "hatte"
+   },
+   {
+    "id": "35",
+    "k": "order",
+    "e": "hatte",
+    "v": "er hatte",
+    "tr": {
+     "ru": "Том — не голоден — иметь. — Том не был голоден.",
+     "en": "Tom — no hunger — have. — Tom wasn't hungry."
+    },
+    "c": "Tom — keinen Hunger — haben",
+    "a": "Tom hatte keinen Hunger."
+   },
+   {
+    "id": "36",
+    "k": "pick",
+    "e": "hatte",
+    "v": "ich hatte",
+    "tr": {
+     "ru": "В детстве у меня была кошка.",
+     "en": "As a child I had a cat."
+    },
+    "t": "Als Kind ___ ich eine Katze.",
+    "a": "hatte",
+    "o": [
+     "hattest",
+     "hatten",
+     "hattet"
+    ]
+   },
+   {
+    "id": "37",
+    "k": "type",
+    "e": "hatte",
+    "v": "ich hatte",
+    "tr": {
+     "ru": "Вчера у меня был выходной.",
+     "en": "I had the day off yesterday."
+    },
+    "t": "Gestern ___ ich frei. (haben)",
+    "a": "hatte"
+   },
+   {
+    "id": "38",
+    "k": "pick",
+    "e": "hatte",
+    "v": "sie hatte",
+    "tr": {
+     "ru": "У квартиры был балкон.",
+     "en": "The flat had a balcony."
+    },
+    "t": "Die Wohnung ___ einen Balkon.",
+    "a": "hatte",
+    "o": [
+     "hatten",
+     "hattet",
+     "hast"
+    ]
+   },
+   {
+    "id": "39",
+    "k": "pick",
+    "e": "hatten",
+    "v": "du hattest",
+    "tr": {
+     "ru": "У тебя вчера было время?",
+     "en": "Did you have time yesterday?"
+    },
+    "t": "___ du gestern Zeit?",
+    "a": "Hattest",
+    "o": [
+     "Hatte",
+     "Hattet",
+     "Hatten"
+    ]
+   },
+   {
+    "id": "40",
+    "k": "pick",
+    "e": "hatten",
+    "v": "wir hatten",
+    "tr": {
+     "ru": "Нам было очень весело.",
+     "en": "We had a lot of fun."
+    },
+    "t": "Wir ___ viel Spaß.",
+    "a": "hatten",
+    "o": [
+     "hatte",
+     "hattet",
+     "hattest"
+    ]
+   },
+   {
+    "id": "41",
+    "k": "type",
+    "e": "hatten",
+    "v": "ihr hattet",
+    "tr": {
+     "ru": "У вас был хороший отпуск?",
+     "en": "Did you (all) have a nice holiday?"
+    },
+    "t": "___ ihr einen schönen Urlaub? (haben)",
+    "a": "Hattet"
+   },
+   {
+    "id": "42",
+    "k": "error",
+    "e": "hatten",
+    "v": "wir hatten",
+    "tr": {
+     "ru": "Вчера у нас были гости.",
+     "en": "We had visitors yesterday."
+    },
+    "t": "Wir hattet gestern Besuch.",
+    "o": [
+     "hattet"
+    ],
+    "a": "hatten"
+   },
+   {
+    "id": "43",
+    "k": "order",
+    "e": "hatten",
+    "v": "sie hatten",
+    "tr": {
+     "ru": "Дети — каникулы — иметь. — У детей были каникулы.",
+     "en": "The children — holidays — have. — The children had their holidays."
+    },
+    "c": "die Kinder — Ferien — haben",
+    "a": "Die Kinder hatten Ferien."
+   },
+   {
+    "id": "44",
+    "k": "pick",
+    "e": "hatten",
+    "v": "Sie hatten",
+    "tr": {
+     "ru": "Хорошо доехали?",
+     "en": "Did you have a good journey?"
+    },
+    "t": "___ Sie eine gute Reise?",
+    "a": "Hatten",
+    "o": [
+     "Hatte",
+     "Hattet",
+     "Hattest"
+    ]
+   },
+   {
+    "id": "45",
+    "k": "type",
+    "e": "hatten",
+    "v": "du hattest",
+    "tr": {
+     "ru": "Ты был прав!",
+     "en": "You were right!"
+    },
+    "t": "Du ___ recht! (haben)",
+    "a": "hattest"
+   },
+   {
+    "id": "46",
+    "k": "error",
+    "e": "hatten",
+    "v": "du hattest",
+    "tr": {
+     "ru": "У тебя на выходных были гости?",
+     "en": "Did you have visitors at the weekend?"
+    },
+    "t": "Hatte du am Wochenende Besuch?",
+    "o": [
+     "Hatte"
+    ],
+    "a": "Hattest"
+   },
+   {
+    "id": "47",
+    "k": "order",
+    "e": "hatten",
+    "v": "wir hatten",
+    "tr": {
+     "ru": "Мы — вчера — без электричества — иметь. — Вчера у нас не было электричества.",
+     "en": "We — yesterday — no electricity — have. — We had no electricity yesterday."
+    },
+    "c": "wir — gestern — keinen Strom — haben",
+    "a": "Wir hatten gestern keinen Strom."
+   },
+   {
+    "id": "48",
+    "k": "pick",
+    "e": "hatten",
+    "v": "ihr hattet",
+    "tr": {
+     "ru": "Вам повезло!",
+     "en": "You (all) were lucky!"
+    },
+    "t": "Ihr ___ Glück!",
+    "a": "hattet",
+    "o": [
+     "hattest",
+     "hatten",
+     "hatte"
+    ]
+   },
+   {
+    "id": "49",
+    "k": "type",
+    "e": "hatten",
+    "v": "sie hatten",
+    "tr": {
+     "ru": "У моих родителей был маленький дом.",
+     "en": "My parents had a small house."
+    },
+    "t": "Meine Eltern ___ ein kleines Haus. (haben)",
+    "a": "hatten"
+   },
+   {
+    "id": "50",
+    "k": "pick",
+    "e": "hatten",
+    "v": "wir hatten",
+    "tr": {
+     "ru": "Прошлым летом у нас была хорошая погода.",
+     "en": "Last summer we had nice weather."
+    },
+    "t": "Letzten Sommer ___ wir schönes Wetter.",
+    "a": "hatten",
+    "o": [
+     "hattet",
+     "hatte",
+     "hattest"
+    ]
+   }
+  ]
+ },
  "A1.5.0": {
   "b": {
    "ru": "<p><b>Правило</b></p><p>У отделяемых глаголов есть ударная приставка (an-, auf-, ein-, mit-, fern- …). В предложении глагол стоит на своём месте, а приставка уходит в самый <b>конец</b>: aufstehen → Ich <b>stehe</b> um 7 <b>auf</b>. В вопросах так же. С модальным глаголом (können, müssen …) инфинитив в конце пишется <b>слитно</b>: Ich muss früh aufstehen.</p><div class=\"tw\"><table><tr><th>Где</th><th>Пример</th></tr><tr><td>Aussage</td><td>aufstehen → Ich <b>stehe</b> um 7 <b>auf</b>.</td></tr><tr><td>Fragen</td><td><b>Rufst</b> du mich <b>an</b>?</td></tr><tr><td>Modalverb</td><td>Ich muss früh <b>aufstehen</b>. (zusammen)</td></tr><tr><td>Präfixe</td><td>an- · auf- · aus- · ein- · mit- · zu- · fern- · ab- · vor-</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>Глагол на 2-м месте, приставка — в конце.</li><li>Вопрос: <b>Rufst</b> du mich <b>an</b>?</li><li>С модальным — целиком в конце: … <b>anrufen</b>.</li><li>Приставка меняет смысл: an = включить, aus = выключить, ein = в, ab = от.</li></ul><p><b>Примеры</b></p><ul><li>Ich stehe um 7 auf.<br><i>Я встаю в 7.</i></li><li>Wir kaufen am Samstag ein.<br><i>Мы делаем покупки в субботу.</i></li><li>Rufst du mich an?<br><i>Ты мне позвонишь?</i></li><li>Ich muss früh aufstehen.<br><i>Мне надо рано вставать.</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ Ich <b>aufstehe</b> um sechs → ✓ Ich <b>stehe</b> um sechs <b>auf</b></li><li>✗ Der Kurs <b>anfängt</b> → ✓ Der Kurs <b>fängt</b> … <b>an</b></li><li>✗ Ich kann dich <b>rufen an</b> → ✓ … <b>anrufen</b></li><li>✗ Ich hole dich <b>an</b> → ✓ Ich hole dich <b>ab</b></li></ul>",
