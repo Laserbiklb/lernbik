@@ -113,10 +113,28 @@ List<Task> handTasksFor(Rule r, String lang, {int n = 6, Map<String, int>? got, 
   final out = <Task>[];
   // One task per part not mastered yet, weakest first; the rest of the run from the parts with
   // the most unseen tasks left, so that small and big parts run out at the same time.
+  // The same sentence (as a gap, to build, …) only once per run.
+  final usedSentences = <String>{};
+  String sentence(HandTask t) =>
+      (t.kind == 'order' ? t.answer : t.kind == 'error' ? t.text.replaceFirst(t.wrong.first, t.answer) : t.text.replaceFirst('___', t.answer))
+          .toLowerCase()
+          .replaceAll(RegExp(r'[^a-zäöüß]'), '');
+  bool takeFrom(String el) {
+    final l = byEl[el]!;
+    final i = l.indexWhere((t) => !usedSentences.contains(sentence(t)));
+    if (i < 0) {
+      l.clear();
+      return false;
+    }
+    final t = l.removeAt(i);
+    usedSentences.add(sentence(t));
+    out.add(handTask(h, t, lang));
+    return true;
+  }
+
   for (final el in order) {
     if (out.length >= n || rank(el) >= 3) break;
-    final l = byEl[el]!;
-    if (l.isNotEmpty) out.add(handTask(h, l.removeAt(0), lang));
+    takeFrom(el);
   }
   while (out.length < n && byEl.values.any((l) => l.isNotEmpty)) {
     String? best;
@@ -124,7 +142,7 @@ List<Task> handTasksFor(Rule r, String lang, {int n = 6, Map<String, int>? got, 
       if (byEl[el]!.isEmpty) continue;
       if (best == null || fresh(el) > fresh(best)) best = el;
     }
-    out.add(handTask(h, byEl[best]!.removeAt(0), lang));
+    takeFrom(best!);
   }
   out.shuffle(_rnd);
   return _spread(out);

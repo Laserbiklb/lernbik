@@ -69,7 +69,8 @@ void main() {
       final p = Progress();
       final h = r.hand!;
       final seen = <String>{};
-      final runs = h.tasks.length ~/ 6;
+      // (one run less than the bank allows: a run never takes the same sentence twice)
+      final runs = h.tasks.length ~/ 6 - 1;
       for (var i = 0; i < runs; i++) {
         final ts = tasksForRule(r, 'ru', got: p.rel[r.id], recent: p.hseen[r.id] ?? const []);
         expect(ts.length, 6);
