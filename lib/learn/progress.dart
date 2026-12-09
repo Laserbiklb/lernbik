@@ -52,6 +52,19 @@ class Progress extends ChangeNotifier {
   String day = '';
   List<Word> own = [];
 
+  /// Handwritten rule tasks seen lately, per rule (oldest first), so runs don't repeat them.
+  Map<String, List<String>> hseen = {};
+
+  void markSeen(String ruleId, Iterable<String> ids) {
+    final l = hseen[ruleId] ??= [];
+    for (final id in ids) {
+      if (id.isEmpty) continue;
+      l.remove(id);
+      l.add(id);
+    }
+    if (l.length > 80) l.removeRange(0, l.length - 80);
+  }
+
   /// Words starred in the dictionary (by key).
   Set<String> fav = {};
   Map<String, int> rclean = {}; // rule id → level 0 … 5 (old data: clean runs, capped at 5)
@@ -104,6 +117,7 @@ class Progress extends ChangeNotifier {
     'anim': anim,
     'rv': 3,
     'fav': fav.toList(),
+    'hseen': hseen,
   };
 
   void _fromJson(Map<String, dynamic> o) {
@@ -150,6 +164,10 @@ class Progress extends ChangeNotifier {
     voice = o['voice'] != false;
     anim = o['anim'] != false;
     fav = {for (final k in (o['fav'] as List? ?? [])) '$k'};
+    hseen = {
+      for (final e in (o['hseen'] as Map? ?? {}).entries)
+        if (e.value is List) e.key as String: [for (final x in e.value as List) '$x'],
+    };
   }
 
   /// The member document of the current group (stats for the ranking); null when in no group.

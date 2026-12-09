@@ -14,12 +14,111 @@ final _rnd = Random();
 
 List<Gen> gensFor(Rule r) => [...?ruleGens[r.id], for (final t in r.trainers) ...?topicGens['${t[0]}:${t[1]}']];
 
-bool hasTasks(Rule r) => gensFor(r).isNotEmpty || (LearnData.i.quiz[r.id]?.isNotEmpty ?? false);
+bool hasTasks(Rule r) => (r.hand?.tasks.isNotEmpty ?? false) || gensFor(r).isNotEmpty || (LearnData.i.quiz[r.id]?.isNotEmpty ?? false);
+
+// ---------------------------------------------------------------- handwritten rules
+
+/// The element key of a handwritten task's part.
+String handEl(String label) => 'k:h:$label';
+
+/// The explanation after an answer: "warten auf + thing → darauf" and the element's note.
+String _handWhy(HandRule h, HandTask t, String lang) {
+  final note = h.els[t.el]?[lang] ?? h.els[t.el]?['de'] ?? '';
+  return t.verb.isEmpty ? note : '<b>${t.verb}</b> · $note';
+}
+
+Task handTask(HandRule h, HandTask t, String lang) {
+  final why = _handWhy(h, t, lang);
+  final cue = lang == 'de' ? '' : (t.tr[lang] ?? t.tr['ru'] ?? '');
+  final key = 'h:${t.el}';
+  return switch (t.kind) {
+    'pick' => Task(
+      'pick',
+      text: t.text,
+      options: [t.answer, ...t.wrong.where((w) => w != t.answer)],
+      answer: t.answer,
+      why: why,
+      cue: cue,
+      full: t.text.replaceFirst('___', t.answer),
+      key: key,
+      hid: t.id,
+    ),
+    'type' => Task(
+      'type',
+      text: t.text,
+      answers: [t.answer, ...t.alts],
+      why: why,
+      cue: cue,
+      full: t.text.replaceFirst('___', t.answer),
+      key: key,
+      hid: t.id,
+    ),
+    'order' => Task(
+      'order',
+      html: t.ctx.isEmpty ? '' : '<em>${t.ctx}</em>',
+      words: t.answer.replaceAll(RegExp(r'[.!?]$'), '').split(RegExp(r'\s+')),
+      answers: [t.answer, ...t.alts],
+      why: why,
+      cue: cue,
+      full: t.answer,
+      key: key,
+      hid: t.id,
+    ),
+    _ => Task('error', text: t.text, wrong: t.wrong.first, right: t.answer, why: why, key: key, hid: t.id),
+  };
+}
+
+/// A run of a handwritten rule: one task per part, the weakest parts first, and of each part the
+/// task not seen for the longest time ([recent]: ids of tasks seen lately, the oldest first).
+List<Task> handTasksFor(Rule r, String lang, {int n = 6, Map<String, int>? got, List<String> recent = const []}) {
+  final h = r.hand!;
+  final g = got ?? const <String, int>{};
+  int rank(String el) {
+    final v = g[handEl(el)] ?? 0;
+    return v < 0 ? 0 : v + 1;
+  }
+
+  // Never seen first (random), then the ones seen longest ago.
+  int age(HandTask t) {
+    final i = recent.indexOf(t.id);
+    return i < 0 ? -1 : i;
+  }
+
+  final byEl = <String, List<HandTask>>{};
+  for (final t in shuffledList(h.tasks)) {
+    (byEl[t.el] ??= []).add(t);
+  }
+  for (final l in byEl.values) {
+    l.sort((a, b) => age(a).compareTo(age(b)));
+  }
+  // Weakest parts first; among equally strong ones the part with the most unseen tasks left, so
+  // the whole bank is used up before anything repeats.
+  int fresh(String el) => byEl[el]!.where((t) => age(t) < 0).length;
+  final order = shuffledList(byEl.keys)
+    ..sort((a, b) {
+      final c = rank(a).compareTo(rank(b));
+      return c != 0 ? c : fresh(b).compareTo(fresh(a));
+    });
+  final out = <Task>[];
+  // Round after round over the parts, weakest first, until the run is full.
+  while (out.length < n && byEl.values.any((l) => l.isNotEmpty)) {
+    for (final el in order) {
+      if (out.length >= n) break;
+      final l = byEl[el]!;
+      if (l.isNotEmpty) out.add(handTask(h, l.removeAt(0), lang));
+    }
+  }
+  out.shuffle(_rnd);
+  return _spread(out);
+}
+
+List<T> shuffledList<T>(Iterable<T> it) => it.toList()..shuffle(_rnd);
 
 
 /// A run for a rule: mostly freshly generated tasks, mixed with the handwritten ones.
 /// [got]: what was already mastered in this rule (Progress.rel); not-yet-mastered elements come first.
-List<Task> tasksForRule(Rule r, String lang, {int n = 6, Map<String, int>? got}) {
+List<Task> tasksForRule(Rule r, String lang, {int n = 6, Map<String, int>? got, List<String> recent = const []}) {
+  if (r.hand != null) return handTasksFor(r, lang, n: n, got: got, recent: recent);
   final gens = gensFor(r);
   // Handwritten tasks explain in Russian; in German/English only the generated ones are used.
   final cyr = RegExp('[а-яА-ЯёЁ]');
@@ -215,6 +314,7 @@ String focusOf(Task t) => focusKeys(t).firstWhere((k) => k.startsWith('vp:'), or
 /// The element of a rule a task practises: the verb + preposition, else the kind of task
 /// (e.g. "a:akk:m" = article, Akkusativ, masculine), else its answer.
 String elementOf(Task t) {
+  if (t.key.startsWith('h:')) return 'k:${t.key}';
   for (final k in focusKeys(t)) {
     if (k.startsWith('vp:')) return k;
   }
@@ -231,6 +331,7 @@ Map<String, String> elementsOf(String ruleId) {
   final hit = _elCache[ruleId];
   if (hit != null) return hit;
   final rule = LearnData.i.rule(ruleId);
+  if (rule?.hand != null) return _elCache[ruleId] = {for (final l in rule!.hand!.els.keys) handEl(l): l};
   final gens = rule == null ? const <Gen>[] : gensFor(rule);
   final count = <String, int>{};
   final answers = <String, Map<String, int>>{};

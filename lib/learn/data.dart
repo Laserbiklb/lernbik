@@ -41,14 +41,59 @@ class Chapter {
 }
 
 /// A grammar rule of a textbook chapter. Texts are keyed by language (de/ru/en).
+/// A handwritten task of a reworked rule (assets/learn/hand.json).
+class HandTask {
+  final String id; // unique within the rule
+  final String kind; // pick | type | order | error
+  final String el; // element label (a word of the rule)
+  final String text; // pick/type: sentence with ___; error: the sentence with the mistake
+  final String ctx; // order: what is said before (shown above the tiles)
+  final String answer; // pick/order/error: the right word or sentence
+  final List<String> wrong; // pick: wrong options; error: [the wrong word]
+  final List<String> alts; // type/order: other accepted answers
+  final String verb; // "warten auf": for the explanation after the answer
+  final Map<String, String> tr; // translation of the whole thing: ru, en
+  HandTask(this.id, this.kind, this.el, this.text, this.ctx, this.answer, this.wrong, this.alts, this.verb, this.tr);
+
+  factory HandTask.fromJson(Map<String, dynamic> j) => HandTask(
+    '${j['id']}',
+    j['k'] as String,
+    j['e'] as String,
+    (j['t'] ?? '') as String,
+    (j['c'] ?? '') as String,
+    j['a'] as String,
+    [for (final x in (j['o'] as List? ?? const [])) '$x'],
+    [for (final x in (j['alt'] as List? ?? const [])) '$x'],
+    (j['v'] ?? '') as String,
+    Map<String, String>.from(j['tr'] as Map? ?? const {}),
+  );
+}
+
+/// A rule reworked by hand: its own explanation, parts and tasks (no generated ones).
+class HandRule {
+  final Map<String, String> body;
+  final String ex;
+  final Map<String, Map<String, String>> els; // label → short note per language
+  final List<HandTask> tasks;
+  HandRule(this.body, this.ex, this.els, this.tasks);
+
+  factory HandRule.fromJson(Map<String, dynamic> j) => HandRule(
+    Map<String, String>.from(j['b'] as Map),
+    j['ex'] as String,
+    {for (final e in (j['els'] as Map).entries) e.key as String: Map<String, String>.from(e.value as Map)},
+    [for (final t in (j['tasks'] as List)) HandTask.fromJson(t as Map<String, dynamic>)],
+  );
+}
+
 class Rule {
   final String id; // "A2.6.1"
   final Map<String, String> title;
   final String ex;
   final Map<String, String> body; // small HTML
   final List<List<String>> trainers; // [["verbs","refl"], …]
+  final HandRule? hand;
   late Chapter chapter;
-  Rule(this.id, this.title, this.ex, this.body, this.trainers);
+  Rule(this.id, this.title, this.ex, this.body, this.trainers, [this.hand]);
 
   String t(String lang) => _pick(title, lang).replaceAll(RegExp(r'<[^>]+>'), '');
   String b(String lang) => _pick(body, lang);
@@ -84,6 +129,8 @@ class LearnData {
       final x = (w[i] as List).cast<String>();
       words.add(Word(x[0], x[1], x[2], x[3], p: x.length > 4 ? x[4] : '', en: en['${x[0]} ${x[1]}'.trim()], o: i));
     }
+    final hj = jsonDecode(await rootBundle.loadString('assets/learn/hand.json')) as Map<String, dynamic>;
+    final hand = {for (final e in hj.entries) e.key: HandRule.fromJson(e.value as Map<String, dynamic>)};
     final b = jsonDecode(await rootBundle.loadString('assets/learn/book.json')) as Map<String, dynamic>;
     final book = <String, List<Chapter>>{};
     for (final lv in ['A1', 'A2']) {
@@ -92,9 +139,17 @@ class LearnData {
           () {
             final rules = [
               for (final r in (c['r'] as List).cast<Map<String, dynamic>>())
-                Rule(r['id'] as String, Map<String, String>.from(r['t'] as Map), r['ex'] as String, Map<String, String>.from(r['b'] as Map), [
-                  for (final t in (r['tr'] as List)) (t as List).cast<String>(),
-                ]),
+                () {
+                  final h = hand[r['id']];
+                  return Rule(
+                    r['id'] as String,
+                    Map<String, String>.from(r['t'] as Map),
+                    h?.ex ?? r['ex'] as String,
+                    h?.body ?? Map<String, String>.from(r['b'] as Map),
+                    [for (final t in (r['tr'] as List)) (t as List).cast<String>()],
+                    h,
+                  );
+                }(),
             ];
             final ch = Chapter(lv, c['n'] as int, c['t'] as String, rules);
             for (final r in rules) {

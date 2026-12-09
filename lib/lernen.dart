@@ -465,9 +465,12 @@ void practiseRule(BuildContext context, AppState s, Rule r) {
         p: s.learn,
         make: () {
           before = s.learn.ruleBox(r.id);
-          return tasksForRule(r, s.lang, got: s.learn.rel[r.id]);
+          return tasksForRule(r, s.lang, got: s.learn.rel[r.id], recent: s.learn.hseen[r.id] ?? const []);
         },
-        onTasks: (all, missed) => s.learn.recordElements(r.id, [for (final t in all) (elementOf(t), !missed.contains(t))]),
+        onTasks: (all, missed) {
+          s.learn.markSeen(r.id, all.map((t) => t.hid));
+          s.learn.recordElements(r.id, [for (final t in all) (elementOf(t), !missed.contains(t))]);
+        },
         onDone: (clean, right, first, total) => s.learn.applyRuleRun(r.id, clean, right),
         doneExtra: (ctx, clean, first, total) => Panel(
           padding: const EdgeInsets.all(14),
@@ -946,7 +949,7 @@ void reviewRules(BuildContext context, AppState s) {
           picked = dueRules(s.learn).take(3).toList();
           final out = <Task>[];
           for (final r in picked) {
-            for (final t in tasksForRule(r, s.lang, n: 3, got: s.learn.rel[r.id])) {
+            for (final t in tasksForRule(r, s.lang, n: 3, got: s.learn.rel[r.id], recent: s.learn.hseen[r.id] ?? const [])) {
               owner[t] = r.id;
               out.add(t);
             }
@@ -955,6 +958,10 @@ void reviewRules(BuildContext context, AppState s) {
         },
         onTasks: (all, missed) {
           for (final r in picked) {
+            s.learn.markSeen(r.id, [
+              for (final t in all)
+                if (owner[t] == r.id) t.hid,
+            ]);
             s.learn.recordElements(r.id, [
               for (final t in all)
                 if (owner[t] == r.id) (elementOf(t), !missed.contains(t)),

@@ -38,6 +38,7 @@ class Task {
   final String exv; // "exception" note
   final CaseStep? step;
   final String key; // statistics key
+  final String hid; // id of a handwritten task (to avoid repeats across runs)
   const Task(
     this.kind, {
     this.text = '',
@@ -55,6 +56,7 @@ class Task {
     this.exv = '',
     this.step,
     this.key = '',
+    this.hid = '',
   });
 
   factory Task.gap(String text, String answer, List<String> wrong, String why, {String cue = '', String full = ''}) {
