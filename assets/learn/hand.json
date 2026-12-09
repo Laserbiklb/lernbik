@@ -10075,6 +10075,3085 @@
    }
   ]
  },
+ "A1.2.0": {
+  "b": {
+   "ru": "<p><b>Правило</b></p><p>Для <b>er / sie / es</b> (он, она, оно — и любое существительное в ед. ч.: Anna, mein Vater, das Kind) к основе добавляем <b>-t</b>: er kommt. Если основа на -t или -d → <b>-et</b> (er arbeitet). Для <b>sie</b> (они) и вежливого <b>Sie</b> → <b>-en</b>, как инфинитив: sie kommen. sein и haben — неправильные: ist / sind, hat / haben.</p><div class=\"tw\"><table><tr><th></th><th>kommen</th><th>arbeiten</th><th>sein</th><th>haben</th></tr><tr><td>er / sie / es</td><td><b>er kommt</b></td><td><b>er arbeitet</b></td><td>ist</td><td><b>er hat</b></td></tr><tr><td>sie / Sie</td><td><b>sie kommen</b></td><td>arbeiten</td><td>sind</td><td>haben</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>Один человек / вещь → <b>-t</b>: Anna wohnt, das Kind spielt.</li><li>arbeiten, finden, warten, kosten → <b>-et</b>.</li><li>Несколько / Sie → <b>-en</b>: Tom und Anna lernen.</li><li>er ist, er hat · sie sind, sie haben.</li></ul><p><b>Примеры</b></p><ul><li>Er kommt aus der Türkei.<br><i>Он из Турции.</i></li><li>Sie arbeitet bei Siemens.<br><i>Она работает в Siemens.</i></li><li>Meine Eltern wohnen in Kiew.<br><i>Мои родители живут в Киеве.</i></li><li>Anna hat zwei Kinder.<br><i>У Анны двое детей.</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ Maria <b>lernen</b> → ✓ Maria <b>lernt</b></li><li>✗ er <b>arbeit</b> → ✓ er <b>arbeitet</b></li><li>✗ Meine Eltern <b>wohnt</b> → ✓ … <b>wohnen</b></li><li>✗ Er <b>trinkst</b> → ✓ Er <b>trinkt</b></li></ul>",
+   "de": "<p><b>Regel</b></p><p><b>er / sie / es</b> (und Singular-Nomen) → Stamm + <b>-t</b>: er kommt. Stamm auf -t / -d → <b>-et</b>: er arbeitet. <b>sie</b> (Plural) / <b>Sie</b> → <b>-en</b>: sie kommen. sein / haben: ist, sind, hat, haben.</p><div class=\"tw\"><table><tr><th></th><th>kommen</th><th>arbeiten</th><th>sein</th><th>haben</th></tr><tr><td>er / sie / es</td><td><b>er kommt</b></td><td><b>er arbeitet</b></td><td>ist</td><td><b>er hat</b></td></tr><tr><td>sie / Sie</td><td><b>sie kommen</b></td><td>arbeiten</td><td>sind</td><td>haben</td></tr></table></div><p><b>Einfach gesagt</b></p><ul><li>Singular → <b>-t</b>.</li><li>-t / -d → <b>-et</b>.</li><li>Plural / Sie → <b>-en</b>.</li><li>er ist, er hat · sie sind, sie haben.</li></ul><p><b>Beispiele</b></p><ul><li>Er kommt aus der Türkei.</li><li>Sie arbeitet bei Siemens.</li><li>Meine Eltern wohnen in Kiew.</li><li>Anna hat zwei Kinder.</li></ul><p><b>Typischer Fehler</b></p><ul><li>✗ Maria <b>lernen</b> → ✓ Maria <b>lernt</b></li><li>✗ er <b>arbeit</b> → ✓ er <b>arbeitet</b></li><li>✗ Meine Eltern <b>wohnt</b> → ✓ … <b>wohnen</b></li><li>✗ Er <b>trinkst</b> → ✓ Er <b>trinkt</b></li></ul>",
+   "en": "<p><b>Rule</b></p><p>For <b>er / sie / es</b> (he, she, it — and any singular noun: Anna, mein Vater, das Kind) add <b>-t</b> to the stem: er kommt. If the stem ends in -t or -d → <b>-et</b> (er arbeitet). For <b>sie</b> (they) and polite <b>Sie</b> → <b>-en</b>, like the infinitive: sie kommen. sein and haben are irregular: ist / sind, hat / haben.</p><div class=\"tw\"><table><tr><th></th><th>kommen</th><th>arbeiten</th><th>sein</th><th>haben</th></tr><tr><td>er / sie / es</td><td><b>er kommt</b></td><td><b>er arbeitet</b></td><td>ist</td><td><b>er hat</b></td></tr><tr><td>sie / Sie</td><td><b>sie kommen</b></td><td>arbeiten</td><td>sind</td><td>haben</td></tr></table></div><p><b>Put simply</b></p><ul><li>One person / thing → <b>-t</b>: Anna wohnt, das Kind spielt.</li><li>arbeiten, finden, warten, kosten → <b>-et</b>.</li><li>Several / Sie → <b>-en</b>: Tom und Anna lernen.</li><li>er ist, er hat · sie sind, sie haben.</li></ul><p><b>Examples</b></p><ul><li>Er kommt aus der Türkei.<br><i>He's from Turkey.</i></li><li>Sie arbeitet bei Siemens.<br><i>She works at Siemens.</i></li><li>Meine Eltern wohnen in Kiew.<br><i>My parents live in Kyiv.</i></li><li>Anna hat zwei Kinder.<br><i>Anna has two children.</i></li></ul><p><b>Common mistake</b></p><ul><li>✗ Maria <b>lernen</b> → ✓ Maria <b>lernt</b></li><li>✗ er <b>arbeit</b> → ✓ er <b>arbeitet</b></li><li>✗ Meine Eltern <b>wohnt</b> → ✓ … <b>wohnen</b></li><li>✗ Er <b>trinkst</b> → ✓ Er <b>trinkt</b></li></ul>"
+  },
+  "ex": "er arbeitet · sie spricht",
+  "els": {
+   "er kommt": {
+    "ru": "er / sie / es → основа + <b>-t</b>: kommen → <b>er kommt</b>, wohnen → sie wohnt.",
+    "de": "er / sie / es → Stamm + <b>-t</b>: er kommt.",
+    "en": "er / sie / es → stem + <b>-t</b>: kommen → <b>er kommt</b>, wohnen → sie wohnt."
+   },
+   "er arbeitet": {
+    "ru": "Основа на -t / -d → <b>-et</b>: arbeiten → <b>er arbeitet</b>, finden → sie findet. На -s / -ß / -z → только -t: heißen → er heißt.",
+    "de": "Stamm auf -t / -d → <b>-et</b>: er arbeitet. Auf -s / -ß / -z → nur -t: er heißt.",
+    "en": "Stem ending in -t / -d → <b>-et</b>: arbeiten → <b>er arbeitet</b>, finden → sie findet. Ending in -s / -ß / -z → just -t: heißen → er heißt."
+   },
+   "sie kommen": {
+    "ru": "sie (они) и Sie → как инфинитив, <b>-en</b>: <b>sie kommen</b>, Sie wohnen.",
+    "de": "sie (Plural) / Sie → <b>-en</b>: sie kommen.",
+    "en": "sie (they) and Sie → like the infinitive, <b>-en</b>: <b>sie kommen</b>, Sie wohnen."
+   },
+   "er hat": {
+    "ru": "Неправильные: sein → er <b>ist</b>, sie <b>sind</b>; haben → <b>er hat</b>, sie haben.",
+    "de": "Unregelmäßig: er ist, sie sind; <b>er hat</b>, sie haben.",
+    "en": "Irregular: sein → er <b>ist</b>, sie <b>sind</b>; haben → <b>er hat</b>, sie haben."
+   }
+  },
+  "tasks": [
+   {
+    "id": "1",
+    "k": "pick",
+    "e": "er kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "Он из Турции.",
+     "en": "He's from Turkey."
+    },
+    "t": "Er ___ aus der Türkei.",
+    "a": "kommt",
+    "o": [
+     "komme",
+     "kommen",
+     "kommst"
+    ]
+   },
+   {
+    "id": "2",
+    "k": "pick",
+    "e": "er kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "Она живёт в Люнебурге.",
+     "en": "She lives in Lüneburg."
+    },
+    "t": "Anna ___ in Lüneburg.",
+    "a": "wohnt",
+    "o": [
+     "wohne",
+     "wohnen",
+     "wohnst"
+    ]
+   },
+   {
+    "id": "3",
+    "k": "type",
+    "e": "er kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "Мой папа любит готовить.",
+     "en": "My father likes cooking."
+    },
+    "t": "Mein Vater ___ gern. (kochen)",
+    "a": "kocht"
+   },
+   {
+    "id": "4",
+    "k": "error",
+    "e": "er kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "Мария учит немецкий.",
+     "en": "Maria is learning German."
+    },
+    "t": "Maria lernen Deutsch.",
+    "o": [
+     "lernen"
+    ],
+    "a": "lernt"
+   },
+   {
+    "id": "5",
+    "k": "pick",
+    "e": "er kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "Ребёнок играет в саду.",
+     "en": "The child is playing in the garden."
+    },
+    "t": "Das Kind ___ im Garten.",
+    "a": "spielt",
+    "o": [
+     "spielen",
+     "spiele",
+     "spielst"
+    ]
+   },
+   {
+    "id": "6",
+    "k": "order",
+    "e": "er kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "Том — английский — говорить. — Том говорит по-английски.",
+     "en": "Tom — English — speak. — Tom speaks English."
+    },
+    "c": "Tom — Englisch — sprechen → spricht",
+    "a": "Tom spricht Englisch."
+   },
+   {
+    "id": "7",
+    "k": "type",
+    "e": "er kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "Сколько это стоит?",
+     "en": "How much is that?"
+    },
+    "t": "Was ___ das? (kosten)",
+    "a": "kostet"
+   },
+   {
+    "id": "8",
+    "k": "error",
+    "e": "er kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "Он любит пить чай.",
+     "en": "He likes drinking tea."
+    },
+    "t": "Er trinkst gern Tee.",
+    "o": [
+     "trinkst"
+    ],
+    "a": "trinkt"
+   },
+   {
+    "id": "9",
+    "k": "pick",
+    "e": "er kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "Госпожа Кляйн учит три языка.",
+     "en": "Mrs Klein is learning three languages."
+    },
+    "t": "Frau Klein ___ drei Sprachen.",
+    "a": "lernt",
+    "o": [
+     "lernen",
+     "lerne",
+     "lernst"
+    ]
+   },
+   {
+    "id": "10",
+    "k": "order",
+    "e": "er kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "Моя сестра — музыка — слушать. — Моя сестра слушает музыку.",
+     "en": "My sister — music — listen. — My sister is listening to music."
+    },
+    "c": "meine Schwester — Musik — hören",
+    "a": "Meine Schwester hört Musik."
+   },
+   {
+    "id": "11",
+    "k": "pick",
+    "e": "er kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "Как его зовут?",
+     "en": "What's his name?"
+    },
+    "t": "Wie ___ er?",
+    "a": "heißt",
+    "o": [
+     "heiß",
+     "heißen",
+     "heißest"
+    ]
+   },
+   {
+    "id": "12",
+    "k": "type",
+    "e": "er kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "Её зовут Лиза.",
+     "en": "Her name is Lisa."
+    },
+    "t": "Meine Freundin ___ Lisa. (heißen)",
+    "a": "heißt"
+   },
+   {
+    "id": "13",
+    "k": "pick",
+    "e": "er kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "Хорошо пахнет.",
+     "en": "It smells good."
+    },
+    "t": "Es ___ gut. (riechen)",
+    "a": "riecht",
+    "o": [
+     "riechen",
+     "rieche",
+     "riechst"
+    ]
+   },
+   {
+    "id": "14",
+    "k": "pick",
+    "e": "er arbeitet",
+    "v": "-et",
+    "tr": {
+     "ru": "Он работает в Siemens.",
+     "en": "He works at Siemens."
+    },
+    "t": "Er ___ bei Siemens.",
+    "a": "arbeitet",
+    "o": [
+     "arbeitt",
+     "arbeiten",
+     "arbeite"
+    ]
+   },
+   {
+    "id": "15",
+    "k": "pick",
+    "e": "er arbeitet",
+    "v": "-et",
+    "tr": {
+     "ru": "Она считает квартиру красивой.",
+     "en": "She thinks the flat is nice."
+    },
+    "t": "Anna ___ die Wohnung schön.",
+    "a": "findet",
+    "o": [
+     "findt",
+     "finden",
+     "finde"
+    ]
+   },
+   {
+    "id": "16",
+    "k": "type",
+    "e": "er arbeitet",
+    "v": "-et",
+    "tr": {
+     "ru": "Автобус ждёт на углу.",
+     "en": "The bus is waiting at the corner."
+    },
+    "t": "Der Bus ___ an der Ecke. (warten)",
+    "a": "wartet"
+   },
+   {
+    "id": "17",
+    "k": "error",
+    "e": "er arbeitet",
+    "v": "-et",
+    "tr": {
+     "ru": "Мой брат работает в банке.",
+     "en": "My brother works in a bank."
+    },
+    "t": "Mein Bruder arbeit in einer Bank.",
+    "o": [
+     "arbeit"
+    ],
+    "a": "arbeitet"
+   },
+   {
+    "id": "18",
+    "k": "order",
+    "e": "er arbeitet",
+    "v": "-et",
+    "tr": {
+     "ru": "Анна — с клиентом — говорить. — Анна говорит с клиентом.",
+     "en": "Anna — with the customer — talk. — Anna is talking to the customer."
+    },
+    "c": "Anna — mit dem Kunden — reden",
+    "a": "Anna redet mit dem Kunden."
+   },
+   {
+    "id": "19",
+    "k": "pick",
+    "e": "er arbeitet",
+    "v": "-et",
+    "tr": {
+     "ru": "Сколько стоит кофе?",
+     "en": "How much is the coffee?"
+    },
+    "t": "Was ___ der Kaffee?",
+    "a": "kostet",
+    "o": [
+     "kost",
+     "kosten",
+     "koste"
+    ]
+   },
+   {
+    "id": "20",
+    "k": "type",
+    "e": "er arbeitet",
+    "v": "-et",
+    "tr": {
+     "ru": "Он сегодня работает до пяти.",
+     "en": "He's working until five today."
+    },
+    "t": "Er ___ heute bis fünf. (arbeiten)",
+    "a": "arbeitet"
+   },
+   {
+    "id": "21",
+    "k": "error",
+    "e": "er arbeitet",
+    "v": "-et",
+    "tr": {
+     "ru": "Она не может найти ключ.",
+     "en": "She can't find the key."
+    },
+    "t": "Sie findt den Schlüssel nicht.",
+    "o": [
+     "findt"
+    ],
+    "a": "findet"
+   },
+   {
+    "id": "22",
+    "k": "pick",
+    "e": "er arbeitet",
+    "v": "-s → -t",
+    "tr": {
+     "ru": "Его зовут Ахмет.",
+     "en": "His name is Ahmet."
+    },
+    "t": "Er ___ Ahmet.",
+    "a": "heißt",
+    "o": [
+     "heißet",
+     "heißst",
+     "heiß"
+    ]
+   },
+   {
+    "id": "23",
+    "k": "order",
+    "e": "er arbeitet",
+    "v": "-et",
+    "tr": {
+     "ru": "Учитель — грамматика — объяснять. — Учитель объясняет грамматику.",
+     "en": "The teacher — the grammar — explain. — The teacher explains the grammar."
+    },
+    "c": "der Lehrer — die Grammatik — erklären → erklärt",
+    "a": "Der Lehrer erklärt die Grammatik."
+   },
+   {
+    "id": "24",
+    "k": "pick",
+    "e": "er arbeitet",
+    "v": "-s → -t",
+    "tr": {
+     "ru": "Она танцует каждый день.",
+     "en": "She dances every day."
+    },
+    "t": "Lisa ___ jeden Tag.",
+    "a": "tanzt",
+    "o": [
+     "tanzet",
+     "tanzst",
+     "tanz"
+    ]
+   },
+   {
+    "id": "25",
+    "k": "type",
+    "e": "er arbeitet",
+    "v": "-et",
+    "tr": {
+     "ru": "Ребёнок рисует картинку.",
+     "en": "The child is drawing a picture."
+    },
+    "t": "Das Kind ___ ein Bild. (zeichnen)",
+    "a": "zeichnet"
+   },
+   {
+    "id": "26",
+    "k": "pick",
+    "e": "er arbeitet",
+    "v": "-et",
+    "tr": {
+     "ru": "Он отвечает на письмо.",
+     "en": "He's answering a letter."
+    },
+    "t": "Er ___ einen Brief. (beantworten)",
+    "a": "beantwortet",
+    "o": [
+     "beantwortt",
+     "beantworten",
+     "beantworte"
+    ]
+   },
+   {
+    "id": "27",
+    "k": "pick",
+    "e": "sie kommen",
+    "v": "-en",
+    "tr": {
+     "ru": "Они из Сирии.",
+     "en": "They're from Syria."
+    },
+    "t": "Sie ___ aus Syrien. (Ali und Sara)",
+    "a": "kommen",
+    "o": [
+     "kommt",
+     "kommst",
+     "komme"
+    ]
+   },
+   {
+    "id": "28",
+    "k": "pick",
+    "e": "sie kommen",
+    "v": "-en",
+    "tr": {
+     "ru": "Откуда вы, господин Новак?",
+     "en": "Where are you from, Mr Novak?"
+    },
+    "t": "Woher ___ Sie, Herr Novak?",
+    "a": "kommen",
+    "o": [
+     "kommt",
+     "kommst",
+     "komme"
+    ]
+   },
+   {
+    "id": "29",
+    "k": "type",
+    "e": "sie kommen",
+    "v": "-en",
+    "tr": {
+     "ru": "Дети играют в футбол.",
+     "en": "The children are playing football."
+    },
+    "t": "Die Kinder ___ Fußball. (spielen)",
+    "a": "spielen"
+   },
+   {
+    "id": "30",
+    "k": "error",
+    "e": "sie kommen",
+    "v": "-en",
+    "tr": {
+     "ru": "Мои родители живут в Киеве.",
+     "en": "My parents live in Kyiv."
+    },
+    "t": "Meine Eltern wohnt in Kiew.",
+    "o": [
+     "wohnt"
+    ],
+    "a": "wohnen"
+   },
+   {
+    "id": "31",
+    "k": "order",
+    "e": "sie kommen",
+    "v": "-en",
+    "tr": {
+     "ru": "Том и Анна — немецкий — учить. — Том и Анна учат немецкий.",
+     "en": "Tom and Anna — German — learn. — Tom and Anna are learning German."
+    },
+    "c": "Tom und Anna — Deutsch — lernen",
+    "a": "Tom und Anna lernen Deutsch."
+   },
+   {
+    "id": "32",
+    "k": "pick",
+    "e": "sie kommen",
+    "v": "-en",
+    "tr": {
+     "ru": "Как вас зовут?",
+     "en": "What's your name?"
+    },
+    "t": "Wie ___ Sie?",
+    "a": "heißen",
+    "o": [
+     "heißt",
+     "heißt Sie",
+     "heißst"
+    ]
+   },
+   {
+    "id": "33",
+    "k": "type",
+    "e": "sie kommen",
+    "v": "-en",
+    "tr": {
+     "ru": "Соседи громко слушают музыку.",
+     "en": "The neighbours are playing loud music."
+    },
+    "t": "Die Nachbarn ___ laut Musik. (hören)",
+    "a": "hören"
+   },
+   {
+    "id": "34",
+    "k": "error",
+    "e": "sie kommen",
+    "v": "-en",
+    "tr": {
+     "ru": "Вы говорите по-немецки?",
+     "en": "Do you speak German?"
+    },
+    "t": "Sprecht Sie Deutsch?",
+    "o": [
+     "Sprecht"
+    ],
+    "a": "Sprechen"
+   },
+   {
+    "id": "35",
+    "k": "order",
+    "e": "sie kommen",
+    "v": "-en",
+    "tr": {
+     "ru": "Ученики — домашние задания — делать. — Ученики делают домашнее задание.",
+     "en": "The pupils — homework — do. — The pupils are doing homework."
+    },
+    "c": "die Schüler — Hausaufgaben — machen",
+    "a": "Die Schüler machen Hausaufgaben."
+   },
+   {
+    "id": "36",
+    "k": "pick",
+    "e": "sie kommen",
+    "v": "-en",
+    "tr": {
+     "ru": "Господин и госпожа Вебер работают в Гамбурге.",
+     "en": "Mr and Mrs Weber work in Hamburg."
+    },
+    "t": "Herr und Frau Weber ___ in Hamburg.",
+    "a": "arbeiten",
+    "o": [
+     "arbeitet",
+     "arbeitest",
+     "arbeite"
+    ]
+   },
+   {
+    "id": "37",
+    "k": "type",
+    "e": "sie kommen",
+    "v": "-en",
+    "tr": {
+     "ru": "Кем вы работаете?",
+     "en": "What do you do for a living?"
+    },
+    "t": "Was ___ Sie von Beruf? (machen)",
+    "a": "machen"
+   },
+   {
+    "id": "38",
+    "k": "pick",
+    "e": "sie kommen",
+    "v": "-en",
+    "tr": {
+     "ru": "Яблоки стоят два евро.",
+     "en": "The apples cost two euros."
+    },
+    "t": "Die Äpfel ___ zwei Euro.",
+    "a": "kosten",
+    "o": [
+     "kostet",
+     "kostest",
+     "koste"
+    ]
+   },
+   {
+    "id": "39",
+    "k": "pick",
+    "e": "er hat",
+    "v": "sein",
+    "tr": {
+     "ru": "Он учитель.",
+     "en": "He's a teacher."
+    },
+    "t": "Er ___ Lehrer.",
+    "a": "ist",
+    "o": [
+     "sind",
+     "bist",
+     "bin"
+    ]
+   },
+   {
+    "id": "40",
+    "k": "pick",
+    "e": "er hat",
+    "v": "haben",
+    "tr": {
+     "ru": "У неё двое детей.",
+     "en": "She has two children."
+    },
+    "t": "Maria ___ zwei Kinder.",
+    "a": "hat",
+    "o": [
+     "habt",
+     "haben",
+     "hast"
+    ]
+   },
+   {
+    "id": "41",
+    "k": "type",
+    "e": "er hat",
+    "v": "sein",
+    "tr": {
+     "ru": "Мы из Польши. А откуда Том и Лиза?",
+     "en": "We're from Poland. And where are Tom and Lisa from?"
+    },
+    "t": "Wir sind aus Polen. Und woher ___ Tom und Lisa? (sein)",
+    "a": "sind"
+   },
+   {
+    "id": "42",
+    "k": "error",
+    "e": "er hat",
+    "v": "haben",
+    "tr": {
+     "ru": "У моего брата есть кошка.",
+     "en": "My brother has a cat."
+    },
+    "t": "Mein Bruder habt eine Katze.",
+    "o": [
+     "habt"
+    ],
+    "a": "hat"
+   },
+   {
+    "id": "43",
+    "k": "order",
+    "e": "er hat",
+    "v": "sein",
+    "tr": {
+     "ru": "Анна — врач — быть. — Анна врач.",
+     "en": "Anna — doctor — be. — Anna is a doctor."
+    },
+    "c": "Anna — Ärztin — sein",
+    "a": "Anna ist Ärztin."
+   },
+   {
+    "id": "44",
+    "k": "pick",
+    "e": "er hat",
+    "v": "haben",
+    "tr": {
+     "ru": "Дети голодны.",
+     "en": "The children are hungry."
+    },
+    "t": "Die Kinder ___ Hunger.",
+    "a": "haben",
+    "o": [
+     "hat",
+     "habt",
+     "hast"
+    ]
+   },
+   {
+    "id": "45",
+    "k": "type",
+    "e": "er hat",
+    "v": "haben",
+    "tr": {
+     "ru": "В отеле есть бассейн.",
+     "en": "The hotel has a pool."
+    },
+    "t": "Das Hotel ___ einen Pool. (haben)",
+    "a": "hat"
+   },
+   {
+    "id": "46",
+    "k": "error",
+    "e": "er hat",
+    "v": "sein",
+    "tr": {
+     "ru": "Мои родители на пенсии.",
+     "en": "My parents are retired."
+    },
+    "t": "Meine Eltern ist in Rente.",
+    "o": [
+     "ist"
+    ],
+    "a": "sind"
+   },
+   {
+    "id": "47",
+    "k": "order",
+    "e": "er hat",
+    "v": "haben",
+    "tr": {
+     "ru": "Господин Браун — машина — иметь. — У господина Брауна есть машина.",
+     "en": "Mr Braun — a car — have. — Mr Braun has a car."
+    },
+    "c": "Herr Braun — ein Auto — haben",
+    "a": "Herr Braun hat ein Auto."
+   },
+   {
+    "id": "48",
+    "k": "pick",
+    "e": "er hat",
+    "v": "sein",
+    "tr": {
+     "ru": "Это мой друг.",
+     "en": "That's my friend."
+    },
+    "t": "Das ___ mein Freund.",
+    "a": "ist",
+    "o": [
+     "sind",
+     "bin",
+     "bist"
+    ]
+   },
+   {
+    "id": "49",
+    "k": "type",
+    "e": "er hat",
+    "v": "sein",
+    "tr": {
+     "ru": "Ей 25 лет.",
+     "en": "She's 25 years old."
+    },
+    "t": "Anna ___ 25 Jahre alt. (sein)",
+    "a": "ist"
+   },
+   {
+    "id": "50",
+    "k": "pick",
+    "e": "er hat",
+    "v": "haben",
+    "tr": {
+     "ru": "У вас есть время, доктор?",
+     "en": "Do you have time, doctor?"
+    },
+    "t": "___ Sie Zeit, Frau Doktor?",
+    "a": "Haben",
+    "o": [
+     "Hat",
+     "Habt",
+     "Hast"
+    ]
+   }
+  ]
+ },
+ "A1.2.1": {
+  "b": {
+   "ru": "<p><b>Правило</b></p><p>У каждого существительного есть род: мужской — <b>der</b>, женский — <b>die</b>, средний — <b>das</b>. Род часто не совпадает с русским (der Kuli, die Uhr, das Auto), поэтому учим слово <b>вместе с артиклем</b>. Неопределённый артикль: der → <b>ein</b>, die → <b>eine</b>, das → <b>ein</b>. ein/eine — когда что-то новое, впервые; der/die/das — когда уже известно, о чём речь (neu → bekannt).</p><div class=\"tw\"><table><tr><th></th><th>bestimmt (bekannt)</th><th>unbestimmt (neu)</th></tr><tr><td>maskulin</td><td><b>der</b> Stift</td><td><b>ein</b> Stift (der → ein)</td></tr><tr><td>feminin</td><td><b>die</b> Tasche</td><td><b>eine</b> Tasche (die → eine)</td></tr><tr><td>neutral</td><td><b>das</b> Buch</td><td><b>ein</b> Buch (das → ein)</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>Учи слово с артиклем: der Tisch, die Lampe, das Buch.</li><li>der и das → ein; die → eine.</li><li>Впервые: Das ist <b>ein</b> Stift. Дальше: <b>Der</b> Stift ist rot.</li><li>Не переводи род с русского: das Auto (машина), die Uhr (часы).</li></ul><p><b>Примеры</b></p><ul><li>Das ist ein Stift. Der Stift ist rot.<br><i>Это ручка. Ручка красная.</i></li><li>Das ist eine Tasche.<br><i>Это сумка.</i></li><li>Das ist ein Buch.<br><i>Это книга.</i></li><li>Die Uhr ist neu.<br><i>Часы новые.</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ <b>Die</b> Computer → ✓ <b>Der</b> Computer</li><li>✗ <b>eine</b> Schlüssel → ✓ <b>ein</b> Schlüssel</li><li>✗ <b>Die</b> Auto → ✓ <b>Das</b> Auto</li><li>✗ Was ist das? — Das ist <b>der</b> Kuli → ✓ … <b>ein</b> Kuli</li></ul>",
+   "de": "<p><b>Regel</b></p><p>Jedes Nomen hat ein Genus: <b>der</b>, <b>die</b>, <b>das</b>. Nomen immer mit Artikel lernen. Unbestimmt: der → ein, die → eine, das → ein. Neu → ein/eine, bekannt → der/die/das (neu → bekannt).</p><div class=\"tw\"><table><tr><th></th><th>bestimmt (bekannt)</th><th>unbestimmt (neu)</th></tr><tr><td>maskulin</td><td><b>der</b> Stift</td><td><b>ein</b> Stift (der → ein)</td></tr><tr><td>feminin</td><td><b>die</b> Tasche</td><td><b>eine</b> Tasche (die → eine)</td></tr><tr><td>neutral</td><td><b>das</b> Buch</td><td><b>ein</b> Buch (das → ein)</td></tr></table></div><p><b>Einfach gesagt</b></p><ul><li>Nomen mit Artikel lernen.</li><li>der / das → ein; die → eine.</li><li>Neu: ein Stift. Bekannt: der Stift.</li><li>das Auto, die Uhr …</li></ul><p><b>Beispiele</b></p><ul><li>Das ist ein Stift. Der Stift ist rot.</li><li>Das ist eine Tasche.</li><li>Das ist ein Buch.</li><li>Die Uhr ist neu.</li></ul><p><b>Typischer Fehler</b></p><ul><li>✗ <b>Die</b> Computer → ✓ <b>Der</b> Computer</li><li>✗ <b>eine</b> Schlüssel → ✓ <b>ein</b> Schlüssel</li><li>✗ <b>Die</b> Auto → ✓ <b>Das</b> Auto</li><li>✗ Was ist das? — Das ist <b>der</b> Kuli → ✓ … <b>ein</b> Kuli</li></ul>",
+   "en": "<p><b>Rule</b></p><p>Every noun has a gender: masculine — <b>der</b>, feminine — <b>die</b>, neuter — <b>das</b>. The gender is often unpredictable (der Kuli, die Uhr, das Auto), so learn each word <b>with its article</b>. The indefinite article: der → <b>ein</b>, die → <b>eine</b>, das → <b>ein</b>. Use ein/eine for something new, mentioned for the first time; der/die/das once it's known (neu → bekannt).</p><div class=\"tw\"><table><tr><th></th><th>bestimmt (bekannt)</th><th>unbestimmt (neu)</th></tr><tr><td>maskulin</td><td><b>der</b> Stift</td><td><b>ein</b> Stift (der → ein)</td></tr><tr><td>feminin</td><td><b>die</b> Tasche</td><td><b>eine</b> Tasche (die → eine)</td></tr><tr><td>neutral</td><td><b>das</b> Buch</td><td><b>ein</b> Buch (das → ein)</td></tr></table></div><p><b>Put simply</b></p><ul><li>Learn nouns with the article: der Tisch, die Lampe, das Buch.</li><li>der and das → ein; die → eine.</li><li>First mention: Das ist <b>ein</b> Stift. After that: <b>Der</b> Stift ist rot.</li><li>Gender is grammatical: das Auto (car), die Uhr (clock).</li></ul><p><b>Examples</b></p><ul><li>Das ist ein Stift. Der Stift ist rot.<br><i>This is a pen. The pen is red.</i></li><li>Das ist eine Tasche.<br><i>This is a bag.</i></li><li>Das ist ein Buch.<br><i>This is a book.</i></li><li>Die Uhr ist neu.<br><i>The clock is new.</i></li></ul><p><b>Common mistake</b></p><ul><li>✗ <b>Die</b> Computer → ✓ <b>Der</b> Computer</li><li>✗ <b>eine</b> Schlüssel → ✓ <b>ein</b> Schlüssel</li><li>✗ <b>Die</b> Auto → ✓ <b>Das</b> Auto</li><li>✗ Was ist das? — Das ist <b>der</b> Kuli → ✓ … <b>ein</b> Kuli</li></ul>"
+  },
+  "ex": "der Stift → ein Stift · die Tasche → eine Tasche",
+  "els": {
+   "der → ein": {
+    "ru": "Мужской род: <b>der</b> Stift → <b>ein</b> Stift.",
+    "de": "Maskulin: <b>der → ein</b>: der Stift → ein Stift.",
+    "en": "Masculine: <b>der</b> Stift → <b>ein</b> Stift."
+   },
+   "die → eine": {
+    "ru": "Женский род: <b>die</b> Tasche → <b>eine</b> Tasche.",
+    "de": "Feminin: <b>die → eine</b>: die Tasche → eine Tasche.",
+    "en": "Feminine: <b>die</b> Tasche → <b>eine</b> Tasche."
+   },
+   "das → ein": {
+    "ru": "Средний род: <b>das</b> Buch → <b>ein</b> Buch.",
+    "de": "Neutrum: <b>das → ein</b>: das Buch → ein Buch.",
+    "en": "Neuter: <b>das</b> Buch → <b>ein</b> Buch."
+   },
+   "neu → bekannt": {
+    "ru": "Новое, впервые → <b>ein/eine</b>. Уже знакомое, конкретное → <b>der/die/das</b>: Das ist ein Stift. Der Stift ist rot. (neu → bekannt)",
+    "de": "Neu → ein/eine. Bekannt → der/die/das (neu → bekannt).",
+    "en": "New, first mention → <b>ein/eine</b>. Already known, specific → <b>der/die/das</b>: Das ist ein Stift. Der Stift ist rot."
+   }
+  },
+  "tasks": [
+   {
+    "id": "1",
+    "k": "pick",
+    "e": "der → ein",
+    "v": "der",
+    "tr": {
+     "ru": "Стол большой.",
+     "en": "The table is big."
+    },
+    "t": "___ Tisch ist groß.",
+    "a": "Der",
+    "o": [
+     "Die",
+     "Das",
+     "Eine"
+    ]
+   },
+   {
+    "id": "2",
+    "k": "pick",
+    "e": "der → ein",
+    "v": "ein",
+    "tr": {
+     "ru": "Это ручка.",
+     "en": "This is a pen."
+    },
+    "t": "Das ist ___ Stift.",
+    "a": "ein",
+    "o": [
+     "eine",
+     "einen",
+     "der eine"
+    ]
+   },
+   {
+    "id": "3",
+    "k": "type",
+    "e": "der → ein",
+    "v": "der",
+    "tr": {
+     "ru": "Ручка синяя.",
+     "en": "The biro is blue."
+    },
+    "t": "___ Kuli ist blau. (der/die/das?)",
+    "a": "Der"
+   },
+   {
+    "id": "4",
+    "k": "error",
+    "e": "der → ein",
+    "v": "der",
+    "tr": {
+     "ru": "Компьютер новый.",
+     "en": "The computer is new."
+    },
+    "t": "Die Computer ist neu.",
+    "o": [
+     "Die"
+    ],
+    "a": "Der"
+   },
+   {
+    "id": "5",
+    "k": "pick",
+    "e": "der → ein",
+    "v": "ein",
+    "tr": {
+     "ru": "Это ластик.",
+     "en": "This is a rubber."
+    },
+    "t": "Das ist ___ Radiergummi.",
+    "a": "ein",
+    "o": [
+     "eine",
+     "einer",
+     "einen"
+    ]
+   },
+   {
+    "id": "6",
+    "k": "order",
+    "e": "der → ein",
+    "v": "ein",
+    "tr": {
+     "ru": "Это — ручка — быть. — Это ручка.",
+     "en": "That — a biro — be. — That's a biro."
+    },
+    "c": "das — ein Kuli — sein",
+    "a": "Das ist ein Kuli."
+   },
+   {
+    "id": "7",
+    "k": "pick",
+    "e": "der → ein",
+    "v": "der",
+    "tr": {
+     "ru": "Кофе горячий.",
+     "en": "The coffee is hot."
+    },
+    "t": "___ Kaffee ist heiß.",
+    "a": "Der",
+    "o": [
+     "Die",
+     "Das",
+     "Den"
+    ]
+   },
+   {
+    "id": "8",
+    "k": "type",
+    "e": "der → ein",
+    "v": "ein",
+    "tr": {
+     "ru": "Это стул.",
+     "en": "This is a chair."
+    },
+    "t": "Das ist ___ Stuhl. (ein/eine?)",
+    "a": "ein"
+   },
+   {
+    "id": "9",
+    "k": "error",
+    "e": "der → ein",
+    "v": "ein",
+    "tr": {
+     "ru": "Это ключ.",
+     "en": "This is a key."
+    },
+    "t": "Das ist eine Schlüssel.",
+    "o": [
+     "eine"
+    ],
+    "a": "ein"
+   },
+   {
+    "id": "10",
+    "k": "pick",
+    "e": "der → ein",
+    "v": "der",
+    "tr": {
+     "ru": "Где вокзал?",
+     "en": "Where's the station?"
+    },
+    "t": "Wo ist ___ Bahnhof?",
+    "a": "der",
+    "o": [
+     "die",
+     "das",
+     "den"
+    ]
+   },
+   {
+    "id": "11",
+    "k": "order",
+    "e": "der → ein",
+    "v": "der",
+    "tr": {
+     "ru": "Ноутбук — дорогой — быть. — Ноутбук дорогой.",
+     "en": "The laptop — expensive — be. — The laptop is expensive."
+    },
+    "c": "der Laptop — teuer — sein",
+    "a": "Der Laptop ist teuer."
+   },
+   {
+    "id": "12",
+    "k": "type",
+    "e": "der → ein",
+    "v": "der",
+    "tr": {
+     "ru": "Яблоко красное.",
+     "en": "The apple is red."
+    },
+    "t": "___ Apfel ist rot. (der/die/das?)",
+    "a": "Der"
+   },
+   {
+    "id": "13",
+    "k": "pick",
+    "e": "der → ein",
+    "v": "ein",
+    "tr": {
+     "ru": "Это собака?",
+     "en": "Is that a dog?"
+    },
+    "t": "Ist das ___ Hund?",
+    "a": "ein",
+    "o": [
+     "eine",
+     "einer",
+     "einem"
+    ]
+   },
+   {
+    "id": "14",
+    "k": "pick",
+    "e": "die → eine",
+    "v": "die",
+    "tr": {
+     "ru": "Сумка чёрная.",
+     "en": "The bag is black."
+    },
+    "t": "___ Tasche ist schwarz.",
+    "a": "Die",
+    "o": [
+     "Der",
+     "Das",
+     "Ein"
+    ]
+   },
+   {
+    "id": "15",
+    "k": "pick",
+    "e": "die → eine",
+    "v": "eine",
+    "tr": {
+     "ru": "Это лампа.",
+     "en": "This is a lamp."
+    },
+    "t": "Das ist ___ Lampe.",
+    "a": "eine",
+    "o": [
+     "ein",
+     "einen",
+     "einer"
+    ]
+   },
+   {
+    "id": "16",
+    "k": "type",
+    "e": "die → eine",
+    "v": "die",
+    "tr": {
+     "ru": "Очки новые.",
+     "en": "The glasses are new."
+    },
+    "t": "___ Brille ist neu. (der/die/das?)",
+    "a": "Die"
+   },
+   {
+    "id": "17",
+    "k": "error",
+    "e": "die → eine",
+    "v": "eine",
+    "tr": {
+     "ru": "Это часы.",
+     "en": "This is a clock."
+    },
+    "t": "Das ist ein Uhr.",
+    "o": [
+     "ein"
+    ],
+    "a": "eine"
+   },
+   {
+    "id": "18",
+    "k": "pick",
+    "e": "die → eine",
+    "v": "die",
+    "tr": {
+     "ru": "Сколько стоит куртка?",
+     "en": "How much is the jacket?"
+    },
+    "t": "Wie teuer ist ___ Jacke?",
+    "a": "die",
+    "o": [
+     "der",
+     "das",
+     "den"
+    ]
+   },
+   {
+    "id": "19",
+    "k": "order",
+    "e": "die → eine",
+    "v": "eine",
+    "tr": {
+     "ru": "Это — чашка — быть. — Это чашка.",
+     "en": "That — a cup — be. — That's a cup."
+    },
+    "c": "das — eine Tasse — sein",
+    "a": "Das ist eine Tasse."
+   },
+   {
+    "id": "20",
+    "k": "type",
+    "e": "die → eine",
+    "v": "eine",
+    "tr": {
+     "ru": "Это бутылка.",
+     "en": "This is a bottle."
+    },
+    "t": "Das ist ___ Flasche. (ein/eine?)",
+    "a": "eine"
+   },
+   {
+    "id": "21",
+    "k": "error",
+    "e": "die → eine",
+    "v": "die",
+    "tr": {
+     "ru": "Газета сегодняшняя.",
+     "en": "The newspaper is today's."
+    },
+    "t": "Der Zeitung ist von heute.",
+    "o": [
+     "Der"
+    ],
+    "a": "Die"
+   },
+   {
+    "id": "22",
+    "k": "pick",
+    "e": "die → eine",
+    "v": "die",
+    "tr": {
+     "ru": "Школа рядом с парком.",
+     "en": "The school is next to the park."
+    },
+    "t": "___ Schule ist neben dem Park.",
+    "a": "Die",
+    "o": [
+     "Der",
+     "Das",
+     "Ein"
+    ]
+   },
+   {
+    "id": "23",
+    "k": "order",
+    "e": "die → eine",
+    "v": "die",
+    "tr": {
+     "ru": "Квартира — маленькая — быть. — Квартира маленькая.",
+     "en": "The flat — small — be. — The flat is small."
+    },
+    "c": "die Wohnung — klein — sein",
+    "a": "Die Wohnung ist klein."
+   },
+   {
+    "id": "24",
+    "k": "pick",
+    "e": "die → eine",
+    "v": "eine",
+    "tr": {
+     "ru": "У меня есть вопрос.",
+     "en": "I have a question."
+    },
+    "t": "Ich habe ___ Frage.",
+    "a": "eine",
+    "o": [
+     "ein",
+     "einen",
+     "einer"
+    ]
+   },
+   {
+    "id": "25",
+    "k": "type",
+    "e": "die → eine",
+    "v": "die",
+    "tr": {
+     "ru": "Банан жёлтый.",
+     "en": "The banana is yellow."
+    },
+    "t": "___ Banane ist gelb. (der/die/das?)",
+    "a": "Die"
+   },
+   {
+    "id": "26",
+    "k": "pick",
+    "e": "die → eine",
+    "v": "eine",
+    "tr": {
+     "ru": "Это церковь?",
+     "en": "Is that a church?"
+    },
+    "t": "Ist das ___ Kirche?",
+    "a": "eine",
+    "o": [
+     "ein",
+     "einen",
+     "einer"
+    ]
+   },
+   {
+    "id": "27",
+    "k": "pick",
+    "e": "das → ein",
+    "v": "das",
+    "tr": {
+     "ru": "Книга интересная.",
+     "en": "The book is interesting."
+    },
+    "t": "___ Buch ist interessant.",
+    "a": "Das",
+    "o": [
+     "Der",
+     "Die",
+     "Eine"
+    ]
+   },
+   {
+    "id": "28",
+    "k": "pick",
+    "e": "das → ein",
+    "v": "ein",
+    "tr": {
+     "ru": "Это тетрадь.",
+     "en": "This is an exercise book."
+    },
+    "t": "Das ist ___ Heft.",
+    "a": "ein",
+    "o": [
+     "eine",
+     "einen",
+     "einer"
+    ]
+   },
+   {
+    "id": "29",
+    "k": "type",
+    "e": "das → ein",
+    "v": "das",
+    "tr": {
+     "ru": "Телефон сломан.",
+     "en": "The phone is broken."
+    },
+    "t": "___ Handy ist kaputt. (der/die/das?)",
+    "a": "Das"
+   },
+   {
+    "id": "30",
+    "k": "error",
+    "e": "das → ein",
+    "v": "das",
+    "tr": {
+     "ru": "Машина красная.",
+     "en": "The car is red."
+    },
+    "t": "Die Auto ist rot.",
+    "o": [
+     "Die"
+    ],
+    "a": "Das"
+   },
+   {
+    "id": "31",
+    "k": "pick",
+    "e": "das → ein",
+    "v": "ein",
+    "tr": {
+     "ru": "Это фото моей семьи.",
+     "en": "This is a photo of my family."
+    },
+    "t": "Das ist ___ Foto von meiner Familie.",
+    "a": "ein",
+    "o": [
+     "eine",
+     "einen",
+     "einer"
+    ]
+   },
+   {
+    "id": "32",
+    "k": "order",
+    "e": "das → ein",
+    "v": "ein",
+    "tr": {
+     "ru": "Это — словарь — быть. — Это словарь.",
+     "en": "That — a dictionary — be. — That's a dictionary."
+    },
+    "c": "das — ein Wörterbuch — sein",
+    "a": "Das ist ein Wörterbuch."
+   },
+   {
+    "id": "33",
+    "k": "type",
+    "e": "das → ein",
+    "v": "ein",
+    "tr": {
+     "ru": "Это окно.",
+     "en": "This is a window."
+    },
+    "t": "Das ist ___ Fenster. (ein/eine?)",
+    "a": "ein"
+   },
+   {
+    "id": "34",
+    "k": "error",
+    "e": "das → ein",
+    "v": "ein",
+    "tr": {
+     "ru": "Это стакан воды.",
+     "en": "This is a glass of water."
+    },
+    "t": "Das ist eine Glas Wasser.",
+    "o": [
+     "eine"
+    ],
+    "a": "ein"
+   },
+   {
+    "id": "35",
+    "k": "pick",
+    "e": "das → ein",
+    "v": "das",
+    "tr": {
+     "ru": "Где ванная?",
+     "en": "Where's the bathroom?"
+    },
+    "t": "Wo ist ___ Bad?",
+    "a": "das",
+    "o": [
+     "der",
+     "die",
+     "den"
+    ]
+   },
+   {
+    "id": "36",
+    "k": "order",
+    "e": "das → ein",
+    "v": "das",
+    "tr": {
+     "ru": "Комната — светлая — быть. — Комната светлая.",
+     "en": "The room — bright — be. — The room is bright."
+    },
+    "c": "das Zimmer — hell — sein",
+    "a": "Das Zimmer ist hell."
+   },
+   {
+    "id": "37",
+    "k": "pick",
+    "e": "das → ein",
+    "v": "das",
+    "tr": {
+     "ru": "Погода сегодня хорошая.",
+     "en": "The weather is nice today."
+    },
+    "t": "___ Wetter ist heute schön.",
+    "a": "Das",
+    "o": [
+     "Der",
+     "Die",
+     "Ein"
+    ]
+   },
+   {
+    "id": "38",
+    "k": "type",
+    "e": "das → ein",
+    "v": "das",
+    "tr": {
+     "ru": "Ребёнок играет.",
+     "en": "The child is playing."
+    },
+    "t": "___ Kind spielt. (der/die/das?)",
+    "a": "Das"
+   },
+   {
+    "id": "39",
+    "k": "pick",
+    "e": "das → ein",
+    "v": "ein",
+    "tr": {
+     "ru": "Мне нужен нож.",
+     "en": "I need a knife."
+    },
+    "t": "Ich brauche ___ Messer.",
+    "a": "ein",
+    "o": [
+     "eine",
+     "einer",
+     "einem"
+    ]
+   },
+   {
+    "id": "40",
+    "k": "pick",
+    "e": "neu → bekannt",
+    "v": "neu → ein",
+    "tr": {
+     "ru": "Это ручка. Ручка красная.",
+     "en": "This is a pen. The pen is red."
+    },
+    "t": "Das ist ___ Stift. Der Stift ist rot.",
+    "a": "ein",
+    "o": [
+     "der",
+     "die",
+     "eine"
+    ]
+   },
+   {
+    "id": "41",
+    "k": "pick",
+    "e": "neu → bekannt",
+    "v": "bekannt → der",
+    "tr": {
+     "ru": "Это ручка. Ручка красная.",
+     "en": "This is a pen. The pen is red."
+    },
+    "t": "Das ist ein Stift. ___ Stift ist rot.",
+    "a": "Der",
+    "o": [
+     "Ein",
+     "Eine",
+     "Die"
+    ]
+   },
+   {
+    "id": "42",
+    "k": "type",
+    "e": "neu → bekannt",
+    "v": "bekannt → die",
+    "tr": {
+     "ru": "Это сумка. Сумка новая.",
+     "en": "This is a bag. The bag is new."
+    },
+    "t": "Das ist eine Tasche. ___ Tasche ist neu.",
+    "a": "Die"
+   },
+   {
+    "id": "43",
+    "k": "error",
+    "e": "neu → bekannt",
+    "v": "bekannt → das",
+    "tr": {
+     "ru": "Вот фотография. Фотография старая.",
+     "en": "Here's a photo. The photo is old."
+    },
+    "t": "Hier ist ein Foto. Ein Foto ist alt.",
+    "o": [
+     "Ein"
+    ],
+    "a": "Das"
+   },
+   {
+    "id": "44",
+    "k": "order",
+    "e": "neu → bekannt",
+    "v": "bekannt → der",
+    "tr": {
+     "ru": "Это стол. — стол — большой — быть. — Стол большой.",
+     "en": "That's a table. — the table — big — be. — The table is big."
+    },
+    "c": "Das ist ein Tisch. — der Tisch — groß — sein",
+    "a": "Der Tisch ist groß."
+   },
+   {
+    "id": "45",
+    "k": "pick",
+    "e": "neu → bekannt",
+    "v": "neu → eine",
+    "tr": {
+     "ru": "У меня есть идея!",
+     "en": "I have an idea!"
+    },
+    "t": "Ich habe ___ Idee!",
+    "a": "eine",
+    "o": [
+     "die",
+     "ein",
+     "der"
+    ]
+   },
+   {
+    "id": "46",
+    "k": "type",
+    "e": "neu → bekannt",
+    "v": "bekannt → das",
+    "tr": {
+     "ru": "Вот телефон. Телефон дорогой.",
+     "en": "Here's a phone. The phone is expensive."
+    },
+    "t": "Hier ist ein Handy. ___ Handy ist teuer.",
+    "a": "Das"
+   },
+   {
+    "id": "47",
+    "k": "error",
+    "e": "neu → bekannt",
+    "v": "neu → ein",
+    "tr": {
+     "ru": "Что это? — Это ручка.",
+     "en": "What's that? — It's a biro."
+    },
+    "t": "Was ist das? — Das ist der Kuli.",
+    "o": [
+     "der"
+    ],
+    "a": "ein"
+   },
+   {
+    "id": "48",
+    "k": "pick",
+    "e": "neu → bekannt",
+    "v": "bekannt → der",
+    "tr": {
+     "ru": "У меня есть собака. Её зовут Белло.",
+     "en": "I have a dog. The dog is called Bello."
+    },
+    "t": "Ich habe einen Hund. ___ Hund heißt Bello.",
+    "a": "Der",
+    "o": [
+     "Ein",
+     "Einen",
+     "Die"
+    ]
+   },
+   {
+    "id": "49",
+    "k": "order",
+    "e": "neu → bekannt",
+    "v": "bekannt → die",
+    "tr": {
+     "ru": "Там кошка. — кошка — чёрная — быть. — Кошка чёрная.",
+     "en": "There's a cat. — the cat — black — be. — The cat is black."
+    },
+    "c": "Da ist eine Katze. — die Katze — schwarz — sein",
+    "a": "Die Katze ist schwarz."
+   },
+   {
+    "id": "50",
+    "k": "pick",
+    "e": "neu → bekannt",
+    "v": "neu → ein",
+    "tr": {
+     "ru": "Что это? — Это календарь.",
+     "en": "What's that? — It's a calendar."
+    },
+    "t": "Was ist das? — Das ist ___ Kalender.",
+    "a": "ein",
+    "o": [
+     "der",
+     "eine",
+     "einen"
+    ]
+   }
+  ]
+ },
+ "A1.2.2": {
+  "b": {
+   "ru": "<p><b>Правило</b></p><p>Во множественном числе артикль всегда <b>die</b>. А окончание бывает разным, поэтому слово учим сразу с формой мн. ч.: der Tisch, -e. Есть подсказки: die-слова почти всегда <b>-(e)n</b>; das-слова часто <b>-er</b> с Umlaut; der-слова часто <b>-e</b>; иностранные — <b>-s</b>; слова на -er, -el, -en — часто без окончания.</p><div class=\"tw\"><table><tr><th>Endung</th><th>Singular → Plural</th></tr><tr><td>-e (¨)</td><td>der Tisch → die <b>Tische</b> · der Stuhl → die St<b>ü</b>hl<b>e</b></td></tr><tr><td>-n / -en / -nen</td><td>die Lampe → die <b>Lampen</b> · die Frau → die Frau<b>en</b> · die Lehrerin → die Lehrerin<b>nen</b></td></tr><tr><td>-er (¨)</td><td>das Buch → die <b>Bücher</b> · das Kind → die Kind<b>er</b></td></tr><tr><td>-s</td><td>das Auto → die <b>Autos</b> · das Handy → die Handy<b>s</b></td></tr><tr><td>—</td><td>der Lehrer → die Lehrer · das Zimmer → die Zimmer</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>Множественное число → всегда <b>die</b>.</li><li>die Lampe → Lampe<b>n</b>, die Frau → Frau<b>en</b>.</li><li>das Buch → B<b>ü</b>ch<b>er</b>, der Tisch → Tisch<b>e</b>.</li><li>Auto → Auto<b>s</b>, Lehrer → Lehrer (без изменений).</li></ul><p><b>Примеры</b></p><ul><li>der Tisch → die Tische<br><i>стол → столы</i></li><li>die Lampe → die Lampen<br><i>лампа → лампы</i></li><li>das Buch → die Bücher<br><i>книга → книги</i></li><li>das Auto → die Autos<br><i>машина → машины</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ vier <b>Tischen</b> → ✓ vier <b>Tische</b></li><li>✗ die <b>Buche</b> → ✓ die <b>Bücher</b></li><li>✗ zwei <b>Autoen</b> → ✓ zwei <b>Autos</b></li><li>✗ die <b>Messers</b> → ✓ die <b>Messer</b></li></ul>",
+   "de": "<p><b>Regel</b></p><p>Im Plural ist der Artikel immer <b>die</b>. Die Endungen sind verschieden: -e, -(e)n, -er, -s oder keine. Nomen mit Plural lernen: der Tisch, -e. Tipps: die-Wörter meist -(e)n, das-Wörter oft -er, Fremdwörter -s.</p><div class=\"tw\"><table><tr><th>Endung</th><th>Singular → Plural</th></tr><tr><td>-e (¨)</td><td>der Tisch → die <b>Tische</b> · der Stuhl → die St<b>ü</b>hl<b>e</b></td></tr><tr><td>-n / -en / -nen</td><td>die Lampe → die <b>Lampen</b> · die Frau → die Frau<b>en</b> · die Lehrerin → die Lehrerin<b>nen</b></td></tr><tr><td>-er (¨)</td><td>das Buch → die <b>Bücher</b> · das Kind → die Kind<b>er</b></td></tr><tr><td>-s</td><td>das Auto → die <b>Autos</b> · das Handy → die Handy<b>s</b></td></tr><tr><td>—</td><td>der Lehrer → die Lehrer · das Zimmer → die Zimmer</td></tr></table></div><p><b>Einfach gesagt</b></p><ul><li>Plural → <b>die</b>.</li><li>die-Wörter → -(e)n.</li><li>das-Wörter → oft -er (¨).</li><li>Fremdwörter → -s; -er/-el/-en → oft ohne Endung.</li></ul><p><b>Beispiele</b></p><ul><li>der Tisch → die Tische</li><li>die Lampe → die Lampen</li><li>das Buch → die Bücher</li><li>das Auto → die Autos</li></ul><p><b>Typischer Fehler</b></p><ul><li>✗ vier <b>Tischen</b> → ✓ vier <b>Tische</b></li><li>✗ die <b>Buche</b> → ✓ die <b>Bücher</b></li><li>✗ zwei <b>Autoen</b> → ✓ zwei <b>Autos</b></li><li>✗ die <b>Messers</b> → ✓ die <b>Messer</b></li></ul>",
+   "en": "<p><b>Rule</b></p><p>In the plural the article is always <b>die</b>. The ending varies, so learn each noun with its plural: der Tisch, -e. Some hints: die nouns almost always take <b>-(e)n</b>; das nouns often take <b>-er</b> with an Umlaut; der nouns often <b>-e</b>; loanwords <b>-s</b>; words ending in -er, -el, -en often take no ending.</p><div class=\"tw\"><table><tr><th>Endung</th><th>Singular → Plural</th></tr><tr><td>-e (¨)</td><td>der Tisch → die <b>Tische</b> · der Stuhl → die St<b>ü</b>hl<b>e</b></td></tr><tr><td>-n / -en / -nen</td><td>die Lampe → die <b>Lampen</b> · die Frau → die Frau<b>en</b> · die Lehrerin → die Lehrerin<b>nen</b></td></tr><tr><td>-er (¨)</td><td>das Buch → die <b>Bücher</b> · das Kind → die Kind<b>er</b></td></tr><tr><td>-s</td><td>das Auto → die <b>Autos</b> · das Handy → die Handy<b>s</b></td></tr><tr><td>—</td><td>der Lehrer → die Lehrer · das Zimmer → die Zimmer</td></tr></table></div><p><b>Put simply</b></p><ul><li>Plural → always <b>die</b>.</li><li>die Lampe → Lampe<b>n</b>, die Frau → Frau<b>en</b>.</li><li>das Buch → B<b>ü</b>ch<b>er</b>, der Tisch → Tisch<b>e</b>.</li><li>Auto → Auto<b>s</b>, Lehrer → Lehrer (no change).</li></ul><p><b>Examples</b></p><ul><li>der Tisch → die Tische<br><i>table → tables</i></li><li>die Lampe → die Lampen<br><i>lamp → lamps</i></li><li>das Buch → die Bücher<br><i>book → books</i></li><li>das Auto → die Autos<br><i>car → cars</i></li></ul><p><b>Common mistake</b></p><ul><li>✗ vier <b>Tischen</b> → ✓ vier <b>Tische</b></li><li>✗ die <b>Buche</b> → ✓ die <b>Bücher</b></li><li>✗ zwei <b>Autoen</b> → ✓ zwei <b>Autos</b></li><li>✗ die <b>Messers</b> → ✓ die <b>Messer</b></li></ul>"
+  },
+  "ex": "der Tisch → die Tische · das Buch → die Bücher",
+  "els": {
+   "Tische": {
+    "ru": "<b>-e</b> (часто der-слова, иногда с Umlaut): der Tisch → die <b>Tische</b>, der Stuhl → die Stühle.",
+    "de": "<b>-e</b> (oft mit Umlaut): die <b>Tische</b>, die Stühle.",
+    "en": "<b>-e</b> (often der nouns, sometimes with an Umlaut): der Tisch → die <b>Tische</b>, der Stuhl → die Stühle."
+   },
+   "Lampen": {
+    "ru": "<b>-n / -en</b> (почти все die-слова): die Lampe → die <b>Lampen</b>, die Frau → die Frauen.",
+    "de": "<b>-n / -en</b> (fast alle die-Wörter): die <b>Lampen</b>, die Frauen.",
+    "en": "<b>-n / -en</b> (almost all die nouns): die Lampe → die <b>Lampen</b>, die Frau → die Frauen."
+   },
+   "Bücher": {
+    "ru": "<b>-er</b> (часто das-слова, с Umlaut если можно): das Buch → die <b>Bücher</b>, das Kind → die Kinder.",
+    "de": "<b>-er</b> (oft das-Wörter, mit Umlaut): die <b>Bücher</b>, die Kinder.",
+    "en": "<b>-er</b> (often das nouns, with an Umlaut where possible): das Buch → die <b>Bücher</b>, das Kind → die Kinder."
+   },
+   "Autos": {
+    "ru": "<b>-s</b> (иностранные слова и на -a, -o, -i): das Auto → die <b>Autos</b>, das Handy → die Handys. И <b>—</b> без окончания: der Lehrer → die Lehrer.",
+    "de": "<b>-s</b>: die <b>Autos</b>, die Handys. Ohne Endung: die Lehrer.",
+    "en": "<b>-s</b> (loanwords and words ending in -a, -o, -i): das Auto → die <b>Autos</b>, das Handy → die Handys. And <b>no ending</b>: der Lehrer → die Lehrer."
+   }
+  },
+  "tasks": [
+   {
+    "id": "1",
+    "k": "pick",
+    "e": "Tische",
+    "v": "-e",
+    "tr": {
+     "ru": "стол → столы",
+     "en": "table → tables"
+    },
+    "t": "der Tisch → die ___",
+    "a": "Tische",
+    "o": [
+     "Tischen",
+     "Tischer",
+     "Tischs"
+    ]
+   },
+   {
+    "id": "2",
+    "k": "pick",
+    "e": "Tische",
+    "v": "-e + Umlaut",
+    "tr": {
+     "ru": "стул → стулья",
+     "en": "chair → chairs"
+    },
+    "t": "der Stuhl → die ___",
+    "a": "Stühle",
+    "o": [
+     "Stuhle",
+     "Stühlen",
+     "Stuhls"
+    ]
+   },
+   {
+    "id": "3",
+    "k": "type",
+    "e": "Tische",
+    "v": "-e",
+    "tr": {
+     "ru": "день → дни",
+     "en": "day → days"
+    },
+    "t": "der Tag → die ___",
+    "a": "Tage"
+   },
+   {
+    "id": "4",
+    "k": "error",
+    "e": "Tische",
+    "v": "-e",
+    "tr": {
+     "ru": "Нам нужно четыре стола.",
+     "en": "We need four tables."
+    },
+    "t": "Wir brauchen vier Tischen.",
+    "o": [
+     "Tischen"
+    ],
+    "a": "Tische"
+   },
+   {
+    "id": "5",
+    "k": "pick",
+    "e": "Tische",
+    "v": "-e + Umlaut",
+    "tr": {
+     "ru": "сын → сыновья",
+     "en": "son → sons"
+    },
+    "t": "der Sohn → die ___",
+    "a": "Söhne",
+    "o": [
+     "Sohne",
+     "Söhner",
+     "Sohns"
+    ]
+   },
+   {
+    "id": "6",
+    "k": "type",
+    "e": "Tische",
+    "v": "-e + Umlaut",
+    "tr": {
+     "ru": "город → города",
+     "en": "town → towns"
+    },
+    "t": "die Stadt → die ___",
+    "a": "Städte"
+   },
+   {
+    "id": "7",
+    "k": "order",
+    "e": "Tische",
+    "v": "-e",
+    "tr": {
+     "ru": "Собаки — в парке — играть. — Собаки играют в парке.",
+     "en": "The dogs — in the park — play. — The dogs are playing in the park."
+    },
+    "c": "die Hunde — im Park — spielen",
+    "a": "Die Hunde spielen im Park."
+   },
+   {
+    "id": "8",
+    "k": "pick",
+    "e": "Tische",
+    "v": "-e",
+    "tr": {
+     "ru": "год → годы",
+     "en": "year → years"
+    },
+    "t": "das Jahr → die ___",
+    "a": "Jahre",
+    "o": [
+     "Jahren",
+     "Jährer",
+     "Jahrs"
+    ]
+   },
+   {
+    "id": "9",
+    "k": "error",
+    "e": "Tische",
+    "v": "-e + Umlaut",
+    "tr": {
+     "ru": "У меня два сына.",
+     "en": "I have two sons."
+    },
+    "t": "Ich habe zwei Sohne.",
+    "o": [
+     "Sohne"
+    ],
+    "a": "Söhne"
+   },
+   {
+    "id": "10",
+    "k": "pick",
+    "e": "Tische",
+    "v": "-e",
+    "tr": {
+     "ru": "друг → друзья",
+     "en": "friend → friends"
+    },
+    "t": "der Freund → die ___",
+    "a": "Freunde",
+    "o": [
+     "Freunden",
+     "Freunder",
+     "Freunds"
+    ]
+   },
+   {
+    "id": "11",
+    "k": "type",
+    "e": "Tische",
+    "v": "-e",
+    "tr": {
+     "ru": "собака → собаки",
+     "en": "dog → dogs"
+    },
+    "t": "der Hund → die ___",
+    "a": "Hunde"
+   },
+   {
+    "id": "12",
+    "k": "pick",
+    "e": "Tische",
+    "v": "-e + Umlaut",
+    "tr": {
+     "ru": "поезд → поезда",
+     "en": "train → trains"
+    },
+    "t": "der Zug → die ___",
+    "a": "Züge",
+    "o": [
+     "Zuge",
+     "Zügen",
+     "Zugs"
+    ]
+   },
+   {
+    "id": "13",
+    "k": "order",
+    "e": "Tische",
+    "v": "-e + Umlaut",
+    "tr": {
+     "ru": "Стулья — новые — быть. — Стулья новые.",
+     "en": "The chairs — new — be. — The chairs are new."
+    },
+    "c": "die Stühle — neu — sein",
+    "a": "Die Stühle sind neu."
+   },
+   {
+    "id": "14",
+    "k": "pick",
+    "e": "Lampen",
+    "v": "-n",
+    "tr": {
+     "ru": "лампа → лампы",
+     "en": "lamp → lamps"
+    },
+    "t": "die Lampe → die ___",
+    "a": "Lampen",
+    "o": [
+     "Lampes",
+     "Lämpen",
+     "Lampe"
+    ]
+   },
+   {
+    "id": "15",
+    "k": "pick",
+    "e": "Lampen",
+    "v": "-en",
+    "tr": {
+     "ru": "женщина → женщины",
+     "en": "woman → women"
+    },
+    "t": "die Frau → die ___",
+    "a": "Frauen",
+    "o": [
+     "Fraus",
+     "Frauer",
+     "Fräue"
+    ]
+   },
+   {
+    "id": "16",
+    "k": "type",
+    "e": "Lampen",
+    "v": "-n",
+    "tr": {
+     "ru": "сумка → сумки",
+     "en": "bag → bags"
+    },
+    "t": "die Tasche → die ___",
+    "a": "Taschen"
+   },
+   {
+    "id": "17",
+    "k": "error",
+    "e": "Lampen",
+    "v": "-en",
+    "tr": {
+     "ru": "Газеты лежат на столе.",
+     "en": "The newspapers are on the table."
+    },
+    "t": "Die Zeitungs liegen auf dem Tisch.",
+    "o": [
+     "Zeitungs"
+    ],
+    "a": "Zeitungen"
+   },
+   {
+    "id": "18",
+    "k": "pick",
+    "e": "Lampen",
+    "v": "-n",
+    "tr": {
+     "ru": "улица → улицы",
+     "en": "street → streets"
+    },
+    "t": "die Straße → die ___",
+    "a": "Straßen",
+    "o": [
+     "Straßes",
+     "Sträße",
+     "Straßer"
+    ]
+   },
+   {
+    "id": "19",
+    "k": "type",
+    "e": "Lampen",
+    "v": "-en",
+    "tr": {
+     "ru": "квартира → квартиры",
+     "en": "flat → flats"
+    },
+    "t": "die Wohnung → die ___",
+    "a": "Wohnungen"
+   },
+   {
+    "id": "20",
+    "k": "order",
+    "e": "Lampen",
+    "v": "-n",
+    "tr": {
+     "ru": "Цветы — красивые — быть. — Цветы красивые.",
+     "en": "The flowers — lovely — be. — The flowers are lovely."
+    },
+    "c": "die Blumen — schön — sein",
+    "a": "Die Blumen sind schön."
+   },
+   {
+    "id": "21",
+    "k": "error",
+    "e": "Lampen",
+    "v": "-n",
+    "tr": {
+     "ru": "Я покупаю три бутылки воды.",
+     "en": "I'm buying three bottles of water."
+    },
+    "t": "Ich kaufe drei Flasche Wasser.",
+    "o": [
+     "Flasche"
+    ],
+    "a": "Flaschen"
+   },
+   {
+    "id": "22",
+    "k": "pick",
+    "e": "Lampen",
+    "v": "-nen",
+    "tr": {
+     "ru": "учительница → учительницы",
+     "en": "teacher (f) → teachers"
+    },
+    "t": "die Lehrerin → die ___",
+    "a": "Lehrerinnen",
+    "o": [
+     "Lehrerinen",
+     "Lehrerins",
+     "Lehrerin"
+    ]
+   },
+   {
+    "id": "23",
+    "k": "type",
+    "e": "Lampen",
+    "v": "-en",
+    "tr": {
+     "ru": "часы → часы (мн.)",
+     "en": "clock → clocks"
+    },
+    "t": "die Uhr → die ___",
+    "a": "Uhren"
+   },
+   {
+    "id": "24",
+    "k": "pick",
+    "e": "Lampen",
+    "v": "-n",
+    "tr": {
+     "ru": "помидор → помидоры",
+     "en": "tomato → tomatoes"
+    },
+    "t": "die Tomate → die ___",
+    "a": "Tomaten",
+    "o": [
+     "Tomates",
+     "Tomate",
+     "Tomäten"
+    ]
+   },
+   {
+    "id": "25",
+    "k": "order",
+    "e": "Lampen",
+    "v": "-en",
+    "tr": {
+     "ru": "Женщины — в кафе — сидеть. — Женщины сидят в кафе.",
+     "en": "The women — in the café — sit. — The women are sitting in the café."
+    },
+    "c": "die Frauen — im Café — sitzen",
+    "a": "Die Frauen sitzen im Café."
+   },
+   {
+    "id": "26",
+    "k": "pick",
+    "e": "Lampen",
+    "v": "-n",
+    "tr": {
+     "ru": "очки → очки (несколько пар)",
+     "en": "glasses → pairs of glasses"
+    },
+    "t": "die Brille → die ___",
+    "a": "Brillen",
+    "o": [
+     "Brilles",
+     "Brillenen",
+     "Brille"
+    ]
+   },
+   {
+    "id": "27",
+    "k": "pick",
+    "e": "Bücher",
+    "v": "-er + Umlaut",
+    "tr": {
+     "ru": "книга → книги",
+     "en": "book → books"
+    },
+    "t": "das Buch → die ___",
+    "a": "Bücher",
+    "o": [
+     "Buche",
+     "Büchen",
+     "Buchs"
+    ]
+   },
+   {
+    "id": "28",
+    "k": "pick",
+    "e": "Bücher",
+    "v": "-er",
+    "tr": {
+     "ru": "ребёнок → дети",
+     "en": "child → children"
+    },
+    "t": "das Kind → die ___",
+    "a": "Kinder",
+    "o": [
+     "Kinde",
+     "Kinden",
+     "Kinds"
+    ]
+   },
+   {
+    "id": "29",
+    "k": "type",
+    "e": "Bücher",
+    "v": "-er + Umlaut",
+    "tr": {
+     "ru": "дом → дома",
+     "en": "house → houses"
+    },
+    "t": "das Haus → die ___",
+    "a": "Häuser"
+   },
+   {
+    "id": "30",
+    "k": "error",
+    "e": "Bücher",
+    "v": "-er + Umlaut",
+    "tr": {
+     "ru": "Книги дорогие.",
+     "en": "The books are expensive."
+    },
+    "t": "Die Buche sind teuer.",
+    "o": [
+     "Buche"
+    ],
+    "a": "Bücher"
+   },
+   {
+    "id": "31",
+    "k": "pick",
+    "e": "Bücher",
+    "v": "-er + Umlaut",
+    "tr": {
+     "ru": "стакан → стаканы",
+     "en": "glass → glasses"
+    },
+    "t": "das Glas → die ___",
+    "a": "Gläser",
+    "o": [
+     "Glase",
+     "Glasen",
+     "Glass"
+    ]
+   },
+   {
+    "id": "32",
+    "k": "type",
+    "e": "Bücher",
+    "v": "-er",
+    "tr": {
+     "ru": "картина → картины",
+     "en": "picture → pictures"
+    },
+    "t": "das Bild → die ___",
+    "a": "Bilder"
+   },
+   {
+    "id": "33",
+    "k": "order",
+    "e": "Bücher",
+    "v": "-er",
+    "tr": {
+     "ru": "Дети — голод — иметь. — Дети голодны.",
+     "en": "The children — hunger — have. — The children are hungry."
+    },
+    "c": "die Kinder — Hunger — haben",
+    "a": "Die Kinder haben Hunger."
+   },
+   {
+    "id": "34",
+    "k": "error",
+    "e": "Bücher",
+    "v": "-er + Umlaut",
+    "tr": {
+     "ru": "Наши дети уже большие.",
+     "en": "Our children are already grown up."
+    },
+    "t": "Unsere Kinds sind schon groß.",
+    "o": [
+     "Kinds"
+    ],
+    "a": "Kinder"
+   },
+   {
+    "id": "35",
+    "k": "pick",
+    "e": "Bücher",
+    "v": "-er + Umlaut",
+    "tr": {
+     "ru": "мужчина → мужчины",
+     "en": "man → men"
+    },
+    "t": "der Mann → die ___",
+    "a": "Männer",
+    "o": [
+     "Manne",
+     "Mannen",
+     "Manns"
+    ]
+   },
+   {
+    "id": "36",
+    "k": "type",
+    "e": "Bücher",
+    "v": "-er + Umlaut",
+    "tr": {
+     "ru": "слово → слова",
+     "en": "word → words"
+    },
+    "t": "das Wort → die ___",
+    "a": "Wörter"
+   },
+   {
+    "id": "37",
+    "k": "pick",
+    "e": "Bücher",
+    "v": "-er",
+    "tr": {
+     "ru": "яйцо → яйца",
+     "en": "egg → eggs"
+    },
+    "t": "das Ei → die ___",
+    "a": "Eier",
+    "o": [
+     "Eie",
+     "Eien",
+     "Eis"
+    ]
+   },
+   {
+    "id": "38",
+    "k": "order",
+    "e": "Bücher",
+    "v": "-er + Umlaut",
+    "tr": {
+     "ru": "Дома — старые — быть. — Дома старые.",
+     "en": "The houses — old — be. — The houses are old."
+    },
+    "c": "die Häuser — alt — sein",
+    "a": "Die Häuser sind alt."
+   },
+   {
+    "id": "39",
+    "k": "pick",
+    "e": "Bücher",
+    "v": "-er + Umlaut",
+    "tr": {
+     "ru": "велосипед → велосипеды",
+     "en": "bike → bikes"
+    },
+    "t": "das Fahrrad → die ___",
+    "a": "Fahrräder",
+    "o": [
+     "Fahrrade",
+     "Fahrraden",
+     "Fahrrads"
+    ]
+   },
+   {
+    "id": "40",
+    "k": "pick",
+    "e": "Autos",
+    "v": "-s",
+    "tr": {
+     "ru": "машина → машины",
+     "en": "car → cars"
+    },
+    "t": "das Auto → die ___",
+    "a": "Autos",
+    "o": [
+     "Autoen",
+     "Autoe",
+     "Auten"
+    ]
+   },
+   {
+    "id": "41",
+    "k": "pick",
+    "e": "Autos",
+    "v": "-s",
+    "tr": {
+     "ru": "мобильный → мобильные",
+     "en": "mobile → mobiles"
+    },
+    "t": "das Handy → die ___",
+    "a": "Handys",
+    "o": [
+     "Handies",
+     "Handyen",
+     "Handye"
+    ]
+   },
+   {
+    "id": "42",
+    "k": "type",
+    "e": "Autos",
+    "v": "-s",
+    "tr": {
+     "ru": "фото → фото (мн.)",
+     "en": "photo → photos"
+    },
+    "t": "das Foto → die ___",
+    "a": "Fotos"
+   },
+   {
+    "id": "43",
+    "k": "error",
+    "e": "Autos",
+    "v": "-s",
+    "tr": {
+     "ru": "У нас две машины.",
+     "en": "We have two cars."
+    },
+    "t": "Wir haben zwei Autoen.",
+    "o": [
+     "Autoen"
+    ],
+    "a": "Autos"
+   },
+   {
+    "id": "44",
+    "k": "pick",
+    "e": "Autos",
+    "v": "—",
+    "tr": {
+     "ru": "учитель → учителя",
+     "en": "teacher → teachers"
+    },
+    "t": "der Lehrer → die ___",
+    "a": "Lehrer",
+    "o": [
+     "Lehrers",
+     "Lehreren",
+     "Lehrere"
+    ]
+   },
+   {
+    "id": "45",
+    "k": "type",
+    "e": "Autos",
+    "v": "—",
+    "tr": {
+     "ru": "комната → комнаты",
+     "en": "room → rooms"
+    },
+    "t": "das Zimmer → die ___",
+    "a": "Zimmer"
+   },
+   {
+    "id": "46",
+    "k": "order",
+    "e": "Autos",
+    "v": "-s",
+    "tr": {
+     "ru": "Кинотеатры — на выходных — полные — быть. — На выходных кинотеатры полные.",
+     "en": "The cinemas — at the weekend — full — be. — The cinemas are full at the weekend."
+    },
+    "c": "die Kinos — am Wochenende — voll — sein",
+    "a": "Die Kinos sind am Wochenende voll."
+   },
+   {
+    "id": "47",
+    "k": "error",
+    "e": "Autos",
+    "v": "—",
+    "tr": {
+     "ru": "Ножи в ящике.",
+     "en": "The knives are in the drawer."
+    },
+    "t": "Die Messers sind in der Schublade.",
+    "o": [
+     "Messers"
+    ],
+    "a": "Messer"
+   },
+   {
+    "id": "48",
+    "k": "pick",
+    "e": "Autos",
+    "v": "-s",
+    "tr": {
+     "ru": "отель → отели",
+     "en": "hotel → hotels"
+    },
+    "t": "das Hotel → die ___",
+    "a": "Hotels",
+    "o": [
+     "Hotele",
+     "Hotelen",
+     "Hoteler"
+    ]
+   },
+   {
+    "id": "49",
+    "k": "type",
+    "e": "Autos",
+    "v": "-s",
+    "tr": {
+     "ru": "диван → диваны",
+     "en": "sofa → sofas"
+    },
+    "t": "das Sofa → die ___",
+    "a": "Sofas"
+   },
+   {
+    "id": "50",
+    "k": "pick",
+    "e": "Autos",
+    "v": "—",
+    "tr": {
+     "ru": "чемодан → чемоданы",
+     "en": "suitcase → suitcases"
+    },
+    "t": "der Koffer → die ___",
+    "a": "Koffer",
+    "o": [
+     "Koffers",
+     "Kofferen",
+     "Koffere"
+    ]
+   },
+   {
+    "id": "51",
+    "k": "order",
+    "e": "Autos",
+    "v": "—",
+    "tr": {
+     "ru": "Комнаты — светлые — быть. — Комнаты светлые.",
+     "en": "The rooms — bright — be. — The rooms are bright."
+    },
+    "c": "die Zimmer — hell — sein",
+    "a": "Die Zimmer sind hell."
+   }
+  ]
+ },
+ "A1.2.3": {
+  "b": {
+   "ru": "<p><b>Правило</b></p><p>W-вопрос начинается с вопросительного слова, <b>сразу за ним — глагол</b>, потом подлежащее: <b>Wo wohnst</b> du? Ответ — не «да/нет», а информация. Важно не путать: <b>Wo</b> — где, <b>Woher</b> — откуда, <b>Wohin</b> — куда; <b>Wie viel</b> — сколько (денег, времени), <b>Wie viele</b> — сколько (штук).</p><div class=\"tw\"><table><tr><th>W-Wort</th><th>Frage</th></tr><tr><td>Was</td><td><b>Was kostet</b> das? · Was machst du?</td></tr><tr><td>Wo / Woher / Wohin</td><td><b>Wo</b> wohnst du? · Woher kommst du? · Wohin fährst du?</td></tr><tr><td>Wie / Wie viel / Wie viele / Wann</td><td><b>Wie</b> heißt du? · <b>Wie viel</b> kostet das? · Wie viele Kinder? · Wann kommst du?</td></tr><tr><td>Wer / Warum / Welche</td><td><b>Wer</b> ist das? · Warum? · Welche Sprachen?</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>W-слово + <b>глагол</b> + подлежащее: Was <b>machst</b> du?</li><li>Где? → Wo. Откуда? → Woher. Куда? → Wohin.</li><li>Wie viel Geld? / Wie viele Kinder?</li><li>Wer — кто, Was — что, Wann — когда, Warum — почему.</li></ul><p><b>Примеры</b></p><ul><li>Wo wohnst du?<br><i>Где ты живёшь?</i></li><li>Woher kommen Sie?<br><i>Откуда вы?</i></li><li>Was kostet das?<br><i>Сколько это стоит?</i></li><li>Wie viele Zimmer hat die Wohnung?<br><i>Сколько комнат в квартире?</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ <b>Wohin</b> liegt der Bahnhof? → ✓ <b>Wo</b> …?</li><li>✗ <b>Wo</b> kommt er? (откуда) → ✓ <b>Woher</b> …?</li><li>✗ Wie <b>viel</b> Kinder → ✓ Wie <b>viele</b> Kinder</li><li>✗ <b>Was</b> ist der Mann? → ✓ <b>Wer</b> …?</li></ul>",
+   "de": "<p><b>Regel</b></p><p>W-Fragen: W-Wort auf Position 1, <b>Verb auf Position 2</b>, dann Subjekt: Wo wohnst du? Wo / Woher / Wohin; Wie viel / Wie viele; Wer / Was / Wann / Warum.</p><div class=\"tw\"><table><tr><th>W-Wort</th><th>Frage</th></tr><tr><td>Was</td><td><b>Was kostet</b> das? · Was machst du?</td></tr><tr><td>Wo / Woher / Wohin</td><td><b>Wo</b> wohnst du? · Woher kommst du? · Wohin fährst du?</td></tr><tr><td>Wie / Wie viel / Wie viele / Wann</td><td><b>Wie</b> heißt du? · <b>Wie viel</b> kostet das? · Wie viele Kinder? · Wann kommst du?</td></tr><tr><td>Wer / Warum / Welche</td><td><b>Wer</b> ist das? · Warum? · Welche Sprachen?</td></tr></table></div><p><b>Einfach gesagt</b></p><ul><li>W-Wort + <b>Verb</b> + Subjekt.</li><li>Wo? Woher? Wohin?</li><li>Wie viel Geld? / Wie viele Kinder?</li><li>Wer, Was, Wann, Warum.</li></ul><p><b>Beispiele</b></p><ul><li>Wo wohnst du?</li><li>Woher kommen Sie?</li><li>Was kostet das?</li><li>Wie viele Zimmer hat die Wohnung?</li></ul><p><b>Typischer Fehler</b></p><ul><li>✗ <b>Wohin</b> liegt der Bahnhof? → ✓ <b>Wo</b> …?</li><li>✗ <b>Wo</b> kommt er? → ✓ <b>Woher</b> …?</li><li>✗ Wie <b>viel</b> Kinder → ✓ Wie <b>viele</b> Kinder</li><li>✗ <b>Was</b> ist der Mann? → ✓ <b>Wer</b> …?</li></ul>",
+   "en": "<p><b>Rule</b></p><p>A W-question starts with a question word, <b>straight after it comes the verb</b>, then the subject: <b>Wo wohnst</b> du? The answer is information, not yes/no. Don't mix up: <b>Wo</b> — where, <b>Woher</b> — where from, <b>Wohin</b> — where to; <b>Wie viel</b> — how much, <b>Wie viele</b> — how many.</p><div class=\"tw\"><table><tr><th>W-Wort</th><th>Frage</th></tr><tr><td>Was</td><td><b>Was kostet</b> das? · Was machst du?</td></tr><tr><td>Wo / Woher / Wohin</td><td><b>Wo</b> wohnst du? · Woher kommst du? · Wohin fährst du?</td></tr><tr><td>Wie / Wie viel / Wie viele / Wann</td><td><b>Wie</b> heißt du? · <b>Wie viel</b> kostet das? · Wie viele Kinder? · Wann kommst du?</td></tr><tr><td>Wer / Warum / Welche</td><td><b>Wer</b> ist das? · Warum? · Welche Sprachen?</td></tr></table></div><p><b>Put simply</b></p><ul><li>W-word + <b>verb</b> + subject: Was <b>machst</b> du?</li><li>Where? → Wo. Where from? → Woher. Where to? → Wohin.</li><li>Wie viel Geld? / Wie viele Kinder?</li><li>Wer — who, Was — what, Wann — when, Warum — why.</li></ul><p><b>Examples</b></p><ul><li>Wo wohnst du?<br><i>Where do you live?</i></li><li>Woher kommen Sie?<br><i>Where are you from?</i></li><li>Was kostet das?<br><i>How much is that?</i></li><li>Wie viele Zimmer hat die Wohnung?<br><i>How many rooms does the flat have?</i></li></ul><p><b>Common mistake</b></p><ul><li>✗ <b>Wohin</b> liegt der Bahnhof? → ✓ <b>Wo</b> …?</li><li>✗ <b>Wo</b> kommt er? (from) → ✓ <b>Woher</b> …?</li><li>✗ Wie <b>viel</b> Kinder → ✓ Wie <b>viele</b> Kinder</li><li>✗ <b>Was</b> ist der Mann? → ✓ <b>Wer</b> …?</li></ul>"
+  },
+  "ex": "Was kostet das? · Wo liegt …?",
+  "els": {
+   "Was kostet": {
+    "ru": "<b>Was</b> — что? Was kostet das? Was machst du? После W-слова — глагол (Was kostet …).",
+    "de": "<b>Was</b>? — <b>Was kostet</b> das? Was machst du?",
+    "en": "<b>Was</b> — what? <b>Was kostet</b> das? Was machst du? The verb follows the W-word."
+   },
+   "Wo": {
+    "ru": "<b>Wo</b> — где? · <b>Woher</b> — откуда? · <b>Wohin</b> — куда?",
+    "de": "<b>Wo</b>? Ort · Woher? Herkunft · Wohin? Richtung.",
+    "en": "<b>Wo</b> — where? · <b>Woher</b> — where from? · <b>Wohin</b> — where to?"
+   },
+   "Wie viel": {
+    "ru": "<b>Wie</b> — как? · <b>Wie viel</b> — сколько (неисчисл.)? · <b>Wie viele</b> — сколько (штук)? · <b>Wann</b> — когда?",
+    "de": "<b>Wie</b>? · <b>Wie viel</b>? · Wie viele? · Wann?",
+    "en": "<b>Wie</b> — how? · <b>Wie viel</b> — how much? · <b>Wie viele</b> — how many? · <b>Wann</b> — when?"
+   },
+   "Wer": {
+    "ru": "<b>Wer</b> — кто? · <b>Warum</b> — почему? · <b>Welche</b> — какой?",
+    "de": "<b>Wer</b>? Person · Warum? Grund.",
+    "en": "<b>Wer</b> — who? · <b>Warum</b> — why? · <b>Welche</b> — which?"
+   }
+  },
+  "tasks": [
+   {
+    "id": "1",
+    "k": "pick",
+    "e": "Was kostet",
+    "v": "Was?",
+    "tr": {
+     "ru": "Сколько стоит хлеб?",
+     "en": "How much is the bread?"
+    },
+    "t": "___ kostet das Brot?",
+    "a": "Was",
+    "o": [
+     "Wo",
+     "Wer",
+     "Wie viele"
+    ]
+   },
+   {
+    "id": "2",
+    "k": "pick",
+    "e": "Was kostet",
+    "v": "Was?",
+    "tr": {
+     "ru": "Что ты делаешь на выходных?",
+     "en": "What are you doing at the weekend?"
+    },
+    "t": "___ machst du am Wochenende?",
+    "a": "Was",
+    "o": [
+     "Wer",
+     "Wo",
+     "Wann ist"
+    ]
+   },
+   {
+    "id": "3",
+    "k": "type",
+    "e": "Was kostet",
+    "v": "Was?",
+    "tr": {
+     "ru": "Что это? — Это ручка.",
+     "en": "What's that? — It's a biro."
+    },
+    "t": "___ ist das? — Das ist ein Kuli.",
+    "a": "Was"
+   },
+   {
+    "id": "4",
+    "k": "error",
+    "e": "Was kostet",
+    "v": "Was?",
+    "tr": {
+     "ru": "Сколько стоит стол? — 80 евро.",
+     "en": "How much is the table? — 80 euros."
+    },
+    "t": "Wer kostet der Tisch? — 80 Euro.",
+    "o": [
+     "Wer"
+    ],
+    "a": "Was"
+   },
+   {
+    "id": "5",
+    "k": "order",
+    "e": "Was kostet",
+    "v": "Was?",
+    "tr": {
+     "ru": "Вопрос: лампа — стоить — что. — Сколько стоит лампа?",
+     "en": "Question: the lamp — cost — what. — How much is the lamp?"
+    },
+    "c": "Frage: die Lampe — kosten — was",
+    "a": "Was kostet die Lampe?"
+   },
+   {
+    "id": "6",
+    "k": "pick",
+    "e": "Was kostet",
+    "v": "Was?",
+    "tr": {
+     "ru": "Кто ты по профессии?",
+     "en": "What do you do for a living?"
+    },
+    "t": "Was ___ du von Beruf?",
+    "a": "bist",
+    "o": [
+     "ist",
+     "sind",
+     "bin"
+    ]
+   },
+   {
+    "id": "7",
+    "k": "type",
+    "e": "Was kostet",
+    "v": "Was?",
+    "tr": {
+     "ru": "Что ты будешь пить? — Чай, пожалуйста.",
+     "en": "What are you drinking? — Tea, please."
+    },
+    "t": "___ trinkst du? — Tee, bitte.",
+    "a": "Was"
+   },
+   {
+    "id": "8",
+    "k": "error",
+    "e": "Was kostet",
+    "v": "Was?",
+    "tr": {
+     "ru": "Сколько стоят туфли?",
+     "en": "How much are the shoes?"
+    },
+    "t": "Was kostest die Schuhe?",
+    "o": [
+     "kostest"
+    ],
+    "a": "kosten"
+   },
+   {
+    "id": "9",
+    "k": "order",
+    "e": "Was kostet",
+    "v": "Was?",
+    "tr": {
+     "ru": "Вопрос: вы — сегодня — что — делать. — Что вы сегодня делаете?",
+     "en": "Question: you (all) — today — what — do. — What are you doing today?"
+    },
+    "c": "Frage: ihr — heute — was — machen",
+    "a": "Was macht ihr heute?"
+   },
+   {
+    "id": "10",
+    "k": "pick",
+    "e": "Was kostet",
+    "v": "Was?",
+    "tr": {
+     "ru": "Что значит это слово?",
+     "en": "What does the word mean?"
+    },
+    "t": "___ bedeutet das Wort?",
+    "a": "Was",
+    "o": [
+     "Wer",
+     "Wie viel",
+     "Wo"
+    ]
+   },
+   {
+    "id": "11",
+    "k": "type",
+    "e": "Was kostet",
+    "v": "Was?",
+    "tr": {
+     "ru": "Сколько стоят яблоки?",
+     "en": "How much are the apples?"
+    },
+    "t": "Was ___ die Äpfel? (kosten)",
+    "a": "kosten"
+   },
+   {
+    "id": "12",
+    "k": "pick",
+    "e": "Was kostet",
+    "v": "Was?",
+    "tr": {
+     "ru": "Что случилось?",
+     "en": "What's up?"
+    },
+    "t": "___ ist los?",
+    "a": "Was",
+    "o": [
+     "Wer",
+     "Wie",
+     "Wo"
+    ]
+   },
+   {
+    "id": "13",
+    "k": "order",
+    "e": "Was kostet",
+    "v": "Was?",
+    "tr": {
+     "ru": "Вопрос: вы — учить — что. — Что вы учите?",
+     "en": "Question: you — learn — what. — What are you learning?"
+    },
+    "c": "Frage: Sie — lernen — was",
+    "a": "Was lernen Sie?"
+   },
+   {
+    "id": "14",
+    "k": "pick",
+    "e": "Wo",
+    "v": "Wo?",
+    "tr": {
+     "ru": "Где ты живёшь? — В Люнебурге.",
+     "en": "Where do you live? — In Lüneburg."
+    },
+    "t": "___ wohnst du? — In Lüneburg.",
+    "a": "Wo",
+    "o": [
+     "Woher",
+     "Wohin",
+     "Wer"
+    ]
+   },
+   {
+    "id": "15",
+    "k": "pick",
+    "e": "Wo",
+    "v": "Woher?",
+    "tr": {
+     "ru": "Откуда ты? — Из Польши.",
+     "en": "Where are you from? — Poland."
+    },
+    "t": "___ kommst du? — Aus Polen.",
+    "a": "Woher",
+    "o": [
+     "Wo",
+     "Wohin",
+     "Wie"
+    ]
+   },
+   {
+    "id": "16",
+    "k": "type",
+    "e": "Wo",
+    "v": "Wohin?",
+    "tr": {
+     "ru": "Куда ты едешь? — В Гамбург.",
+     "en": "Where are you going? — To Hamburg."
+    },
+    "t": "___ fährst du? — Nach Hamburg.",
+    "a": "Wohin"
+   },
+   {
+    "id": "17",
+    "k": "error",
+    "e": "Wo",
+    "v": "Wo?",
+    "tr": {
+     "ru": "Где находится вокзал?",
+     "en": "Where is the station?"
+    },
+    "t": "Wohin liegt der Bahnhof?",
+    "o": [
+     "Wohin"
+    ],
+    "a": "Wo"
+   },
+   {
+    "id": "18",
+    "k": "order",
+    "e": "Wo",
+    "v": "Wo?",
+    "tr": {
+     "ru": "Вопрос: туалет — быть — где. — Где туалет?",
+     "en": "Question: the toilet — be — where. — Where's the toilet?"
+    },
+    "c": "Frage: die Toilette — sein — wo",
+    "a": "Wo ist die Toilette?"
+   },
+   {
+    "id": "19",
+    "k": "pick",
+    "e": "Wo",
+    "v": "Wo?",
+    "tr": {
+     "ru": "Где находится Люнебург? — В Нижней Саксонии.",
+     "en": "Where is Lüneburg? — In Lower Saxony."
+    },
+    "t": "___ liegt Lüneburg? — In Niedersachsen.",
+    "a": "Wo",
+    "o": [
+     "Woher",
+     "Wohin",
+     "Wann"
+    ]
+   },
+   {
+    "id": "20",
+    "k": "type",
+    "e": "Wo",
+    "v": "Woher?",
+    "tr": {
+     "ru": "Откуда вы? — Из Украины.",
+     "en": "Where are you from? — Ukraine."
+    },
+    "t": "___ kommen Sie? — Aus der Ukraine.",
+    "a": "Woher"
+   },
+   {
+    "id": "21",
+    "k": "error",
+    "e": "Wo",
+    "v": "Woher?",
+    "tr": {
+     "ru": "Откуда твой коллега? — Из Сирии.",
+     "en": "Where is your colleague from? — Syria."
+    },
+    "t": "Wo kommt dein Kollege? — Aus Syrien.",
+    "o": [
+     "Wo"
+    ],
+    "a": "Woher"
+   },
+   {
+    "id": "22",
+    "k": "order",
+    "e": "Wo",
+    "v": "Wohin?",
+    "tr": {
+     "ru": "Вопрос: вы — в отпуск — ехать — куда. — Куда вы едете в отпуск?",
+     "en": "Question: you (all) — on holiday — go — where to. — Where are you going on holiday?"
+    },
+    "c": "Frage: ihr — im Urlaub — fahren — wohin",
+    "a": "Wohin fahrt ihr im Urlaub?"
+   },
+   {
+    "id": "23",
+    "k": "pick",
+    "e": "Wo",
+    "v": "Wohin?",
+    "tr": {
+     "ru": "Куда ты идёшь? — К врачу.",
+     "en": "Where are you going? — To the doctor."
+    },
+    "t": "___ gehst du? — Zum Arzt.",
+    "a": "Wohin",
+    "o": [
+     "Wo",
+     "Woher",
+     "Wann"
+    ]
+   },
+   {
+    "id": "24",
+    "k": "type",
+    "e": "Wo",
+    "v": "Wo?",
+    "tr": {
+     "ru": "Где работает Анна? — На почте.",
+     "en": "Where does Anna work? — At the post office."
+    },
+    "t": "___ arbeitet Anna? — Bei der Post.",
+    "a": "Wo"
+   },
+   {
+    "id": "25",
+    "k": "error",
+    "e": "Wo",
+    "v": "Wohin?",
+    "tr": {
+     "ru": "Куда ты сейчас идёшь? — Домой.",
+     "en": "Where are you going now? — Home."
+    },
+    "t": "Woher gehst du jetzt? — Nach Hause.",
+    "o": [
+     "Woher"
+    ],
+    "a": "Wohin"
+   },
+   {
+    "id": "26",
+    "k": "pick",
+    "e": "Wo",
+    "v": "Wo?",
+    "tr": {
+     "ru": "Где мой телефон?",
+     "en": "Where's my phone?"
+    },
+    "t": "___ ist mein Handy?",
+    "a": "Wo",
+    "o": [
+     "Wohin",
+     "Woher",
+     "Wer"
+    ]
+   },
+   {
+    "id": "27",
+    "k": "pick",
+    "e": "Wie viel",
+    "v": "Wie?",
+    "tr": {
+     "ru": "Как вас зовут? — Мария Новак.",
+     "en": "What's your name? — Maria Novak."
+    },
+    "t": "___ heißen Sie? — Maria Novak.",
+    "a": "Wie",
+    "o": [
+     "Was",
+     "Wer",
+     "Wo"
+    ]
+   },
+   {
+    "id": "28",
+    "k": "pick",
+    "e": "Wie viel",
+    "v": "Wie alt?",
+    "tr": {
+     "ru": "Сколько тебе лет? — 30.",
+     "en": "How old are you? — 30."
+    },
+    "t": "___ alt bist du? — 30.",
+    "a": "Wie",
+    "o": [
+     "Was",
+     "Wie viel",
+     "Wann"
+    ]
+   },
+   {
+    "id": "29",
+    "k": "type",
+    "e": "Wie viel",
+    "v": "Wie viel?",
+    "tr": {
+     "ru": "Сколько это стоит?",
+     "en": "How much does that cost?"
+    },
+    "t": "Wie ___ kostet das?",
+    "a": "viel"
+   },
+   {
+    "id": "30",
+    "k": "error",
+    "e": "Wie viel",
+    "v": "Wie viele?",
+    "tr": {
+     "ru": "Сколько у тебя детей?",
+     "en": "How many children do you have?"
+    },
+    "t": "Wie viel Kinder hast du?",
+    "o": [
+     "viel"
+    ],
+    "a": "viele"
+   },
+   {
+    "id": "31",
+    "k": "order",
+    "e": "Wie viel",
+    "v": "Wann?",
+    "tr": {
+     "ru": "Вопрос: концерт — начинаться — когда. — Когда начинается концерт?",
+     "en": "Question: the concert — start — when. — When does the concert start?"
+    },
+    "c": "Frage: das Konzert — anfangen — wann",
+    "a": "Wann fängt das Konzert an?"
+   },
+   {
+    "id": "32",
+    "k": "pick",
+    "e": "Wie viel",
+    "v": "Wie viele?",
+    "tr": {
+     "ru": "Сколько комнат в квартире?",
+     "en": "How many rooms does the flat have?"
+    },
+    "t": "___ Zimmer hat die Wohnung?",
+    "a": "Wie viele",
+    "o": [
+     "Wie viel",
+     "Was",
+     "Wann"
+    ]
+   },
+   {
+    "id": "33",
+    "k": "type",
+    "e": "Wie viel",
+    "v": "Wie?",
+    "tr": {
+     "ru": "Как дела? — Хорошо, спасибо.",
+     "en": "How are you? — Fine, thanks."
+    },
+    "t": "___ geht es dir? — Gut, danke.",
+    "a": "Wie"
+   },
+   {
+    "id": "34",
+    "k": "error",
+    "e": "Wie viel",
+    "v": "Wann?",
+    "tr": {
+     "ru": "Когда у тебя есть время? — В понедельник.",
+     "en": "When do you have time? — On Monday."
+    },
+    "t": "Wo hast du Zeit? — Am Montag.",
+    "o": [
+     "Wo"
+    ],
+    "a": "Wann"
+   },
+   {
+    "id": "35",
+    "k": "order",
+    "e": "Wie viel",
+    "v": "Wie?",
+    "tr": {
+     "ru": "Вопрос: человек — слово — писать — как. — Как пишется это слово?",
+     "en": "Question: one — the word — write — how. — How do you spell the word?"
+    },
+    "c": "Frage: man — das Wort — schreiben — wie",
+    "a": "Wie schreibt man das Wort?"
+   },
+   {
+    "id": "36",
+    "k": "pick",
+    "e": "Wie viel",
+    "v": "Wie viel?",
+    "tr": {
+     "ru": "Сколько у тебя денег?",
+     "en": "How much money do you have?"
+    },
+    "t": "___ Geld hast du?",
+    "a": "Wie viel",
+    "o": [
+     "Wie viele",
+     "Was",
+     "Wer"
+    ]
+   },
+   {
+    "id": "37",
+    "k": "type",
+    "e": "Wie viel",
+    "v": "Wie viele?",
+    "tr": {
+     "ru": "Сколько человек придёт?",
+     "en": "How many people are coming?"
+    },
+    "t": "Wie ___ Personen kommen?",
+    "a": "viele"
+   },
+   {
+    "id": "38",
+    "k": "pick",
+    "e": "Wie viel",
+    "v": "Wann?",
+    "tr": {
+     "ru": "Когда у тебя день рождения? — В мае.",
+     "en": "When is your birthday? — In May."
+    },
+    "t": "___ hast du Geburtstag? — Im Mai.",
+    "a": "Wann",
+    "o": [
+     "Wo",
+     "Wie",
+     "Was"
+    ]
+   },
+   {
+    "id": "39",
+    "k": "pick",
+    "e": "Wer",
+    "v": "Wer?",
+    "tr": {
+     "ru": "Кто это? — Это моя учительница.",
+     "en": "Who's that? — That's my teacher."
+    },
+    "t": "___ ist das? — Das ist meine Lehrerin.",
+    "a": "Wer",
+    "o": [
+     "Was",
+     "Wo",
+     "Wie"
+    ]
+   },
+   {
+    "id": "40",
+    "k": "pick",
+    "e": "Wer",
+    "v": "Warum?",
+    "tr": {
+     "ru": "Почему ты не придёшь? — Я болен.",
+     "en": "Why aren't you coming? — I'm ill."
+    },
+    "t": "___ kommst du nicht? — Ich bin krank.",
+    "a": "Warum",
+    "o": [
+     "Wer",
+     "Wo",
+     "Was"
+    ]
+   },
+   {
+    "id": "41",
+    "k": "type",
+    "e": "Wer",
+    "v": "Wer?",
+    "tr": {
+     "ru": "Кто говорит по-английски? — Том.",
+     "en": "Who speaks English? — Tom."
+    },
+    "t": "___ spricht Englisch? — Tom.",
+    "a": "Wer"
+   },
+   {
+    "id": "42",
+    "k": "error",
+    "e": "Wer",
+    "v": "Wer?",
+    "tr": {
+     "ru": "Кто тот мужчина? — Мой сосед.",
+     "en": "Who's that man? — My neighbour."
+    },
+    "t": "Was ist der Mann da? — Mein Nachbar.",
+    "o": [
+     "Was"
+    ],
+    "a": "Wer"
+   },
+   {
+    "id": "43",
+    "k": "order",
+    "e": "Wer",
+    "v": "Wer?",
+    "tr": {
+     "ru": "Вопрос: сегодня — готовить — кто. — Кто сегодня готовит?",
+     "en": "Question: today — cook — who. — Who's cooking today?"
+    },
+    "c": "Frage: heute — kochen — wer",
+    "a": "Wer kocht heute?"
+   },
+   {
+    "id": "44",
+    "k": "pick",
+    "e": "Wer",
+    "v": "Warum?",
+    "tr": {
+     "ru": "Почему ты учишь немецкий? — Для работы.",
+     "en": "Why are you learning German? — For work."
+    },
+    "t": "___ lernst du Deutsch? — Für die Arbeit.",
+    "a": "Warum",
+    "o": [
+     "Wer",
+     "Wo",
+     "Wann"
+    ]
+   },
+   {
+    "id": "45",
+    "k": "type",
+    "e": "Wer",
+    "v": "Warum?",
+    "tr": {
+     "ru": "Почему ты такой уставший? — Я плохо спал.",
+     "en": "Why are you so tired? — I slept badly."
+    },
+    "t": "___ bist du so müde? — Ich habe schlecht geschlafen.",
+    "a": "Warum"
+   },
+   {
+    "id": "46",
+    "k": "error",
+    "e": "Wer",
+    "v": "Wer?",
+    "tr": {
+     "ru": "Кто эти люди? — Это мои родители.",
+     "en": "Who are those people? — They're my parents."
+    },
+    "t": "Wer sind die Leute da? — Das ist meine Eltern.",
+    "o": [
+     "ist"
+    ],
+    "a": "sind"
+   },
+   {
+    "id": "47",
+    "k": "order",
+    "e": "Wer",
+    "v": "Warum?",
+    "tr": {
+     "ru": "Вопрос: ты — почему — смеяться. — Почему ты смеёшься?",
+     "en": "Question: you — why — laugh. — Why are you laughing?"
+    },
+    "c": "Frage: du — warum — lachen",
+    "a": "Warum lachst du?"
+   },
+   {
+    "id": "48",
+    "k": "pick",
+    "e": "Wer",
+    "v": "Wer?",
+    "tr": {
+     "ru": "У кого есть время в пятницу?",
+     "en": "Who has time on Friday?"
+    },
+    "t": "___ hat Zeit am Freitag?",
+    "a": "Wer",
+    "o": [
+     "Was",
+     "Wann",
+     "Wie"
+    ]
+   },
+   {
+    "id": "49",
+    "k": "type",
+    "e": "Wer",
+    "v": "Wer?",
+    "tr": {
+     "ru": "Кто твой любимый певец?",
+     "en": "Who's your favourite singer?"
+    },
+    "t": "___ ist dein Lieblingssänger?",
+    "a": "Wer"
+   },
+   {
+    "id": "50",
+    "k": "pick",
+    "e": "Wer",
+    "v": "Welche?",
+    "tr": {
+     "ru": "На каких языках ты говоришь?",
+     "en": "Which languages do you speak?"
+    },
+    "t": "___ Sprachen sprichst du?",
+    "a": "Welche",
+    "o": [
+     "Wer",
+     "Wie viel",
+     "Welches"
+    ]
+   }
+  ]
+ },
  "A1.3.0": {
   "b": {
    "ru": "<p><b>Правило</b></p><p>В вопросе, на который отвечают «да» или «нет», <b>глагол</b> стоит <b>первым</b>, за ним — подлежащее: <b>Hast du</b> einen Balkon? Вопросительного слова нет. Ответ: <b>Ja</b>, + обычное предложение; <b>Nein</b>, + отрицание: nicht (не) или kein (никакой, нет).</p><div class=\"tw\"><table><tr><th>1</th><th>2</th><th>…</th><th>Antwort</th></tr><tr><td><b>Hast</b></td><td>du</td><td>einen Balkon?</td><td>Ja, ich habe einen Balkon.</td></tr><tr><td><b>Ist</b></td><td>die Wohnung</td><td>groß?</td><td>Nein, sie ist nicht groß.</td></tr><tr><td><b>Kommst</b></td><td>du</td><td>heute?</td><td>Nein, ich komme heute nicht.</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>Вопрос «да/нет» → глагол на 1-м месте: <b>Kommst</b> du?</li><li>Глагол согласуем с подлежащим: Kommst <b>du</b>? Kommt <b>er</b>?</li><li>Ja, ich … / Nein, ich … — в ответе снова обычный порядок.</li><li>Нет + существительное → kein; нет + остальное → nicht.</li></ul><p><b>Примеры</b></p><ul><li>Hast du einen Balkon? — Ja.<br><i>У тебя есть балкон? — Да.</i></li><li>Ist die Wohnung groß? — Nein, sie ist nicht groß.<br><i>Квартира большая? — Нет.</i></li><li>Sprechen Sie Deutsch?<br><i>Вы говорите по-немецки?</i></li><li>Hast du ein Auto? — Nein, ich habe kein Auto.<br><i>У тебя есть машина? — Нет.</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ <b>Du hast</b> einen Balkon? → ✓ <b>Hast du</b> einen Balkon?</li><li>✗ <b>Kommt</b> du heute? → ✓ <b>Kommst</b> du heute?</li><li>✗ Ja, ich <b>hast</b> Zeit → ✓ Ja, ich <b>habe</b> Zeit</li><li>✗ ich habe <b>nicht</b> Kinder → ✓ ich habe <b>keine</b> Kinder</li></ul>",
