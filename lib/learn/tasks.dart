@@ -64,7 +64,7 @@ Task handTask(HandRule h, HandTask t, String lang) {
       key: key,
       hid: t.id,
     ),
-    _ => Task('error', text: t.text, wrong: t.wrong.first, right: t.answer, why: why, key: key, hid: t.id),
+    _ => Task('error', text: t.text, wrong: t.wrong.first, right: t.answer, why: why, cue: cue, key: key, hid: t.id),
   };
 }
 

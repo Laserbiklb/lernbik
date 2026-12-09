@@ -358,6 +358,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
         );
       case 'error':
         out.add(_head('Tippe auf das falsche Wort', 'Нажмите на слово с ошибкой', 'Tap the wrong word'));
+        if (t.cue.isNotEmpty) out.add(_cueLine(t));
         out.add(const SizedBox(height: 14));
         out.add(
           TokenLine(
@@ -396,6 +397,25 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
     return out;
   }
 
+  /// The cue under a prompt. Handmade tasks: the translation is a hint, shown on request (and after the answer).
+  Widget _cueLine(Task t) {
+      final hidden = t.hid.isNotEmpty && !hint && !locked;
+      return Padding(
+          padding: const EdgeInsets.only(top: 6),
+          child: hidden
+              ? Align(
+                  alignment: Alignment.centerLeft,
+                  child: TextButton.icon(
+                    style: TextButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 4), visualDensity: VisualDensity.compact),
+                    onPressed: () => setState(() => hint = true),
+                    icon: const Icon(Icons.lightbulb_outline, size: 18, color: L.sign),
+                    label: Text(l('Tipp: Übersetzung', 'Подсказка: перевод', 'Hint: translation'), style: L.b(13, L.sign)),
+                  ),
+                )
+              : Text(t.cue, style: L.b(13, L.muted)),
+        );
+  }
+
   Widget _prompt(Task t) {
     final kids = <Widget>[];
     if (t.html.isNotEmpty) {
@@ -426,14 +446,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
         ),
       );
     }
-    if (t.cue.isNotEmpty) {
-      kids.add(
-        Padding(
-          padding: const EdgeInsets.only(top: 6),
-          child: Text(t.cue, style: L.b(13, L.muted)),
-        ),
-      );
-    }
+    if (t.cue.isNotEmpty) kids.add(_cueLine(t));
     if (t.exv.isNotEmpty) {
       kids.add(
         Padding(
