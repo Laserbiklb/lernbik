@@ -10075,6 +10075,3043 @@
    }
   ]
  },
+ "A1.3.0": {
+  "b": {
+   "ru": "<p><b>Правило</b></p><p>В вопросе, на который отвечают «да» или «нет», <b>глагол</b> стоит <b>первым</b>, за ним — подлежащее: <b>Hast du</b> einen Balkon? Вопросительного слова нет. Ответ: <b>Ja</b>, + обычное предложение; <b>Nein</b>, + отрицание: nicht (не) или kein (никакой, нет).</p><div class=\"tw\"><table><tr><th>1</th><th>2</th><th>…</th><th>Antwort</th></tr><tr><td><b>Hast</b></td><td>du</td><td>einen Balkon?</td><td>Ja, ich habe einen Balkon.</td></tr><tr><td><b>Ist</b></td><td>die Wohnung</td><td>groß?</td><td>Nein, sie ist nicht groß.</td></tr><tr><td><b>Kommst</b></td><td>du</td><td>heute?</td><td>Nein, ich komme heute nicht.</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>Вопрос «да/нет» → глагол на 1-м месте: <b>Kommst</b> du?</li><li>Глагол согласуем с подлежащим: Kommst <b>du</b>? Kommt <b>er</b>?</li><li>Ja, ich … / Nein, ich … — в ответе снова обычный порядок.</li><li>Нет + существительное → kein; нет + остальное → nicht.</li></ul><p><b>Примеры</b></p><ul><li>Hast du einen Balkon? — Ja.<br><i>У тебя есть балкон? — Да.</i></li><li>Ist die Wohnung groß? — Nein, sie ist nicht groß.<br><i>Квартира большая? — Нет.</i></li><li>Sprechen Sie Deutsch?<br><i>Вы говорите по-немецки?</i></li><li>Hast du ein Auto? — Nein, ich habe kein Auto.<br><i>У тебя есть машина? — Нет.</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ <b>Du hast</b> einen Balkon? → ✓ <b>Hast du</b> einen Balkon?</li><li>✗ <b>Kommt</b> du heute? → ✓ <b>Kommst</b> du heute?</li><li>✗ Ja, ich <b>hast</b> Zeit → ✓ Ja, ich <b>habe</b> Zeit</li><li>✗ ich habe <b>nicht</b> Kinder → ✓ ich habe <b>keine</b> Kinder</li></ul>",
+   "de": "<p><b>Regel</b></p><p>Ja/Nein-Fragen: <b>Verb</b> auf Position 1, dann Subjekt: Hast du einen Balkon? Antwort: <b>Ja</b>, + Satz; <b>Nein</b>, + nicht / kein.</p><div class=\"tw\"><table><tr><th>1</th><th>2</th><th>…</th><th>Antwort</th></tr><tr><td><b>Hast</b></td><td>du</td><td>einen Balkon?</td><td>Ja, ich habe einen Balkon.</td></tr><tr><td><b>Ist</b></td><td>die Wohnung</td><td>groß?</td><td>Nein, sie ist nicht groß.</td></tr><tr><td><b>Kommst</b></td><td>du</td><td>heute?</td><td>Nein, ich komme heute nicht.</td></tr></table></div><p><b>Einfach gesagt</b></p><ul><li><b>Verb</b> vorn: Kommst du?</li><li>Verb passt zum Subjekt.</li><li>Antwort mit normaler Wortstellung.</li><li>Nomen → kein, sonst → nicht.</li></ul><p><b>Beispiele</b></p><ul><li>Hast du einen Balkon? — Ja.</li><li>Ist die Wohnung groß? — Nein, sie ist nicht groß.</li><li>Sprechen Sie Deutsch?</li><li>Hast du ein Auto? — Nein, ich habe kein Auto.</li></ul><p><b>Typischer Fehler</b></p><ul><li>✗ <b>Du hast</b> einen Balkon? → ✓ <b>Hast du</b> einen Balkon?</li><li>✗ <b>Kommt</b> du heute? → ✓ <b>Kommst</b> du heute?</li><li>✗ Ja, ich <b>hast</b> Zeit → ✓ Ja, ich <b>habe</b> Zeit</li><li>✗ ich habe <b>nicht</b> Kinder → ✓ ich habe <b>keine</b> Kinder</li></ul>",
+   "en": "<p><b>Rule</b></p><p>In a question answered with \"yes\" or \"no\", the <b>verb</b> comes <b>first</b>, then the subject: <b>Hast du</b> einen Balkon? There's no question word. The answer: <b>Ja</b>, + a normal sentence; <b>Nein</b>, + a negative: nicht (not) or kein (no).</p><div class=\"tw\"><table><tr><th>1</th><th>2</th><th>…</th><th>Antwort</th></tr><tr><td><b>Hast</b></td><td>du</td><td>einen Balkon?</td><td>Ja, ich habe einen Balkon.</td></tr><tr><td><b>Ist</b></td><td>die Wohnung</td><td>groß?</td><td>Nein, sie ist nicht groß.</td></tr><tr><td><b>Kommst</b></td><td>du</td><td>heute?</td><td>Nein, ich komme heute nicht.</td></tr></table></div><p><b>Put simply</b></p><ul><li>Yes/no question → verb in position 1: <b>Kommst</b> du?</li><li>Match the verb to the subject: Kommst <b>du</b>? Kommt <b>er</b>?</li><li>Ja, ich … / Nein, ich … — the answer has normal word order.</li><li>No + noun → kein; no + anything else → nicht.</li></ul><p><b>Examples</b></p><ul><li>Hast du einen Balkon? — Ja.<br><i>Do you have a balcony? — Yes.</i></li><li>Ist die Wohnung groß? — Nein, sie ist nicht groß.<br><i>Is the flat big? — No, it isn't.</i></li><li>Sprechen Sie Deutsch?<br><i>Do you speak German?</i></li><li>Hast du ein Auto? — Nein, ich habe kein Auto.<br><i>Do you have a car? — No, I don't.</i></li></ul><p><b>Common mistake</b></p><ul><li>✗ <b>Du hast</b> einen Balkon? → ✓ <b>Hast du</b> einen Balkon?</li><li>✗ <b>Kommt</b> du heute? → ✓ <b>Kommst</b> du heute?</li><li>✗ Ja, ich <b>hast</b> Zeit → ✓ Ja, ich <b>habe</b> Zeit</li><li>✗ ich habe <b>nicht</b> Kinder → ✓ ich habe <b>keine</b> Kinder</li></ul>"
+  },
+  "ex": "Hast du einen Balkon? — Ja. / Nein.",
+  "els": {
+   "Verb": {
+    "ru": "В вопросе «да/нет» <b>глагол</b> (Verb) стоит на 1-м месте, сразу за ним подлежащее: <b>Hast</b> du einen Balkon?",
+    "de": "<b>Verb</b> auf Position 1, dann Subjekt: Hast du einen Balkon?",
+    "en": "In a yes/no question the <b>verb</b> (Verb) comes first, then the subject: <b>Hast</b> du einen Balkon?"
+   },
+   "Ja": {
+    "ru": "Ответ «да» → <b>Ja</b>, + обычное предложение: Ja, ich habe einen Balkon.",
+    "de": "Antwort <b>Ja</b>, + Aussagesatz: Ja, ich habe einen Balkon.",
+    "en": "A \"yes\" answer → <b>Ja</b>, + a normal statement: Ja, ich habe einen Balkon."
+   },
+   "Nein": {
+    "ru": "Ответ «нет» → <b>Nein</b>, + отрицание nicht / kein: Nein, ich habe keinen Balkon.",
+    "de": "<b>Nein</b>, + nicht / kein: Nein, ich habe keinen Balkon.",
+    "en": "A \"no\" answer → <b>Nein</b>, + nicht / kein: Nein, ich habe keinen Balkon."
+   }
+  },
+  "tasks": [
+   {
+    "id": "1",
+    "k": "pick",
+    "e": "Verb",
+    "v": "Verb vorn",
+    "tr": {
+     "ru": "У тебя есть балкон?",
+     "en": "Do you have a balcony?"
+    },
+    "t": "___ du einen Balkon?",
+    "a": "Hast",
+    "o": [
+     "Du hast",
+     "Habe",
+     "Hat"
+    ]
+   },
+   {
+    "id": "2",
+    "k": "pick",
+    "e": "Verb",
+    "v": "Verb vorn",
+    "tr": {
+     "ru": "Вы из Польши?",
+     "en": "Are you from Poland?"
+    },
+    "t": "___ Sie aus Polen?",
+    "a": "Kommen",
+    "o": [
+     "Sie kommen",
+     "Kommt",
+     "Kommst"
+    ]
+   },
+   {
+    "id": "3",
+    "k": "order",
+    "e": "Verb",
+    "v": "Verb vorn",
+    "tr": {
+     "ru": "Ты — немецкий — говорить? — Ты говоришь по-немецки?",
+     "en": "You — German — speak? — Do you speak German?"
+    },
+    "c": "du — Deutsch — sprechen?",
+    "a": "Sprichst du Deutsch?"
+   },
+   {
+    "id": "4",
+    "k": "type",
+    "e": "Verb",
+    "v": "Verb vorn",
+    "tr": {
+     "ru": "Ты женат / замужем?",
+     "en": "Are you married?"
+    },
+    "t": "___ du verheiratet? (sein)",
+    "a": "Bist"
+   },
+   {
+    "id": "5",
+    "k": "error",
+    "e": "Verb",
+    "v": "Verb vorn",
+    "tr": {
+     "ru": "Ты живёшь в Люнебурге? — Да.",
+     "en": "Do you live in Lüneburg? — Yes."
+    },
+    "t": "Wohnst du in Lüneburg? — Ja, ich wohnst in Lüneburg.",
+    "o": [
+     "wohnst"
+    ],
+    "a": "wohne"
+   },
+   {
+    "id": "6",
+    "k": "pick",
+    "e": "Verb",
+    "v": "Verb vorn",
+    "tr": {
+     "ru": "Квартира большая?",
+     "en": "Is the flat big?"
+    },
+    "t": "___ die Wohnung groß?",
+    "a": "Ist",
+    "o": [
+     "Sind",
+     "Bist",
+     "Die Wohnung ist"
+    ]
+   },
+   {
+    "id": "7",
+    "k": "order",
+    "e": "Verb",
+    "v": "Verb vorn",
+    "tr": {
+     "ru": "Вы — дети — иметь? — У вас есть дети?",
+     "en": "You (all) — children — have? — Do you have children?"
+    },
+    "c": "ihr — Kinder — haben?",
+    "a": "Habt ihr Kinder?"
+   },
+   {
+    "id": "8",
+    "k": "type",
+    "e": "Verb",
+    "v": "Verb vorn",
+    "tr": {
+     "ru": "Он работает в Гамбурге?",
+     "en": "Does he work in Hamburg?"
+    },
+    "t": "___ er in Hamburg? (arbeiten)",
+    "a": "Arbeitet"
+   },
+   {
+    "id": "9",
+    "k": "pick",
+    "e": "Verb",
+    "v": "Verb vorn",
+    "tr": {
+     "ru": "Ты пьёшь кофе?",
+     "en": "Do you drink coffee?"
+    },
+    "t": "___ du Kaffee?",
+    "a": "Trinkst",
+    "o": [
+     "Du trinkst",
+     "Trinkt",
+     "Trinke"
+    ]
+   },
+   {
+    "id": "10",
+    "k": "order",
+    "e": "Verb",
+    "v": "Verb vorn",
+    "tr": {
+     "ru": "Кухня — современная — быть? — Кухня современная?",
+     "en": "The kitchen — modern — be? — Is the kitchen modern?"
+    },
+    "c": "die Küche — modern — sein?",
+    "a": "Ist die Küche modern?"
+   },
+   {
+    "id": "11",
+    "k": "error",
+    "e": "Verb",
+    "v": "Verb vorn",
+    "tr": {
+     "ru": "Ты сегодня придёшь?",
+     "en": "Are you coming today?"
+    },
+    "t": "Kommt du heute?",
+    "o": [
+     "Kommt"
+    ],
+    "a": "Kommst"
+   },
+   {
+    "id": "12",
+    "k": "pick",
+    "e": "Verb",
+    "v": "Verb vorn",
+    "tr": {
+     "ru": "У вас есть время?",
+     "en": "Do you (all) have time?"
+    },
+    "t": "___ ihr Zeit?",
+    "a": "Habt",
+    "o": [
+     "Hast",
+     "Ihr habt",
+     "Haben ihr"
+    ]
+   },
+   {
+    "id": "13",
+    "k": "type",
+    "e": "Verb",
+    "v": "Verb vorn",
+    "tr": {
+     "ru": "Вы господин Вебер?",
+     "en": "Are you Mr Weber?"
+    },
+    "t": "___ Sie Herr Weber? (sein)",
+    "a": "Sind"
+   },
+   {
+    "id": "14",
+    "k": "order",
+    "e": "Verb",
+    "v": "Verb vorn",
+    "tr": {
+     "ru": "Комната — светлая — быть? — Комната светлая?",
+     "en": "The room — bright — be? — Is the room bright?"
+    },
+    "c": "das Zimmer — hell — sein?",
+    "a": "Ist das Zimmer hell?"
+   },
+   {
+    "id": "15",
+    "k": "pick",
+    "e": "Verb",
+    "v": "Verb vorn",
+    "tr": {
+     "ru": "Этот автобус идёт в Люнебург?",
+     "en": "Does the bus go to Lüneburg?"
+    },
+    "t": "___ der Bus nach Lüneburg?",
+    "a": "Fährt",
+    "o": [
+     "Der Bus fährt",
+     "Fahrt",
+     "Fahren"
+    ]
+   },
+   {
+    "id": "16",
+    "k": "type",
+    "e": "Verb",
+    "v": "Verb vorn",
+    "tr": {
+     "ru": "Ты любишь готовить?",
+     "en": "Do you like cooking?"
+    },
+    "t": "___ du gern? (kochen)",
+    "a": "Kochst"
+   },
+   {
+    "id": "17",
+    "k": "pick",
+    "e": "Verb",
+    "v": "Verb vorn",
+    "tr": {
+     "ru": "Мы сегодня пишем тест?",
+     "en": "Are we doing a test today?"
+    },
+    "t": "___ wir heute einen Test?",
+    "a": "Schreiben",
+    "o": [
+     "Wir schreiben",
+     "Schreibt",
+     "Schreibst"
+    ]
+   },
+   {
+    "id": "18",
+    "k": "error",
+    "e": "Verb",
+    "v": "Verb vorn",
+    "tr": {
+     "ru": "У вас есть машина?",
+     "en": "Do you (all) have a car?"
+    },
+    "t": "Hat ihr ein Auto?",
+    "o": [
+     "Hat"
+    ],
+    "a": "Habt"
+   },
+   {
+    "id": "19",
+    "k": "pick",
+    "e": "Ja",
+    "v": "Ja + Satz",
+    "tr": {
+     "ru": "У тебя есть сад? — Да, есть.",
+     "en": "Do you have a garden? — Yes, I have a garden."
+    },
+    "t": "Hast du einen Garten? — Ja, ich ___ einen Garten.",
+    "a": "habe",
+    "o": [
+     "hast",
+     "hat",
+     "haben"
+    ]
+   },
+   {
+    "id": "20",
+    "k": "pick",
+    "e": "Ja",
+    "v": "Ja + Satz",
+    "tr": {
+     "ru": "Это твоя машина? — Да, моя.",
+     "en": "Is that your car? — Yes, that's my car."
+    },
+    "t": "Ist das dein Auto? — ___, das ist mein Auto.",
+    "a": "Ja",
+    "o": [
+     "Nein",
+     "Doch",
+     "Kein"
+    ]
+   },
+   {
+    "id": "21",
+    "k": "type",
+    "e": "Ja",
+    "v": "Ja + Satz",
+    "tr": {
+     "ru": "Вы здесь живёте? — Да.",
+     "en": "Do you live here? — Yes, I live here."
+    },
+    "t": "Wohnen Sie hier? — Ja, ich ___ hier. (wohnen)",
+    "a": "wohne"
+   },
+   {
+    "id": "22",
+    "k": "error",
+    "e": "Ja",
+    "v": "Ja + Satz",
+    "tr": {
+     "ru": "Ты устал? — Да, устал.",
+     "en": "Are you tired? — Yes, I'm tired."
+    },
+    "t": "Bist du müde? — Ja, ich bist müde.",
+    "o": [
+     "bist"
+    ],
+    "a": "bin"
+   },
+   {
+    "id": "23",
+    "k": "order",
+    "e": "Ja",
+    "v": "Ja + Satz",
+    "tr": {
+     "ru": "Вы говорите по-английски? — да — я — английский — говорить. — Да, я говорю по-английски.",
+     "en": "Do you speak English? — yes — I — English — speak. — Yes, I speak English."
+    },
+    "c": "Sprechen Sie Englisch? — ja — ich — Englisch — sprechen",
+    "a": "Ja, ich spreche Englisch."
+   },
+   {
+    "id": "24",
+    "k": "pick",
+    "e": "Ja",
+    "v": "Ja + Satz",
+    "tr": {
+     "ru": "Вы голодны? — Да, мы голодны.",
+     "en": "Are you hungry? — Yes, we're hungry."
+    },
+    "t": "Habt ihr Hunger? — Ja, wir ___ Hunger.",
+    "a": "haben",
+    "o": [
+     "habt",
+     "hat",
+     "habe"
+    ]
+   },
+   {
+    "id": "25",
+    "k": "type",
+    "e": "Ja",
+    "v": "Ja + Satz",
+    "tr": {
+     "ru": "Квартира дорогая? — Да, дорогая.",
+     "en": "Is the flat expensive? — Yes, it's expensive."
+    },
+    "t": "Ist die Wohnung teuer? — Ja, ___ ist teuer. (die Wohnung → …)",
+    "a": "sie"
+   },
+   {
+    "id": "26",
+    "k": "order",
+    "e": "Ja",
+    "v": "Ja + Satz",
+    "tr": {
+     "ru": "Пойдёшь с нами? — да — я — охотно — пойти. — Да, с удовольствием пойду.",
+     "en": "Are you coming along? — yes — I — gladly — come along. — Yes, I'd love to come along."
+    },
+    "c": "Kommst du mit? — ja — ich — gern — mitkommen",
+    "a": "Ja, ich komme gern mit."
+   },
+   {
+    "id": "27",
+    "k": "error",
+    "e": "Ja",
+    "v": "Ja + Satz",
+    "tr": {
+     "ru": "У тебя есть время? — Да, есть.",
+     "en": "Do you have time? — Yes, I have time."
+    },
+    "t": "Hast du Zeit? — Ja, ich hast Zeit.",
+    "o": [
+     "hast"
+    ],
+    "a": "habe"
+   },
+   {
+    "id": "28",
+    "k": "pick",
+    "e": "Ja",
+    "v": "Ja + Satz",
+    "tr": {
+     "ru": "Анна здесь работает? — Да.",
+     "en": "Does Anna work here? — Yes, she works here."
+    },
+    "t": "Arbeitet Anna hier? — Ja, sie ___ hier.",
+    "a": "arbeitet",
+    "o": [
+     "arbeite",
+     "arbeiten",
+     "arbeitest"
+    ]
+   },
+   {
+    "id": "29",
+    "k": "type",
+    "e": "Ja",
+    "v": "Ja + Satz",
+    "tr": {
+     "ru": "Ты студентка? — Да.",
+     "en": "Are you a student? — Yes, I'm a student."
+    },
+    "t": "Bist du Studentin? — Ja, ich ___ Studentin. (sein)",
+    "a": "bin"
+   },
+   {
+    "id": "30",
+    "k": "order",
+    "e": "Ja",
+    "v": "Ja + Satz",
+    "tr": {
+     "ru": "Ванная большая? — да — она — большая — быть. — Да, большая.",
+     "en": "Is the bathroom big? — yes — it — big — be. — Yes, it's big."
+    },
+    "c": "Ist das Bad groß? — ja — es — groß — sein",
+    "a": "Ja, es ist groß."
+   },
+   {
+    "id": "31",
+    "k": "pick",
+    "e": "Ja",
+    "v": "Ja + Satz",
+    "tr": {
+     "ru": "Вы едете в Берлин? — Да.",
+     "en": "Are you going to Berlin? — Yes, we are."
+    },
+    "t": "Fahrt ihr nach Berlin? — Ja, wir ___ nach Berlin.",
+    "a": "fahren",
+    "o": [
+     "fahrt",
+     "fährt",
+     "fahre"
+    ]
+   },
+   {
+    "id": "32",
+    "k": "type",
+    "e": "Ja",
+    "v": "Ja + Satz",
+    "tr": {
+     "ru": "У вас назначено? — Да, на десять.",
+     "en": "Do you have an appointment? — Yes, at ten."
+    },
+    "t": "Haben Sie einen Termin? — ___, um zehn Uhr.",
+    "a": "Ja"
+   },
+   {
+    "id": "33",
+    "k": "pick",
+    "e": "Ja",
+    "v": "Ja + Satz",
+    "tr": {
+     "ru": "Ты знаешь Тома? — Да, знаю.",
+     "en": "Do you know Tom? — Yes, I know him."
+    },
+    "t": "Kennst du Tom? — Ja, ich ___ ihn.",
+    "a": "kenne",
+    "o": [
+     "kennst",
+     "kennt",
+     "kennen"
+    ]
+   },
+   {
+    "id": "34",
+    "k": "pick",
+    "e": "Nein",
+    "v": "Nein + nicht",
+    "tr": {
+     "ru": "Ты живёшь в Гамбурге? — Нет.",
+     "en": "Do you live in Hamburg? — No, I don't live in Hamburg."
+    },
+    "t": "Wohnst du in Hamburg? — Nein, ich wohne ___ in Hamburg.",
+    "a": "nicht",
+    "o": [
+     "kein",
+     "keine",
+     "nein"
+    ]
+   },
+   {
+    "id": "35",
+    "k": "pick",
+    "e": "Nein",
+    "v": "Nein + kein",
+    "tr": {
+     "ru": "У тебя есть машина? — Нет.",
+     "en": "Do you have a car? — No, I don't have a car."
+    },
+    "t": "Hast du ein Auto? — Nein, ich habe ___ Auto.",
+    "a": "kein",
+    "o": [
+     "nicht",
+     "keine",
+     "keinen"
+    ]
+   },
+   {
+    "id": "36",
+    "k": "type",
+    "e": "Nein",
+    "v": "Nein + nicht",
+    "tr": {
+     "ru": "Квартира большая? — Нет, не большая.",
+     "en": "Is the flat big? — No, it isn't big."
+    },
+    "t": "Ist die Wohnung groß? — Nein, sie ist ___ groß.",
+    "a": "nicht"
+   },
+   {
+    "id": "37",
+    "k": "error",
+    "e": "Nein",
+    "v": "Nein + kein",
+    "tr": {
+     "ru": "У тебя есть дети? — Нет.",
+     "en": "Do you have children? — No, I don't have any children."
+    },
+    "t": "Hast du Kinder? — Nein, ich habe nicht Kinder.",
+    "o": [
+     "nicht"
+    ],
+    "a": "keine"
+   },
+   {
+    "id": "38",
+    "k": "order",
+    "e": "Nein",
+    "v": "Nein + nicht",
+    "tr": {
+     "ru": "Ты придёшь сегодня? — нет — я — сегодня — не — прийти. — Нет, сегодня я не приду.",
+     "en": "Are you coming today? — no — I — today — not — come. — No, I'm not coming today."
+    },
+    "c": "Kommst du heute? — nein — ich — heute — nicht — kommen",
+    "a": "Nein, ich komme heute nicht."
+   },
+   {
+    "id": "39",
+    "k": "pick",
+    "e": "Nein",
+    "v": "Nein",
+    "tr": {
+     "ru": "Вы госпожа Мюллер? — Нет, я госпожа Шульц.",
+     "en": "Are you Mrs Müller? — No, I'm Mrs Schulz."
+    },
+    "t": "Sind Sie Frau Müller? — ___, ich bin Frau Schulz.",
+    "a": "Nein",
+    "o": [
+     "Ja",
+     "Doch",
+     "Nicht"
+    ]
+   },
+   {
+    "id": "40",
+    "k": "type",
+    "e": "Nein",
+    "v": "Nein + kein",
+    "tr": {
+     "ru": "У тебя есть балкон? — Нет.",
+     "en": "Do you have a balcony? — No, I don't have a balcony."
+    },
+    "t": "Hast du einen Balkon? — Nein, ich habe ___ Balkon. (kein)",
+    "a": "keinen"
+   },
+   {
+    "id": "41",
+    "k": "error",
+    "e": "Nein",
+    "v": "Nein + nicht",
+    "tr": {
+     "ru": "Ты хорошо играешь в теннис? — Нет, не хорошо.",
+     "en": "Do you play tennis well? — No, not well."
+    },
+    "t": "Spielst du gut Tennis? — Nein, ich spiele kein gut.",
+    "o": [
+     "kein"
+    ],
+    "a": "nicht"
+   },
+   {
+    "id": "42",
+    "k": "order",
+    "e": "Nein",
+    "v": "Nein + kein",
+    "tr": {
+     "ru": "Здесь есть лифт? — нет — есть — нет лифта. — Нет, лифта нет.",
+     "en": "Is there a lift here? — no — there is — no lift. — No, there's no lift."
+    },
+    "c": "Gibt es hier einen Aufzug? — nein — es gibt — keinen Aufzug",
+    "a": "Nein, es gibt keinen Aufzug."
+   },
+   {
+    "id": "43",
+    "k": "pick",
+    "e": "Nein",
+    "v": "Nein + nicht",
+    "tr": {
+     "ru": "Это дорого? — Нет, недорого.",
+     "en": "Is that expensive? — No, it isn't expensive."
+    },
+    "t": "Ist das teuer? — Nein, das ist ___ teuer.",
+    "a": "nicht",
+    "o": [
+     "kein",
+     "keine",
+     "nichts"
+    ]
+   },
+   {
+    "id": "44",
+    "k": "type",
+    "e": "Nein",
+    "v": "Nein",
+    "tr": {
+     "ru": "Ты сегодня работаешь? — Нет, у меня выходной.",
+     "en": "Are you working today? — No, I'm off today."
+    },
+    "t": "Arbeitest du heute? — ___, heute habe ich frei.",
+    "a": "Nein"
+   },
+   {
+    "id": "45",
+    "k": "pick",
+    "e": "Nein",
+    "v": "Nein + kein",
+    "tr": {
+     "ru": "Ты пьёшь кофе? — Нет.",
+     "en": "Do you drink coffee? — No, I don't drink coffee."
+    },
+    "t": "Trinkst du Kaffee? — Nein, ich trinke ___ Kaffee.",
+    "a": "keinen",
+    "o": [
+     "nicht",
+     "kein",
+     "keine"
+    ]
+   },
+   {
+    "id": "46",
+    "k": "order",
+    "e": "Nein",
+    "v": "Nein + nicht",
+    "tr": {
+     "ru": "Ты устал? — нет — я — не — устал — быть. — Нет, я не устал.",
+     "en": "Are you tired? — no — I — not — tired — be. — No, I'm not tired."
+    },
+    "c": "Bist du müde? — nein — ich — nicht — müde — sein",
+    "a": "Nein, ich bin nicht müde."
+   },
+   {
+    "id": "47",
+    "k": "error",
+    "e": "Nein",
+    "v": "Nein + kein",
+    "tr": {
+     "ru": "У вас есть сад? — Нет.",
+     "en": "Do you have a garden? — No, we don't."
+    },
+    "t": "Habt ihr einen Garten? — Nein, wir haben keine Garten.",
+    "o": [
+     "keine"
+    ],
+    "a": "keinen"
+   },
+   {
+    "id": "48",
+    "k": "pick",
+    "e": "Nein",
+    "v": "Nein + nicht",
+    "tr": {
+     "ru": "Том пойдёт с нами? — Нет.",
+     "en": "Is Tom coming along? — No, he isn't."
+    },
+    "t": "Kommt Tom mit? — Nein, er kommt ___ mit.",
+    "a": "nicht",
+    "o": [
+     "kein",
+     "keine",
+     "nein"
+    ]
+   },
+   {
+    "id": "49",
+    "k": "type",
+    "e": "Nein",
+    "v": "Nein + kein",
+    "tr": {
+     "ru": "У тебя есть кошка? — Нет.",
+     "en": "Do you have a cat? — No, I don't have a cat."
+    },
+    "t": "Hast du eine Katze? — Nein, ich habe ___ Katze. (kein)",
+    "a": "keine"
+   },
+   {
+    "id": "50",
+    "k": "pick",
+    "e": "Nein",
+    "v": "Nein + nicht",
+    "tr": {
+     "ru": "Комната свободна? — Нет.",
+     "en": "Is the room free? — No, it isn't."
+    },
+    "t": "Ist das Zimmer frei? — Nein, es ist ___ frei.",
+    "a": "nicht",
+    "o": [
+     "kein",
+     "keine",
+     "nichts"
+    ]
+   }
+  ]
+ },
+ "A1.3.1": {
+  "b": {
+   "ru": "<p><b>Правило</b></p><p>Akkusativ — это дополнение, отвечает на <b>Was?</b> / Wen? (что? кого?). Он нужен после haben, brauchen, kaufen, suchen, nehmen, finden, sehen … Меняется <b>только мужской род</b>: der → <b>den</b>, ein → <b>einen</b>. die, das и множественное число не меняются.</p><div class=\"tw\"><table><tr><th></th><th>Nominativ</th><th>Akkusativ</th></tr><tr><td>der</td><td>der / ein Tisch</td><td><b>den</b> / <b>einen</b> Tisch</td></tr><tr><td>die</td><td>die / eine Lampe</td><td>die / <b>eine</b> Lampe</td></tr><tr><td>das</td><td>das / ein Sofa</td><td>das / ein Sofa</td></tr><tr><td>Plural</td><td>die Stühle</td><td>die Stühle</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>Кто/что делает? → Nominativ: <b>Der</b> Tisch ist neu.</li><li>Что? кого? → Akkusativ: Ich kaufe <b>den</b> Tisch.</li><li>Только der-слова: der → den, ein → einen.</li><li>die, das, мн. ч. — как в Nominativ.</li></ul><p><b>Примеры</b></p><ul><li>Ich brauche einen Tisch.<br><i>Мне нужен стол.</i></li><li>Ich nehme den Stuhl.<br><i>Я возьму стул.</i></li><li>Ich kaufe eine Lampe.<br><i>Я покупаю лампу.</i></li><li>Wir haben ein Sofa.<br><i>У нас есть диван.</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ Ich finde <b>der</b> Stuhl schön → ✓ <b>den</b> Stuhl</li><li>✗ Ich habe <b>ein</b> Bruder → ✓ <b>einen</b> Bruder</li><li>✗ <b>einen</b> Fahrrad (das) → ✓ <b>ein</b> Fahrrad</li><li>✗ <b>Wer</b> suchst du? → ✓ <b>Wen</b> suchst du?</li></ul>",
+   "de": "<p><b>Regel</b></p><p>Der Akkusativ antwortet auf <b>Was?</b> / Wen? (nach haben, brauchen, kaufen, suchen, nehmen, finden …). Nur maskulin ändert sich: der → <b>den</b>, ein → <b>einen</b>.</p><div class=\"tw\"><table><tr><th></th><th>Nominativ</th><th>Akkusativ</th></tr><tr><td>der</td><td>der / ein Tisch</td><td><b>den</b> / <b>einen</b> Tisch</td></tr><tr><td>die</td><td>die / eine Lampe</td><td>die / <b>eine</b> Lampe</td></tr><tr><td>das</td><td>das / ein Sofa</td><td>das / ein Sofa</td></tr><tr><td>Plural</td><td>die Stühle</td><td>die Stühle</td></tr></table></div><p><b>Einfach gesagt</b></p><ul><li>Subjekt → Nominativ.</li><li>Was? Wen? → Akkusativ.</li><li>der → den, ein → einen.</li><li>die, das, Plural bleiben.</li></ul><p><b>Beispiele</b></p><ul><li>Ich brauche einen Tisch.</li><li>Ich nehme den Stuhl.</li><li>Ich kaufe eine Lampe.</li><li>Wir haben ein Sofa.</li></ul><p><b>Typischer Fehler</b></p><ul><li>✗ Ich finde <b>der</b> Stuhl schön → ✓ <b>den</b> Stuhl</li><li>✗ Ich habe <b>ein</b> Bruder → ✓ <b>einen</b> Bruder</li><li>✗ <b>einen</b> Fahrrad → ✓ <b>ein</b> Fahrrad</li><li>✗ <b>Wer</b> suchst du? → ✓ <b>Wen</b> suchst du?</li></ul>",
+   "en": "<p><b>Rule</b></p><p>The accusative is the object; it answers <b>Was?</b> / Wen? (what? whom?). You need it after haben, brauchen, kaufen, suchen, nehmen, finden, sehen … <b>Only the masculine</b> changes: der → <b>den</b>, ein → <b>einen</b>. die, das and the plural stay the same.</p><div class=\"tw\"><table><tr><th></th><th>Nominativ</th><th>Akkusativ</th></tr><tr><td>der</td><td>der / ein Tisch</td><td><b>den</b> / <b>einen</b> Tisch</td></tr><tr><td>die</td><td>die / eine Lampe</td><td>die / <b>eine</b> Lampe</td></tr><tr><td>das</td><td>das / ein Sofa</td><td>das / ein Sofa</td></tr><tr><td>Plural</td><td>die Stühle</td><td>die Stühle</td></tr></table></div><p><b>Put simply</b></p><ul><li>Who/what does it? → nominative: <b>Der</b> Tisch ist neu.</li><li>What? whom? → accusative: Ich kaufe <b>den</b> Tisch.</li><li>Only der-words: der → den, ein → einen.</li><li>die, das, plural — same as nominative.</li></ul><p><b>Examples</b></p><ul><li>Ich brauche einen Tisch.<br><i>I need a table.</i></li><li>Ich nehme den Stuhl.<br><i>I'll take the chair.</i></li><li>Ich kaufe eine Lampe.<br><i>I'm buying a lamp.</i></li><li>Wir haben ein Sofa.<br><i>We have a sofa.</i></li></ul><p><b>Common mistake</b></p><ul><li>✗ Ich finde <b>der</b> Stuhl schön → ✓ <b>den</b> Stuhl</li><li>✗ Ich habe <b>ein</b> Bruder → ✓ <b>einen</b> Bruder</li><li>✗ <b>einen</b> Fahrrad (das) → ✓ <b>ein</b> Fahrrad</li><li>✗ <b>Wer</b> suchst du? → ✓ <b>Wen</b> suchst du?</li></ul>"
+  },
+  "ex": "Ich brauche einen Tisch.",
+  "els": {
+   "den": {
+    "ru": "Мужской род в Akkusativ: der → <b>den</b>: Ich nehme <b>den</b> Tisch.",
+    "de": "Maskulin: der → <b>den</b>.",
+    "en": "Masculine in the accusative: der → <b>den</b>: Ich nehme <b>den</b> Tisch."
+   },
+   "einen": {
+    "ru": "ein (мужской род) → <b>einen</b>: Ich brauche <b>einen</b> Stuhl.",
+    "de": "ein (maskulin) → <b>einen</b>.",
+    "en": "ein (masculine) → <b>einen</b>: Ich brauche <b>einen</b> Stuhl."
+   },
+   "eine": {
+    "ru": "die / das / множественное — <b>без изменений</b>: Ich kaufe die Lampe, <b>eine</b> Lampe, das Sofa, ein Sofa.",
+    "de": "die / das / Plural bleiben: die Lampe, <b>eine</b> Lampe, ein Sofa.",
+    "en": "die / das / plural — <b>no change</b>: Ich kaufe die Lampe, <b>eine</b> Lampe, das Sofa, ein Sofa."
+   },
+   "Was": {
+    "ru": "Akkusativ — дополнение: <b>Was</b>? / Wen? После haben, brauchen, kaufen, suchen, nehmen, finden …",
+    "de": "Akkusativ antwortet auf <b>Was</b>? / Wen? (haben, brauchen, kaufen …)",
+    "en": "The accusative is the object: <b>Was</b>? / Wen? After haben, brauchen, kaufen, suchen, nehmen, finden …"
+   }
+  },
+  "tasks": [
+   {
+    "id": "1",
+    "k": "pick",
+    "e": "den",
+    "v": "der → den",
+    "tr": {
+     "ru": "Я покупаю этот стол.",
+     "en": "I'm buying the table."
+    },
+    "t": "Ich kaufe ___ Tisch.",
+    "a": "den",
+    "o": [
+     "der",
+     "dem",
+     "die"
+    ]
+   },
+   {
+    "id": "2",
+    "k": "pick",
+    "e": "den",
+    "v": "der → den",
+    "tr": {
+     "ru": "Мы берём этот шкаф.",
+     "en": "We'll take the wardrobe."
+    },
+    "t": "Wir nehmen ___ Schrank.",
+    "a": "den",
+    "o": [
+     "der",
+     "dem",
+     "das"
+    ]
+   },
+   {
+    "id": "3",
+    "k": "type",
+    "e": "den",
+    "v": "der → den",
+    "tr": {
+     "ru": "Ты видишь собаку?",
+     "en": "Can you see the dog?"
+    },
+    "t": "Siehst du ___ Hund? (der)",
+    "a": "den"
+   },
+   {
+    "id": "4",
+    "k": "error",
+    "e": "den",
+    "v": "der → den",
+    "tr": {
+     "ru": "Мне очень нравится этот стул.",
+     "en": "I think the chair is really nice."
+    },
+    "t": "Ich finde der Stuhl sehr schön.",
+    "o": [
+     "der"
+    ],
+    "a": "den"
+   },
+   {
+    "id": "5",
+    "k": "pick",
+    "e": "den",
+    "v": "der → den",
+    "tr": {
+     "ru": "Он ищет ключ.",
+     "en": "He's looking for the key."
+    },
+    "t": "Er sucht ___ Schlüssel.",
+    "a": "den",
+    "o": [
+     "der",
+     "dem",
+     "des"
+    ]
+   },
+   {
+    "id": "6",
+    "k": "order",
+    "e": "den",
+    "v": "der → den",
+    "tr": {
+     "ru": "Я — холодильник — нуждаться. — Мне нужен холодильник.",
+     "en": "I — the fridge — need. — I need the fridge."
+    },
+    "c": "ich — der Kühlschrank — brauchen",
+    "a": "Ich brauche den Kühlschrank."
+   },
+   {
+    "id": "7",
+    "k": "type",
+    "e": "den",
+    "v": "der → den",
+    "tr": {
+     "ru": "Как тебе ковёр?",
+     "en": "What do you think of the carpet?"
+    },
+    "t": "Wie findest du ___ Teppich? (der)",
+    "a": "den"
+   },
+   {
+    "id": "8",
+    "k": "error",
+    "e": "den",
+    "v": "der → den",
+    "tr": {
+     "ru": "Ты знаешь того мужчину?",
+     "en": "Do you know the man over there?"
+    },
+    "t": "Kennst du der Mann dort?",
+    "o": [
+     "der"
+    ],
+    "a": "den"
+   },
+   {
+    "id": "9",
+    "k": "pick",
+    "e": "den",
+    "v": "der → den",
+    "tr": {
+     "ru": "Я пью кофе без сахара.",
+     "en": "I drink the coffee without sugar."
+    },
+    "t": "Ich trinke ___ Kaffee ohne Zucker.",
+    "a": "den",
+    "o": [
+     "der",
+     "dem",
+     "die"
+    ]
+   },
+   {
+    "id": "10",
+    "k": "order",
+    "e": "den",
+    "v": "der → den",
+    "tr": {
+     "ru": "Мы — телевизор — продавать. — Мы продаём телевизор.",
+     "en": "We — the TV — sell. — We're selling the TV."
+    },
+    "c": "wir — der Fernseher — verkaufen",
+    "a": "Wir verkaufen den Fernseher."
+   },
+   {
+    "id": "11",
+    "k": "pick",
+    "e": "den",
+    "v": "der → den",
+    "tr": {
+     "ru": "Ты прочитал письмо?",
+     "en": "Have you read the letter?"
+    },
+    "t": "Hast du ___ Brief gelesen?",
+    "a": "den",
+    "o": [
+     "der",
+     "dem",
+     "das"
+    ]
+   },
+   {
+    "id": "12",
+    "k": "type",
+    "e": "den",
+    "v": "der → den",
+    "tr": {
+     "ru": "Я люблю лето.",
+     "en": "I like summer."
+    },
+    "t": "Ich mag ___ Sommer. (der)",
+    "a": "den"
+   },
+   {
+    "id": "13",
+    "k": "pick",
+    "e": "den",
+    "v": "Nominativ bleibt",
+    "tr": {
+     "ru": "Стол новый.",
+     "en": "The table is new."
+    },
+    "t": "___ Tisch ist neu.",
+    "a": "Der",
+    "o": [
+     "Den",
+     "Dem",
+     "Einen"
+    ]
+   },
+   {
+    "id": "14",
+    "k": "pick",
+    "e": "einen",
+    "v": "ein → einen",
+    "tr": {
+     "ru": "Мне нужен стул.",
+     "en": "I need a chair."
+    },
+    "t": "Ich brauche ___ Stuhl.",
+    "a": "einen",
+    "o": [
+     "ein",
+     "eine",
+     "einem"
+    ]
+   },
+   {
+    "id": "15",
+    "k": "pick",
+    "e": "einen",
+    "v": "ein → einen",
+    "tr": {
+     "ru": "У тебя есть балкон?",
+     "en": "Do you have a balcony?"
+    },
+    "t": "Hast du ___ Balkon?",
+    "a": "einen",
+    "o": [
+     "ein",
+     "eine",
+     "einer"
+    ]
+   },
+   {
+    "id": "16",
+    "k": "type",
+    "e": "einen",
+    "v": "ein → einen",
+    "tr": {
+     "ru": "Мы ищем холодильник.",
+     "en": "We're looking for a fridge."
+    },
+    "t": "Wir suchen ___ Kühlschrank. (ein)",
+    "a": "einen"
+   },
+   {
+    "id": "17",
+    "k": "error",
+    "e": "einen",
+    "v": "ein → einen",
+    "tr": {
+     "ru": "У меня есть брат.",
+     "en": "I have a brother."
+    },
+    "t": "Ich habe ein Bruder.",
+    "o": [
+     "ein"
+    ],
+    "a": "einen"
+   },
+   {
+    "id": "18",
+    "k": "order",
+    "e": "einen",
+    "v": "ein → einen",
+    "tr": {
+     "ru": "Я — кофе — хотеть. — Я хочу кофе.",
+     "en": "I — a coffee — would like. — I'd like a coffee."
+    },
+    "c": "ich — ein Kaffee — möchten",
+    "a": "Ich möchte einen Kaffee."
+   },
+   {
+    "id": "19",
+    "k": "pick",
+    "e": "einen",
+    "v": "ein → einen",
+    "tr": {
+     "ru": "Он покупает компьютер.",
+     "en": "He's buying a computer."
+    },
+    "t": "Er kauft ___ Computer.",
+    "a": "einen",
+    "o": [
+     "ein",
+     "eine",
+     "einem"
+    ]
+   },
+   {
+    "id": "20",
+    "k": "type",
+    "e": "einen",
+    "v": "ein → einen",
+    "tr": {
+     "ru": "Я ем яблоко.",
+     "en": "I'm eating an apple."
+    },
+    "t": "Ich esse ___ Apfel. (ein)",
+    "a": "einen"
+   },
+   {
+    "id": "21",
+    "k": "error",
+    "e": "einen",
+    "v": "ein → einen",
+    "tr": {
+     "ru": "У нас есть сад.",
+     "en": "We have a garden."
+    },
+    "t": "Wir haben ein Garten.",
+    "o": [
+     "ein"
+    ],
+    "a": "einen"
+   },
+   {
+    "id": "22",
+    "k": "order",
+    "e": "einen",
+    "v": "ein → einen",
+    "tr": {
+     "ru": "Она — сын — иметь. — У неё есть сын.",
+     "en": "She — a son — have. — She has a son."
+    },
+    "c": "sie — ein Sohn — haben",
+    "a": "Sie hat einen Sohn."
+   },
+   {
+    "id": "23",
+    "k": "pick",
+    "e": "einen",
+    "v": "ein → einen",
+    "tr": {
+     "ru": "Я пишу письмо.",
+     "en": "I'm writing a letter."
+    },
+    "t": "Ich schreibe ___ Brief.",
+    "a": "einen",
+    "o": [
+     "ein",
+     "eine",
+     "einem"
+    ]
+   },
+   {
+    "id": "24",
+    "k": "type",
+    "e": "einen",
+    "v": "ein → einen",
+    "tr": {
+     "ru": "Тебе нужен зонт?",
+     "en": "Do you need an umbrella?"
+    },
+    "t": "Brauchst du ___ Regenschirm? (ein)",
+    "a": "einen"
+   },
+   {
+    "id": "25",
+    "k": "pick",
+    "e": "einen",
+    "v": "ein → einen",
+    "tr": {
+     "ru": "В квартире есть подвал.",
+     "en": "The flat has a cellar."
+    },
+    "t": "Die Wohnung hat ___ Keller.",
+    "a": "einen",
+    "o": [
+     "ein",
+     "eine",
+     "einer"
+    ]
+   },
+   {
+    "id": "26",
+    "k": "order",
+    "e": "einen",
+    "v": "ein → einen",
+    "tr": {
+     "ru": "Мы — стол — на четверых — искать. — Мы ищем стол на четверых.",
+     "en": "We — a table — for four people — look for. — We're looking for a table for four."
+    },
+    "c": "wir — ein Tisch — für vier Personen — suchen",
+    "a": "Wir suchen einen Tisch für vier Personen."
+   },
+   {
+    "id": "27",
+    "k": "pick",
+    "e": "eine",
+    "v": "die bleibt",
+    "tr": {
+     "ru": "Я покупаю лампу.",
+     "en": "I'm buying a lamp."
+    },
+    "t": "Ich kaufe ___ Lampe.",
+    "a": "eine",
+    "o": [
+     "einen",
+     "ein",
+     "einer"
+    ]
+   },
+   {
+    "id": "28",
+    "k": "pick",
+    "e": "eine",
+    "v": "das bleibt",
+    "tr": {
+     "ru": "Нам нужен диван.",
+     "en": "We need a sofa."
+    },
+    "t": "Wir brauchen ___ Sofa.",
+    "a": "ein",
+    "o": [
+     "einen",
+     "eine",
+     "einem"
+    ]
+   },
+   {
+    "id": "29",
+    "k": "type",
+    "e": "eine",
+    "v": "die bleibt",
+    "tr": {
+     "ru": "Я возьму эту сумку.",
+     "en": "I'll take the bag."
+    },
+    "t": "Ich nehme ___ Tasche. (die)",
+    "a": "die"
+   },
+   {
+    "id": "30",
+    "k": "error",
+    "e": "eine",
+    "v": "das bleibt",
+    "tr": {
+     "ru": "Он покупает велосипед.",
+     "en": "He's buying a bike."
+    },
+    "t": "Er kauft einen Fahrrad.",
+    "o": [
+     "einen"
+    ],
+    "a": "ein"
+   },
+   {
+    "id": "31",
+    "k": "order",
+    "e": "eine",
+    "v": "die bleibt",
+    "tr": {
+     "ru": "Я — квартира — искать. — Я ищу квартиру.",
+     "en": "I — a flat — look for. — I'm looking for a flat."
+    },
+    "c": "ich — eine Wohnung — suchen",
+    "a": "Ich suche eine Wohnung."
+   },
+   {
+    "id": "32",
+    "k": "pick",
+    "e": "eine",
+    "v": "das bleibt",
+    "tr": {
+     "ru": "Видишь вон тот дом?",
+     "en": "Can you see the house over there?"
+    },
+    "t": "Siehst du ___ Haus da?",
+    "a": "das",
+    "o": [
+     "den",
+     "dem",
+     "der"
+    ]
+   },
+   {
+    "id": "33",
+    "k": "type",
+    "e": "eine",
+    "v": "das bleibt",
+    "tr": {
+     "ru": "Я читаю книгу.",
+     "en": "I'm reading a book."
+    },
+    "t": "Ich lese ___ Buch. (ein)",
+    "a": "ein"
+   },
+   {
+    "id": "34",
+    "k": "error",
+    "e": "eine",
+    "v": "die bleibt",
+    "tr": {
+     "ru": "У тебя есть кошка?",
+     "en": "Do you have a cat?"
+    },
+    "t": "Hast du einen Katze?",
+    "o": [
+     "einen"
+    ],
+    "a": "eine"
+   },
+   {
+    "id": "35",
+    "k": "order",
+    "e": "eine",
+    "v": "Plural bleibt",
+    "tr": {
+     "ru": "Мы — стулья — брать. — Мы берём стулья.",
+     "en": "We — the chairs — take. — We'll take the chairs."
+    },
+    "c": "wir — die Stühle — nehmen",
+    "a": "Wir nehmen die Stühle."
+   },
+   {
+    "id": "36",
+    "k": "pick",
+    "e": "eine",
+    "v": "die bleibt",
+    "tr": {
+     "ru": "Мне очень нравится кухня.",
+     "en": "I think the kitchen is great."
+    },
+    "t": "Ich finde ___ Küche super.",
+    "a": "die",
+    "o": [
+     "den",
+     "der",
+     "dem"
+    ]
+   },
+   {
+    "id": "37",
+    "k": "type",
+    "e": "eine",
+    "v": "das bleibt",
+    "tr": {
+     "ru": "У него есть машина.",
+     "en": "He has a car."
+    },
+    "t": "Er hat ___ Auto. (ein)",
+    "a": "ein"
+   },
+   {
+    "id": "38",
+    "k": "pick",
+    "e": "eine",
+    "v": "Plural bleibt",
+    "tr": {
+     "ru": "Мне нужны стаканы.",
+     "en": "I need the glasses."
+    },
+    "t": "Ich brauche ___ Gläser.",
+    "a": "die",
+    "o": [
+     "den",
+     "der",
+     "dem"
+    ]
+   },
+   {
+    "id": "39",
+    "k": "order",
+    "e": "eine",
+    "v": "das bleibt",
+    "tr": {
+     "ru": "Она — ребёнок — иметь. — У неё есть ребёнок.",
+     "en": "She — a child — have. — She has a child."
+    },
+    "c": "sie — ein Kind — haben",
+    "a": "Sie hat ein Kind."
+   },
+   {
+    "id": "40",
+    "k": "pick",
+    "e": "Was",
+    "v": "Was? → Akk",
+    "tr": {
+     "ru": "Что тебе нужно? — Шкаф.",
+     "en": "What do you need? — A wardrobe."
+    },
+    "t": "Was brauchst du? — ___ Schrank.",
+    "a": "Einen",
+    "o": [
+     "Ein",
+     "Eine",
+     "Einem"
+    ]
+   },
+   {
+    "id": "41",
+    "k": "pick",
+    "e": "Was",
+    "v": "Wen? → Akk",
+    "tr": {
+     "ru": "Кого ты навещаешь? — Дедушку.",
+     "en": "Who are you visiting? — Grandad."
+    },
+    "t": "Wen besuchst du? — ___ Opa.",
+    "a": "Den",
+    "o": [
+     "Der",
+     "Dem",
+     "Die"
+    ]
+   },
+   {
+    "id": "42",
+    "k": "type",
+    "e": "Was",
+    "v": "Was? → Akk",
+    "tr": {
+     "ru": "Что ты покупаешь? — Ковёр.",
+     "en": "What are you buying? — A carpet."
+    },
+    "t": "___ kaufst du? — Einen Teppich.",
+    "a": "Was"
+   },
+   {
+    "id": "43",
+    "k": "error",
+    "e": "Was",
+    "v": "Wen? → Akk",
+    "tr": {
+     "ru": "Кого ты ищешь? — Учителя.",
+     "en": "Who are you looking for? — The teacher."
+    },
+    "t": "Wer suchst du? — Den Lehrer.",
+    "o": [
+     "Wer"
+    ],
+    "a": "Wen"
+   },
+   {
+    "id": "44",
+    "k": "order",
+    "e": "Was",
+    "v": "Was? → Akk",
+    "tr": {
+     "ru": "Вопрос: ты — искать — что. — Что ты ищешь?",
+     "en": "Question: you — look for — what. — What are you looking for?"
+    },
+    "c": "Frage: du — suchen — was",
+    "a": "Was suchst du?"
+   },
+   {
+    "id": "45",
+    "k": "pick",
+    "e": "Was",
+    "v": "Wer? → Nom",
+    "tr": {
+     "ru": "Кто это? — Это мой брат.",
+     "en": "Who is that? — That's my brother."
+    },
+    "t": "___ ist das? — Das ist mein Bruder.",
+    "a": "Wer",
+    "o": [
+     "Wen",
+     "Was",
+     "Wem"
+    ]
+   },
+   {
+    "id": "46",
+    "k": "type",
+    "e": "Was",
+    "v": "Wen? → Akk",
+    "tr": {
+     "ru": "Кому ты звонишь? — Папе.",
+     "en": "Who are you calling? — My father."
+    },
+    "t": "___ rufst du an? — Meinen Vater.",
+    "a": "Wen"
+   },
+   {
+    "id": "47",
+    "k": "error",
+    "e": "Was",
+    "v": "Was? → Akk",
+    "tr": {
+     "ru": "Что тебе нужно? — Ручка.",
+     "en": "What do you need? — A biro."
+    },
+    "t": "Was brauchst du? — Ein Kugelschreiber.",
+    "o": [
+     "Ein"
+    ],
+    "a": "Einen"
+   },
+   {
+    "id": "48",
+    "k": "order",
+    "e": "Was",
+    "v": "Wen? → Akk",
+    "tr": {
+     "ru": "Вопрос: вы — пригласить — кого. — Кого вы приглашаете?",
+     "en": "Question: you (all) — invite — whom. — Who are you inviting?"
+    },
+    "c": "Frage: ihr — einladen — wen",
+    "a": "Wen ladet ihr ein?"
+   },
+   {
+    "id": "49",
+    "k": "pick",
+    "e": "Was",
+    "v": "Was? → Akk",
+    "tr": {
+     "ru": "Что ты берёшь? — Салат.",
+     "en": "What are you having? — The salad."
+    },
+    "t": "Was nimmst du? — ___ Salat.",
+    "a": "Den",
+    "o": [
+     "Der",
+     "Dem",
+     "Die"
+    ]
+   },
+   {
+    "id": "50",
+    "k": "type",
+    "e": "Was",
+    "v": "Wen? → Akk",
+    "tr": {
+     "ru": "Кого ты спрашиваешь? — Учителя.",
+     "en": "Who are you asking? — The teacher."
+    },
+    "t": "Wen fragst du? — ___ Lehrer. (der)",
+    "a": "Den"
+   }
+  ]
+ },
+ "A1.3.2": {
+  "b": {
+   "ru": "<p><b>Правило</b></p><p><b>kein</b> — отрицание существительного: «никакой, нет». Это «отрицательный ein»: окончания как у ein/eine/einen. Для всего остального (глагол, прилагательное, слово с der/die/das, имя) — <b>nicht</b>.</p><div class=\"tw\"><table><tr><th></th><th>Nominativ</th><th>Akkusativ</th></tr><tr><td>der</td><td><b>kein</b> Tisch</td><td><b>keinen</b> Tisch</td></tr><tr><td>das</td><td><b>kein</b> Sofa</td><td><b>kein</b> Sofa</td></tr><tr><td>die</td><td><b>keine</b> Lampe</td><td><b>keine</b> Lampe</td></tr><tr><td>Plural</td><td><b>keine</b> Stühle</td><td><b>keine</b> Stühle</td></tr><tr><td>nicht/kein</td><td>kein + Nomen</td><td>nicht + Verb / Adjektiv / der-die-das</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>ein → <b>kein</b>, eine → <b>keine</b>, einen → <b>keinen</b>.</li><li>Множественное и слова без артикля: Kinder → <b>keine</b> Kinder, Zeit → <b>keine</b> Zeit.</li><li>Нет + существительное → kein. Не + всё остальное → nicht.</li><li>Ich habe <b>kein</b> Auto. Ich fahre <b>nicht</b>.</li></ul><p><b>Примеры</b></p><ul><li>Ich habe kein Auto.<br><i>У меня нет машины.</i></li><li>Ich habe keine Zeit.<br><i>У меня нет времени.</i></li><li>Ich habe keinen Balkon.<br><i>У меня нет балкона.</i></li><li>Die Wohnung ist nicht groß.<br><i>Квартира небольшая.</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ Ich trinke <b>kein</b> Kaffee → ✓ <b>keinen</b> Kaffee (der)</li><li>✗ Sie hat <b>kein</b> Wohnung → ✓ <b>keine</b> Wohnung</li><li>✗ Ich habe <b>nicht</b> Geschwister → ✓ <b>keine</b> Geschwister</li><li>✗ Ich arbeite <b>kein</b> → ✓ Ich arbeite <b>nicht</b></li></ul>",
+   "de": "<p><b>Regel</b></p><p><b>kein</b> verneint Nomen (mit ein oder ohne Artikel), Endungen wie ein / eine / einen. Sonst (Verb, Adjektiv, der/die/das, Namen) → <b>nicht</b>.</p><div class=\"tw\"><table><tr><th></th><th>Nominativ</th><th>Akkusativ</th></tr><tr><td>der</td><td><b>kein</b> Tisch</td><td><b>keinen</b> Tisch</td></tr><tr><td>das</td><td><b>kein</b> Sofa</td><td><b>kein</b> Sofa</td></tr><tr><td>die</td><td><b>keine</b> Lampe</td><td><b>keine</b> Lampe</td></tr><tr><td>Plural</td><td><b>keine</b> Stühle</td><td><b>keine</b> Stühle</td></tr><tr><td>nicht/kein</td><td>kein + Nomen</td><td>nicht + Verb / Adjektiv / der-die-das</td></tr></table></div><p><b>Einfach gesagt</b></p><ul><li>ein → <b>kein</b>, eine → <b>keine</b>, einen → <b>keinen</b>.</li><li>Plural / ohne Artikel → keine Kinder, keine Zeit.</li><li>Nomen → kein, sonst → nicht.</li><li>Ich habe kein Auto. Ich fahre nicht.</li></ul><p><b>Beispiele</b></p><ul><li>Ich habe kein Auto.</li><li>Ich habe keine Zeit.</li><li>Ich habe keinen Balkon.</li><li>Die Wohnung ist nicht groß.</li></ul><p><b>Typischer Fehler</b></p><ul><li>✗ Ich trinke <b>kein</b> Kaffee → ✓ <b>keinen</b> Kaffee</li><li>✗ Sie hat <b>kein</b> Wohnung → ✓ <b>keine</b> Wohnung</li><li>✗ Ich habe <b>nicht</b> Geschwister → ✓ <b>keine</b> Geschwister</li><li>✗ Ich arbeite <b>kein</b> → ✓ Ich arbeite <b>nicht</b></li></ul>",
+   "en": "<p><b>Rule</b></p><p><b>kein</b> negates a noun: \"no, not a, not any\". It's a \"negative ein\", with the same endings as ein/eine/einen. For everything else (a verb, an adjective, a noun with der/die/das, a name) use <b>nicht</b>.</p><div class=\"tw\"><table><tr><th></th><th>Nominativ</th><th>Akkusativ</th></tr><tr><td>der</td><td><b>kein</b> Tisch</td><td><b>keinen</b> Tisch</td></tr><tr><td>das</td><td><b>kein</b> Sofa</td><td><b>kein</b> Sofa</td></tr><tr><td>die</td><td><b>keine</b> Lampe</td><td><b>keine</b> Lampe</td></tr><tr><td>Plural</td><td><b>keine</b> Stühle</td><td><b>keine</b> Stühle</td></tr><tr><td>nicht/kein</td><td>kein + Nomen</td><td>nicht + Verb / Adjektiv / der-die-das</td></tr></table></div><p><b>Put simply</b></p><ul><li>ein → <b>kein</b>, eine → <b>keine</b>, einen → <b>keinen</b>.</li><li>Plurals and nouns without an article: Kinder → <b>keine</b> Kinder, Zeit → <b>keine</b> Zeit.</li><li>No + noun → kein. Not + anything else → nicht.</li><li>Ich habe <b>kein</b> Auto. Ich fahre <b>nicht</b>.</li></ul><p><b>Examples</b></p><ul><li>Ich habe kein Auto.<br><i>I don't have a car.</i></li><li>Ich habe keine Zeit.<br><i>I don't have time.</i></li><li>Ich habe keinen Balkon.<br><i>I don't have a balcony.</i></li><li>Die Wohnung ist nicht groß.<br><i>The flat isn't big.</i></li></ul><p><b>Common mistake</b></p><ul><li>✗ Ich trinke <b>kein</b> Kaffee → ✓ <b>keinen</b> Kaffee (der)</li><li>✗ Sie hat <b>kein</b> Wohnung → ✓ <b>keine</b> Wohnung</li><li>✗ Ich habe <b>nicht</b> Geschwister → ✓ <b>keine</b> Geschwister</li><li>✗ Ich arbeite <b>kein</b> → ✓ Ich arbeite <b>nicht</b></li></ul>"
+  },
+  "ex": "Ich habe kein Sofa. · keinen Balkon",
+  "els": {
+   "kein": {
+    "ru": "ein → <b>kein</b> (der-/das-слово, Nominativ; das-слово и в Akkusativ): Das ist <b>kein</b> Tisch. Ich habe <b>kein</b> Auto.",
+    "de": "ein → <b>kein</b>: kein Tisch, kein Auto.",
+    "en": "ein → <b>kein</b> (der/das noun, nominative; das noun in the accusative too): Das ist <b>kein</b> Tisch. Ich habe <b>kein</b> Auto."
+   },
+   "keine": {
+    "ru": "eine и множественное число → <b>keine</b>: Ich habe <b>keine</b> Zeit / <b>keine</b> Kinder.",
+    "de": "eine / Plural → <b>keine</b>.",
+    "en": "eine and the plural → <b>keine</b>: Ich habe <b>keine</b> Zeit / <b>keine</b> Kinder."
+   },
+   "keinen": {
+    "ru": "Akkusativ мужского рода: einen → <b>keinen</b>: Ich habe <b>keinen</b> Balkon.",
+    "de": "Akkusativ maskulin: einen → <b>keinen</b>.",
+    "en": "Masculine accusative: einen → <b>keinen</b>: Ich habe <b>keinen</b> Balkon."
+   },
+   "nicht/kein": {
+    "ru": "<b>kein</b> — перед существительным без артикля или с ein. <b>nicht</b> — со всем остальным: глаголом, прилагательным, der/die/das, именами (nicht/kein).",
+    "de": "kein → vor Nomen (ohne Artikel / mit ein). nicht → sonst (nicht/kein).",
+    "en": "<b>kein</b> — before a noun with ein or no article. <b>nicht</b> — everything else: verbs, adjectives, der/die/das, names (nicht/kein)."
+   }
+  },
+  "tasks": [
+   {
+    "id": "1",
+    "k": "pick",
+    "e": "kein",
+    "v": "ein → kein",
+    "tr": {
+     "ru": "Это не стул, это стол.",
+     "en": "That's not a chair, it's a table."
+    },
+    "t": "Das ist ___ Stuhl, das ist ein Tisch.",
+    "a": "kein",
+    "o": [
+     "keine",
+     "keinen",
+     "nicht"
+    ]
+   },
+   {
+    "id": "2",
+    "k": "pick",
+    "e": "kein",
+    "v": "ein → kein",
+    "tr": {
+     "ru": "У меня нет машины.",
+     "en": "I don't have a car."
+    },
+    "t": "Ich habe ___ Auto.",
+    "a": "kein",
+    "o": [
+     "keine",
+     "keinen",
+     "nicht"
+    ]
+   },
+   {
+    "id": "3",
+    "k": "type",
+    "e": "kein",
+    "v": "ein → kein",
+    "tr": {
+     "ru": "Это не проблема.",
+     "en": "That's no problem."
+    },
+    "t": "Das ist ___ Problem. (kein)",
+    "a": "kein"
+   },
+   {
+    "id": "4",
+    "k": "error",
+    "e": "kein",
+    "v": "ein → kein",
+    "tr": {
+     "ru": "У нас нет детей (ребёнка).",
+     "en": "We don't have a child."
+    },
+    "t": "Wir haben keinen Kind.",
+    "o": [
+     "keinen"
+    ],
+    "a": "kein"
+   },
+   {
+    "id": "5",
+    "k": "pick",
+    "e": "kein",
+    "v": "ein → kein",
+    "tr": {
+     "ru": "Здесь нет кафе.",
+     "en": "There's no café here."
+    },
+    "t": "Hier gibt es ___ Café.",
+    "a": "kein",
+    "o": [
+     "keine",
+     "keinen",
+     "nicht"
+    ]
+   },
+   {
+    "id": "6",
+    "k": "order",
+    "e": "kein",
+    "v": "ein → kein",
+    "tr": {
+     "ru": "Это — отель — быть — не. — Это не отель.",
+     "en": "That — a hotel — be — not. — That's not a hotel."
+    },
+    "c": "das — ein Hotel — sein — nicht",
+    "a": "Das ist kein Hotel."
+   },
+   {
+    "id": "7",
+    "k": "type",
+    "e": "kein",
+    "v": "ein → kein",
+    "tr": {
+     "ru": "У него нет велосипеда.",
+     "en": "He doesn't have a bike."
+    },
+    "t": "Er hat ___ Fahrrad. (kein)",
+    "a": "kein"
+   },
+   {
+    "id": "8",
+    "k": "pick",
+    "e": "kein",
+    "v": "ein → kein",
+    "tr": {
+     "ru": "В квартире нет ванной.",
+     "en": "There's no bathroom in the flat."
+    },
+    "t": "In der Wohnung ist ___ Bad.",
+    "a": "kein",
+    "o": [
+     "keine",
+     "keinen",
+     "nicht"
+    ]
+   },
+   {
+    "id": "9",
+    "k": "error",
+    "e": "kein",
+    "v": "ein → kein",
+    "tr": {
+     "ru": "Это не комната, это кухня.",
+     "en": "That's not a room, it's a kitchen."
+    },
+    "t": "Das ist keine Zimmer, das ist eine Küche.",
+    "o": [
+     "keine"
+    ],
+    "a": "kein"
+   },
+   {
+    "id": "10",
+    "k": "order",
+    "e": "kein",
+    "v": "ein → kein",
+    "tr": {
+     "ru": "Я — телефон — иметь — нет. — У меня нет мобильного.",
+     "en": "I — a mobile — have — not. — I don't have a mobile."
+    },
+    "c": "ich — ein Handy — haben — nicht",
+    "a": "Ich habe kein Handy."
+   },
+   {
+    "id": "11",
+    "k": "pick",
+    "e": "kein",
+    "v": "ein → kein",
+    "tr": {
+     "ru": "Это не вино, это сок.",
+     "en": "That's not wine, it's juice."
+    },
+    "t": "Das ist ___ Wein, das ist Saft.",
+    "a": "kein",
+    "o": [
+     "keine",
+     "keinen",
+     "nicht"
+    ]
+   },
+   {
+    "id": "12",
+    "k": "type",
+    "e": "kein",
+    "v": "ein → kein",
+    "tr": {
+     "ru": "Сегодня у меня нет денег.",
+     "en": "I don't have any money today."
+    },
+    "t": "Heute habe ich ___ Geld. (kein)",
+    "a": "kein"
+   },
+   {
+    "id": "13",
+    "k": "pick",
+    "e": "keine",
+    "v": "eine → keine",
+    "tr": {
+     "ru": "У меня нет времени.",
+     "en": "I don't have time."
+    },
+    "t": "Ich habe ___ Zeit.",
+    "a": "keine",
+    "o": [
+     "kein",
+     "keinen",
+     "nicht"
+    ]
+   },
+   {
+    "id": "14",
+    "k": "pick",
+    "e": "keine",
+    "v": "Plural → keine",
+    "tr": {
+     "ru": "У нас нет детей.",
+     "en": "We don't have any children."
+    },
+    "t": "Wir haben ___ Kinder.",
+    "a": "keine",
+    "o": [
+     "kein",
+     "keinen",
+     "nicht"
+    ]
+   },
+   {
+    "id": "15",
+    "k": "type",
+    "e": "keine",
+    "v": "eine → keine",
+    "tr": {
+     "ru": "Это не лампа.",
+     "en": "That's not a lamp."
+    },
+    "t": "Das ist ___ Lampe. (kein)",
+    "a": "keine"
+   },
+   {
+    "id": "16",
+    "k": "error",
+    "e": "keine",
+    "v": "eine → keine",
+    "tr": {
+     "ru": "У неё нет квартиры.",
+     "en": "She doesn't have a flat."
+    },
+    "t": "Sie hat kein Wohnung.",
+    "o": [
+     "kein"
+    ],
+    "a": "keine"
+   },
+   {
+    "id": "17",
+    "k": "order",
+    "e": "keine",
+    "v": "Plural → keine",
+    "tr": {
+     "ru": "Мы — домашние животные — иметь — нет. — У нас нет домашних животных.",
+     "en": "We — pets — have — not. — We don't have any pets."
+    },
+    "c": "wir — Haustiere — haben — nicht",
+    "a": "Wir haben keine Haustiere."
+   },
+   {
+    "id": "18",
+    "k": "pick",
+    "e": "keine",
+    "v": "eine → keine",
+    "tr": {
+     "ru": "Он не пьёт молоко.",
+     "en": "He doesn't drink milk."
+    },
+    "t": "Er trinkt ___ Milch.",
+    "a": "keine",
+    "o": [
+     "kein",
+     "keinen",
+     "nicht"
+    ]
+   },
+   {
+    "id": "19",
+    "k": "type",
+    "e": "keine",
+    "v": "Plural → keine",
+    "tr": {
+     "ru": "Здесь нет магазинов.",
+     "en": "There are no shops here."
+    },
+    "t": "Hier gibt es ___ Geschäfte. (kein)",
+    "a": "keine"
+   },
+   {
+    "id": "20",
+    "k": "error",
+    "e": "keine",
+    "v": "Plural → keine",
+    "tr": {
+     "ru": "У меня нет вопросов.",
+     "en": "I don't have any questions."
+    },
+    "t": "Ich habe keinen Fragen.",
+    "o": [
+     "keinen"
+    ],
+    "a": "keine"
+   },
+   {
+    "id": "21",
+    "k": "order",
+    "e": "keine",
+    "v": "eine → keine",
+    "tr": {
+     "ru": "Квартира — кухня — иметь — нет. — В квартире нет кухни.",
+     "en": "The flat — a kitchen — have — not. — The flat doesn't have a kitchen."
+    },
+    "c": "die Wohnung — eine Küche — haben — nicht",
+    "a": "Die Wohnung hat keine Küche."
+   },
+   {
+    "id": "22",
+    "k": "pick",
+    "e": "keine",
+    "v": "eine → keine",
+    "tr": {
+     "ru": "Сегодня у меня нет желания.",
+     "en": "I don't feel like it today."
+    },
+    "t": "Ich habe heute ___ Lust.",
+    "a": "keine",
+    "o": [
+     "kein",
+     "keinen",
+     "nicht"
+    ]
+   },
+   {
+    "id": "23",
+    "k": "type",
+    "e": "keine",
+    "v": "eine → keine",
+    "tr": {
+     "ru": "Это не очень хорошая идея.",
+     "en": "That's not a good idea."
+    },
+    "t": "Das ist ___ gute Idee. (kein)",
+    "a": "keine"
+   },
+   {
+    "id": "24",
+    "k": "pick",
+    "e": "keine",
+    "v": "Plural → keine",
+    "tr": {
+     "ru": "Она не ест помидоры.",
+     "en": "She doesn't eat tomatoes."
+    },
+    "t": "Sie isst ___ Tomaten.",
+    "a": "keine",
+    "o": [
+     "kein",
+     "keinen",
+     "nicht"
+    ]
+   },
+   {
+    "id": "25",
+    "k": "pick",
+    "e": "keinen",
+    "v": "einen → keinen",
+    "tr": {
+     "ru": "У меня нет балкона.",
+     "en": "I don't have a balcony."
+    },
+    "t": "Ich habe ___ Balkon.",
+    "a": "keinen",
+    "o": [
+     "kein",
+     "keine",
+     "nicht"
+    ]
+   },
+   {
+    "id": "26",
+    "k": "pick",
+    "e": "keinen",
+    "v": "einen → keinen",
+    "tr": {
+     "ru": "Он не голоден.",
+     "en": "He isn't hungry."
+    },
+    "t": "Er hat ___ Hunger.",
+    "a": "keinen",
+    "o": [
+     "kein",
+     "keine",
+     "nicht"
+    ]
+   },
+   {
+    "id": "27",
+    "k": "type",
+    "e": "keinen",
+    "v": "einen → keinen",
+    "tr": {
+     "ru": "У нас нет сада.",
+     "en": "We don't have a garden."
+    },
+    "t": "Wir haben ___ Garten. (kein)",
+    "a": "keinen"
+   },
+   {
+    "id": "28",
+    "k": "error",
+    "e": "keinen",
+    "v": "einen → keinen",
+    "tr": {
+     "ru": "Я не пью кофе.",
+     "en": "I don't drink coffee."
+    },
+    "t": "Ich trinke kein Kaffee.",
+    "o": [
+     "kein"
+    ],
+    "a": "keinen"
+   },
+   {
+    "id": "29",
+    "k": "order",
+    "e": "keinen",
+    "v": "einen → keinen",
+    "tr": {
+     "ru": "Я — телевизор — иметь — нет. — У меня нет телевизора.",
+     "en": "I — a TV — have — not. — I don't have a TV."
+    },
+    "c": "ich — einen Fernseher — haben — nicht",
+    "a": "Ich habe keinen Fernseher."
+   },
+   {
+    "id": "30",
+    "k": "pick",
+    "e": "keinen",
+    "v": "einen → keinen",
+    "tr": {
+     "ru": "В доме нет лифта.",
+     "en": "The building doesn't have a lift."
+    },
+    "t": "Die Wohnung hat ___ Aufzug.",
+    "a": "keinen",
+    "o": [
+     "kein",
+     "keine",
+     "nicht"
+    ]
+   },
+   {
+    "id": "31",
+    "k": "type",
+    "e": "keinen",
+    "v": "einen → keinen",
+    "tr": {
+     "ru": "Мне не нужен стул.",
+     "en": "I don't need a chair."
+    },
+    "t": "Ich brauche ___ Stuhl. (kein)",
+    "a": "keinen"
+   },
+   {
+    "id": "32",
+    "k": "error",
+    "e": "keinen",
+    "v": "einen → keinen",
+    "tr": {
+     "ru": "У неё нет брата.",
+     "en": "She doesn't have a brother."
+    },
+    "t": "Sie hat keine Bruder.",
+    "o": [
+     "keine"
+    ],
+    "a": "keinen"
+   },
+   {
+    "id": "33",
+    "k": "order",
+    "e": "keinen",
+    "v": "einen → keinen",
+    "tr": {
+     "ru": "Он — запись — иметь — нет. — У него нет записи.",
+     "en": "He — an appointment — have — not. — He doesn't have an appointment."
+    },
+    "c": "er — einen Termin — haben — nicht",
+    "a": "Er hat keinen Termin."
+   },
+   {
+    "id": "34",
+    "k": "pick",
+    "e": "keinen",
+    "v": "einen → keinen",
+    "tr": {
+     "ru": "Сегодня у меня нет курса.",
+     "en": "I don't have class today."
+    },
+    "t": "Heute habe ich ___ Kurs.",
+    "a": "keinen",
+    "o": [
+     "kein",
+     "keine",
+     "nicht"
+    ]
+   },
+   {
+    "id": "35",
+    "k": "type",
+    "e": "keinen",
+    "v": "einen → keinen",
+    "tr": {
+     "ru": "У тебя больше нет места?",
+     "en": "You've got no more room?"
+    },
+    "t": "Du hast ___ Platz mehr? (kein)",
+    "a": "keinen"
+   },
+   {
+    "id": "36",
+    "k": "pick",
+    "e": "keinen",
+    "v": "einen → keinen",
+    "tr": {
+     "ru": "Здесь нет парковки.",
+     "en": "There's no parking space here."
+    },
+    "t": "Es gibt hier ___ Parkplatz.",
+    "a": "keinen",
+    "o": [
+     "kein",
+     "keine",
+     "nicht"
+    ]
+   },
+   {
+    "id": "37",
+    "k": "pick",
+    "e": "nicht/kein",
+    "v": "nicht",
+    "tr": {
+     "ru": "Сегодня я не приду.",
+     "en": "I'm not coming today."
+    },
+    "t": "Ich komme heute ___.",
+    "a": "nicht",
+    "o": [
+     "kein",
+     "keine",
+     "keinen"
+    ]
+   },
+   {
+    "id": "38",
+    "k": "pick",
+    "e": "nicht/kein",
+    "v": "nicht + Adjektiv",
+    "tr": {
+     "ru": "Квартира небольшая.",
+     "en": "The flat isn't big."
+    },
+    "t": "Die Wohnung ist ___ groß.",
+    "a": "nicht",
+    "o": [
+     "kein",
+     "keine",
+     "keinen"
+    ]
+   },
+   {
+    "id": "39",
+    "k": "type",
+    "e": "nicht/kein",
+    "v": "kein + Nomen",
+    "tr": {
+     "ru": "У моего брата нет машины.",
+     "en": "My brother doesn't have a car."
+    },
+    "t": "Mein Bruder hat ___ Auto.",
+    "a": "kein"
+   },
+   {
+    "id": "40",
+    "k": "error",
+    "e": "nicht/kein",
+    "v": "nicht + Verb",
+    "tr": {
+     "ru": "Я не работаю в понедельник.",
+     "en": "I don't work on Monday."
+    },
+    "t": "Ich arbeite kein am Montag.",
+    "o": [
+     "kein"
+    ],
+    "a": "nicht"
+   },
+   {
+    "id": "41",
+    "k": "order",
+    "e": "nicht/kein",
+    "v": "nicht + der",
+    "tr": {
+     "ru": "Это — автобус — в Гамбург — быть — не. — Это не тот автобус, что в Гамбург.",
+     "en": "That — the bus — to Hamburg — be — not. — That's not the bus to Hamburg."
+    },
+    "c": "das — der Bus — nach Hamburg — sein — nicht",
+    "a": "Das ist nicht der Bus nach Hamburg."
+   },
+   {
+    "id": "42",
+    "k": "pick",
+    "e": "nicht/kein",
+    "v": "nicht + Name",
+    "tr": {
+     "ru": "Это не Анна, это Лиза.",
+     "en": "That's not Anna, it's Lisa."
+    },
+    "t": "Das ist ___ Anna, das ist Lisa.",
+    "a": "nicht",
+    "o": [
+     "kein",
+     "keine",
+     "keinen"
+    ]
+   },
+   {
+    "id": "43",
+    "k": "type",
+    "e": "nicht/kein",
+    "v": "nicht + Adjektiv",
+    "tr": {
+     "ru": "Кофе не горячий.",
+     "en": "The coffee isn't hot."
+    },
+    "t": "Der Kaffee ist ___ heiß.",
+    "a": "nicht"
+   },
+   {
+    "id": "44",
+    "k": "error",
+    "e": "nicht/kein",
+    "v": "kein + Nomen",
+    "tr": {
+     "ru": "У меня нет братьев и сестёр.",
+     "en": "I don't have any brothers or sisters."
+    },
+    "t": "Ich habe nicht Geschwister.",
+    "o": [
+     "nicht"
+    ],
+    "a": "keine"
+   },
+   {
+    "id": "45",
+    "k": "pick",
+    "e": "nicht/kein",
+    "v": "nicht + mein",
+    "tr": {
+     "ru": "Это не мой телефон.",
+     "en": "That's not my phone."
+    },
+    "t": "Das ist ___ mein Handy.",
+    "a": "nicht",
+    "o": [
+     "kein",
+     "keine",
+     "keinen"
+    ]
+   },
+   {
+    "id": "46",
+    "k": "order",
+    "e": "nicht/kein",
+    "v": "nicht + Verb",
+    "tr": {
+     "ru": "Он — сегодня — работать — не. — Он сегодня не работает.",
+     "en": "He — today — work — not. — He isn't working today."
+    },
+    "c": "er — heute — arbeiten — nicht",
+    "a": "Er arbeitet heute nicht."
+   },
+   {
+    "id": "47",
+    "k": "pick",
+    "e": "nicht/kein",
+    "v": "kein + Nomen",
+    "tr": {
+     "ru": "В холодильнике нет масла.",
+     "en": "There's no butter in the fridge."
+    },
+    "t": "Im Kühlschrank ist ___ Butter.",
+    "a": "keine",
+    "o": [
+     "nicht",
+     "kein",
+     "keinen"
+    ]
+   },
+   {
+    "id": "48",
+    "k": "type",
+    "e": "nicht/kein",
+    "v": "nicht + Verb",
+    "tr": {
+     "ru": "Я этого не понимаю.",
+     "en": "I don't understand that."
+    },
+    "t": "Ich verstehe das ___.",
+    "a": "nicht"
+   },
+   {
+    "id": "49",
+    "k": "error",
+    "e": "nicht/kein",
+    "v": "nicht + Adjektiv",
+    "tr": {
+     "ru": "Комната не светлая.",
+     "en": "The room isn't bright."
+    },
+    "t": "Das Zimmer ist kein hell.",
+    "o": [
+     "kein"
+    ],
+    "a": "nicht"
+   },
+   {
+    "id": "50",
+    "k": "pick",
+    "e": "nicht/kein",
+    "v": "kein + Nomen",
+    "tr": {
+     "ru": "Сегодня у нас нет занятий.",
+     "en": "We don't have lessons today."
+    },
+    "t": "Wir haben heute ___ Unterricht.",
+    "a": "keinen",
+    "o": [
+     "nicht",
+     "kein",
+     "keine"
+    ]
+   }
+  ]
+ },
+ "A1.3.3": {
+  "b": {
+   "ru": "<p><b>Правило</b></p><p>Чтобы не повторять существительное, заменяем его местоимением по <b>артиклю</b>: der → <b>er</b>, die → <b>sie</b>, das → <b>es</b>, множественное число → <b>sie</b>. Это работает и для вещей: der Tisch → er (по-русски «стол — он», а вот das Sofa → es, die Uhr → sie).</p><div class=\"tw\"><table><tr><th>Nomen</th><th>Pronomen</th></tr><tr><td><b>der</b> Tisch</td><td><b>er</b></td></tr><tr><td><b>die</b> Lampe</td><td><b>sie</b></td></tr><tr><td><b>das</b> Sofa</td><td><b>es</b></td></tr><tr><td><b>die</b> Stühle (Plural)</td><td><b>sie</b> + sind</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>Смотри на артикль, а не на русский перевод!</li><li>der → er, die → sie, das → es.</li><li>Много (Plural) → sie + глагол во мн. ч.: Sie <b>sind</b> …</li><li>die Brille → sie (одна вещь, ед. ч.), die Möbel → sie (мн. ч.).</li></ul><p><b>Примеры</b></p><ul><li>Der Tisch ist neu. Er ist schön.<br><i>Стол новый. Он красивый.</i></li><li>Die Lampe ist alt. Sie ist hässlich.<br><i>Лампа старая. Она некрасивая.</i></li><li>Das Sofa ist bequem. Es ist neu.<br><i>Диван удобный. Он новый.</i></li><li>Die Stühle sind neu. Sie sind bequem.<br><i>Стулья новые. Они удобные.</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ Der Schrank … <b>Es</b> ist … → ✓ <b>Er</b> ist …</li><li>✗ Das Bett … <b>Er</b> ist … → ✓ <b>Es</b> ist …</li><li>✗ Die Äpfel … Sie <b>ist</b> … → ✓ Sie <b>sind</b> …</li><li>✗ Die Blumen … <b>Es</b> sind → ✓ <b>Sie</b> sind</li></ul>",
+   "de": "<p><b>Regel</b></p><p>Pronomen nach dem <b>Artikel</b>: der → <b>er</b>, die → <b>sie</b>, das → <b>es</b>, Plural → <b>sie</b>. Auch für Sachen: der Tisch → er.</p><div class=\"tw\"><table><tr><th>Nomen</th><th>Pronomen</th></tr><tr><td><b>der</b> Tisch</td><td><b>er</b></td></tr><tr><td><b>die</b> Lampe</td><td><b>sie</b></td></tr><tr><td><b>das</b> Sofa</td><td><b>es</b></td></tr><tr><td><b>die</b> Stühle (Plural)</td><td><b>sie</b> + sind</td></tr></table></div><p><b>Einfach gesagt</b></p><ul><li>Auf den Artikel achten.</li><li>der → er, die → sie, das → es.</li><li>Plural → sie + Verb im Plural.</li><li>die Brille → sie, die Möbel → sie (Plural).</li></ul><p><b>Beispiele</b></p><ul><li>Der Tisch ist neu. Er ist schön.</li><li>Die Lampe ist alt. Sie ist hässlich.</li><li>Das Sofa ist bequem. Es ist neu.</li><li>Die Stühle sind neu. Sie sind bequem.</li></ul><p><b>Typischer Fehler</b></p><ul><li>✗ Der Schrank … <b>Es</b> ist … → ✓ <b>Er</b> ist …</li><li>✗ Das Bett … <b>Er</b> ist … → ✓ <b>Es</b> ist …</li><li>✗ Die Äpfel … Sie <b>ist</b> … → ✓ Sie <b>sind</b> …</li><li>✗ Die Blumen … <b>Es</b> sind → ✓ <b>Sie</b> sind</li></ul>",
+   "en": "<p><b>Rule</b></p><p>To avoid repeating a noun, replace it with a pronoun that matches its <b>article</b>: der → <b>er</b>, die → <b>sie</b>, das → <b>es</b>, plural → <b>sie</b>. This works for things too: in English it's \"it\", in German der Tisch → er, die Lampe → sie, das Sofa → es.</p><div class=\"tw\"><table><tr><th>Nomen</th><th>Pronomen</th></tr><tr><td><b>der</b> Tisch</td><td><b>er</b></td></tr><tr><td><b>die</b> Lampe</td><td><b>sie</b></td></tr><tr><td><b>das</b> Sofa</td><td><b>es</b></td></tr><tr><td><b>die</b> Stühle (Plural)</td><td><b>sie</b> + sind</td></tr></table></div><p><b>Put simply</b></p><ul><li>Look at the article, not the English!</li><li>der → er, die → sie, das → es.</li><li>Plural → sie + plural verb: Sie <b>sind</b> …</li><li>die Brille → sie (one thing, singular), die Möbel → sie (plural).</li></ul><p><b>Examples</b></p><ul><li>Der Tisch ist neu. Er ist schön.<br><i>The table is new. It's nice.</i></li><li>Die Lampe ist alt. Sie ist hässlich.<br><i>The lamp is old. It's ugly.</i></li><li>Das Sofa ist bequem. Es ist neu.<br><i>The sofa is comfortable. It's new.</i></li><li>Die Stühle sind neu. Sie sind bequem.<br><i>The chairs are new. They're comfortable.</i></li></ul><p><b>Common mistake</b></p><ul><li>✗ Der Schrank … <b>Es</b> ist … → ✓ <b>Er</b> ist …</li><li>✗ Das Bett … <b>Er</b> ist … → ✓ <b>Es</b> ist …</li><li>✗ Die Äpfel … Sie <b>ist</b> … → ✓ Sie <b>sind</b> …</li><li>✗ Die Blumen … <b>Es</b> sind → ✓ <b>Sie</b> sind</li></ul>"
+  },
+  "ex": "Der Tisch ist neu. Er ist schön.",
+  "els": {
+   "er": {
+    "ru": "der-слово → <b>er</b> (и для вещей!): Der Tisch ist neu. <b>Er</b> ist schön.",
+    "de": "der → <b>er</b>: Der Tisch ist neu. Er ist schön.",
+    "en": "der noun → <b>er</b> (for things too!): Der Tisch ist neu. <b>Er</b> ist schön."
+   },
+   "sie": {
+    "ru": "die-слово → <b>sie</b>: Die Lampe ist alt. <b>Sie</b> ist hässlich.",
+    "de": "die → <b>sie</b>: Die Lampe ist alt. Sie ist hässlich.",
+    "en": "die noun → <b>sie</b>: Die Lampe ist alt. <b>Sie</b> ist hässlich."
+   },
+   "es": {
+    "ru": "das-слово → <b>es</b>: Das Sofa ist bequem. <b>Es</b> ist neu.",
+    "de": "das → <b>es</b>: Das Sofa ist bequem. Es ist neu.",
+    "en": "das noun → <b>es</b>: Das Sofa ist bequem. <b>Es</b> ist neu."
+   },
+   "Plural": {
+    "ru": "Множественное число (<b>Plural</b>) → <b>sie</b> + глагол во мн. ч.: Die Stühle sind neu. <b>Sie</b> sind bequem.",
+    "de": "<b>Plural</b> → sie + Verb im Plural: Sie sind bequem.",
+    "en": "Plural → <b>sie</b> + plural verb: Die Stühle sind neu. <b>Sie</b> sind bequem."
+   }
+  },
+  "tasks": [
+   {
+    "id": "1",
+    "k": "pick",
+    "e": "er",
+    "v": "der → er",
+    "tr": {
+     "ru": "Стол новый. Он красивый.",
+     "en": "The table is new. It's nice."
+    },
+    "t": "Der Tisch ist neu. ___ ist schön.",
+    "a": "Er",
+    "o": [
+     "Sie",
+     "Es",
+     "Der"
+    ]
+   },
+   {
+    "id": "2",
+    "k": "pick",
+    "e": "er",
+    "v": "der → er",
+    "tr": {
+     "ru": "Где ключ? — Он лежит на столе.",
+     "en": "Where's the key? — It's on the table."
+    },
+    "t": "Wo ist der Schlüssel? — ___ liegt auf dem Tisch.",
+    "a": "Er",
+    "o": [
+     "Sie",
+     "Es",
+     "Ihn"
+    ]
+   },
+   {
+    "id": "3",
+    "k": "type",
+    "e": "er",
+    "v": "der → er",
+    "tr": {
+     "ru": "Холодильник старый. Он сломан.",
+     "en": "The fridge is old. It's broken."
+    },
+    "t": "Der Kühlschrank ist alt. ___ ist kaputt.",
+    "a": "Er"
+   },
+   {
+    "id": "4",
+    "k": "error",
+    "e": "er",
+    "v": "der → er",
+    "tr": {
+     "ru": "Шкаф большой. Он из дерева.",
+     "en": "The wardrobe is big. It's made of wood."
+    },
+    "t": "Der Schrank ist groß. Es ist aus Holz.",
+    "o": [
+     "Es"
+    ],
+    "a": "Er"
+   },
+   {
+    "id": "5",
+    "k": "order",
+    "e": "er",
+    "v": "der → er",
+    "tr": {
+     "ru": "Стул — удобный — он. — Он удобный.",
+     "en": "The chair — comfortable — it. — It's comfortable."
+    },
+    "c": "der Stuhl — bequem — er",
+    "a": "Er ist bequem."
+   },
+   {
+    "id": "6",
+    "k": "pick",
+    "e": "er",
+    "v": "der → er",
+    "tr": {
+     "ru": "Какой ковёр? — Очень мягкий.",
+     "en": "What's the carpet like? — It's very soft."
+    },
+    "t": "Wie ist der Teppich? — ___ ist sehr weich.",
+    "a": "Er",
+    "o": [
+     "Sie",
+     "Es",
+     "Den"
+    ]
+   },
+   {
+    "id": "7",
+    "k": "type",
+    "e": "er",
+    "v": "der → er",
+    "tr": {
+     "ru": "Моему брату 20. Он учится в Киле.",
+     "en": "My brother is 20. He studies in Kiel."
+    },
+    "t": "Mein Bruder ist 20. ___ studiert in Kiel.",
+    "a": "Er"
+   },
+   {
+    "id": "8",
+    "k": "error",
+    "e": "er",
+    "v": "der → er",
+    "tr": {
+     "ru": "Компьютер новый, но он медленный.",
+     "en": "The computer is new, but it's slow."
+    },
+    "t": "Der Computer ist neu, aber sie ist langsam.",
+    "o": [
+     "sie"
+    ],
+    "a": "er"
+   },
+   {
+    "id": "9",
+    "k": "pick",
+    "e": "er",
+    "v": "der → er",
+    "tr": {
+     "ru": "Балкон маленький, но солнечный.",
+     "en": "The balcony is small, but it's sunny."
+    },
+    "t": "Der Balkon ist klein, aber ___ ist sonnig.",
+    "a": "er",
+    "o": [
+     "sie",
+     "es",
+     "der ist"
+    ]
+   },
+   {
+    "id": "10",
+    "k": "order",
+    "e": "er",
+    "v": "der → er",
+    "tr": {
+     "ru": "Кофе — холодный — он. — Он холодный.",
+     "en": "The coffee — cold — it. — It's cold."
+    },
+    "c": "der Kaffee — kalt — er",
+    "a": "Er ist kalt."
+   },
+   {
+    "id": "11",
+    "k": "pick",
+    "e": "er",
+    "v": "der → er",
+    "tr": {
+     "ru": "Сколько стоит телевизор? — 300 евро.",
+     "en": "How much is the TV? — It costs 300 euros."
+    },
+    "t": "Was kostet der Fernseher? — ___ kostet 300 Euro.",
+    "a": "Er",
+    "o": [
+     "Sie",
+     "Es",
+     "Das"
+    ]
+   },
+   {
+    "id": "12",
+    "k": "type",
+    "e": "er",
+    "v": "der → er",
+    "tr": {
+     "ru": "Где вокзал? — Вон там.",
+     "en": "Where's the station? — It's over there."
+    },
+    "t": "Wo ist der Bahnhof? — ___ ist dort drüben.",
+    "a": "Er"
+   },
+   {
+    "id": "13",
+    "k": "pick",
+    "e": "er",
+    "v": "der → er",
+    "tr": {
+     "ru": "Сад красивый. Он очень большой.",
+     "en": "The garden is lovely. It's very big."
+    },
+    "t": "Der Garten ist schön. ___ ist sehr groß.",
+    "a": "Er",
+    "o": [
+     "Sie",
+     "Es",
+     "Ihn"
+    ]
+   },
+   {
+    "id": "14",
+    "k": "pick",
+    "e": "sie",
+    "v": "die → sie",
+    "tr": {
+     "ru": "Лампа старая. Она некрасивая.",
+     "en": "The lamp is old. It's ugly."
+    },
+    "t": "Die Lampe ist alt. ___ ist hässlich.",
+    "a": "Sie",
+    "o": [
+     "Er",
+     "Es",
+     "Die ist"
+    ]
+   },
+   {
+    "id": "15",
+    "k": "pick",
+    "e": "sie",
+    "v": "die → sie",
+    "tr": {
+     "ru": "Где кухня? — Слева.",
+     "en": "Where's the kitchen? — It's on the left."
+    },
+    "t": "Wo ist die Küche? — ___ ist links.",
+    "a": "Sie",
+    "o": [
+     "Er",
+     "Es",
+     "Ihr"
+    ]
+   },
+   {
+    "id": "16",
+    "k": "type",
+    "e": "sie",
+    "v": "die → sie",
+    "tr": {
+     "ru": "Квартира дорогая. Она стоит 900 евро.",
+     "en": "The flat is expensive. It costs 900 euros."
+    },
+    "t": "Die Wohnung ist teuer. ___ kostet 900 Euro.",
+    "a": "Sie"
+   },
+   {
+    "id": "17",
+    "k": "error",
+    "e": "sie",
+    "v": "die → sie",
+    "tr": {
+     "ru": "Сумка красивая. Она из кожи.",
+     "en": "The bag is nice. It's made of leather."
+    },
+    "t": "Die Tasche ist schön. Er ist aus Leder.",
+    "o": [
+     "Er"
+    ],
+    "a": "Sie"
+   },
+   {
+    "id": "18",
+    "k": "order",
+    "e": "sie",
+    "v": "die → sie",
+    "tr": {
+     "ru": "Часы — сломаны — они. — Они сломаны.",
+     "en": "The clock — broken — it. — It's broken."
+    },
+    "c": "die Uhr — kaputt — sie",
+    "a": "Sie ist kaputt."
+   },
+   {
+    "id": "19",
+    "k": "pick",
+    "e": "sie",
+    "v": "die → sie",
+    "tr": {
+     "ru": "Какая пицца? — Вкусная.",
+     "en": "How's the pizza? — It's tasty."
+    },
+    "t": "Wie ist die Pizza? — ___ ist lecker.",
+    "a": "Sie",
+    "o": [
+     "Er",
+     "Es",
+     "Ihr"
+    ]
+   },
+   {
+    "id": "20",
+    "k": "type",
+    "e": "sie",
+    "v": "die → sie",
+    "tr": {
+     "ru": "Моя сестра живёт в Вене. Она там работает.",
+     "en": "My sister lives in Vienna. She works there."
+    },
+    "t": "Meine Schwester wohnt in Wien. ___ arbeitet dort.",
+    "a": "Sie"
+   },
+   {
+    "id": "21",
+    "k": "error",
+    "e": "sie",
+    "v": "die → sie",
+    "tr": {
+     "ru": "Куртка тёплая, но слишком маленькая.",
+     "en": "The jacket is warm, but it's too small."
+    },
+    "t": "Die Jacke ist warm, aber es ist zu klein.",
+    "o": [
+     "es"
+    ],
+    "a": "sie"
+   },
+   {
+    "id": "22",
+    "k": "order",
+    "e": "sie",
+    "v": "die → sie",
+    "tr": {
+     "ru": "Молоко — свежее — оно. — Оно свежее.",
+     "en": "The milk — fresh — it. — It's fresh."
+    },
+    "c": "die Milch — frisch — sie",
+    "a": "Sie ist frisch."
+   },
+   {
+    "id": "23",
+    "k": "pick",
+    "e": "sie",
+    "v": "die → sie",
+    "tr": {
+     "ru": "Дверь открыта. Закрой её, пожалуйста!",
+     "en": "The door is open. Please close it!"
+    },
+    "t": "Die Tür ist offen. Mach ___ bitte zu!",
+    "a": "sie",
+    "o": [
+     "er",
+     "es",
+     "ihr"
+    ]
+   },
+   {
+    "id": "24",
+    "k": "type",
+    "e": "sie",
+    "v": "die → sie",
+    "tr": {
+     "ru": "Где очки? — В ванной.",
+     "en": "Where are the glasses? — They're in the bathroom."
+    },
+    "t": "Wo ist die Brille? — ___ liegt im Bad.",
+    "a": "Sie"
+   },
+   {
+    "id": "25",
+    "k": "pick",
+    "e": "sie",
+    "v": "die → sie",
+    "tr": {
+     "ru": "Улица шумная. Она очень длинная.",
+     "en": "The street is noisy. It's very long."
+    },
+    "t": "Die Straße ist laut. ___ ist sehr lang.",
+    "a": "Sie",
+    "o": [
+     "Er",
+     "Es",
+     "Die"
+    ]
+   },
+   {
+    "id": "26",
+    "k": "pick",
+    "e": "es",
+    "v": "das → es",
+    "tr": {
+     "ru": "Диван удобный. Он новый.",
+     "en": "The sofa is comfortable. It's new."
+    },
+    "t": "Das Sofa ist bequem. ___ ist neu.",
+    "a": "Es",
+    "o": [
+     "Er",
+     "Sie",
+     "Das ist"
+    ]
+   },
+   {
+    "id": "27",
+    "k": "pick",
+    "e": "es",
+    "v": "das → es",
+    "tr": {
+     "ru": "Где ванная? — Справа.",
+     "en": "Where's the bathroom? — It's on the right."
+    },
+    "t": "Wo ist das Bad? — ___ ist rechts.",
+    "a": "Es",
+    "o": [
+     "Er",
+     "Sie",
+     "Ihm"
+    ]
+   },
+   {
+    "id": "28",
+    "k": "type",
+    "e": "es",
+    "v": "das → es",
+    "tr": {
+     "ru": "Комната светлая. В ней два окна.",
+     "en": "The room is bright. It has two windows."
+    },
+    "t": "Das Zimmer ist hell. ___ hat zwei Fenster.",
+    "a": "Es"
+   },
+   {
+    "id": "29",
+    "k": "error",
+    "e": "es",
+    "v": "das → es",
+    "tr": {
+     "ru": "Кровать большая. Она очень удобная.",
+     "en": "The bed is big. It's very comfortable."
+    },
+    "t": "Das Bett ist groß. Er ist sehr bequem.",
+    "o": [
+     "Er"
+    ],
+    "a": "Es"
+   },
+   {
+    "id": "30",
+    "k": "order",
+    "e": "es",
+    "v": "das → es",
+    "tr": {
+     "ru": "Дом — старый — он. — Он старый.",
+     "en": "The house — old — it. — It's old."
+    },
+    "c": "das Haus — alt — es",
+    "a": "Es ist alt."
+   },
+   {
+    "id": "31",
+    "k": "pick",
+    "e": "es",
+    "v": "das → es",
+    "tr": {
+     "ru": "Сколько стоит полка? — 50 евро.",
+     "en": "How much is the shelf? — It costs 50 euros."
+    },
+    "t": "Was kostet das Regal? — ___ kostet 50 Euro.",
+    "a": "Es",
+    "o": [
+     "Er",
+     "Sie",
+     "Das kostet"
+    ]
+   },
+   {
+    "id": "32",
+    "k": "type",
+    "e": "es",
+    "v": "das → es",
+    "tr": {
+     "ru": "Ребёнку три года. Он ходит в детский сад.",
+     "en": "The child is three. He/she goes to nursery."
+    },
+    "t": "Das Kind ist drei. ___ geht in den Kindergarten.",
+    "a": "Es"
+   },
+   {
+    "id": "33",
+    "k": "error",
+    "e": "es",
+    "v": "das → es",
+    "tr": {
+     "ru": "Машина быстрая, но дорогая.",
+     "en": "The car is fast, but it's expensive."
+    },
+    "t": "Das Auto ist schnell, aber sie ist teuer.",
+    "o": [
+     "sie"
+    ],
+    "a": "es"
+   },
+   {
+    "id": "34",
+    "k": "order",
+    "e": "es",
+    "v": "das → es",
+    "tr": {
+     "ru": "Окно — грязное — оно. — Оно грязное.",
+     "en": "The window — dirty — it. — It's dirty."
+    },
+    "c": "das Fenster — schmutzig — es",
+    "a": "Es ist schmutzig."
+   },
+   {
+    "id": "35",
+    "k": "pick",
+    "e": "es",
+    "v": "das → es",
+    "tr": {
+     "ru": "Какая погода? — Хорошая.",
+     "en": "What's the weather like? — It's nice."
+    },
+    "t": "Wie ist das Wetter? — ___ ist schön.",
+    "a": "Es",
+    "o": [
+     "Er",
+     "Sie",
+     "Das ist"
+    ]
+   },
+   {
+    "id": "36",
+    "k": "type",
+    "e": "es",
+    "v": "das → es",
+    "tr": {
+     "ru": "Телефон новый. Он был дорогой.",
+     "en": "The phone is new. It was expensive."
+    },
+    "t": "Das Handy ist neu. ___ war teuer.",
+    "a": "Es"
+   },
+   {
+    "id": "37",
+    "k": "pick",
+    "e": "es",
+    "v": "das → es",
+    "tr": {
+     "ru": "Книга интересная. Я читаю её каждый вечер.",
+     "en": "The book is exciting. I read it every evening."
+    },
+    "t": "Das Buch ist spannend. Ich lese ___ jeden Abend.",
+    "a": "es",
+    "o": [
+     "er",
+     "sie",
+     "ihn"
+    ]
+   },
+   {
+    "id": "38",
+    "k": "pick",
+    "e": "Plural",
+    "v": "Plural → sie",
+    "tr": {
+     "ru": "Стулья новые. Они удобные.",
+     "en": "The chairs are new. They're comfortable."
+    },
+    "t": "Die Stühle sind neu. ___ sind bequem.",
+    "a": "Sie",
+    "o": [
+     "Er",
+     "Es",
+     "Die sind"
+    ]
+   },
+   {
+    "id": "39",
+    "k": "pick",
+    "e": "Plural",
+    "v": "Plural → sie sind",
+    "tr": {
+     "ru": "Дети в саду. Они играют в футбол.",
+     "en": "The children are in the garden. They're playing football."
+    },
+    "t": "Die Kinder sind im Garten. Sie ___ Fußball.",
+    "a": "spielen",
+    "o": [
+     "spielt",
+     "spielst",
+     "spiele"
+    ]
+   },
+   {
+    "id": "40",
+    "k": "type",
+    "e": "Plural",
+    "v": "Plural → sie",
+    "tr": {
+     "ru": "Туфли дорогие. Они стоят 120 евро.",
+     "en": "The shoes are expensive. They cost 120 euros."
+    },
+    "t": "Die Schuhe sind teuer. ___ kosten 120 Euro.",
+    "a": "Sie"
+   },
+   {
+    "id": "41",
+    "k": "error",
+    "e": "Plural",
+    "v": "Plural → sie sind",
+    "tr": {
+     "ru": "Яблоки свежие. Они из Польши.",
+     "en": "The apples are fresh. They're from Poland."
+    },
+    "t": "Die Äpfel sind frisch. Sie ist aus Polen.",
+    "o": [
+     "ist"
+    ],
+    "a": "sind"
+   },
+   {
+    "id": "42",
+    "k": "order",
+    "e": "Plural",
+    "v": "Plural → sie",
+    "tr": {
+     "ru": "Комнаты — маленькие — они. — Они маленькие.",
+     "en": "The rooms — small — they. — They're small."
+    },
+    "c": "die Zimmer — klein — sie",
+    "a": "Sie sind klein."
+   },
+   {
+    "id": "43",
+    "k": "pick",
+    "e": "Plural",
+    "v": "Plural → sie",
+    "tr": {
+     "ru": "Где ключи? — В прихожей.",
+     "en": "Where are the keys? — They're in the hall."
+    },
+    "t": "Wo sind die Schlüssel? — ___ liegen im Flur.",
+    "a": "Sie",
+    "o": [
+     "Er",
+     "Es",
+     "Ihr"
+    ]
+   },
+   {
+    "id": "44",
+    "k": "type",
+    "e": "Plural",
+    "v": "Plural → sie sind",
+    "tr": {
+     "ru": "Соседи милые. Они из Италии.",
+     "en": "The neighbours are nice. They're from Italy."
+    },
+    "t": "Die Nachbarn sind nett. Sie ___ aus Italien. (sein)",
+    "a": "sind"
+   },
+   {
+    "id": "45",
+    "k": "error",
+    "e": "Plural",
+    "v": "Plural → sie",
+    "tr": {
+     "ru": "Цветы красивые. Они красные.",
+     "en": "The flowers are lovely. They're red."
+    },
+    "t": "Die Blumen sind schön. Es sind rot.",
+    "o": [
+     "Es"
+    ],
+    "a": "Sie"
+   },
+   {
+    "id": "46",
+    "k": "order",
+    "e": "Plural",
+    "v": "Plural → sie",
+    "tr": {
+     "ru": "Мебель — современная — она. — Она современная.",
+     "en": "The furniture — modern — it. — It's modern."
+    },
+    "c": "die Möbel — modern — sie",
+    "a": "Sie sind modern."
+   },
+   {
+    "id": "47",
+    "k": "pick",
+    "e": "Plural",
+    "v": "Plural → sie sind",
+    "tr": {
+     "ru": "Мои родители живут в Киеве. Они пенсионеры.",
+     "en": "My parents live in Kyiv. They're retired."
+    },
+    "t": "Meine Eltern wohnen in Kiew. Sie ___ Rentner.",
+    "a": "sind",
+    "o": [
+     "ist",
+     "seid",
+     "bist"
+    ]
+   },
+   {
+    "id": "48",
+    "k": "type",
+    "e": "Plural",
+    "v": "Plural → sie",
+    "tr": {
+     "ru": "Окна большие. Они очень светлые.",
+     "en": "The windows are big. They're very bright."
+    },
+    "t": "Die Fenster sind groß. ___ sind sehr hell.",
+    "a": "Sie"
+   },
+   {
+    "id": "49",
+    "k": "pick",
+    "e": "Plural",
+    "v": "Plural → sie",
+    "tr": {
+     "ru": "Помидоры спелые. Они вкусные.",
+     "en": "The tomatoes are ripe. They taste good."
+    },
+    "t": "Die Tomaten sind reif. ___ schmecken gut.",
+    "a": "Sie",
+    "o": [
+     "Er",
+     "Es",
+     "Die schmecken"
+    ]
+   },
+   {
+    "id": "50",
+    "k": "pick",
+    "e": "Plural",
+    "v": "Plural → sie sind",
+    "tr": {
+     "ru": "Книги старые.",
+     "en": "The books are old."
+    },
+    "t": "Die Bücher ___ alt.",
+    "a": "sind",
+    "o": [
+     "ist",
+     "seid",
+     "bin"
+    ]
+   }
+  ]
+ },
  "A1.4.0": {
   "b": {
    "ru": "<p><b>Правило</b></p><p>Притяжательные слова (мой, твой, его …) зависят от того, <b>чьё</b> (ich → mein, du → dein, er → sein, sie → <b>ihr</b>, wir → unser, ihr → euer, Sie → Ihr), а окончание — от <b>слова после них</b>: как у ein — der/das-слово без окончания, die-слово и множественное число → <b>-e</b>, Akkusativ мужского рода → <b>-en</b>.</p><div class=\"tw\"><table><tr><th></th><th>der / das</th><th>die / Plural</th><th>den (Akk)</th></tr><tr><td>ich</td><td><b>mein</b></td><td><b>meine</b></td><td><b>meinen</b></td></tr><tr><td>du</td><td>dein</td><td>deine</td><td>deinen</td></tr><tr><td>er / es</td><td>sein</td><td>seine</td><td>seinen</td></tr><tr><td>sie</td><td><b>ihr</b></td><td>ihre</td><td>ihren</td></tr><tr><td>wir</td><td><b>unser</b></td><td>unsere</td><td>unseren</td></tr><tr><td>ihr</td><td>euer</td><td><b>eure</b></td><td>euren</td></tr><tr><td>sie / Sie</td><td>ihr / Ihr</td><td>ihre / Ihre</td><td>ihren / Ihren</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>Чей? → выбираем слово: mein, dein, sein, ihr, unser, euer, Ihr.</li><li>Чего? → окончание: Bruder → mein, Schwester → mein<b>e</b>, Eltern → mein<b>e</b>.</li><li>Его → <b>sein</b>, её → <b>ihr</b> (не путать!).</li><li>Кого? (мужской род) → mein<b>en</b>: Ich besuche meinen Bruder.</li></ul><p><b>Примеры</b></p><ul><li>mein Bruder · meine Schwester<br><i>мой брат · моя сестра</i></li><li>Anna und ihr Mann<br><i>Анна и её муж</i></li><li>Unsere Kinder sind groß.<br><i>Наши дети большие.</i></li><li>Ich besuche meinen Bruder.<br><i>Я навещаю брата.</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ <b>mein</b> Eltern → ✓ <b>meine</b> Eltern</li><li>✗ Lisa ruft <b>sein</b> Vater an → ✓ <b>ihren</b> Vater</li><li>✗ <b>euer</b> Wohnung → ✓ <b>eure</b> Wohnung</li><li>✗ Ich liebe <b>mein</b> Mann → ✓ <b>meinen</b> Mann</li></ul>",
