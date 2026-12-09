@@ -35,7 +35,7 @@ void main() {
         if (!sentences.add(s.toLowerCase())) bad('$w: same sentence twice: $s');
         switch (t.kind) {
           case 'pick':
-            if ('___'.allMatches(t.text).length != 1) bad('$w: needs one ___');
+            if ('___'.allMatches(t.text).length > 1) bad('$w: more than one ___');
             if (t.wrong.length < 2 || t.wrong.contains(t.answer) || t.wrong.toSet().length != t.wrong.length) bad('$w: options');
           case 'type':
             if ('___'.allMatches(t.text).length != 1) bad('$w: needs one ___');

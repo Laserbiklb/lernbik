@@ -32,6 +32,17 @@ Task handTask(HandRule h, HandTask t, String lang) {
   final cue = lang == 'de' ? '' : (t.tr[lang] ?? t.tr['ru'] ?? '');
   final key = 'h:${t.el}';
   return switch (t.kind) {
+    // A question without a gap is shown as the prompt.
+    'pick' when !t.text.contains('___') => Task(
+      'pick',
+      html: t.text,
+      options: [t.answer, ...t.wrong.where((w) => w != t.answer)],
+      answer: t.answer,
+      why: why,
+      cue: cue,
+      key: key,
+      hid: t.id,
+    ),
     'pick' => Task(
       'pick',
       text: t.text,
@@ -100,13 +111,20 @@ List<Task> handTasksFor(Rule r, String lang, {int n = 6, Map<String, int>? got, 
       return c != 0 ? c : fresh(b).compareTo(fresh(a));
     });
   final out = <Task>[];
-  // Round after round over the parts, weakest first, until the run is full.
+  // One task per part not mastered yet, weakest first; the rest of the run from the parts with
+  // the most unseen tasks left, so that small and big parts run out at the same time.
+  for (final el in order) {
+    if (out.length >= n || rank(el) >= 3) break;
+    final l = byEl[el]!;
+    if (l.isNotEmpty) out.add(handTask(h, l.removeAt(0), lang));
+  }
   while (out.length < n && byEl.values.any((l) => l.isNotEmpty)) {
+    String? best;
     for (final el in order) {
-      if (out.length >= n) break;
-      final l = byEl[el]!;
-      if (l.isNotEmpty) out.add(handTask(h, l.removeAt(0), lang));
+      if (byEl[el]!.isEmpty) continue;
+      if (best == null || fresh(el) > fresh(best)) best = el;
     }
+    out.add(handTask(h, byEl[best]!.removeAt(0), lang));
   }
   out.shuffle(_rnd);
   return _spread(out);
