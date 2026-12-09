@@ -10881,6 +10881,3040 @@
    }
   ]
  },
+ "A1.1.1": {
+  "b": {
+   "ru": "<p><b>Правило</b></p><p>Главное правило немецкого: в утверждении <b>глагол всегда на 2-м месте</b>. Обычно сначала подлежащее: Ich komme aus Polen. Но на 1-е место можно поставить и другое (время, место): тогда подлежащее идёт <b>после</b> глагола: Heute komme ich nicht (Inversion).</p><div class=\"tw\"><table><tr><th>1</th><th>2 (Verb)</th><th>…</th></tr><tr><td><b>Ich</b></td><td><b>komme</b></td><td>aus Polen. (Subjekt vorn)</td></tr><tr><td><b>Heute</b></td><td><b>komme</b></td><td>ich nicht. (Inversion)</td></tr><tr><td><b>In Lüneburg</b></td><td><b>wohne</b></td><td>ich seit einem Jahr.</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>Глагол — второй, всегда.</li><li>Подлежащее впереди → Ich <b>komme</b> …</li><li>Что-то другое впереди → Heute <b>komme ich</b> …</li><li>Откуда — kommen <b>aus</b>, где живу — wohnen <b>in</b>.</li></ul><p><b>Примеры</b></p><ul><li>Ich komme aus Polen.<br><i>Я из Польши.</i></li><li>Heute komme ich nicht.<br><i>Сегодня я не приду.</i></li><li>Ich heiße Anna.<br><i>Меня зовут Анна.</i></li><li>In Lüneburg wohne ich seit einem Jahr.<br><i>В Люнебурге я живу год.</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ Heute <b>ich komme</b> → ✓ Heute <b>komme ich</b></li><li>✗ Ich <b>wohnen</b> → ✓ Ich <b>wohne</b></li><li>✗ Ich komme <b>von</b> Syrien → ✓ … <b>aus</b> Syrien</li><li>✗ Ich <b>heißt</b> Lisa → ✓ Ich <b>heiße</b> Lisa</li></ul>",
+   "de": "<p><b>Regel</b></p><p>Im Aussagesatz steht das <b>Verb immer auf Position 2</b>. Meist ist das Subjekt vorn. Steht etwas anderes vorn, kommt das Subjekt nach dem Verb (Inversion): Heute komme ich nicht.</p><div class=\"tw\"><table><tr><th>1</th><th>2 (Verb)</th><th>…</th></tr><tr><td><b>Ich</b></td><td><b>komme</b></td><td>aus Polen. (Subjekt vorn)</td></tr><tr><td><b>Heute</b></td><td><b>komme</b></td><td>ich nicht. (Inversion)</td></tr><tr><td><b>In Lüneburg</b></td><td><b>wohne</b></td><td>ich seit einem Jahr.</td></tr></table></div><p><b>Einfach gesagt</b></p><ul><li>Verb auf Position 2.</li><li>Subjekt vorn: Ich komme …</li><li>Anderes vorn: Heute komme ich …</li><li>kommen <b>aus</b>, wohnen <b>in</b>.</li></ul><p><b>Beispiele</b></p><ul><li>Ich komme aus Polen.</li><li>Heute komme ich nicht.</li><li>Ich heiße Anna.</li><li>In Lüneburg wohne ich seit einem Jahr.</li></ul><p><b>Typischer Fehler</b></p><ul><li>✗ Heute <b>ich komme</b> → ✓ Heute <b>komme ich</b></li><li>✗ Ich <b>wohnen</b> → ✓ Ich <b>wohne</b></li><li>✗ Ich komme <b>von</b> Syrien → ✓ … <b>aus</b> Syrien</li><li>✗ Ich <b>heißt</b> Lisa → ✓ Ich <b>heiße</b> Lisa</li></ul>",
+   "en": "<p><b>Rule</b></p><p>The key German rule: in a statement the <b>verb is always in position 2</b>. Usually the subject comes first: Ich komme aus Polen. But something else (a time, a place) can come first; then the subject goes <b>after</b> the verb: Heute komme ich nicht (Inversion).</p><div class=\"tw\"><table><tr><th>1</th><th>2 (Verb)</th><th>…</th></tr><tr><td><b>Ich</b></td><td><b>komme</b></td><td>aus Polen. (Subjekt vorn)</td></tr><tr><td><b>Heute</b></td><td><b>komme</b></td><td>ich nicht. (Inversion)</td></tr><tr><td><b>In Lüneburg</b></td><td><b>wohne</b></td><td>ich seit einem Jahr.</td></tr></table></div><p><b>Put simply</b></p><ul><li>The verb is second, always.</li><li>Subject first → Ich <b>komme</b> …</li><li>Something else first → Heute <b>komme ich</b> …</li><li>From → kommen <b>aus</b>, live in → wohnen <b>in</b>.</li></ul><p><b>Examples</b></p><ul><li>Ich komme aus Polen.<br><i>I'm from Poland.</i></li><li>Heute komme ich nicht.<br><i>I'm not coming today.</i></li><li>Ich heiße Anna.<br><i>My name is Anna.</i></li><li>In Lüneburg wohne ich seit einem Jahr.<br><i>I've lived in Lüneburg for a year.</i></li></ul><p><b>Common mistake</b></p><ul><li>✗ Heute <b>ich komme</b> → ✓ Heute <b>komme ich</b></li><li>✗ Ich <b>wohnen</b> → ✓ Ich <b>wohne</b></li><li>✗ Ich komme <b>von</b> Syrien → ✓ … <b>aus</b> Syrien</li><li>✗ Ich <b>heißt</b> Lisa → ✓ Ich <b>heiße</b> Lisa</li></ul>"
+  },
+  "ex": "Ich komme aus Polen. · Heute komme ich …",
+  "els": {
+   "Subjekt": {
+    "ru": "Обычный порядок: <b>подлежащее</b> (Subjekt) — глагол — остальное: Ich komme aus Polen.",
+    "de": "Normal: <b>Subjekt</b> – Verb – Rest: Ich komme aus Polen.",
+    "en": "Normal order: <b>subject</b> (Subjekt) — verb — the rest: Ich komme aus Polen."
+   },
+   "Inversion": {
+    "ru": "Если первым стоит другое слово (Heute, Jetzt, In Lüneburg), глагол всё равно 2-й, подлежащее — после него: Heute <b>komme ich</b>. (Inversion)",
+    "de": "Anderes Wort vorn → Verb Position 2, Subjekt danach (<b>Inversion</b>): Heute komme ich.",
+    "en": "If another word comes first (Heute, Jetzt, In Lüneburg), the verb is still second and the subject follows it: Heute <b>komme ich</b> (<b>Inversion</b>)."
+   },
+   "aus": {
+    "ru": "Откуда → kommen <b>aus</b>: Ich komme aus der Ukraine. Где живу → wohnen <b>in</b>: Ich wohne in Lüneburg.",
+    "de": "Herkunft → kommen <b>aus</b>, Wohnort → wohnen in.",
+    "en": "Where from → kommen <b>aus</b>: Ich komme aus der Ukraine. Where you live → wohnen <b>in</b>: Ich wohne in Lüneburg."
+   },
+   "heiße": {
+    "ru": "Представиться: Ich <b>heiße</b> Anna. / Mein Name ist Anna. / Ich bin Anna.",
+    "de": "Sich vorstellen: Ich <b>heiße</b> … / Mein Name ist … / Ich bin …",
+    "en": "Introducing yourself: Ich <b>heiße</b> Anna. / Mein Name ist Anna. / Ich bin Anna."
+   }
+  },
+  "tasks": [
+   {
+    "id": "1",
+    "k": "order",
+    "e": "Subjekt",
+    "v": "Subjekt – Verb",
+    "tr": {
+     "ru": "Я — из Польши — приезжать. — Я из Польши.",
+     "en": "I — from Poland — come. — I'm from Poland."
+    },
+    "c": "ich — aus Polen — kommen",
+    "a": "Ich komme aus Polen."
+   },
+   {
+    "id": "2",
+    "k": "pick",
+    "e": "Subjekt",
+    "v": "Verb Position 2",
+    "tr": {
+     "ru": "Я живу в Люнебурге.",
+     "en": "I live in Lüneburg."
+    },
+    "t": "Ich ___ in Lüneburg.",
+    "a": "wohne",
+    "o": [
+     "wohnen",
+     "wohnst",
+     "wohnt"
+    ]
+   },
+   {
+    "id": "3",
+    "k": "order",
+    "e": "Subjekt",
+    "v": "Subjekt – Verb",
+    "tr": {
+     "ru": "Мы — немецкий — учить. — Мы учим немецкий.",
+     "en": "We — German — learn. — We're learning German."
+    },
+    "c": "wir — Deutsch — lernen",
+    "a": "Wir lernen Deutsch."
+   },
+   {
+    "id": "4",
+    "k": "type",
+    "e": "Subjekt",
+    "v": "Verb Position 2",
+    "tr": {
+     "ru": "Мария говорит по-английски и по-немецки.",
+     "en": "Maria speaks English and German."
+    },
+    "t": "Maria ___ Englisch und Deutsch. (sprechen)",
+    "a": "spricht"
+   },
+   {
+    "id": "5",
+    "k": "pick",
+    "e": "Subjekt",
+    "v": "Subjekt – Verb",
+    "tr": {
+     "ru": "Мой муж — повар.",
+     "en": "My husband is a cook."
+    },
+    "t": "Mein Mann ___ Koch.",
+    "a": "ist",
+    "o": [
+     "sind",
+     "bin",
+     "bist"
+    ]
+   },
+   {
+    "id": "6",
+    "k": "order",
+    "e": "Subjekt",
+    "v": "Subjekt – Verb",
+    "tr": {
+     "ru": "Курс — в девять — начинаться. — Курс начинается в девять.",
+     "en": "The course — at nine — start. — The course starts at nine."
+    },
+    "c": "der Kurs — um neun Uhr — beginnen",
+    "a": "Der Kurs beginnt um neun Uhr."
+   },
+   {
+    "id": "7",
+    "k": "error",
+    "e": "Subjekt",
+    "v": "Verb Position 2",
+    "tr": {
+     "ru": "Я живу в Гамбурге.",
+     "en": "I live in Hamburg."
+    },
+    "t": "Ich wohnen in Hamburg.",
+    "o": [
+     "wohnen"
+    ],
+    "a": "wohne"
+   },
+   {
+    "id": "8",
+    "k": "order",
+    "e": "Subjekt",
+    "v": "Subjekt – Verb",
+    "tr": {
+     "ru": "Моя подруга — в Берлине — работать. — Моя подруга работает в Берлине.",
+     "en": "My friend — in Berlin — work. — My friend works in Berlin."
+    },
+    "c": "meine Freundin — in Berlin — arbeiten",
+    "a": "Meine Freundin arbeitet in Berlin."
+   },
+   {
+    "id": "9",
+    "k": "pick",
+    "e": "Subjekt",
+    "v": "Verb Position 2",
+    "tr": {
+     "ru": "У нас двое детей.",
+     "en": "We have two children."
+    },
+    "t": "Wir ___ zwei Kinder.",
+    "a": "haben",
+    "o": [
+     "hat",
+     "habt",
+     "habe"
+    ]
+   },
+   {
+    "id": "10",
+    "k": "type",
+    "e": "Subjekt",
+    "v": "Verb Position 2",
+    "tr": {
+     "ru": "Мне 34 года.",
+     "en": "I'm 34 years old."
+    },
+    "t": "Ich ___ 34 Jahre alt. (sein)",
+    "a": "bin"
+   },
+   {
+    "id": "11",
+    "k": "order",
+    "e": "Subjekt",
+    "v": "Subjekt – Verb",
+    "tr": {
+     "ru": "Я — женат — быть. — Я женат / замужем.",
+     "en": "I — married — be. — I'm married."
+    },
+    "c": "ich — verheiratet — sein",
+    "a": "Ich bin verheiratet."
+   },
+   {
+    "id": "12",
+    "k": "error",
+    "e": "Subjekt",
+    "v": "Verb Position 2",
+    "tr": {
+     "ru": "Он хорошо говорит по-немецки.",
+     "en": "He speaks German well."
+    },
+    "t": "Er sprechen gut Deutsch.",
+    "o": [
+     "sprechen"
+    ],
+    "a": "spricht"
+   },
+   {
+    "id": "13",
+    "k": "pick",
+    "e": "Subjekt",
+    "v": "Verb Position 2",
+    "tr": {
+     "ru": "Я люблю слушать музыку.",
+     "en": "I like listening to music."
+    },
+    "t": "Ich ___ gern Musik.",
+    "a": "höre",
+    "o": [
+     "hören",
+     "hörst",
+     "hört"
+    ]
+   },
+   {
+    "id": "14",
+    "k": "pick",
+    "e": "Inversion",
+    "v": "Verb Position 2",
+    "tr": {
+     "ru": "Сегодня у меня нет времени.",
+     "en": "Today I have no time."
+    },
+    "t": "Heute ___ ich keine Zeit.",
+    "a": "habe",
+    "o": [
+     "ich habe",
+     "hat",
+     "haben"
+    ]
+   },
+   {
+    "id": "15",
+    "k": "order",
+    "e": "Inversion",
+    "v": "Verb Position 2",
+    "tr": {
+     "ru": "Сейчас — я — в Люнебурге — жить. — Сейчас я живу в Люнебурге.",
+     "en": "Now — I — in Lüneburg — live. — Now I live in Lüneburg."
+    },
+    "c": "jetzt — ich — in Lüneburg — wohnen",
+    "a": "Jetzt wohne ich in Lüneburg."
+   },
+   {
+    "id": "16",
+    "k": "pick",
+    "e": "Inversion",
+    "v": "Verb Position 2",
+    "tr": {
+     "ru": "В Германии я уже год.",
+     "en": "I've been in Germany for a year."
+    },
+    "t": "In Deutschland ___ ich seit einem Jahr.",
+    "a": "bin",
+    "o": [
+     "ich bin",
+     "sein",
+     "bist"
+    ]
+   },
+   {
+    "id": "17",
+    "k": "type",
+    "e": "Inversion",
+    "v": "Verb Position 2",
+    "tr": {
+     "ru": "Здесь я работаю.",
+     "en": "This is where I work."
+    },
+    "t": "Hier ___ ich. (arbeiten)",
+    "a": "arbeite"
+   },
+   {
+    "id": "18",
+    "k": "error",
+    "e": "Inversion",
+    "v": "Verb Position 2",
+    "tr": {
+     "ru": "Сейчас я учу немецкий.",
+     "en": "Now I'm learning German."
+    },
+    "t": "Jetzt lernst ich Deutsch.",
+    "o": [
+     "lernst"
+    ],
+    "a": "lerne"
+   },
+   {
+    "id": "19",
+    "k": "order",
+    "e": "Inversion",
+    "v": "Verb Position 2",
+    "tr": {
+     "ru": "В Польше — мои родители — жить. — Мои родители живут в Польше.",
+     "en": "In Poland — my parents — live. — My parents live in Poland."
+    },
+    "c": "in Polen — meine Eltern — wohnen",
+    "a": "In Polen wohnen meine Eltern."
+   },
+   {
+    "id": "20",
+    "k": "pick",
+    "e": "Inversion",
+    "v": "Verb Position 2",
+    "tr": {
+     "ru": "Дома мы говорим по-русски.",
+     "en": "At home we speak Russian."
+    },
+    "t": "Zu Hause ___ wir Russisch.",
+    "a": "sprechen",
+    "o": [
+     "wir sprechen",
+     "spricht",
+     "sprecht"
+    ]
+   },
+   {
+    "id": "21",
+    "k": "type",
+    "e": "Inversion",
+    "v": "Verb Position 2",
+    "tr": {
+     "ru": "Завтра приедет моя сестра.",
+     "en": "My sister is coming tomorrow."
+    },
+    "t": "Morgen ___ meine Schwester. (kommen)",
+    "a": "kommt"
+   },
+   {
+    "id": "22",
+    "k": "order",
+    "e": "Inversion",
+    "v": "Verb Position 2",
+    "tr": {
+     "ru": "В свободное время — я — охотно — читать. — В свободное время я люблю читать.",
+     "en": "In my free time — I — gladly — read. — In my free time I like reading."
+    },
+    "c": "in der Freizeit — ich — gern — lesen",
+    "a": "In der Freizeit lese ich gern."
+   },
+   {
+    "id": "23",
+    "k": "pick",
+    "e": "Inversion",
+    "v": "Verb Position 2",
+    "tr": {
+     "ru": "По вечерам он часто играет в футбол.",
+     "en": "In the evenings he often plays football."
+    },
+    "t": "Abends ___ er oft Fußball.",
+    "a": "spielt",
+    "o": [
+     "er spielt",
+     "spielen",
+     "spielst"
+    ]
+   },
+   {
+    "id": "24",
+    "k": "error",
+    "e": "Inversion",
+    "v": "Verb Position 2",
+    "tr": {
+     "ru": "На курсе я новенький.",
+     "en": "I'm new in the course."
+    },
+    "t": "Im Kurs sind ich neu.",
+    "o": [
+     "sind"
+    ],
+    "a": "bin"
+   },
+   {
+    "id": "25",
+    "k": "order",
+    "e": "Inversion",
+    "v": "Verb Position 2",
+    "tr": {
+     "ru": "Два года — мы — здесь — жить. — Уже два года мы живём здесь.",
+     "en": "For two years — we — here — live. — We've lived here for two years."
+    },
+    "c": "seit zwei Jahren — wir — hier — leben",
+    "a": "Seit zwei Jahren leben wir hier."
+   },
+   {
+    "id": "26",
+    "k": "pick",
+    "e": "Inversion",
+    "v": "Verb Position 2",
+    "tr": {
+     "ru": "К сожалению, я плохо говорю по-немецки.",
+     "en": "Unfortunately I don't speak German well."
+    },
+    "t": "Leider ___ ich nicht gut Deutsch.",
+    "a": "spreche",
+    "o": [
+     "ich spreche",
+     "spricht",
+     "sprechen"
+    ]
+   },
+   {
+    "id": "27",
+    "k": "pick",
+    "e": "aus",
+    "v": "kommen aus",
+    "tr": {
+     "ru": "Я из Украины.",
+     "en": "I'm from Ukraine."
+    },
+    "t": "Ich komme ___ der Ukraine.",
+    "a": "aus",
+    "o": [
+     "in",
+     "von",
+     "nach"
+    ]
+   },
+   {
+    "id": "28",
+    "k": "pick",
+    "e": "aus",
+    "v": "wohnen in",
+    "tr": {
+     "ru": "Я живу в Люнебурге.",
+     "en": "I live in Lüneburg."
+    },
+    "t": "Ich wohne ___ Lüneburg.",
+    "a": "in",
+    "o": [
+     "aus",
+     "nach",
+     "bei"
+    ]
+   },
+   {
+    "id": "29",
+    "k": "type",
+    "e": "aus",
+    "v": "kommen aus",
+    "tr": {
+     "ru": "Анна из Испании.",
+     "en": "Anna is from Spain."
+    },
+    "t": "Anna kommt ___ Spanien.",
+    "a": "aus"
+   },
+   {
+    "id": "30",
+    "k": "error",
+    "e": "aus",
+    "v": "kommen aus",
+    "tr": {
+     "ru": "Я из Сирии.",
+     "en": "I'm from Syria."
+    },
+    "t": "Ich komme von Syrien.",
+    "o": [
+     "von"
+    ],
+    "a": "aus"
+   },
+   {
+    "id": "31",
+    "k": "order",
+    "e": "aus",
+    "v": "kommen aus",
+    "tr": {
+     "ru": "Он — из Турции — приезжать. — Он из Турции.",
+     "en": "He — from Turkey — come. — He's from Turkey."
+    },
+    "c": "er — aus der Türkei — kommen",
+    "a": "Er kommt aus der Türkei."
+   },
+   {
+    "id": "32",
+    "k": "pick",
+    "e": "aus",
+    "v": "kommen aus",
+    "tr": {
+     "ru": "Откуда ты? — Из Польши.",
+     "en": "Where are you from? — Poland."
+    },
+    "t": "Woher kommst du? — ___ Polen.",
+    "a": "Aus",
+    "o": [
+     "In",
+     "Von",
+     "Nach"
+    ]
+   },
+   {
+    "id": "33",
+    "k": "type",
+    "e": "aus",
+    "v": "wohnen in",
+    "tr": {
+     "ru": "Сейчас мы живём в Гамбурге.",
+     "en": "We live in Hamburg now."
+    },
+    "t": "Wir wohnen jetzt ___ Hamburg.",
+    "a": "in"
+   },
+   {
+    "id": "34",
+    "k": "error",
+    "e": "aus",
+    "v": "wohnen in",
+    "tr": {
+     "ru": "Мои родители живут в Киеве.",
+     "en": "My parents live in Kyiv."
+    },
+    "t": "Meine Eltern wohnen aus Kiew.",
+    "o": [
+     "aus"
+    ],
+    "a": "in"
+   },
+   {
+    "id": "35",
+    "k": "order",
+    "e": "aus",
+    "v": "wohnen in",
+    "tr": {
+     "ru": "Мы — в квартире — жить. — Мы живём в квартире.",
+     "en": "We — in a flat — live. — We live in a flat."
+    },
+    "c": "wir — in einer Wohnung — wohnen",
+    "a": "Wir wohnen in einer Wohnung."
+   },
+   {
+    "id": "36",
+    "k": "pick",
+    "e": "aus",
+    "v": "kommen aus",
+    "tr": {
+     "ru": "Учительница из Австрии.",
+     "en": "The teacher is from Austria."
+    },
+    "t": "Die Lehrerin kommt ___ Österreich.",
+    "a": "aus",
+    "o": [
+     "in",
+     "von",
+     "bei"
+    ]
+   },
+   {
+    "id": "37",
+    "k": "type",
+    "e": "aus",
+    "v": "kommen aus",
+    "tr": {
+     "ru": "Я из Ирана.",
+     "en": "I'm from Iran."
+    },
+    "t": "Ich komme ___ dem Iran.",
+    "a": "aus"
+   },
+   {
+    "id": "38",
+    "k": "pick",
+    "e": "aus",
+    "v": "wohnen in",
+    "tr": {
+     "ru": "Ты давно живёшь в Германии?",
+     "en": "Have you lived in Germany long?"
+    },
+    "t": "Lebst du schon lange ___ Deutschland?",
+    "a": "in",
+    "o": [
+     "aus",
+     "nach",
+     "von"
+    ]
+   },
+   {
+    "id": "39",
+    "k": "pick",
+    "e": "heiße",
+    "v": "heißen",
+    "tr": {
+     "ru": "Меня зовут Дмитрий.",
+     "en": "My name is Dmytro."
+    },
+    "t": "Ich ___ Dmytro.",
+    "a": "heiße",
+    "o": [
+     "heißt",
+     "heißen",
+     "heiß"
+    ]
+   },
+   {
+    "id": "40",
+    "k": "pick",
+    "e": "heiße",
+    "v": "Name",
+    "tr": {
+     "ru": "Меня зовут Анна Кляйн.",
+     "en": "My name is Anna Klein."
+    },
+    "t": "Mein Name ___ Anna Klein.",
+    "a": "ist",
+    "o": [
+     "bin",
+     "sind",
+     "bist"
+    ]
+   },
+   {
+    "id": "41",
+    "k": "type",
+    "e": "heiße",
+    "v": "heißen",
+    "tr": {
+     "ru": "Меня зовут Бен.",
+     "en": "My name is Ben."
+    },
+    "t": "Ich ___ Ben. (heißen)",
+    "a": "heiße"
+   },
+   {
+    "id": "42",
+    "k": "error",
+    "e": "heiße",
+    "v": "heißen",
+    "tr": {
+     "ru": "Меня зовут Лиза.",
+     "en": "My name is Lisa."
+    },
+    "t": "Ich heißt Lisa.",
+    "o": [
+     "heißt"
+    ],
+    "a": "heiße"
+   },
+   {
+    "id": "43",
+    "k": "order",
+    "e": "heiße",
+    "v": "Name",
+    "tr": {
+     "ru": "Моё имя — Том Берг — быть. — Меня зовут Том Берг.",
+     "en": "My name — Tom Berg — be. — My name is Tom Berg."
+    },
+    "c": "mein Name — Tom Berg — sein",
+    "a": "Mein Name ist Tom Berg."
+   },
+   {
+    "id": "44",
+    "k": "pick",
+    "e": "heiße",
+    "v": "sein",
+    "tr": {
+     "ru": "Привет, я Сара.",
+     "en": "Hi, I'm Sara."
+    },
+    "t": "Hallo, ich ___ Sara.",
+    "a": "bin",
+    "o": [
+     "ist",
+     "sind",
+     "bist"
+    ]
+   },
+   {
+    "id": "45",
+    "k": "type",
+    "e": "heiße",
+    "v": "Name",
+    "tr": {
+     "ru": "Меня зовут Али.",
+     "en": "My name is Ali."
+    },
+    "t": "Mein ___ ist Ali.",
+    "a": "Name"
+   },
+   {
+    "id": "46",
+    "k": "error",
+    "e": "heiße",
+    "v": "Name",
+    "tr": {
+     "ru": "Меня зовут Петра.",
+     "en": "My name is Petra."
+    },
+    "t": "Mein Name heiße Petra.",
+    "o": [
+     "heiße"
+    ],
+    "a": "ist"
+   },
+   {
+    "id": "47",
+    "k": "order",
+    "e": "heiße",
+    "v": "heißen",
+    "tr": {
+     "ru": "Я — Ольга — зваться. — Меня зовут Ольга.",
+     "en": "I — Olga — be called. — My name is Olga."
+    },
+    "c": "ich — Olga — heißen",
+    "a": "Ich heiße Olga."
+   },
+   {
+    "id": "48",
+    "k": "pick",
+    "e": "heiße",
+    "v": "heißen",
+    "tr": {
+     "ru": "Моего сына зовут Макс.",
+     "en": "My son is called Max."
+    },
+    "t": "Mein Sohn ___ Max.",
+    "a": "heißt",
+    "o": [
+     "heiße",
+     "heißen",
+     "heißst"
+    ]
+   },
+   {
+    "id": "49",
+    "k": "type",
+    "e": "heiße",
+    "v": "sein",
+    "tr": {
+     "ru": "Я учительница по профессии.",
+     "en": "I'm a teacher by profession."
+    },
+    "t": "Ich ___ Lehrerin von Beruf. (sein)",
+    "a": "bin"
+   },
+   {
+    "id": "50",
+    "k": "pick",
+    "e": "heiße",
+    "v": "Name",
+    "tr": {
+     "ru": "Как ваша фамилия? — Мюллер.",
+     "en": "What's your name? — Müller."
+    },
+    "t": "Wie ist Ihr ___? — Müller.",
+    "a": "Name",
+    "o": [
+     "Heißen",
+     "Namen",
+     "Nahme"
+    ]
+   }
+  ]
+ },
+ "A1.1.2": {
+  "b": {
+   "ru": "<p><b>Правило</b></p><p>Вопросы для знакомства: <b>Wie</b> (как), <b>Woher</b> (откуда), <b>Wer</b> (кто), <b>Was</b> (что). Вопросительное слово — первое, глагол — <b>второй</b>, потом подлежащее: Woher <b>kommen</b> Sie?</p><div class=\"tw\"><table><tr><th>W-Wort</th><th>Frage → Antwort</th></tr><tr><td>Wie</td><td><b>Wie heißen</b> Sie? — Ich heiße …</td></tr><tr><td>Woher</td><td><b>Woher</b> kommen Sie? — Aus …</td></tr><tr><td>Wer</td><td><b>Wer ist</b> das? — Das ist …</td></tr><tr><td>Was</td><td><b>Was sprechen</b> Sie? — Ich spreche …</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>W-слово + глагол + подлежащее.</li><li>Имя → <b>Wie</b> heißen Sie? (не Was!)</li><li>Откуда → <b>Woher</b>, где → Wo.</li><li>Человек → <b>Wer</b>, вещь / язык / профессия → <b>Was</b>.</li></ul><p><b>Примеры</b></p><ul><li>Wie heißen Sie?<br><i>Как вас зовут?</i></li><li>Woher kommen Sie?<br><i>Откуда вы?</i></li><li>Wer ist das?<br><i>Кто это?</i></li><li>Was sprechen Sie?<br><i>На каких языках вы говорите?</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ <b>Was</b> heißt du? → ✓ <b>Wie</b> heißt du?</li><li>✗ <b>Wo</b> kommst du? (откуда) → ✓ <b>Woher</b> …?</li><li>✗ <b>Was</b> ist Frau Neumann? → ✓ <b>Wer</b> …?</li><li>✗ Wie <b>heißt</b> Sie? → ✓ Wie <b>heißen</b> Sie?</li></ul>",
+   "de": "<p><b>Regel</b></p><p>Fragen zum Kennenlernen: <b>Wie</b>, <b>Woher</b>, <b>Wer</b>, <b>Was</b>. W-Wort auf Position 1, Verb auf Position 2: Woher kommen Sie?</p><div class=\"tw\"><table><tr><th>W-Wort</th><th>Frage → Antwort</th></tr><tr><td>Wie</td><td><b>Wie heißen</b> Sie? — Ich heiße …</td></tr><tr><td>Woher</td><td><b>Woher</b> kommen Sie? — Aus …</td></tr><tr><td>Wer</td><td><b>Wer ist</b> das? — Das ist …</td></tr><tr><td>Was</td><td><b>Was sprechen</b> Sie? — Ich spreche …</td></tr></table></div><p><b>Einfach gesagt</b></p><ul><li>W-Wort + Verb + Subjekt.</li><li>Name → <b>Wie</b> heißen Sie?</li><li><b>Woher</b> ≠ Wo.</li><li>Person → Wer, Sache → Was.</li></ul><p><b>Beispiele</b></p><ul><li>Wie heißen Sie?</li><li>Woher kommen Sie?</li><li>Wer ist das?</li><li>Was sprechen Sie?</li></ul><p><b>Typischer Fehler</b></p><ul><li>✗ <b>Was</b> heißt du? → ✓ <b>Wie</b> heißt du?</li><li>✗ <b>Wo</b> kommst du? → ✓ <b>Woher</b> …?</li><li>✗ <b>Was</b> ist Frau Neumann? → ✓ <b>Wer</b> …?</li><li>✗ Wie <b>heißt</b> Sie? → ✓ Wie <b>heißen</b> Sie?</li></ul>",
+   "en": "<p><b>Rule</b></p><p>Questions for getting to know someone: <b>Wie</b> (how / what), <b>Woher</b> (where from), <b>Wer</b> (who), <b>Was</b> (what). The question word comes first, the verb <b>second</b>, then the subject: Woher <b>kommen</b> Sie?</p><div class=\"tw\"><table><tr><th>W-Wort</th><th>Frage → Antwort</th></tr><tr><td>Wie</td><td><b>Wie heißen</b> Sie? — Ich heiße …</td></tr><tr><td>Woher</td><td><b>Woher</b> kommen Sie? — Aus …</td></tr><tr><td>Wer</td><td><b>Wer ist</b> das? — Das ist …</td></tr><tr><td>Was</td><td><b>Was sprechen</b> Sie? — Ich spreche …</td></tr></table></div><p><b>Put simply</b></p><ul><li>W-word + verb + subject.</li><li>Name → <b>Wie</b> heißen Sie? (not Was!)</li><li>Where from → <b>Woher</b>, where → Wo.</li><li>A person → <b>Wer</b>, a thing / language / job → <b>Was</b>.</li></ul><p><b>Examples</b></p><ul><li>Wie heißen Sie?<br><i>What's your name?</i></li><li>Woher kommen Sie?<br><i>Where are you from?</i></li><li>Wer ist das?<br><i>Who's that?</i></li><li>Was sprechen Sie?<br><i>What languages do you speak?</i></li></ul><p><b>Common mistake</b></p><ul><li>✗ <b>Was</b> heißt du? → ✓ <b>Wie</b> heißt du?</li><li>✗ <b>Wo</b> kommst du? (from) → ✓ <b>Woher</b> …?</li><li>✗ <b>Was</b> ist Frau Neumann? → ✓ <b>Wer</b> …?</li><li>✗ Wie <b>heißt</b> Sie? → ✓ Wie <b>heißen</b> Sie?</li></ul>"
+  },
+  "ex": "Wie heißen Sie? · Woher kommen Sie?",
+  "els": {
+   "Wie heißen": {
+    "ru": "<b>Wie</b> — как? <b>Wie heißen</b> Sie? Wie heißt du? Wie geht es Ihnen?",
+    "de": "<b>Wie heißen</b> Sie? Wie geht's?",
+    "en": "<b>Wie</b> — how / what? <b>Wie heißen</b> Sie? Wie heißt du? Wie geht es Ihnen?"
+   },
+   "Woher": {
+    "ru": "<b>Woher</b> — откуда? Woher kommen Sie? — Aus Polen. (где = Wo)",
+    "de": "<b>Woher</b> kommen Sie? — Aus Polen.",
+    "en": "<b>Woher</b> — where from? Woher kommen Sie? — Aus Polen. (where = Wo)"
+   },
+   "Wer ist": {
+    "ru": "<b>Wer</b> — кто? <b>Wer ist</b> das? — Das ist Herr Klein.",
+    "de": "<b>Wer ist</b> das? — Das ist …",
+    "en": "<b>Wer</b> — who? <b>Wer ist</b> das? — Das ist Herr Klein."
+   },
+   "Was sprechen": {
+    "ru": "<b>Was</b> — что? <b>Was sprechen</b> Sie? Was sind Sie von Beruf?",
+    "de": "<b>Was sprechen</b> Sie? Was machen Sie?",
+    "en": "<b>Was</b> — what? <b>Was sprechen</b> Sie? Was sind Sie von Beruf?"
+   }
+  },
+  "tasks": [
+   {
+    "id": "1",
+    "k": "pick",
+    "e": "Wie heißen",
+    "v": "Wie?",
+    "tr": {
+     "ru": "Как тебя зовут? — Лена.",
+     "en": "What's your name? — Lena."
+    },
+    "t": "___ heißt du? — Lena.",
+    "a": "Wie",
+    "o": [
+     "Was",
+     "Wer",
+     "Woher"
+    ]
+   },
+   {
+    "id": "2",
+    "k": "pick",
+    "e": "Wie heißen",
+    "v": "Wie?",
+    "tr": {
+     "ru": "Как вас зовут? — Петров.",
+     "en": "What's your name? — Petrov."
+    },
+    "t": "Wie ___ Sie? — Ich heiße Petrov.",
+    "a": "heißen",
+    "o": [
+     "heißt",
+     "heiße",
+     "heißst"
+    ]
+   },
+   {
+    "id": "3",
+    "k": "type",
+    "e": "Wie heißen",
+    "v": "Wie?",
+    "tr": {
+     "ru": "Как у вас дела? — Спасибо, хорошо.",
+     "en": "How are you? — Fine, thanks."
+    },
+    "t": "___ geht es Ihnen? — Danke, gut.",
+    "a": "Wie"
+   },
+   {
+    "id": "4",
+    "k": "error",
+    "e": "Wie heißen",
+    "v": "Wie?",
+    "tr": {
+     "ru": "Как тебя зовут?",
+     "en": "What's your name?"
+    },
+    "t": "Was heißt du?",
+    "o": [
+     "Was"
+    ],
+    "a": "Wie"
+   },
+   {
+    "id": "5",
+    "k": "order",
+    "e": "Wie heißen",
+    "v": "Wie?",
+    "tr": {
+     "ru": "Вопрос: ваша дочь — зваться — как. — Как зовут вашу дочь?",
+     "en": "Question: your daughter — be called — how. — What's your daughter called?"
+    },
+    "c": "Frage: Ihre Tochter — heißen — wie",
+    "a": "Wie heißt Ihre Tochter?"
+   },
+   {
+    "id": "6",
+    "k": "pick",
+    "e": "Wie heißen",
+    "v": "Wie?",
+    "tr": {
+     "ru": "Как тебя зовут? — Омар.",
+     "en": "What's your name? — Omar."
+    },
+    "t": "Wie ___ du? — Ich heiße Omar.",
+    "a": "heißt",
+    "o": [
+     "heißen",
+     "heiße",
+     "heiß"
+    ]
+   },
+   {
+    "id": "7",
+    "k": "type",
+    "e": "Wie heißen",
+    "v": "Wie?",
+    "tr": {
+     "ru": "Как зовут учительницу?",
+     "en": "What's the teacher's name?"
+    },
+    "t": "Wie ___ die Lehrerin? (heißen)",
+    "a": "heißt"
+   },
+   {
+    "id": "8",
+    "k": "error",
+    "e": "Wie heißen",
+    "v": "Wie?",
+    "tr": {
+     "ru": "Как вас зовут, пожалуйста?",
+     "en": "What's your name, please?"
+    },
+    "t": "Wie heißt Sie, bitte?",
+    "o": [
+     "heißt"
+    ],
+    "a": "heißen"
+   },
+   {
+    "id": "9",
+    "k": "order",
+    "e": "Wie heißen",
+    "v": "Wie?",
+    "tr": {
+     "ru": "Вопрос: ты — быть — старый — как. — Сколько тебе лет?",
+     "en": "Question: you — be — old — how. — How old are you?"
+    },
+    "c": "Frage: du — sein — alt — wie",
+    "a": "Wie alt bist du?"
+   },
+   {
+    "id": "10",
+    "k": "pick",
+    "e": "Wie heißen",
+    "v": "Wie?",
+    "tr": {
+     "ru": "Какой у вас номер телефона?",
+     "en": "What's your phone number?"
+    },
+    "t": "___ ist Ihre Telefonnummer?",
+    "a": "Wie",
+    "o": [
+     "Was",
+     "Wer",
+     "Wo"
+    ]
+   },
+   {
+    "id": "11",
+    "k": "type",
+    "e": "Wie heißen",
+    "v": "Wie?",
+    "tr": {
+     "ru": "Как ваше имя, пожалуйста?",
+     "en": "What's your name, please?"
+    },
+    "t": "___ ist Ihr Name, bitte?",
+    "a": "Wie"
+   },
+   {
+    "id": "12",
+    "k": "pick",
+    "e": "Wie heißen",
+    "v": "Wie?",
+    "tr": {
+     "ru": "Как дела? — Супер!",
+     "en": "How's it going? — Great!"
+    },
+    "t": "___ geht's? — Super!",
+    "a": "Wie",
+    "o": [
+     "Was",
+     "Wer",
+     "Woher"
+    ]
+   },
+   {
+    "id": "13",
+    "k": "pick",
+    "e": "Woher",
+    "v": "Woher?",
+    "tr": {
+     "ru": "Откуда вы? — Из Грузии.",
+     "en": "Where are you from? — Georgia."
+    },
+    "t": "___ kommen Sie? — Aus Georgien.",
+    "a": "Woher",
+    "o": [
+     "Wo",
+     "Wohin",
+     "Wie"
+    ]
+   },
+   {
+    "id": "14",
+    "k": "pick",
+    "e": "Woher",
+    "v": "Woher?",
+    "tr": {
+     "ru": "Откуда ты? — Из Румынии.",
+     "en": "Where are you from? — Romania."
+    },
+    "t": "Woher ___ du? — Aus Rumänien.",
+    "a": "kommst",
+    "o": [
+     "kommt",
+     "komme",
+     "kommen"
+    ]
+   },
+   {
+    "id": "15",
+    "k": "type",
+    "e": "Woher",
+    "v": "Woher?",
+    "tr": {
+     "ru": "Откуда ваш муж? — Из Италии.",
+     "en": "Where's your husband from? — Italy."
+    },
+    "t": "___ kommt Ihr Mann? — Aus Italien.",
+    "a": "Woher"
+   },
+   {
+    "id": "16",
+    "k": "error",
+    "e": "Woher",
+    "v": "Woher?",
+    "tr": {
+     "ru": "Откуда ты? — Из Афганистана.",
+     "en": "Where are you from? — Afghanistan."
+    },
+    "t": "Wo kommst du? — Aus Afghanistan.",
+    "o": [
+     "Wo"
+    ],
+    "a": "Woher"
+   },
+   {
+    "id": "17",
+    "k": "order",
+    "e": "Woher",
+    "v": "Woher?",
+    "tr": {
+     "ru": "Вопрос: вы — приезжать — откуда. — Откуда вы?",
+     "en": "Question: you (all) — come — where from. — Where are you from?"
+    },
+    "c": "Frage: ihr — kommen — woher",
+    "a": "Woher kommt ihr?"
+   },
+   {
+    "id": "18",
+    "k": "pick",
+    "e": "Woher",
+    "v": "Woher?",
+    "tr": {
+     "ru": "Откуда учительница? — Из Австрии.",
+     "en": "Where's the teacher from? — Austria."
+    },
+    "t": "Woher kommt die Lehrerin? — ___ Österreich.",
+    "a": "Aus",
+    "o": [
+     "In",
+     "Von",
+     "Nach"
+    ]
+   },
+   {
+    "id": "19",
+    "k": "type",
+    "e": "Woher",
+    "v": "Woher?",
+    "tr": {
+     "ru": "Откуда вы?",
+     "en": "Where are you from?"
+    },
+    "t": "Woher ___ Sie? (kommen)",
+    "a": "kommen"
+   },
+   {
+    "id": "20",
+    "k": "error",
+    "e": "Woher",
+    "v": "Woher?",
+    "tr": {
+     "ru": "Откуда вы? — Из Польши.",
+     "en": "Where are you from? — Poland."
+    },
+    "t": "Woher seid ihr? — Wir kommt aus Polen.",
+    "o": [
+     "kommt"
+    ],
+    "a": "kommen"
+   },
+   {
+    "id": "21",
+    "k": "order",
+    "e": "Woher",
+    "v": "Woher?",
+    "tr": {
+     "ru": "Вопрос: твои родители — приезжать — откуда. — Откуда твои родители?",
+     "en": "Question: your parents — come — where from. — Where are your parents from?"
+    },
+    "c": "Frage: deine Eltern — kommen — woher",
+    "a": "Woher kommen deine Eltern?"
+   },
+   {
+    "id": "22",
+    "k": "pick",
+    "e": "Woher",
+    "v": "Wo?",
+    "tr": {
+     "ru": "Где вы живёте? — В Люнебурге.",
+     "en": "Where do you live? — In Lüneburg."
+    },
+    "t": "___ wohnen Sie? — In Lüneburg.",
+    "a": "Wo",
+    "o": [
+     "Woher",
+     "Wohin",
+     "Wer"
+    ]
+   },
+   {
+    "id": "23",
+    "k": "type",
+    "e": "Woher",
+    "v": "Wo?",
+    "tr": {
+     "ru": "Где ты сейчас живёшь? — В Адендорфе.",
+     "en": "Where do you live now? — In Adendorf."
+    },
+    "t": "___ wohnst du jetzt? — In Adendorf.",
+    "a": "Wo"
+   },
+   {
+    "id": "24",
+    "k": "pick",
+    "e": "Woher",
+    "v": "Woher?",
+    "tr": {
+     "ru": "Откуда слово «кофе»?",
+     "en": "Where does the word \"Kaffee\" come from?"
+    },
+    "t": "___ kommt das Wort „Kaffee“?",
+    "a": "Woher",
+    "o": [
+     "Wo",
+     "Wer",
+     "Wie"
+    ]
+   },
+   {
+    "id": "25",
+    "k": "pick",
+    "e": "Wer ist",
+    "v": "Wer?",
+    "tr": {
+     "ru": "Кто это? — Это господин Шмидт.",
+     "en": "Who's that? — That's Mr Schmidt."
+    },
+    "t": "___ ist das? — Das ist Herr Schmidt.",
+    "a": "Wer",
+    "o": [
+     "Was",
+     "Wie",
+     "Woher"
+    ]
+   },
+   {
+    "id": "26",
+    "k": "pick",
+    "e": "Wer ist",
+    "v": "Wer?",
+    "tr": {
+     "ru": "Кто это? — Это мои дети.",
+     "en": "Who are they? — They're my children."
+    },
+    "t": "Wer ___ das? — Das sind meine Kinder.",
+    "a": "sind",
+    "o": [
+     "ist",
+     "bist",
+     "seid"
+    ]
+   },
+   {
+    "id": "27",
+    "k": "type",
+    "e": "Wer ist",
+    "v": "Wer?",
+    "tr": {
+     "ru": "Кто та женщина? — Моя коллега.",
+     "en": "Who's that woman? — My colleague."
+    },
+    "t": "___ ist die Frau da? — Meine Kollegin.",
+    "a": "Wer"
+   },
+   {
+    "id": "28",
+    "k": "error",
+    "e": "Wer ist",
+    "v": "Wer?",
+    "tr": {
+     "ru": "Кто такая госпожа Нойман? — Наша учительница.",
+     "en": "Who is Mrs Neumann? — Our teacher."
+    },
+    "t": "Was ist Frau Neumann? — Unsere Lehrerin.",
+    "o": [
+     "Was"
+    ],
+    "a": "Wer"
+   },
+   {
+    "id": "29",
+    "k": "order",
+    "e": "Wer ist",
+    "v": "Wer?",
+    "tr": {
+     "ru": "Вопрос: это — быть — кто. — Кто это?",
+     "en": "Question: that — be — who. — Who's that?"
+    },
+    "c": "Frage: das — sein — wer",
+    "a": "Wer ist das?"
+   },
+   {
+    "id": "30",
+    "k": "pick",
+    "e": "Wer ist",
+    "v": "Wer?",
+    "tr": {
+     "ru": "Кто здесь говорит по-польски?",
+     "en": "Who speaks Polish here?"
+    },
+    "t": "___ spricht hier Polnisch?",
+    "a": "Wer",
+    "o": [
+     "Was",
+     "Wie",
+     "Woher"
+    ]
+   },
+   {
+    "id": "31",
+    "k": "type",
+    "e": "Wer ist",
+    "v": "Wer?",
+    "tr": {
+     "ru": "Ты кто? — Я Йонас.",
+     "en": "Who are you? — I'm Jonas."
+    },
+    "t": "___ bist du? — Ich bin Jonas.",
+    "a": "Wer"
+   },
+   {
+    "id": "32",
+    "k": "error",
+    "e": "Wer ist",
+    "v": "Wer?",
+    "tr": {
+     "ru": "Кто вы? — Я новая соседка.",
+     "en": "Who are you? — I'm the new neighbour."
+    },
+    "t": "Wer bist Sie? — Ich bin die neue Nachbarin.",
+    "o": [
+     "bist"
+    ],
+    "a": "sind"
+   },
+   {
+    "id": "33",
+    "k": "order",
+    "e": "Wer ist",
+    "v": "Wer?",
+    "tr": {
+     "ru": "Вопрос: ваш учитель — быть — кто. — Кто ваш учитель?",
+     "en": "Question: your teacher — be — who. — Who's your teacher?"
+    },
+    "c": "Frage: Ihr Lehrer — sein — wer",
+    "a": "Wer ist Ihr Lehrer?"
+   },
+   {
+    "id": "34",
+    "k": "pick",
+    "e": "Wer ist",
+    "v": "Wer?",
+    "tr": {
+     "ru": "Кто здесь живёт? — Семья Кая.",
+     "en": "Who lives here? — The Kaya family."
+    },
+    "t": "___ wohnt hier? — Familie Kaya.",
+    "a": "Wer",
+    "o": [
+     "Was",
+     "Wo",
+     "Wie"
+    ]
+   },
+   {
+    "id": "35",
+    "k": "type",
+    "e": "Wer ist",
+    "v": "Wer?",
+    "tr": {
+     "ru": "Кто сегодня не придёт? — Лиза.",
+     "en": "Who isn't coming today? — Lisa."
+    },
+    "t": "___ kommt heute nicht? — Lisa.",
+    "a": "Wer"
+   },
+   {
+    "id": "36",
+    "k": "pick",
+    "e": "Wer ist",
+    "v": "Wer?",
+    "tr": {
+     "ru": "Кто у телефона? — Это Пауль.",
+     "en": "Who's on the phone? — It's Paul."
+    },
+    "t": "Wer ___ am Telefon? — Hier ist Paul.",
+    "a": "ist",
+    "o": [
+     "bist",
+     "sind",
+     "bin"
+    ]
+   },
+   {
+    "id": "37",
+    "k": "type",
+    "e": "Woher",
+    "v": "Woher?",
+    "tr": {
+     "ru": "Откуда идёт поезд? — Из Мюнхена.",
+     "en": "Where's the train coming from? — Munich."
+    },
+    "t": "___ kommt der Zug? — Aus München.",
+    "a": "Woher"
+   },
+   {
+    "id": "38",
+    "k": "pick",
+    "e": "Wer ist",
+    "v": "Wer?",
+    "tr": {
+     "ru": "Кто мне поможет? — Я!",
+     "en": "Who'll help me? — Me!"
+    },
+    "t": "___ hilft mir? — Ich!",
+    "a": "Wer",
+    "o": [
+     "Was",
+     "Wie",
+     "Woher"
+    ]
+   },
+   {
+    "id": "39",
+    "k": "pick",
+    "e": "Was sprechen",
+    "v": "Was?",
+    "tr": {
+     "ru": "На каких языках вы говорите? — Арабский и немецкий.",
+     "en": "What languages do you speak? — Arabic and German."
+    },
+    "t": "___ sprechen Sie? — Arabisch und Deutsch.",
+    "a": "Was",
+    "o": [
+     "Wer",
+     "Wie",
+     "Woher"
+    ]
+   },
+   {
+    "id": "40",
+    "k": "pick",
+    "e": "Was sprechen",
+    "v": "Was?",
+    "tr": {
+     "ru": "Кто ты по профессии? — Инженер.",
+     "en": "What do you do? — I'm an engineer."
+    },
+    "t": "Was ___ du von Beruf? — Ich bin Ingenieur.",
+    "a": "bist",
+    "o": [
+     "ist",
+     "sind",
+     "bin"
+    ]
+   },
+   {
+    "id": "41",
+    "k": "type",
+    "e": "Was sprechen",
+    "v": "Was?",
+    "tr": {
+     "ru": "Что вы здесь делаете? — Учу немецкий.",
+     "en": "What are you doing here? — I'm learning German."
+    },
+    "t": "___ machen Sie hier? — Ich lerne Deutsch.",
+    "a": "Was"
+   },
+   {
+    "id": "42",
+    "k": "error",
+    "e": "Was sprechen",
+    "v": "Was?",
+    "tr": {
+     "ru": "На каких языках ты говоришь? — Русский и украинский.",
+     "en": "What languages do you speak? — Russian and Ukrainian."
+    },
+    "t": "Wer sprichst du? — Russisch und Ukrainisch.",
+    "o": [
+     "Wer"
+    ],
+    "a": "Was"
+   },
+   {
+    "id": "43",
+    "k": "order",
+    "e": "Was sprechen",
+    "v": "Was?",
+    "tr": {
+     "ru": "Вопрос: вы — по профессии — быть — что. — Кто вы по профессии?",
+     "en": "Question: you — by profession — be — what. — What do you do for a living?"
+    },
+    "c": "Frage: Sie — von Beruf — sein — was",
+    "a": "Was sind Sie von Beruf?"
+   },
+   {
+    "id": "44",
+    "k": "pick",
+    "e": "Was sprechen",
+    "v": "Was?",
+    "tr": {
+     "ru": "На каком языке вы говорите? — По-английски.",
+     "en": "What do you speak? — English."
+    },
+    "t": "Was ___ Sie? — Ich spreche Englisch.",
+    "a": "sprechen",
+    "o": [
+     "sprecht",
+     "spricht",
+     "sprichst"
+    ]
+   },
+   {
+    "id": "45",
+    "k": "type",
+    "e": "Was sprechen",
+    "v": "Was?",
+    "tr": {
+     "ru": "Что ты любишь есть?",
+     "en": "What do you like eating?"
+    },
+    "t": "Was ___ du gern? (essen)",
+    "a": "isst"
+   },
+   {
+    "id": "46",
+    "k": "error",
+    "e": "Was sprechen",
+    "v": "Was?",
+    "tr": {
+     "ru": "Что ты делаешь вечером?",
+     "en": "What are you doing this evening?"
+    },
+    "t": "Was macht du am Abend?",
+    "o": [
+     "macht"
+    ],
+    "a": "machst"
+   },
+   {
+    "id": "47",
+    "k": "order",
+    "e": "Was sprechen",
+    "v": "Was?",
+    "tr": {
+     "ru": "Вопрос: вы — говорить — что — дома. — На каком языке вы говорите дома?",
+     "en": "Question: you (all) — speak — what — at home. — What do you speak at home?"
+    },
+    "c": "Frage: ihr — sprechen — was — zu Hause",
+    "a": "Was sprecht ihr zu Hause?"
+   },
+   {
+    "id": "48",
+    "k": "pick",
+    "e": "Was sprechen",
+    "v": "Was?",
+    "tr": {
+     "ru": "Какой у вас родной язык?",
+     "en": "What's your native language?"
+    },
+    "t": "___ ist Ihre Muttersprache?",
+    "a": "Was",
+    "o": [
+     "Wer",
+     "Wo",
+     "Woher"
+    ]
+   },
+   {
+    "id": "49",
+    "k": "type",
+    "e": "Was sprechen",
+    "v": "Was?",
+    "tr": {
+     "ru": "Как это по-немецки?",
+     "en": "What's that in German?"
+    },
+    "t": "___ ist das auf Deutsch?",
+    "a": "Was"
+   },
+   {
+    "id": "50",
+    "k": "pick",
+    "e": "Was sprechen",
+    "v": "Was?",
+    "tr": {
+     "ru": "Что вы сегодня делаете? — Учимся.",
+     "en": "What are you doing today? — We're studying."
+    },
+    "t": "Was ___ ihr heute? — Wir lernen.",
+    "a": "macht",
+    "o": [
+     "machen",
+     "machst",
+     "mache"
+    ]
+   }
+  ]
+ },
+ "A1.1.3": {
+  "b": {
+   "ru": "<p><b>Правило</b></p><p>Глагол в настоящем времени: берём основу (kommen → komm-) и добавляем окончание: ich <b>-e</b>, du <b>-st</b>, wir / sie / Sie <b>-en</b>, ihr <b>-t</b>. Если основа на -t или -d (arbeiten), перед -st и -t вставляем <b>e</b>: du arbeitest, ihr arbeitet. Если на -s, -ß, -z (heißen, tanzen) — у du только <b>-t</b>: du heißt.</p><div class=\"tw\"><table><tr><th></th><th>kommen</th><th>arbeiten</th><th>heißen</th></tr><tr><td>ich</td><td><b>ich komme</b></td><td>arbeite</td><td>heiße</td></tr><tr><td>du</td><td><b>du kommst</b></td><td>arbeit<b>est</b></td><td>heiß<b>t</b></td></tr><tr><td>wir / sie / Sie</td><td><b>wir kommen</b></td><td>arbeiten</td><td>heißen</td></tr><tr><td>ihr</td><td><b>ihr kommt</b></td><td>arbeit<b>et</b></td><td>heißt</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>ich → <b>-e</b>, du → <b>-st</b>, wir/Sie → <b>-en</b>, ihr → <b>-t</b>.</li><li>arbeiten, finden, warten → du arbeit<b>est</b>, ihr arbeit<b>et</b>.</li><li>heißen, tanzen → du heiß<b>t</b>, du tanz<b>t</b>.</li><li>Вежливое Sie — как wir: Sie kommen.</li></ul><p><b>Примеры</b></p><ul><li>Ich komme aus Polen.<br><i>Я из Польши.</i></li><li>Woher kommst du?<br><i>Откуда ты?</i></li><li>Wir wohnen in Lüneburg.<br><i>Мы живём в Люнебурге.</i></li><li>Ihr arbeitet zu viel.<br><i>Вы слишком много работаете.</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ Ich <b>trinkt</b> → ✓ Ich <b>trinke</b></li><li>✗ Du <b>lernt</b> → ✓ Du <b>lernst</b></li><li>✗ du <b>arbeitst</b> → ✓ du <b>arbeitest</b></li><li>✗ Wo <b>wohnt</b> Sie? → ✓ Wo <b>wohnen</b> Sie?</li></ul>",
+   "de": "<p><b>Regel</b></p><p>Präsens: Stamm + Endung: ich <b>-e</b>, du <b>-st</b>, wir / sie / Sie <b>-en</b>, ihr <b>-t</b>. Stamm auf -t / -d → du arbeitest, ihr arbeitet. Stamm auf -s / -ß / -z → du heißt.</p><div class=\"tw\"><table><tr><th></th><th>kommen</th><th>arbeiten</th><th>heißen</th></tr><tr><td>ich</td><td><b>ich komme</b></td><td>arbeite</td><td>heiße</td></tr><tr><td>du</td><td><b>du kommst</b></td><td>arbeit<b>est</b></td><td>heiß<b>t</b></td></tr><tr><td>wir / sie / Sie</td><td><b>wir kommen</b></td><td>arbeiten</td><td>heißen</td></tr><tr><td>ihr</td><td><b>ihr kommt</b></td><td>arbeit<b>et</b></td><td>heißt</td></tr></table></div><p><b>Einfach gesagt</b></p><ul><li>ich -e, du -st, wir/Sie -en, ihr -t.</li><li>du arbeit<b>est</b>, ihr arbeit<b>et</b>.</li><li>du heiß<b>t</b>, du tanz<b>t</b>.</li><li>Sie = wie wir.</li></ul><p><b>Beispiele</b></p><ul><li>Ich komme aus Polen.</li><li>Woher kommst du?</li><li>Wir wohnen in Lüneburg.</li><li>Ihr arbeitet zu viel.</li></ul><p><b>Typischer Fehler</b></p><ul><li>✗ Ich <b>trinkt</b> → ✓ Ich <b>trinke</b></li><li>✗ Du <b>lernt</b> → ✓ Du <b>lernst</b></li><li>✗ du <b>arbeitst</b> → ✓ du <b>arbeitest</b></li><li>✗ Wo <b>wohnt</b> Sie? → ✓ Wo <b>wohnen</b> Sie?</li></ul>",
+   "en": "<p><b>Rule</b></p><p>Present tense: take the stem (kommen → komm-) and add the ending: ich <b>-e</b>, du <b>-st</b>, wir / sie / Sie <b>-en</b>, ihr <b>-t</b>. If the stem ends in -t or -d (arbeiten), put an <b>e</b> before -st and -t: du arbeitest, ihr arbeitet. If it ends in -s, -ß, -z (heißen, tanzen), du takes just <b>-t</b>: du heißt.</p><div class=\"tw\"><table><tr><th></th><th>kommen</th><th>arbeiten</th><th>heißen</th></tr><tr><td>ich</td><td><b>ich komme</b></td><td>arbeite</td><td>heiße</td></tr><tr><td>du</td><td><b>du kommst</b></td><td>arbeit<b>est</b></td><td>heiß<b>t</b></td></tr><tr><td>wir / sie / Sie</td><td><b>wir kommen</b></td><td>arbeiten</td><td>heißen</td></tr><tr><td>ihr</td><td><b>ihr kommt</b></td><td>arbeit<b>et</b></td><td>heißt</td></tr></table></div><p><b>Put simply</b></p><ul><li>ich → <b>-e</b>, du → <b>-st</b>, wir/Sie → <b>-en</b>, ihr → <b>-t</b>.</li><li>arbeiten, finden, warten → du arbeit<b>est</b>, ihr arbeit<b>et</b>.</li><li>heißen, tanzen → du heiß<b>t</b>, du tanz<b>t</b>.</li><li>Polite Sie works like wir: Sie kommen.</li></ul><p><b>Examples</b></p><ul><li>Ich komme aus Polen.<br><i>I'm from Poland.</i></li><li>Woher kommst du?<br><i>Where are you from?</i></li><li>Wir wohnen in Lüneburg.<br><i>We live in Lüneburg.</i></li><li>Ihr arbeitet zu viel.<br><i>You (all) work too much.</i></li></ul><p><b>Common mistake</b></p><ul><li>✗ Ich <b>trinkt</b> → ✓ Ich <b>trinke</b></li><li>✗ Du <b>lernt</b> → ✓ Du <b>lernst</b></li><li>✗ du <b>arbeitst</b> → ✓ du <b>arbeitest</b></li><li>✗ Wo <b>wohnt</b> Sie? → ✓ Wo <b>wohnen</b> Sie?</li></ul>"
+  },
+  "ex": "ich komme · du kommst · wir kommen",
+  "els": {
+   "ich komme": {
+    "ru": "ich → основа + <b>-e</b>: kommen → <b>ich komme</b>, wohnen → ich wohne.",
+    "de": "ich → Stamm + <b>-e</b>: ich komme.",
+    "en": "ich → stem + <b>-e</b>: kommen → <b>ich komme</b>, wohnen → ich wohne."
+   },
+   "du kommst": {
+    "ru": "du → <b>-st</b>: <b>du kommst</b>. Основа на -t/-d → -est (du arbeitest); на -s/-ß/-z → только -t (du heißt).",
+    "de": "du → <b>-st</b>: du kommst, du arbeitest, du heißt.",
+    "en": "du → <b>-st</b>: <b>du kommst</b>. Stem in -t/-d → -est (du arbeitest); in -s/-ß/-z → just -t (du heißt)."
+   },
+   "wir kommen": {
+    "ru": "wir, sie (они), Sie → <b>-en</b>, как инфинитив: <b>wir kommen</b>, Sie kommen.",
+    "de": "wir / sie / Sie → <b>-en</b>: wir kommen.",
+    "en": "wir, sie (they), Sie → <b>-en</b>, like the infinitive: <b>wir kommen</b>, Sie kommen."
+   },
+   "ihr kommt": {
+    "ru": "ihr (вы, несколько друзей) → <b>-t</b>: <b>ihr kommt</b>, ihr arbeitet.",
+    "de": "ihr → <b>-t</b>: ihr kommt, ihr arbeitet.",
+    "en": "ihr (you, several friends) → <b>-t</b>: <b>ihr kommt</b>, ihr arbeitet."
+   }
+  },
+  "tasks": [
+   {
+    "id": "1",
+    "k": "pick",
+    "e": "ich komme",
+    "v": "-e",
+    "tr": {
+     "ru": "Я из Польши.",
+     "en": "I'm from Poland."
+    },
+    "t": "Ich ___ aus Polen.",
+    "a": "komme",
+    "o": [
+     "kommst",
+     "kommt",
+     "kommen"
+    ]
+   },
+   {
+    "id": "2",
+    "k": "pick",
+    "e": "ich komme",
+    "v": "-e",
+    "tr": {
+     "ru": "Я живу в Адендорфе.",
+     "en": "I live in Adendorf."
+    },
+    "t": "Ich ___ in Adendorf.",
+    "a": "wohne",
+    "o": [
+     "wohnst",
+     "wohnt",
+     "wohnen"
+    ]
+   },
+   {
+    "id": "3",
+    "k": "type",
+    "e": "ich komme",
+    "v": "-e",
+    "tr": {
+     "ru": "Я учу немецкий.",
+     "en": "I'm learning German."
+    },
+    "t": "Ich ___ Deutsch. (lernen)",
+    "a": "lerne"
+   },
+   {
+    "id": "4",
+    "k": "error",
+    "e": "ich komme",
+    "v": "-e",
+    "tr": {
+     "ru": "Я люблю пить чай.",
+     "en": "I like drinking tea."
+    },
+    "t": "Ich trinkt gern Tee.",
+    "o": [
+     "trinkt"
+    ],
+    "a": "trinke"
+   },
+   {
+    "id": "5",
+    "k": "order",
+    "e": "ich komme",
+    "v": "-e",
+    "tr": {
+     "ru": "Я — в Edeka — работать. — Я работаю в Edeka.",
+     "en": "I — at Edeka — work. — I work at Edeka."
+    },
+    "c": "ich — bei Edeka — arbeiten",
+    "a": "Ich arbeite bei Edeka."
+   },
+   {
+    "id": "6",
+    "k": "pick",
+    "e": "ich komme",
+    "v": "-e",
+    "tr": {
+     "ru": "Я люблю играть в футбол.",
+     "en": "I like playing football."
+    },
+    "t": "Ich ___ gern Fußball.",
+    "a": "spiele",
+    "o": [
+     "spielst",
+     "spielt",
+     "spielen"
+    ]
+   },
+   {
+    "id": "7",
+    "k": "type",
+    "e": "ich komme",
+    "v": "-e",
+    "tr": {
+     "ru": "Я говорю по-украински и по-русски.",
+     "en": "I speak Ukrainian and Russian."
+    },
+    "t": "Ich ___ Ukrainisch und Russisch. (sprechen)",
+    "a": "spreche"
+   },
+   {
+    "id": "8",
+    "k": "error",
+    "e": "ich komme",
+    "v": "-e",
+    "tr": {
+     "ru": "Я сегодня варю суп.",
+     "en": "I'm making soup today."
+    },
+    "t": "Ich kochen heute Suppe.",
+    "o": [
+     "kochen"
+    ],
+    "a": "koche"
+   },
+   {
+    "id": "9",
+    "k": "pick",
+    "e": "ich komme",
+    "v": "-e",
+    "tr": {
+     "ru": "Я тебя не понимаю.",
+     "en": "I don't understand you."
+    },
+    "t": "Ich ___ dich nicht.",
+    "a": "verstehe",
+    "o": [
+     "verstehst",
+     "versteht",
+     "verstehen"
+    ]
+   },
+   {
+    "id": "10",
+    "k": "order",
+    "e": "ich komme",
+    "v": "-e",
+    "tr": {
+     "ru": "Я — каждый день — немецкий — практиковать. — Я каждый день практикую немецкий.",
+     "en": "I — every day — German — practise. — I practise German every day."
+    },
+    "c": "ich — jeden Tag — Deutsch — üben",
+    "a": "Ich übe jeden Tag Deutsch."
+   },
+   {
+    "id": "11",
+    "k": "type",
+    "e": "ich komme",
+    "v": "-e",
+    "tr": {
+     "ru": "Я слушаю музыку.",
+     "en": "I'm listening to music."
+    },
+    "t": "Ich ___ Musik. (hören)",
+    "a": "höre"
+   },
+   {
+    "id": "12",
+    "k": "pick",
+    "e": "ich komme",
+    "v": "-e",
+    "tr": {
+     "ru": "Я пью кофе.",
+     "en": "I'm drinking a coffee."
+    },
+    "t": "Ich ___ einen Kaffee.",
+    "a": "trinke",
+    "o": [
+     "trinkst",
+     "trinkt",
+     "trinken"
+    ]
+   },
+   {
+    "id": "13",
+    "k": "pick",
+    "e": "du kommst",
+    "v": "-st",
+    "tr": {
+     "ru": "Откуда ты?",
+     "en": "Where are you from?"
+    },
+    "t": "Woher ___ du?",
+    "a": "kommst",
+    "o": [
+     "kommt",
+     "komme",
+     "kommen"
+    ]
+   },
+   {
+    "id": "14",
+    "k": "pick",
+    "e": "du kommst",
+    "v": "-st",
+    "tr": {
+     "ru": "Где ты живёшь?",
+     "en": "Where do you live?"
+    },
+    "t": "Wo ___ du?",
+    "a": "wohnst",
+    "o": [
+     "wohnt",
+     "wohne",
+     "wohnen"
+    ]
+   },
+   {
+    "id": "15",
+    "k": "type",
+    "e": "du kommst",
+    "v": "-est",
+    "tr": {
+     "ru": "Где ты работаешь?",
+     "en": "Where do you work?"
+    },
+    "t": "Wo ___ du? (arbeiten)",
+    "a": "arbeitest"
+   },
+   {
+    "id": "16",
+    "k": "error",
+    "e": "du kommst",
+    "v": "-st",
+    "tr": {
+     "ru": "Ты очень быстро учишься.",
+     "en": "You learn very fast."
+    },
+    "t": "Du lernt sehr schnell.",
+    "o": [
+     "lernt"
+    ],
+    "a": "lernst"
+   },
+   {
+    "id": "17",
+    "k": "order",
+    "e": "du kommst",
+    "v": "-st",
+    "tr": {
+     "ru": "Ты — хорошо — танцевать. — Ты хорошо танцуешь.",
+     "en": "You — well — dance. — You dance well."
+    },
+    "c": "du — gut — tanzen",
+    "a": "Du tanzt gut."
+   },
+   {
+    "id": "18",
+    "k": "pick",
+    "e": "du kommst",
+    "v": "-s → -t",
+    "tr": {
+     "ru": "Как тебя зовут?",
+     "en": "What's your name?"
+    },
+    "t": "Wie ___ du?",
+    "a": "heißt",
+    "o": [
+     "heißst",
+     "heißest",
+     "heiße"
+    ]
+   },
+   {
+    "id": "19",
+    "k": "type",
+    "e": "du kommst",
+    "v": "-st",
+    "tr": {
+     "ru": "У тебя есть дети?",
+     "en": "Do you have children?"
+    },
+    "t": "___ du Kinder? (haben)",
+    "a": "Hast"
+   },
+   {
+    "id": "20",
+    "k": "error",
+    "e": "du kommst",
+    "v": "-est",
+    "tr": {
+     "ru": "Кем ты работаешь?",
+     "en": "What's your job?"
+    },
+    "t": "Was arbeitst du?",
+    "o": [
+     "arbeitst"
+    ],
+    "a": "arbeitest"
+   },
+   {
+    "id": "21",
+    "k": "pick",
+    "e": "du kommst",
+    "v": "-st",
+    "tr": {
+     "ru": "Ты сегодня придёшь?",
+     "en": "Are you coming today?"
+    },
+    "t": "___ du heute?",
+    "a": "Kommst",
+    "o": [
+     "Kommt",
+     "Komme",
+     "Kommen"
+    ]
+   },
+   {
+    "id": "22",
+    "k": "order",
+    "e": "du kommst",
+    "v": "-st",
+    "tr": {
+     "ru": "Ты — уже — немецкий — учить? — Ты уже учишь немецкий?",
+     "en": "You — already — German — learn? — Are you learning German already?"
+    },
+    "c": "du — schon — Deutsch — lernen?",
+    "a": "Lernst du schon Deutsch?"
+   },
+   {
+    "id": "23",
+    "k": "type",
+    "e": "du kommst",
+    "v": "-st",
+    "tr": {
+     "ru": "Что ты любишь готовить?",
+     "en": "What do you like cooking?"
+    },
+    "t": "Was ___ du gern? (kochen)",
+    "a": "kochst"
+   },
+   {
+    "id": "24",
+    "k": "pick",
+    "e": "du kommst",
+    "v": "-st",
+    "tr": {
+     "ru": "Ты очень хорошо говоришь по-немецки.",
+     "en": "You speak German very well."
+    },
+    "t": "Du ___ sehr gut Deutsch.",
+    "a": "sprichst",
+    "o": [
+     "sprechst",
+     "spricht",
+     "sprechen"
+    ]
+   },
+   {
+    "id": "25",
+    "k": "type",
+    "e": "du kommst",
+    "v": "-st",
+    "tr": {
+     "ru": "Что ты там делаешь?",
+     "en": "What are you doing there?"
+    },
+    "t": "Was ___ du da? (machen)",
+    "a": "machst"
+   },
+   {
+    "id": "26",
+    "k": "pick",
+    "e": "wir kommen",
+    "v": "-en",
+    "tr": {
+     "ru": "Мы из Сирии.",
+     "en": "We're from Syria."
+    },
+    "t": "Wir ___ aus Syrien.",
+    "a": "kommen",
+    "o": [
+     "kommt",
+     "komme",
+     "kommst"
+    ]
+   },
+   {
+    "id": "27",
+    "k": "pick",
+    "e": "wir kommen",
+    "v": "-en",
+    "tr": {
+     "ru": "Мы живём в Люнебурге с мая.",
+     "en": "We've lived in Lüneburg since May."
+    },
+    "t": "Wir ___ seit Mai in Lüneburg.",
+    "a": "wohnen",
+    "o": [
+     "wohnt",
+     "wohnst",
+     "wohne"
+    ]
+   },
+   {
+    "id": "28",
+    "k": "type",
+    "e": "wir kommen",
+    "v": "-en",
+    "tr": {
+     "ru": "Мы учимся вместе.",
+     "en": "We study together."
+    },
+    "t": "Wir ___ zusammen. (lernen)",
+    "a": "lernen"
+   },
+   {
+    "id": "29",
+    "k": "error",
+    "e": "wir kommen",
+    "v": "-en",
+    "tr": {
+     "ru": "Сегодня мы играем в карты.",
+     "en": "We're playing cards today."
+    },
+    "t": "Wir spielt heute Karten.",
+    "o": [
+     "spielt"
+    ],
+    "a": "spielen"
+   },
+   {
+    "id": "30",
+    "k": "order",
+    "e": "wir kommen",
+    "v": "-en",
+    "tr": {
+     "ru": "Мы — в понедельник — курс немецкого — иметь. — В понедельник у нас курс немецкого.",
+     "en": "We — on Monday — German class — have. — We have German class on Monday."
+    },
+    "c": "wir — am Montag — Deutschkurs — haben",
+    "a": "Wir haben am Montag Deutschkurs."
+   },
+   {
+    "id": "31",
+    "k": "pick",
+    "e": "wir kommen",
+    "v": "Sie -en",
+    "tr": {
+     "ru": "Откуда вы, госпожа Кая?",
+     "en": "Where are you from, Mrs Kaya?"
+    },
+    "t": "Woher ___ Sie, Frau Kaya?",
+    "a": "kommen",
+    "o": [
+     "kommt",
+     "kommst",
+     "komme"
+    ]
+   },
+   {
+    "id": "32",
+    "k": "type",
+    "e": "wir kommen",
+    "v": "Sie -en",
+    "tr": {
+     "ru": "Как вас зовут?",
+     "en": "What's your name?"
+    },
+    "t": "Wie ___ Sie? (heißen)",
+    "a": "heißen"
+   },
+   {
+    "id": "33",
+    "k": "error",
+    "e": "wir kommen",
+    "v": "Sie -en",
+    "tr": {
+     "ru": "Где вы живёте, господин Ланг?",
+     "en": "Where do you live, Mr Lang?"
+    },
+    "t": "Wo wohnt Sie, Herr Lang?",
+    "o": [
+     "wohnt"
+    ],
+    "a": "wohnen"
+   },
+   {
+    "id": "34",
+    "k": "order",
+    "e": "wir kommen",
+    "v": "-en",
+    "tr": {
+     "ru": "Мы — много — чая — пить. — Мы пьём много чая.",
+     "en": "We — a lot — tea — drink. — We drink a lot of tea."
+    },
+    "c": "wir — viel — Tee — trinken",
+    "a": "Wir trinken viel Tee."
+   },
+   {
+    "id": "35",
+    "k": "pick",
+    "e": "wir kommen",
+    "v": "Sie -en",
+    "tr": {
+     "ru": "Вы говорите по-английски?",
+     "en": "Do you speak English?"
+    },
+    "t": "___ Sie Englisch?",
+    "a": "Sprechen",
+    "o": [
+     "Sprecht",
+     "Sprichst",
+     "Spricht"
+    ]
+   },
+   {
+    "id": "36",
+    "k": "type",
+    "e": "wir kommen",
+    "v": "-en",
+    "tr": {
+     "ru": "Мы завтра работаем.",
+     "en": "We're working tomorrow."
+    },
+    "t": "Wir ___ morgen. (arbeiten)",
+    "a": "arbeiten"
+   },
+   {
+    "id": "37",
+    "k": "pick",
+    "e": "wir kommen",
+    "v": "-en",
+    "tr": {
+     "ru": "Мы этого не понимаем.",
+     "en": "We don't understand that."
+    },
+    "t": "Wir ___ das nicht.",
+    "a": "verstehen",
+    "o": [
+     "versteht",
+     "verstehst",
+     "verstehe"
+    ]
+   },
+   {
+    "id": "38",
+    "k": "pick",
+    "e": "ihr kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "Откуда вы (ребята)?",
+     "en": "Where are you (all) from?"
+    },
+    "t": "Woher ___ ihr?",
+    "a": "kommt",
+    "o": [
+     "kommen",
+     "kommst",
+     "komme"
+    ]
+   },
+   {
+    "id": "39",
+    "k": "pick",
+    "e": "ihr kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "Где вы живёте?",
+     "en": "Where do you (all) live?"
+    },
+    "t": "Wo ___ ihr?",
+    "a": "wohnt",
+    "o": [
+     "wohnen",
+     "wohnst",
+     "wohne"
+    ]
+   },
+   {
+    "id": "40",
+    "k": "type",
+    "e": "ihr kommt",
+    "v": "-et",
+    "tr": {
+     "ru": "Вы сегодня работаете?",
+     "en": "Are you (all) working today?"
+    },
+    "t": "___ ihr heute? (arbeiten)",
+    "a": "Arbeitet"
+   },
+   {
+    "id": "41",
+    "k": "error",
+    "e": "ihr kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "Вы очень хорошо учитесь.",
+     "en": "You (all) learn very well."
+    },
+    "t": "Ihr lernen sehr gut.",
+    "o": [
+     "lernen"
+    ],
+    "a": "lernt"
+   },
+   {
+    "id": "42",
+    "k": "order",
+    "e": "ihr kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "Вы — охотно — петь? — Вы любите петь?",
+     "en": "You (all) — gladly — sing? — Do you like singing?"
+    },
+    "c": "ihr — gern — singen?",
+    "a": "Singt ihr gern?"
+   },
+   {
+    "id": "43",
+    "k": "pick",
+    "e": "ihr kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "Что вы делаете на выходных?",
+     "en": "What are you (all) doing at the weekend?"
+    },
+    "t": "Was ___ ihr am Wochenende?",
+    "a": "macht",
+    "o": [
+     "machen",
+     "machst",
+     "mache"
+    ]
+   },
+   {
+    "id": "44",
+    "k": "type",
+    "e": "ihr kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "Как вас зовут (ребята)?",
+     "en": "What are your names?"
+    },
+    "t": "Wie ___ ihr? (heißen)",
+    "a": "heißt"
+   },
+   {
+    "id": "45",
+    "k": "error",
+    "e": "ihr kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "У вас есть время?",
+     "en": "Do you (all) have time?"
+    },
+    "t": "Habst ihr Zeit?",
+    "o": [
+     "Habst"
+    ],
+    "a": "Habt"
+   },
+   {
+    "id": "46",
+    "k": "order",
+    "e": "ihr kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "Вы — немецкий — говорить. — Вы говорите по-немецки.",
+     "en": "You (all) — German — speak. — You speak German."
+    },
+    "c": "ihr — Deutsch — sprechen",
+    "a": "Ihr sprecht Deutsch."
+   },
+   {
+    "id": "47",
+    "k": "pick",
+    "e": "ihr kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "Дети, вы голодны?",
+     "en": "Kids, are you hungry?"
+    },
+    "t": "Kinder, ___ ihr Hunger?",
+    "a": "habt",
+    "o": [
+     "haben",
+     "hast",
+     "hat"
+    ]
+   },
+   {
+    "id": "48",
+    "k": "type",
+    "e": "ihr kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "Вы пойдёте с нами?",
+     "en": "Are you (all) coming along?"
+    },
+    "t": "___ ihr mit? (kommen)",
+    "a": "Kommt"
+   },
+   {
+    "id": "49",
+    "k": "pick",
+    "e": "ihr kommt",
+    "v": "-et",
+    "tr": {
+     "ru": "Вы слишком много работаете!",
+     "en": "You (all) work too much!"
+    },
+    "t": "Ihr ___ zu viel!",
+    "a": "arbeitet",
+    "o": [
+     "arbeitt",
+     "arbeiten",
+     "arbeitest"
+    ]
+   },
+   {
+    "id": "50",
+    "k": "pick",
+    "e": "ihr kommt",
+    "v": "-t",
+    "tr": {
+     "ru": "Что вы будете пить? Кофе или чай?",
+     "en": "What are you (all) having? Coffee or tea?"
+    },
+    "t": "Was ___ ihr? Kaffee oder Tee?",
+    "a": "trinkt",
+    "o": [
+     "trinken",
+     "trinkst",
+     "trinke"
+    ]
+   }
+  ]
+ },
+ "A1.1.4": {
+  "b": {
+   "ru": "<p><b>Правило</b></p><p>В немецком два «ты/вы»: <b>du</b> (duzen) — для семьи, друзей, детей, одногруппников; <b>Sie</b> (siezen) — вежливо, для незнакомых взрослых, врача, начальника, учреждений. Sie всегда с <b>большой</b> буквы и с глаголом на -en (как wir). Так же меняются dir → Ihnen и dein → <b>Ihr</b>.</p><div class=\"tw\"><table><tr><th></th><th>du (duzen)</th><th>Sie (siezen)</th></tr><tr><td>Кому / Wem / To whom</td><td>Familie, Freunde, Kinder</td><td>Fremde, Arzt, Chef, Amt</td></tr><tr><td>Verb</td><td>Wie heißt du?</td><td>Wie heißen Sie?</td></tr><tr><td>dir / Ihnen</td><td>Wie geht's dir?</td><td>Wie geht es Ihnen?</td></tr><tr><td>dein / Ihr</td><td>dein Handy</td><td><b>Ihr</b> Handy</td></tr><tr><td>Gruß</td><td>Hallo! · <b>Tschüss</b>!</td><td>Guten Tag! · Auf Wiedersehen!</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>Друг, ребёнок, семья → du: Wie heißt <b>du</b>?</li><li>Врач, Amt, незнакомый взрослый → Sie: Wie heißen <b>Sie</b>?</li><li>Sie + глагол на -en: Sie kommen, Sie haben.</li><li>Не смешивай: если Sie, то и Ihnen, Ihr, Auf Wiedersehen.</li></ul><p><b>Примеры</b></p><ul><li>Wie heißt du?<br><i>Как тебя зовут?</i></li><li>Wie heißen Sie?<br><i>Как вас зовут?</i></li><li>Wie geht es Ihnen?<br><i>Как ваши дела?</i></li><li>Ist das Ihr Handy?<br><i>Это ваш телефон?</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ Woher <b>kommst</b> Sie? → ✓ Woher <b>kommen</b> Sie?</li><li>✗ Frau Schulz, wie geht's <b>dir</b>? → ✓ … <b>Ihnen</b>?</li><li>✗ Herr Doktor, <b>deine</b> Nummer → ✓ <b>Ihre</b> Nummer</li><li>✗ wie heißen <b>sie</b>? (вежливо) → ✓ <b>Sie</b></li></ul>",
+   "de": "<p><b>Regel</b></p><p><b>du</b> (duzen): Familie, Freunde, Kinder. <b>Sie</b> (siezen): höflich, Fremde, Arzt, Chef, Ämter. Sie immer groß, Verb auf -en. Auch: dir → Ihnen, dein → <b>Ihr</b>, Tschüss → Auf Wiedersehen.</p><div class=\"tw\"><table><tr><th></th><th>du (duzen)</th><th>Sie (siezen)</th></tr><tr><td>Кому / Wem / To whom</td><td>Familie, Freunde, Kinder</td><td>Fremde, Arzt, Chef, Amt</td></tr><tr><td>Verb</td><td>Wie heißt du?</td><td>Wie heißen Sie?</td></tr><tr><td>dir / Ihnen</td><td>Wie geht's dir?</td><td>Wie geht es Ihnen?</td></tr><tr><td>dein / Ihr</td><td>dein Handy</td><td><b>Ihr</b> Handy</td></tr><tr><td>Gruß</td><td>Hallo! · <b>Tschüss</b>!</td><td>Guten Tag! · Auf Wiedersehen!</td></tr></table></div><p><b>Einfach gesagt</b></p><ul><li>Freunde → du.</li><li>Fremde / Amt → Sie.</li><li>Sie + Verb -en.</li><li>Sie → Ihnen, Ihr, Auf Wiedersehen.</li></ul><p><b>Beispiele</b></p><ul><li>Wie heißt du?</li><li>Wie heißen Sie?</li><li>Wie geht es Ihnen?</li><li>Ist das Ihr Handy?</li></ul><p><b>Typischer Fehler</b></p><ul><li>✗ Woher <b>kommst</b> Sie? → ✓ Woher <b>kommen</b> Sie?</li><li>✗ Frau Schulz, wie geht's <b>dir</b>? → ✓ … <b>Ihnen</b>?</li><li>✗ Herr Doktor, <b>deine</b> Nummer → ✓ <b>Ihre</b> Nummer</li><li>✗ wie heißen <b>sie</b>? (höflich) → ✓ <b>Sie</b></li></ul>",
+   "en": "<p><b>Rule</b></p><p>German has two \"you\"s: <b>du</b> (duzen) — for family, friends, children, classmates; <b>Sie</b> (siezen) — polite, for adult strangers, the doctor, the boss, offices. Sie is always <b>capitalised</b> and takes a verb in -en (like wir). The other forms change too: dir → Ihnen, dein → <b>Ihr</b>.</p><div class=\"tw\"><table><tr><th></th><th>du (duzen)</th><th>Sie (siezen)</th></tr><tr><td>Кому / Wem / To whom</td><td>Familie, Freunde, Kinder</td><td>Fremde, Arzt, Chef, Amt</td></tr><tr><td>Verb</td><td>Wie heißt du?</td><td>Wie heißen Sie?</td></tr><tr><td>dir / Ihnen</td><td>Wie geht's dir?</td><td>Wie geht es Ihnen?</td></tr><tr><td>dein / Ihr</td><td>dein Handy</td><td><b>Ihr</b> Handy</td></tr><tr><td>Gruß</td><td>Hallo! · <b>Tschüss</b>!</td><td>Guten Tag! · Auf Wiedersehen!</td></tr></table></div><p><b>Put simply</b></p><ul><li>Friend, child, family → du: Wie heißt <b>du</b>?</li><li>Doctor, office, adult stranger → Sie: Wie heißen <b>Sie</b>?</li><li>Sie + verb in -en: Sie kommen, Sie haben.</li><li>Don't mix: with Sie use Ihnen, Ihr, Auf Wiedersehen.</li></ul><p><b>Examples</b></p><ul><li>Wie heißt du?<br><i>What's your name? (informal)</i></li><li>Wie heißen Sie?<br><i>What's your name? (polite)</i></li><li>Wie geht es Ihnen?<br><i>How are you? (polite)</i></li><li>Ist das Ihr Handy?<br><i>Is this your phone? (polite)</i></li></ul><p><b>Common mistake</b></p><ul><li>✗ Woher <b>kommst</b> Sie? → ✓ Woher <b>kommen</b> Sie?</li><li>✗ Frau Schulz, wie geht's <b>dir</b>? → ✓ … <b>Ihnen</b>?</li><li>✗ Herr Doktor, <b>deine</b> Nummer → ✓ <b>Ihre</b> Nummer</li><li>✗ wie heißen <b>sie</b>? (polite) → ✓ <b>Sie</b></li></ul>"
+  },
+  "ex": "Wie heißt du? · Wie heißen Sie?",
+  "els": {
+   "duzen": {
+    "ru": "<b>du</b> (duzen) — семья, друзья, дети, одноклассники по курсу: Wie heißt <b>du</b>? Глагол на -st.",
+    "de": "<b>duzen</b>: Familie, Freunde, Kinder: Wie heißt du?",
+    "en": "<b>du</b> (duzen) — family, friends, children, classmates: Wie heißt <b>du</b>? Verb in -st."
+   },
+   "siezen": {
+    "ru": "<b>Sie</b> (siezen) — незнакомые взрослые, врач, начальник, учреждения. Всегда с большой буквы, глагол на -en: Wie heißen <b>Sie</b>?",
+    "de": "<b>siezen</b>: Fremde, Ämter, Arzt: Wie heißen Sie? (groß, Verb -en)",
+    "en": "<b>Sie</b> (siezen) — adult strangers, the doctor, the boss, offices. Always capitalised, verb in -en: Wie heißen <b>Sie</b>?"
+   },
+   "Ihr": {
+    "ru": "«Твой» → dein, «ваш» (вежливо) → <b>Ihr</b> (с большой буквы): Ist das dein Handy? / Ist das <b>Ihr</b> Handy?",
+    "de": "dein ↔ <b>Ihr</b>: Ist das Ihr Handy?",
+    "en": "\"Your\" informal → dein, polite → <b>Ihr</b> (capitalised): Ist das dein Handy? / Ist das <b>Ihr</b> Handy?"
+   },
+   "Tschüss": {
+    "ru": "С du: Hallo! / <b>Tschüss</b>! Wie geht's dir? С Sie: Guten Tag! / Auf Wiedersehen! Wie geht es Ihnen?",
+    "de": "du: Hallo / <b>Tschüss</b>. Sie: Guten Tag / Auf Wiedersehen.",
+    "en": "With du: Hallo! / <b>Tschüss</b>! Wie geht's dir? With Sie: Guten Tag! / Auf Wiedersehen! Wie geht es Ihnen?"
+   }
+  },
+  "tasks": [
+   {
+    "id": "1",
+    "k": "pick",
+    "e": "duzen",
+    "v": "du",
+    "tr": {
+     "ru": "Привет, Тим! Как дела?",
+     "en": "Hi Tim! How are you?"
+    },
+    "t": "Hallo Tim! Wie geht's ___?",
+    "a": "dir",
+    "o": [
+     "Ihnen",
+     "Sie",
+     "du"
+    ]
+   },
+   {
+    "id": "2",
+    "k": "pick",
+    "e": "duzen",
+    "v": "du",
+    "tr": {
+     "ru": "Мама, ты можешь мне помочь?",
+     "en": "Mum, can you help me?"
+    },
+    "t": "Mama, ___ du mir helfen?",
+    "a": "kannst",
+    "o": [
+     "können",
+     "kann",
+     "könnt"
+    ]
+   },
+   {
+    "id": "3",
+    "k": "type",
+    "e": "duzen",
+    "v": "du",
+    "tr": {
+     "ru": "Эй, как тебя зовут? Я Мия.",
+     "en": "Hey, what's your name? I'm Mia."
+    },
+    "t": "Hey, wie heißt ___? Ich bin Mia.",
+    "a": "du"
+   },
+   {
+    "id": "4",
+    "k": "error",
+    "e": "duzen",
+    "v": "du",
+    "tr": {
+     "ru": "Привет, Лиза, откуда ты?",
+     "en": "Hi Lisa, where are you from?"
+    },
+    "t": "Hallo Lisa, woher kommen du?",
+    "o": [
+     "kommen"
+    ],
+    "a": "kommst"
+   },
+   {
+    "id": "5",
+    "k": "order",
+    "e": "duzen",
+    "v": "du",
+    "tr": {
+     "ru": "Другу: ты — сегодня — время — иметь? — У тебя сегодня есть время?",
+     "en": "To a friend: you — today — time — have? — Have you got time today?"
+    },
+    "c": "Freund: du — heute — Zeit — haben?",
+    "a": "Hast du heute Zeit?"
+   },
+   {
+    "id": "6",
+    "k": "pick",
+    "e": "duzen",
+    "v": "du",
+    "tr": {
+     "ru": "Пауль, ты хочешь кофе или чай?",
+     "en": "Paul, would you like coffee or tea?"
+    },
+    "t": "Paul, ___ du Kaffee oder Tee?",
+    "a": "möchtest",
+    "o": [
+     "möchten",
+     "möchte",
+     "möchtet"
+    ]
+   },
+   {
+    "id": "7",
+    "k": "type",
+    "e": "duzen",
+    "v": "du",
+    "tr": {
+     "ru": "Бабушка, ты пойдёшь с нами?",
+     "en": "Grandma, are you coming with us?"
+    },
+    "t": "Oma, ___ du mit uns? (kommen)",
+    "a": "kommst"
+   },
+   {
+    "id": "8",
+    "k": "error",
+    "e": "duzen",
+    "v": "du",
+    "tr": {
+     "ru": "Лиза, ты можешь мне помочь?",
+     "en": "Lisa, can you help me?"
+    },
+    "t": "Lisa, kannst Sie mir helfen?",
+    "o": [
+     "Sie"
+    ],
+    "a": "du"
+   },
+   {
+    "id": "9",
+    "k": "pick",
+    "e": "duzen",
+    "v": "du",
+    "tr": {
+     "ru": "На курсе: Али, ты откуда?",
+     "en": "In class: Ali, where are you from?"
+    },
+    "t": "Im Kurs: Ali, woher ___ du?",
+    "a": "kommst",
+    "o": [
+     "kommen",
+     "kommt",
+     "komme"
+    ]
+   },
+   {
+    "id": "10",
+    "k": "order",
+    "e": "duzen",
+    "v": "du",
+    "tr": {
+     "ru": "Брату: ты — где — жить? — Где ты живёшь?",
+     "en": "To your brother: you — where — live? — Where do you live?"
+    },
+    "c": "Bruder: du — wo — wohnen?",
+    "a": "Wo wohnst du?"
+   },
+   {
+    "id": "11",
+    "k": "type",
+    "e": "duzen",
+    "v": "du",
+    "tr": {
+     "ru": "Малыш, сколько тебе лет?",
+     "en": "How old are you, little one?"
+    },
+    "t": "Kind, wie alt ___ du? (sein)",
+    "a": "bist"
+   },
+   {
+    "id": "12",
+    "k": "pick",
+    "e": "duzen",
+    "v": "du",
+    "tr": {
+     "ru": "Сара, ты пойдёшь завтра в кино?",
+     "en": "Sara, are you coming to the cinema tomorrow?"
+    },
+    "t": "Sara, ___ du morgen mit ins Kino?",
+    "a": "kommst",
+    "o": [
+     "kommen",
+     "Sie kommen",
+     "kommt"
+    ]
+   },
+   {
+    "id": "13",
+    "k": "pick",
+    "e": "siezen",
+    "v": "Sie",
+    "tr": {
+     "ru": "Добрый день, госпожа Вебер. Как ваши дела?",
+     "en": "Hello, Mrs Weber. How are you?"
+    },
+    "t": "Guten Tag, Frau Weber. Wie geht es ___?",
+    "a": "Ihnen",
+    "o": [
+     "dir",
+     "Sie",
+     "du"
+    ]
+   },
+   {
+    "id": "14",
+    "k": "pick",
+    "e": "siezen",
+    "v": "Sie",
+    "tr": {
+     "ru": "Доктор, вы можете мне помочь?",
+     "en": "Doctor, can you help me?"
+    },
+    "t": "Herr Doktor, ___ Sie mir helfen?",
+    "a": "können",
+    "o": [
+     "kannst",
+     "kann",
+     "könnt"
+    ]
+   },
+   {
+    "id": "15",
+    "k": "type",
+    "e": "siezen",
+    "v": "Sie",
+    "tr": {
+     "ru": "Как вас зовут?",
+     "en": "What's your name?"
+    },
+    "t": "Herr Wolf, wie heißen ___ mit Vornamen?",
+    "a": "Sie"
+   },
+   {
+    "id": "16",
+    "k": "error",
+    "e": "siezen",
+    "v": "Sie",
+    "tr": {
+     "ru": "Откуда вы, господин Новак?",
+     "en": "Where are you from, Mr Novak?"
+    },
+    "t": "Woher kommst Sie, Herr Novak?",
+    "o": [
+     "kommst"
+    ],
+    "a": "kommen"
+   },
+   {
+    "id": "17",
+    "k": "order",
+    "e": "siezen",
+    "v": "Sie",
+    "tr": {
+     "ru": "В учреждении: вы — здесь — подписать. — Распишитесь здесь.",
+     "en": "At the office: you — here — sign. — Sign here."
+    },
+    "c": "im Amt: Sie — hier — unterschreiben",
+    "a": "Unterschreiben Sie hier."
+   },
+   {
+    "id": "18",
+    "k": "pick",
+    "e": "siezen",
+    "v": "Sie",
+    "tr": {
+     "ru": "Извините, вы говорите по-немецки?",
+     "en": "Excuse me, do you speak German?"
+    },
+    "t": "Entschuldigung, ___ Sie Deutsch?",
+    "a": "sprechen",
+    "o": [
+     "sprichst",
+     "spricht",
+     "sprecht"
+    ]
+   },
+   {
+    "id": "19",
+    "k": "type",
+    "e": "siezen",
+    "v": "Sie",
+    "tr": {
+     "ru": "Госпожа Кая, где вы живёте?",
+     "en": "Mrs Kaya, where do you live?"
+    },
+    "t": "Frau Kaya, wo ___ Sie? (wohnen)",
+    "a": "wohnen"
+   },
+   {
+    "id": "20",
+    "k": "error",
+    "e": "siezen",
+    "v": "Sie",
+    "tr": {
+     "ru": "Как вас зовут? (на ресепшене)",
+     "en": "What's your name? (at reception)"
+    },
+    "t": "Guten Tag! Wie heißen sie, bitte?",
+    "o": [
+     "sie"
+    ],
+    "a": "Sie"
+   },
+   {
+    "id": "21",
+    "k": "pick",
+    "e": "siezen",
+    "v": "Sie",
+    "tr": {
+     "ru": "Господин Брандт, у вас сегодня есть время?",
+     "en": "Mr Brandt, do you have time today?"
+    },
+    "t": "Chef: Herr Brandt, ___ Sie heute Zeit?",
+    "a": "haben",
+    "o": [
+     "hast",
+     "hat",
+     "habt"
+    ]
+   },
+   {
+    "id": "22",
+    "k": "order",
+    "e": "siezen",
+    "v": "Sie",
+    "tr": {
+     "ru": "Врач: вы — много — воды — пить. — Пейте много воды.",
+     "en": "Doctor: you — a lot — water — drink. — Drink lots of water."
+    },
+    "c": "Arzt: Sie — viel — Wasser — trinken",
+    "a": "Trinken Sie viel Wasser."
+   },
+   {
+    "id": "23",
+    "k": "type",
+    "e": "siezen",
+    "v": "Sie",
+    "tr": {
+     "ru": "Кто вы по профессии?",
+     "en": "What do you do for a living?"
+    },
+    "t": "Was ___ Sie von Beruf? (sein)",
+    "a": "sind"
+   },
+   {
+    "id": "24",
+    "k": "pick",
+    "e": "siezen",
+    "v": "Sie",
+    "tr": {
+     "ru": "Извините, вы знаете, где вокзал?",
+     "en": "Excuse me, do you know where the station is?"
+    },
+    "t": "Entschuldigung, ___ Sie, wo der Bahnhof ist?",
+    "a": "wissen",
+    "o": [
+     "weißt",
+     "weiß",
+     "wisst"
+    ]
+   },
+   {
+    "id": "25",
+    "k": "type",
+    "e": "siezen",
+    "v": "Sie",
+    "tr": {
+     "ru": "Хотите кофе, доктор?",
+     "en": "Would you like a coffee, doctor?"
+    },
+    "t": "Möchten ___ einen Kaffee, Frau Doktor?",
+    "a": "Sie"
+   },
+   {
+    "id": "26",
+    "k": "pick",
+    "e": "Ihr",
+    "v": "Ihr",
+    "tr": {
+     "ru": "Господин Ланг, это ваш зонт?",
+     "en": "Mr Lang, is this your umbrella?"
+    },
+    "t": "Herr Lang, ist das ___ Schirm?",
+    "a": "Ihr",
+    "o": [
+     "dein",
+     "ihr",
+     "euer"
+    ]
+   },
+   {
+    "id": "27",
+    "k": "pick",
+    "e": "Ihr",
+    "v": "dein",
+    "tr": {
+     "ru": "Том, это твой телефон?",
+     "en": "Tom, is this your phone?"
+    },
+    "t": "Tom, ist das ___ Handy?",
+    "a": "dein",
+    "o": [
+     "Ihr",
+     "sein",
+     "ihr"
+    ]
+   },
+   {
+    "id": "28",
+    "k": "type",
+    "e": "Ihr",
+    "v": "Ihr",
+    "tr": {
+     "ru": "Госпожа Кляйн, какой у вас адрес?",
+     "en": "Mrs Klein, what's your address?"
+    },
+    "t": "Frau Klein, wie ist ___ Adresse? (Sie)",
+    "a": "Ihre"
+   },
+   {
+    "id": "29",
+    "k": "error",
+    "e": "Ihr",
+    "v": "Ihr",
+    "tr": {
+     "ru": "Доктор, какой у вас номер телефона?",
+     "en": "Doctor, what's your phone number?"
+    },
+    "t": "Herr Doktor, wie ist deine Telefonnummer?",
+    "o": [
+     "deine"
+    ],
+    "a": "Ihre"
+   },
+   {
+    "id": "30",
+    "k": "order",
+    "e": "Ihr",
+    "v": "Ihr",
+    "tr": {
+     "ru": "Служащая: ваш паспорт — пожалуйста. — Ваш паспорт, пожалуйста.",
+     "en": "Official: your passport — please. — Your passport, please."
+    },
+    "c": "Beamtin: Ihr Pass — bitte",
+    "a": "Ihren Pass, bitte."
+   },
+   {
+    "id": "31",
+    "k": "pick",
+    "e": "Ihr",
+    "v": "dein",
+    "tr": {
+     "ru": "Мия, где твоя мама?",
+     "en": "Mia, where's your mum?"
+    },
+    "t": "Mia, wo ist ___ Mama?",
+    "a": "deine",
+    "o": [
+     "Ihre",
+     "dein",
+     "ihre"
+    ]
+   },
+   {
+    "id": "32",
+    "k": "type",
+    "e": "Ihr",
+    "v": "dein",
+    "tr": {
+     "ru": "Лиза, как зовут твоего брата?",
+     "en": "Lisa, what's your brother called?"
+    },
+    "t": "Lisa, wie heißt ___ Bruder? (du)",
+    "a": "dein"
+   },
+   {
+    "id": "33",
+    "k": "error",
+    "e": "Ihr",
+    "v": "dein",
+    "tr": {
+     "ru": "Бен, это твой велосипед?",
+     "en": "Ben, is this your bike?"
+    },
+    "t": "Ben, ist das Ihr Fahrrad? Wir sind doch Freunde.",
+    "o": [
+     "Ihr"
+    ],
+    "a": "dein"
+   },
+   {
+    "id": "34",
+    "k": "pick",
+    "e": "Ihr",
+    "v": "Ihr",
+    "tr": {
+     "ru": "Как ваше имя, пожалуйста?",
+     "en": "What's your name, please?"
+    },
+    "t": "Wie ist ___ Name, bitte?",
+    "a": "Ihr",
+    "o": [
+     "dein",
+     "ihr",
+     "Sie"
+    ]
+   },
+   {
+    "id": "35",
+    "k": "order",
+    "e": "Ihr",
+    "v": "Ihr",
+    "tr": {
+     "ru": "Врач: ваша карточка — пожалуйста. — Вашу карточку, пожалуйста.",
+     "en": "Doctor: your card — please. — Your card, please."
+    },
+    "c": "Arzt: Ihre Karte — bitte",
+    "a": "Ihre Karte, bitte."
+   },
+   {
+    "id": "36",
+    "k": "pick",
+    "e": "Ihr",
+    "v": "Ihr",
+    "tr": {
+     "ru": "Госпожа Новак, это ваши дети?",
+     "en": "Mrs Novak, are these your children?"
+    },
+    "t": "Frau Novak, sind das ___ Kinder?",
+    "a": "Ihre",
+    "o": [
+     "deine",
+     "ihre",
+     "eure"
+    ]
+   },
+   {
+    "id": "37",
+    "k": "type",
+    "e": "Ihr",
+    "v": "dein",
+    "tr": {
+     "ru": "Эй, Макс, это твоя куртка?",
+     "en": "Hey Max, is this your jacket?"
+    },
+    "t": "Hey Max, ist das ___ Jacke? (du)",
+    "a": "deine"
+   },
+   {
+    "id": "38",
+    "k": "pick",
+    "e": "Tschüss",
+    "v": "du",
+    "tr": {
+     "ru": "До завтра, Анна! Пока!",
+     "en": "See you tomorrow, Anna! Bye!"
+    },
+    "t": "Bis morgen, Anna! ___!",
+    "a": "Tschüss",
+    "o": [
+     "Auf Wiedersehen, Frau Anna",
+     "Guten Tag",
+     "Sehr geehrte"
+    ]
+   },
+   {
+    "id": "39",
+    "k": "pick",
+    "e": "Tschüss",
+    "v": "Sie",
+    "tr": {
+     "ru": "Большое спасибо, доктор. До свидания!",
+     "en": "Thank you very much, doctor. Goodbye!"
+    },
+    "t": "Vielen Dank, Herr Doktor. ___!",
+    "a": "Auf Wiedersehen",
+    "o": [
+     "Tschüss",
+     "Hallo",
+     "Ciao"
+    ]
+   },
+   {
+    "id": "40",
+    "k": "type",
+    "e": "Tschüss",
+    "v": "du",
+    "tr": {
+     "ru": "Привет, Леа! Как дела?",
+     "en": "Hi Lea! How are you?"
+    },
+    "t": "___, Lea! Wie geht's?",
+    "a": "Hallo"
+   },
+   {
+    "id": "41",
+    "k": "error",
+    "e": "Tschüss",
+    "v": "Sie",
+    "tr": {
+     "ru": "Добрый день, госпожа Шульц. Как ваши дела?",
+     "en": "Hello, Mrs Schulz. How are you?"
+    },
+    "t": "Guten Tag, Frau Schulz. Wie geht's dir?",
+    "o": [
+     "dir"
+    ],
+    "a": "Ihnen"
+   },
+   {
+    "id": "42",
+    "k": "order",
+    "e": "Tschüss",
+    "v": "Sie",
+    "tr": {
+     "ru": "Приветствие: господин Вольф — доброе утро. — Доброе утро, господин Вольф.",
+     "en": "Greeting: Mr Wolf — good morning. — Good morning, Mr Wolf."
+    },
+    "c": "Begrüßung: Herr Wolf — guten Morgen",
+    "a": "Guten Morgen, Herr Wolf."
+   },
+   {
+    "id": "43",
+    "k": "pick",
+    "e": "Tschüss",
+    "v": "Sie",
+    "tr": {
+     "ru": "По телефону (учреждение): Добрый день, это Петрова.",
+     "en": "On the phone (office): Good afternoon, this is Petrova."
+    },
+    "t": "Am Telefon (Amt): ___, hier ist Petrova.",
+    "a": "Guten Tag",
+    "o": [
+     "Hey",
+     "Tschüss",
+     "Hallo, Süße"
+    ]
+   },
+   {
+    "id": "44",
+    "k": "type",
+    "e": "Tschüss",
+    "v": "Sie",
+    "tr": {
+     "ru": "До свидания, господин Беккер!",
+     "en": "Goodbye, Mr Becker!"
+    },
+    "t": "Auf ___, Herr Becker!",
+    "a": "Wiedersehen"
+   },
+   {
+    "id": "45",
+    "k": "error",
+    "e": "Tschüss",
+    "v": "du",
+    "tr": {
+     "ru": "Привет, Тим! Как дела?",
+     "en": "Hi Tim! How are you?"
+    },
+    "t": "Hallo Tim! Wie geht es Ihnen?",
+    "o": [
+     "Ihnen"
+    ],
+    "a": "dir"
+   },
+   {
+    "id": "46",
+    "k": "order",
+    "e": "Tschüss",
+    "v": "du",
+    "tr": {
+     "ru": "Подруге: до скорого — пока. — Пока, до скорого!",
+     "en": "To a friend: see you soon — bye. — Bye, see you soon!"
+    },
+    "c": "Freundin: bis bald — tschüss",
+    "a": "Tschüss, bis bald!"
+   },
+   {
+    "id": "47",
+    "k": "pick",
+    "e": "Tschüss",
+    "v": "du",
+    "tr": {
+     "ru": "Привет, Йонас! Как у тебя дела?",
+     "en": "Hi Jonas! How are you?"
+    },
+    "t": "Hallo Jonas! Wie ___ es dir?",
+    "a": "geht",
+    "o": [
+     "gehst",
+     "gehen",
+     "geht's"
+    ]
+   },
+   {
+    "id": "48",
+    "k": "type",
+    "e": "Tschüss",
+    "v": "Sie",
+    "tr": {
+     "ru": "Как ваши дела, госпожа Берг?",
+     "en": "How are you, Mrs Berg?"
+    },
+    "t": "Wie geht es ___, Frau Berg? (Sie)",
+    "a": "Ihnen"
+   },
+   {
+    "id": "49",
+    "k": "pick",
+    "e": "Tschüss",
+    "v": "du",
+    "tr": {
+     "ru": "Спокойной ночи, солнышко! Спи сладко!",
+     "en": "Good night, darling! Sleep well!"
+    },
+    "t": "Gute Nacht, mein Schatz! ___ gut!",
+    "a": "Schlaf",
+    "o": [
+     "Schlafen Sie",
+     "Schläfst",
+     "Schlaft"
+    ]
+   },
+   {
+    "id": "50",
+    "k": "pick",
+    "e": "Tschüss",
+    "v": "Sie",
+    "tr": {
+     "ru": "Хорошего дня, госпожа Майер! — Спасибо, и вам!",
+     "en": "Have a nice day, Mrs Meier! — Thanks, you too!"
+    },
+    "t": "Schönen Tag noch, Frau Meier! — ___, gleichfalls!",
+    "a": "Danke",
+    "o": [
+     "Bitte",
+     "Tschüss",
+     "Hallo"
+    ]
+   }
+  ]
+ },
  "A1.2.0": {
   "b": {
    "ru": "<p><b>Правило</b></p><p>Для <b>er / sie / es</b> (он, она, оно — и любое существительное в ед. ч.: Anna, mein Vater, das Kind) к основе добавляем <b>-t</b>: er kommt. Если основа на -t или -d → <b>-et</b> (er arbeitet). Для <b>sie</b> (они) и вежливого <b>Sie</b> → <b>-en</b>, как инфинитив: sie kommen. sein и haben — неправильные: ist / sind, hat / haben.</p><div class=\"tw\"><table><tr><th></th><th>kommen</th><th>arbeiten</th><th>sein</th><th>haben</th></tr><tr><td>er / sie / es</td><td><b>er kommt</b></td><td><b>er arbeitet</b></td><td>ist</td><td><b>er hat</b></td></tr><tr><td>sie / Sie</td><td><b>sie kommen</b></td><td>arbeiten</td><td>sind</td><td>haben</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>Один человек / вещь → <b>-t</b>: Anna wohnt, das Kind spielt.</li><li>arbeiten, finden, warten, kosten → <b>-et</b>.</li><li>Несколько / Sie → <b>-en</b>: Tom und Anna lernen.</li><li>er ist, er hat · sie sind, sie haben.</li></ul><p><b>Примеры</b></p><ul><li>Er kommt aus der Türkei.<br><i>Он из Турции.</i></li><li>Sie arbeitet bei Siemens.<br><i>Она работает в Siemens.</i></li><li>Meine Eltern wohnen in Kiew.<br><i>Мои родители живут в Киеве.</i></li><li>Anna hat zwei Kinder.<br><i>У Анны двое детей.</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ Maria <b>lernen</b> → ✓ Maria <b>lernt</b></li><li>✗ er <b>arbeit</b> → ✓ er <b>arbeitet</b></li><li>✗ Meine Eltern <b>wohnt</b> → ✓ … <b>wohnen</b></li><li>✗ Er <b>trinkst</b> → ✓ Er <b>trinkt</b></li></ul>",
