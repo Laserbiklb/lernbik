@@ -102,6 +102,9 @@ class Rule {
 /// A text in the app language (German, Russian, English), for the trainers' generated tasks.
 String tl(String de, String ru, String en) => Word.lang == 'de' ? de : (Word.lang == 'en' ? en : ru);
 
+/// XP factor of a difficulty: easy ×1, medium ×1.5, hard ×2.
+double xpMul(int d) => d >= 3 ? 2 : (d == 2 ? 1.5 : 1);
+
 String _pick(Map<String, String> m, String lang) => m[lang] ?? m['de'] ?? m['ru'] ?? m.values.first;
 
 class LearnData {
@@ -115,6 +118,11 @@ class LearnData {
 
   /// Trainer data in the app language.
   Map<String, dynamic> get tr => trs[Word.lang] ?? trs['ru']!;
+
+  /// Hand-rated difficulty (assets/learn/diff.json): 1 easy (default), 2 medium, 3 hard.
+  Map<String, int> wdiff = {}, rdiff = {};
+  int wordDiff(String key) => wdiff[key] ?? 1;
+  int ruleDiff(String id) => rdiff[id] ?? 1;
 
   static LearnData? _i;
   static LearnData get i => _i!;
@@ -165,7 +173,10 @@ class LearnData {
       for (final (l, f) in [('ru', 'trainers'), ('de', 'trainers_de'), ('en', 'trainers_en')])
         l: jsonDecode(await rootBundle.loadString('assets/learn/$f.json')) as Map<String, dynamic>,
     };
-    return _i = LearnData(words, book, quiz, trs);
+    final d = jsonDecode(await rootBundle.loadString('assets/learn/diff.json')) as Map<String, dynamic>;
+    return _i = LearnData(words, book, quiz, trs)
+      ..wdiff = (d['w'] as Map).cast<String, int>()
+      ..rdiff = (d['r'] as Map).cast<String, int>();
   }
 
   Chapter? chapter(String lv, int n) {

@@ -79,7 +79,7 @@ class _RoundScreenState extends State<RoundScreen> {
   int si = -1;
   final missed = <String>{}, seen = <String>{}, answered = <String>{};
   Set<String> fresh = {};
-  int right = 0, combo = 0, bonus = 0;
+  int right = 0, combo = 0, bonus = 0, gain = 0;
   List<Word> queue = [];
   int total = 0, doneN = 0;
   Word? cur;
@@ -475,7 +475,7 @@ class _RoundScreenState extends State<RoundScreen> {
   void _finish() {
     final now = DateTime.now().millisecondsSinceEpoch;
     final done = batch.where((w) => seen.contains(w.k)).toList();
-    p.applyRound(done, missed, right, bonus);
+    gain = p.applyRound(done, missed, right, bonus);
     results = [for (final w in done) (w, p.prog[w.k]?.b ?? 0, missed.contains(w.k))];
     phase = 'done';
     cur = null;
@@ -1040,7 +1040,7 @@ class _RoundScreenState extends State<RoundScreen> {
         Row(
           children: [
             CountUp(
-              right + bonus,
+              gain,
               prefix: '+',
               suffix: ' XP',
               style: L.h(24, L.sign).copyWith(shadows: L.glow(L.sign, 12, .7)),

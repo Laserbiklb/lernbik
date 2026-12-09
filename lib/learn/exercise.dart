@@ -621,7 +621,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
       Text('$first ${l('von', 'из', 'of')} $total ${l('beim ersten Versuch', 'с первой попытки', 'at first try')}', style: L.h(30)),
       const SizedBox(height: 6),
       CountUp(
-        right,
+        widget.p.lastGain,
         prefix: '+',
         suffix: ' XP',
         style: L.h(24, L.sign).copyWith(shadows: L.glow(L.sign, 12, .7)),

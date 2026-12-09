@@ -50,6 +50,20 @@ class Progress extends ChangeNotifier {
   Map<String, Box> prog = {};
   int xp = 0, streak = 0, dn = 0, ts = 0;
   String day = '';
+
+  /// XP per learning day ("2026-12-09" → 40). A day with 0 was learnt on, but before days were
+  /// counted (the streak was filled in backwards).
+  Map<String, int> days = {};
+
+  /// The longest streak so far.
+  int bestStreak = 0;
+
+  /// Answers per word / rule element: key → [right, wrong]. Collected for a later, data-based
+  /// difficulty; not used yet. Words by their key, rule elements as "r:{rule}|{element}".
+  Map<String, List<int>> st = {};
+
+  /// XP of the last finished run (shown on its result screen).
+  int lastGain = 0;
   List<Word> own = [];
 
   /// Handwritten rule tasks seen lately, per rule (oldest first), so runs don't repeat them.
@@ -118,7 +132,13 @@ class Progress extends ChangeNotifier {
     'rv': 3,
     'fav': fav.toList(),
     'hseen': hseen,
+    'days': days,
+    'bestStreak': bestStreak,
+    'st': st,
   };
+
+  @visibleForTesting
+  void loadJson(Map<String, dynamic> o) => _fromJson(o);
 
   void _fromJson(Map<String, dynamic> o) {
     prog = {};
@@ -168,6 +188,41 @@ class Progress extends ChangeNotifier {
       for (final e in (o['hseen'] as Map? ?? {}).entries)
         if (e.value is List) e.key as String: [for (final x in e.value as List) '$x'],
     };
+    days = ints('days');
+    bestStreak = n('bestStreak');
+    st = {
+      for (final e in (o['st'] as Map? ?? {}).entries)
+        if (e.value is List && (e.value as List).length == 2) e.key as String: [((e.value as List)[0] as num).toInt(), ((e.value as List)[1] as num).toInt()],
+    };
+    _fillDays();
+  }
+
+  /// Before days were counted only the streak was kept: its days get a flame (without XP).
+  void _fillDays() {
+    if (day.isNotEmpty && streak > 0 && !days.containsKey(day)) {
+      final last = DateTime.tryParse(day);
+      if (last != null) {
+        for (var i = 0; i < streak; i++) {
+          days.putIfAbsent(dayStr(last.subtract(Duration(days: i))), () => 0);
+        }
+      }
+    }
+    bestStreak = max(bestStreak, streak);
+  }
+
+  void _count(String key, bool ok) {
+    final c = st[key] ??= [0, 0];
+    c[ok ? 0 : 1]++;
+  }
+
+  /// Adds XP (to the total and to today) and remembers it for the result screen.
+  int _gain(num n) {
+    final g = n.round();
+    lastGain = g;
+    xp += g;
+    final t = dayStr(DateTime.now());
+    days[t] = (days[t] ?? 0) + g;
+    return g;
   }
 
   /// The member document of the current group (stats for the ranking); null when in no group.
@@ -274,6 +329,9 @@ class Progress extends ChangeNotifier {
     final got = rel[ruleId] ??= {};
     final wrong = {for (final (e, ok) in answers) if (!ok) e};
     final right = {for (final (e, ok) in answers) if (ok) e}..removeAll(wrong);
+    for (final (e, ok) in answers) {
+      _count('r:$ruleId|$e', ok);
+    }
     for (final e in wrong) {
       final g = got[e] ?? 0;
       got[e] = g >= 2 || g == -2 ? -2 : -1;
@@ -320,6 +378,8 @@ class Progress extends ChangeNotifier {
       dn = 0;
     }
     dn++;
+    days.putIfAbsent(today, () => 0);
+    bestStreak = max(bestStreak, streak);
   }
 
   // ---------- word rounds ----------
@@ -393,10 +453,13 @@ class Progress extends ChangeNotifier {
   }
 
   /// After a round: words answered without a miss go up a box, missed ones go down.
-  void applyRound(Iterable<Word> answered, Set<String> missed, int right, int bonus) {
+  int applyRound(Iterable<Word> answered, Set<String> missed, int right, int bonus) {
     final now = DateTime.now().millisecondsSinceEpoch;
     var n = 0;
+    var mul = 0.0;
     for (final w in answered) {
+      mul += xpMul(LearnData.loaded ? data.wordDiff(w.k) : 1);
+      _count(w.k, !missed.contains(w.k));
       final g = prog[w.k] ?? Box(0, 0);
       final miss = missed.contains(w.k);
       final b = miss ? max(0, g.b - 1) : min(5, g.b + 1);
@@ -405,11 +468,13 @@ class Progress extends ChangeNotifier {
       prog[w.k] = Box(b, miss ? now : now + (iv[b].inMilliseconds * e / 100).round(), e);
       n++;
     }
-    xp += right + bonus;
+    // Harder words give more XP: each right answer counts with the round's average difficulty.
+    final g = _gain(right * (n == 0 ? 1 : mul / n) + bonus);
     if (n > 0 || right > 0) {
       touchDay();
       save();
     }
+    return g;
   }
 
   /// "I know these already": words answered right in the quick check count as known (box 2) and
@@ -456,7 +521,7 @@ class Progress extends ChangeNotifier {
 
   void applyRuleRun(String ruleId, bool clean, int right) {
     _ruleRun(ruleId, clean);
-    xp += right;
+    _gain(right * xpMul(LearnData.loaded ? data.ruleDiff(ruleId) : 1));
     touchDay();
     save();
   }
@@ -464,7 +529,8 @@ class Progress extends ChangeNotifier {
   /// A review run over several rules: each rule moves on its own (clean = none of its tasks missed).
   void applyRuleReview(Map<String, bool> cleanByRule, int right) {
     cleanByRule.forEach(_ruleRun);
-    xp += right;
+    final ids = cleanByRule.keys;
+    _gain(right * (ids.isEmpty ? 1 : ids.map((r) => xpMul(LearnData.loaded ? data.ruleDiff(r) : 1)).reduce((a, b) => a + b) / ids.length));
     touchDay();
     save();
   }
@@ -476,7 +542,7 @@ class Progress extends ChangeNotifier {
   }
 
   void addXp(int n) {
-    xp += n;
+    _gain(n);
     touchDay();
     save();
   }

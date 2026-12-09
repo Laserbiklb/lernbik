@@ -4,6 +4,8 @@ import 'firebase_options.dart';
 import 'fx.dart';
 import 'i18n.dart';
 import 'learn/data.dart';
+import 'learn/level.dart';
+import 'level_screen.dart';
 import 'nav.dart';
 import 'store.dart';
 import 'theme.dart';
@@ -43,7 +45,7 @@ class _HeuteScreenState extends State<HeuteScreen> {
             const SizedBox(width: 10),
             Text('Lernbik', style: L.h(26)),
             const Spacer(),
-            _StreakPill(streak: p.liveStreak, xp: p.xp),
+            _StreakPill(streak: p.liveStreak, xp: p.xp, lang: s.lang, onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => LevelScreen(s: s)))),
             const SizedBox(width: 8),
             _Avatar(nick: s.nick, onTap: () => nav.go(2)),
           ],
@@ -116,19 +118,24 @@ class _Link extends StatelessWidget {
 
 class _StreakPill extends StatelessWidget {
   final int streak, xp;
-  const _StreakPill({required this.streak, required this.xp});
+  final String lang;
+  final VoidCallback onTap;
+  const _StreakPill({required this.streak, required this.xp, required this.lang, required this.onTap});
   @override
-  Widget build(BuildContext context) => Container(
-    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
-    decoration: BoxDecoration(color: const Color(0xFF2A1A10), borderRadius: BorderRadius.circular(99), boxShadow: L.glow(const Color(0xFFFF8A00), 12, .45)),
-    child: Row(
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        const Icon(Icons.local_fire_department, size: 15, color: Color(0xFFFF8A00)),
-        Text(' $streak', style: L.b(13, L.fire)),
-        const SizedBox(width: 8),
-        Text('$xp XP', style: L.b(13, L.sign)),
-      ],
+  Widget build(BuildContext context) => GestureDetector(
+    onTap: onTap,
+    child: Container(
+      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+      decoration: BoxDecoration(color: const Color(0xFF2A1A10), borderRadius: BorderRadius.circular(99), boxShadow: L.glow(const Color(0xFFFF8A00), 12, .45)),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          const Icon(Icons.local_fire_department, size: 15, color: Color(0xFFFF8A00)),
+          Text(' $streak', style: L.b(13, L.fire)),
+          const SizedBox(width: 8),
+          Text('${l3(lang, 'Stufe', 'Ур.', 'Lv')} ${heroLevel(xp).$1}', style: L.b(13, L.sign)),
+        ],
+      ),
     ),
   );
 }
