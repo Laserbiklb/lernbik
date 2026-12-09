@@ -10075,6 +10075,812 @@
    }
   ]
  },
+ "A1.1.0": {
+  "b": {
+   "ru": "<p><b>Правило</b></p><p>В немецком алфавите 26 букв плюс <b>ä, ö, ü</b> и <b>ß</b>. Названия некоторых букв надо запомнить — их часто спрашивают, когда диктуют имя (<b>buchstabieren</b>): V = «фау», W = «ве», J = «йот», Z = «цет», H = «ха». Чтение: <b>ei</b> = [ай], <b>ie</b> = [и:]. После долгого гласного пишем <b>ß</b>, после краткого — <b>ss</b>.</p><div class=\"tw\"><table><tr><th>Что</th><th>Пример</th></tr><tr><td>buchstabieren</td><td>Be – E – Er – El – I – En = Berlin</td></tr><tr><td>ei / ie</td><td>dr<b>ei</b> [ai] · v<b>ie</b>r [i:]</td></tr><tr><td>ä ö ü</td><td>M<b>ä</b>dchen · Br<b>ö</b>tchen · T<b>ü</b>r</td></tr><tr><td>ß / ss</td><td>Stra<b>ß</b>e, hei<b>ß</b>en · Wa<b>ss</b>er, Ta<b>ss</b>e</td></tr></table></div><p>A a · B be · C tse · D de · E e · F ef · G ge · H ha · I i · J jot · K ka · L el · M em · N en · O o · P pe · Q ku · R er · S es · T te · U u · V fau · W we · X iks · Y ypsilon · Z tsett · Ä · Ö · Ü · ß eszett</p><p><b>Проще говоря</b></p><ul><li>Диктуем имя: Be – E – Er – El – I – En.</li><li>ei → [ай]: drei, Wein. ie → [и:]: vier, Bier.</li><li>Точки над ä ö ü важны: schon ≠ schön.</li><li>Долгий звук → ß (Straße), короткий → ss (Wasser).</li></ul><p><b>Примеры</b></p><ul><li>Wie schreibt man das?<br><i>Как это пишется?</i></li><li>Buchstabieren Sie bitte!<br><i>Продиктуйте по буквам, пожалуйста!</i></li><li>drei · vier<br><i>три · четыре</i></li><li>die Straße · das Wasser<br><i>улица · вода</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ <b>fier</b> → ✓ <b>vier</b></li><li>✗ ich <b>heise</b> → ✓ ich <b>heiße</b></li><li>✗ <b>schon</b> (погода) → ✓ <b>schön</b></li><li>✗ <b>Schlüßel</b> → ✓ <b>Schlüssel</b></li></ul>",
+   "de": "<p><b>Regel</b></p><p>Das Alphabet hat 26 Buchstaben plus <b>ä, ö, ü</b> und <b>ß</b>. Beim <b>buchstabieren</b> wichtig: V = Fau, W = We, J = Jot, Z = Zett. <b>ei</b> = [ai], <b>ie</b> = [i:]. Nach langem Vokal <b>ß</b>, nach kurzem ss.</p><div class=\"tw\"><table><tr><th>Was</th><th>Beispiel</th></tr><tr><td>buchstabieren</td><td>Be – E – Er – El – I – En = Berlin</td></tr><tr><td>ei / ie</td><td>dr<b>ei</b> [ai] · v<b>ie</b>r [i:]</td></tr><tr><td>ä ö ü</td><td>M<b>ä</b>dchen · Br<b>ö</b>tchen · T<b>ü</b>r</td></tr><tr><td>ß / ss</td><td>Stra<b>ß</b>e, hei<b>ß</b>en · Wa<b>ss</b>er, Ta<b>ss</b>e</td></tr></table></div><p>A a · B be · C tse · D de · E e · F ef · G ge · H ha · I i · J jot · K ka · L el · M em · N en · O o · P pe · Q ku · R er · S es · T te · U u · V fau · W we · X iks · Y ypsilon · Z tsett · Ä · Ö · Ü · ß eszett</p><p><b>Einfach gesagt</b></p><ul><li>Be – E – Er – El – I – En.</li><li>ei [ai], ie [i:].</li><li>schon ≠ schön.</li><li>Straße / Wasser.</li></ul><p><b>Beispiele</b></p><ul><li>Wie schreibt man das?</li><li>Buchstabieren Sie bitte!</li><li>drei · vier</li><li>die Straße · das Wasser</li></ul><p><b>Typischer Fehler</b></p><ul><li>✗ <b>fier</b> → ✓ <b>vier</b></li><li>✗ ich <b>heise</b> → ✓ ich <b>heiße</b></li><li>✗ <b>schon</b> → ✓ <b>schön</b></li><li>✗ <b>Schlüßel</b> → ✓ <b>Schlüssel</b></li></ul>",
+   "en": "<p><b>Rule</b></p><p>The German alphabet has 26 letters plus <b>ä, ö, ü</b> and <b>ß</b>. Some letter names are worth learning — people ask for them when you spell your name (<b>buchstabieren</b>): V = \"fow\", W = \"vay\", J = \"yot\", Z = \"tset\", H = \"hah\". Reading: <b>ei</b> = \"eye\", <b>ie</b> = long \"ee\". After a long vowel write <b>ß</b>, after a short one <b>ss</b>.</p><div class=\"tw\"><table><tr><th>What</th><th>Example</th></tr><tr><td>buchstabieren</td><td>Be – E – Er – El – I – En = Berlin</td></tr><tr><td>ei / ie</td><td>dr<b>ei</b> [ai] · v<b>ie</b>r [i:]</td></tr><tr><td>ä ö ü</td><td>M<b>ä</b>dchen · Br<b>ö</b>tchen · T<b>ü</b>r</td></tr><tr><td>ß / ss</td><td>Stra<b>ß</b>e, hei<b>ß</b>en · Wa<b>ss</b>er, Ta<b>ss</b>e</td></tr></table></div><p>A a · B be · C tse · D de · E e · F ef · G ge · H ha · I i · J jot · K ka · L el · M em · N en · O o · P pe · Q ku · R er · S es · T te · U u · V fau · W we · X iks · Y ypsilon · Z tsett · Ä · Ö · Ü · ß eszett</p><p><b>Put simply</b></p><ul><li>Spelling a name: Be – E – Er – El – I – En.</li><li>ei → \"eye\": drei, Wein. ie → \"ee\": vier, Bier.</li><li>The dots on ä ö ü matter: schon ≠ schön.</li><li>Long sound → ß (Straße), short → ss (Wasser).</li></ul><p><b>Examples</b></p><ul><li>Wie schreibt man das?<br><i>How do you spell that?</i></li><li>Buchstabieren Sie bitte!<br><i>Please spell it!</i></li><li>drei · vier<br><i>three · four</i></li><li>die Straße · das Wasser<br><i>street · water</i></li></ul><p><b>Common mistake</b></p><ul><li>✗ <b>fier</b> → ✓ <b>vier</b></li><li>✗ ich <b>heise</b> → ✓ ich <b>heiße</b></li><li>✗ <b>schon</b> (weather) → ✓ <b>schön</b></li><li>✗ <b>Schlüßel</b> → ✓ <b>Schlüssel</b></li></ul>"
+  },
+  "ex": "A, B, C … · buchstabieren",
+  "els": {
+   "buchstabieren": {
+    "ru": "<b>buchstabieren</b> — назвать слово по буквам: A (a), B (be), C (tse), H (ha), J (jot), V (fau), W (we), Y (ypsilon), Z (tsett).",
+    "de": "<b>buchstabieren</b>: A, Be, Ce, De … Ha, Jot, Fau, We, Ypsilon, Zett.",
+    "en": "<b>buchstabieren</b> — spell a word letter by letter: A (ah), B (bay), C (tsay), H (hah), J (yot), V (fow), W (vay), Y (üpsilon), Z (tset)."
+   },
+   "ei": {
+    "ru": "<b>ei</b> читается [ай] (Ei, drei, Freitag), <b>ie</b> — долгое [и:] (Bier, vier, Brief).",
+    "de": "<b>ei</b> = [ai]: drei. <b>ie</b> = [i:]: vier.",
+    "en": "<b>ei</b> sounds like English \"eye\" (Ei, drei, Freitag), <b>ie</b> like a long \"ee\" (Bier, vier, Brief)."
+   },
+   "ä ö ü": {
+    "ru": "Умлауты <b>ä ö ü</b> — отдельные звуки, точки не пропускаем: Mädchen, Brötchen, Tür. Без точек — другое слово (schon ≠ schön).",
+    "de": "<b>ä ö ü</b> nicht weglassen: schon ≠ schön.",
+    "en": "The umlauts <b>ä ö ü</b> are separate sounds; never drop the dots: Mädchen, Brötchen, Tür. Without them it's another word (schon ≠ schön)."
+   },
+   "ß": {
+    "ru": "После долгого гласного и ei/au → <b>ß</b> (Straße, heißen, Fuß). После краткого → <b>ss</b> (Wasser, Tasse, Schlüssel).",
+    "de": "Nach langem Vokal / ei / au → <b>ß</b>. Nach kurzem Vokal → ss.",
+    "en": "After a long vowel or ei/au → <b>ß</b> (Straße, heißen, Fuß). After a short vowel → <b>ss</b> (Wasser, Tasse, Schlüssel)."
+   }
+  },
+  "tasks": [
+   {
+    "id": "1",
+    "k": "type",
+    "e": "buchstabieren",
+    "v": "Buchstaben",
+    "tr": {
+     "ru": "Берлин по буквам",
+     "en": "Berlin, spelled out"
+    },
+    "t": "Be – E – Er – El – I – En → ___",
+    "a": "Berlin"
+   },
+   {
+    "id": "2",
+    "k": "pick",
+    "e": "buchstabieren",
+    "v": "Buchstaben",
+    "tr": {
+     "ru": "Гамбург по буквам",
+     "en": "Hamburg, spelled out"
+    },
+    "t": "Ha – A – Em – Be – U – Er – Ge → ___",
+    "a": "Hamburg",
+    "o": [
+     "Hanburg",
+     "Hamburk",
+     "Hamborg"
+    ]
+   },
+   {
+    "id": "3",
+    "k": "pick",
+    "e": "buchstabieren",
+    "v": "Buchstabe V",
+    "tr": {
+     "ru": "Буква V называется «фау».",
+     "en": "The letter V is called \"fow\"."
+    },
+    "t": "Der Buchstabe V heißt ___.",
+    "a": "Fau",
+    "o": [
+     "We",
+     "Vi",
+     "Ef"
+    ]
+   },
+   {
+    "id": "4",
+    "k": "pick",
+    "e": "buchstabieren",
+    "v": "Buchstabe W",
+    "tr": {
+     "ru": "Буква W называется «ве».",
+     "en": "The letter W is called \"vay\"."
+    },
+    "t": "Der Buchstabe W heißt ___.",
+    "a": "We",
+    "o": [
+     "Fau",
+     "Dabbelju",
+     "Wu"
+    ]
+   },
+   {
+    "id": "5",
+    "k": "type",
+    "e": "buchstabieren",
+    "v": "Buchstaben",
+    "tr": {
+     "ru": "Повар — по буквам",
+     "en": "Koch (cook), spelled out"
+    },
+    "t": "Ka – O – Ce – Ha → ___",
+    "a": "Koch"
+   },
+   {
+    "id": "6",
+    "k": "order",
+    "e": "buchstabieren",
+    "v": "buchstabieren",
+    "tr": {
+     "ru": "Просьба: вы — имя — по буквам. — Продиктуйте, пожалуйста, имя по буквам.",
+     "en": "Request: you — your name — spell. — Please spell your name."
+    },
+    "c": "Bitte: Sie — Ihren Namen — buchstabieren",
+    "a": "Buchstabieren Sie bitte Ihren Namen."
+   },
+   {
+    "id": "7",
+    "k": "pick",
+    "e": "buchstabieren",
+    "v": "Buchstabe J",
+    "tr": {
+     "ru": "Буква J называется «йот».",
+     "en": "The letter J is called \"yot\"."
+    },
+    "t": "Der Buchstabe J heißt ___.",
+    "a": "Jot",
+    "o": [
+     "Dschei",
+     "Je",
+     "Ji"
+    ]
+   },
+   {
+    "id": "8",
+    "k": "pick",
+    "e": "buchstabieren",
+    "v": "Buchstabe Z",
+    "tr": {
+     "ru": "Буква Z называется «цет».",
+     "en": "The letter Z is called \"tset\"."
+    },
+    "t": "Der Buchstabe Z heißt ___.",
+    "a": "Zett",
+    "o": [
+     "Sed",
+     "Zi",
+     "Es"
+    ]
+   },
+   {
+    "id": "9",
+    "k": "type",
+    "e": "buchstabieren",
+    "v": "Buchstaben",
+    "tr": {
+     "ru": "Диван — по буквам",
+     "en": "Sofa, spelled out"
+    },
+    "t": "Es – O – Ef – A → ___",
+    "a": "Sofa"
+   },
+   {
+    "id": "10",
+    "k": "error",
+    "e": "buchstabieren",
+    "v": "Buchstaben",
+    "tr": {
+     "ru": "Как пишется «Анна»? — A-N-N-A.",
+     "en": "How do you spell \"Anna\"? — A-N-N-A."
+    },
+    "t": "Wie schreibt man „Anna“? — A – En – En – E.",
+    "o": [
+     "E"
+    ],
+    "a": "A"
+   },
+   {
+    "id": "11",
+    "k": "pick",
+    "e": "buchstabieren",
+    "v": "Buchstabe H",
+    "tr": {
+     "ru": "Буква H называется «ха».",
+     "en": "The letter H is called \"hah\"."
+    },
+    "t": "Der Buchstabe H heißt ___.",
+    "a": "Ha",
+    "o": [
+     "Ejtsch",
+     "He",
+     "Hi"
+    ]
+   },
+   {
+    "id": "12",
+    "k": "order",
+    "e": "buchstabieren",
+    "v": "buchstabieren",
+    "tr": {
+     "ru": "Вопрос: человек — это — писать — как. — Как это пишется?",
+     "en": "Question: one — that — write — how. — How do you spell that?"
+    },
+    "c": "Frage: man — das — schreiben — wie",
+    "a": "Wie schreibt man das?"
+   },
+   {
+    "id": "13",
+    "k": "type",
+    "e": "buchstabieren",
+    "v": "Buchstaben",
+    "tr": {
+     "ru": "Сумка — по буквам",
+     "en": "Tasche (bag), spelled out"
+    },
+    "t": "Te – A – Es – Ce – Ha – E → ___",
+    "a": "Tasche"
+   },
+   {
+    "id": "14",
+    "k": "pick",
+    "e": "ei",
+    "v": "ei",
+    "tr": {
+     "ru": "пятница",
+     "en": "Friday"
+    },
+    "t": "Heute ist Fr___tag.",
+    "a": "ei",
+    "o": [
+     "ie",
+     "ai",
+     "ay"
+    ]
+   },
+   {
+    "id": "15",
+    "k": "pick",
+    "e": "ei",
+    "v": "ie",
+    "tr": {
+     "ru": "Одно пиво, пожалуйста!",
+     "en": "A beer, please!"
+    },
+    "t": "Ein B___r, bitte!",
+    "a": "ie",
+    "o": [
+     "ei",
+     "i",
+     "ih"
+    ]
+   },
+   {
+    "id": "16",
+    "k": "type",
+    "e": "ei",
+    "v": "ei",
+    "tr": {
+     "ru": "раз, два, три",
+     "en": "one, two, three"
+    },
+    "t": "Eins, zwei, dr___",
+    "a": "ei"
+   },
+   {
+    "id": "17",
+    "k": "error",
+    "e": "ei",
+    "v": "ie",
+    "tr": {
+     "ru": "У меня четверо детей.",
+     "en": "I have four children."
+    },
+    "t": "Ich habe fier Kinder.",
+    "o": [
+     "fier"
+    ],
+    "a": "vier"
+   },
+   {
+    "id": "18",
+    "k": "pick",
+    "e": "ei",
+    "v": "ei",
+    "tr": {
+     "ru": "Как тебя зовут?",
+     "en": "What's your name?"
+    },
+    "t": "Wie h___ßt du?",
+    "a": "ei",
+    "o": [
+     "ie",
+     "ai",
+     "i"
+    ]
+   },
+   {
+    "id": "19",
+    "k": "type",
+    "e": "ei",
+    "v": "ie",
+    "tr": {
+     "ru": "Я пишу письмо.",
+     "en": "I'm writing a letter."
+    },
+    "t": "Ich schreibe einen Br___f.",
+    "a": "ie"
+   },
+   {
+    "id": "20",
+    "k": "error",
+    "e": "ei",
+    "v": "ei",
+    "tr": {
+     "ru": "Я пью бокал вина.",
+     "en": "I'm drinking a glass of wine."
+    },
+    "t": "Ich trinke ein Glas Wien.",
+    "o": [
+     "Wien"
+    ],
+    "a": "Wein"
+   },
+   {
+    "id": "21",
+    "k": "pick",
+    "e": "ei",
+    "v": "ie",
+    "tr": {
+     "ru": "Ребёнок играет в саду.",
+     "en": "The child is playing in the garden."
+    },
+    "t": "Das Kind sp___lt im Garten.",
+    "a": "ie",
+    "o": [
+     "ei",
+     "i",
+     "ih"
+    ]
+   },
+   {
+    "id": "22",
+    "k": "type",
+    "e": "ei",
+    "v": "ei",
+    "tr": {
+     "ru": "У меня нет времени.",
+     "en": "I have no time."
+    },
+    "t": "Ich habe k___ne Zeit.",
+    "a": "ei"
+   },
+   {
+    "id": "23",
+    "k": "pick",
+    "e": "ei",
+    "v": "ei",
+    "tr": {
+     "ru": "На завтрак я ем яйцо.",
+     "en": "I eat an egg for breakfast."
+    },
+    "t": "Zum Frühstück esse ich ein ___.",
+    "a": "Ei",
+    "o": [
+     "Ie",
+     "Ai",
+     "I"
+    ]
+   },
+   {
+    "id": "24",
+    "k": "error",
+    "e": "ei",
+    "v": "ie",
+    "tr": {
+     "ru": "Который час? — Уже слишком поздно!",
+     "en": "What time is it? — It's far too late!"
+    },
+    "t": "Wie spät ist es? — Es ist fiel zu spät!",
+    "o": [
+     "fiel"
+    ],
+    "a": "viel"
+   },
+   {
+    "id": "25",
+    "k": "pick",
+    "e": "ei",
+    "v": "ie",
+    "tr": {
+     "ru": "Я тебя люблю.",
+     "en": "I love you."
+    },
+    "t": "Ich l___be dich.",
+    "a": "ie",
+    "o": [
+     "ei",
+     "i",
+     "ih"
+    ]
+   },
+   {
+    "id": "26",
+    "k": "type",
+    "e": "ei",
+    "v": "ie",
+    "tr": {
+     "ru": "Сколько это стоит?",
+     "en": "How much does that cost?"
+    },
+    "t": "Wie v___l kostet das?",
+    "a": "ie"
+   },
+   {
+    "id": "27",
+    "k": "pick",
+    "e": "ä ö ü",
+    "v": "ö",
+    "tr": {
+     "ru": "Две булочки, пожалуйста.",
+     "en": "Two bread rolls, please."
+    },
+    "t": "Zwei Br___tchen, bitte.",
+    "a": "ö",
+    "o": [
+     "o",
+     "oe",
+     "ü"
+    ]
+   },
+   {
+    "id": "28",
+    "k": "pick",
+    "e": "ä ö ü",
+    "v": "ä",
+    "tr": {
+     "ru": "Девочку зовут Леа.",
+     "en": "The girl's name is Lea."
+    },
+    "t": "Das M___dchen heißt Lea.",
+    "a": "ä",
+    "o": [
+     "a",
+     "e",
+     "ae"
+    ]
+   },
+   {
+    "id": "29",
+    "k": "type",
+    "e": "ä ö ü",
+    "v": "ü",
+    "tr": {
+     "ru": "Закрой, пожалуйста, дверь.",
+     "en": "Please close the door."
+    },
+    "t": "Mach bitte die T___r zu.",
+    "a": "ü"
+   },
+   {
+    "id": "30",
+    "k": "error",
+    "e": "ä ö ü",
+    "v": "ö",
+    "tr": {
+     "ru": "Погода сегодня хорошая.",
+     "en": "The weather is nice today."
+    },
+    "t": "Das Wetter ist heute schon.",
+    "o": [
+     "schon"
+    ],
+    "a": "schön"
+   },
+   {
+    "id": "31",
+    "k": "pick",
+    "e": "ä ö ü",
+    "v": "ü",
+    "tr": {
+     "ru": "До завтра! Пока!",
+     "en": "See you tomorrow! Bye!"
+    },
+    "t": "Bis morgen! Tsch___ss!",
+    "a": "ü",
+    "o": [
+     "u",
+     "ue",
+     "ö"
+    ]
+   },
+   {
+    "id": "32",
+    "k": "type",
+    "e": "ä ö ü",
+    "v": "ü",
+    "tr": {
+     "ru": "У меня два брата.",
+     "en": "I have two brothers."
+    },
+    "t": "Ich habe zwei Br___der.",
+    "a": "ü"
+   },
+   {
+    "id": "33",
+    "k": "pick",
+    "e": "ä ö ü",
+    "v": "ä",
+    "tr": {
+     "ru": "Мы покупаем сыр и хлеб.",
+     "en": "We're buying cheese and bread."
+    },
+    "t": "Wir kaufen K___se und Brot.",
+    "a": "ä",
+    "o": [
+     "a",
+     "e",
+     "ö"
+    ]
+   },
+   {
+    "id": "34",
+    "k": "error",
+    "e": "ä ö ü",
+    "v": "ü",
+    "tr": {
+     "ru": "Ключ пропал.",
+     "en": "The key is gone."
+    },
+    "t": "Der Schlussel ist weg.",
+    "o": [
+     "Schlussel"
+    ],
+    "a": "Schlüssel"
+   },
+   {
+    "id": "35",
+    "k": "pick",
+    "e": "ä ö ü",
+    "v": "ö",
+    "tr": {
+     "ru": "Я бы хотел кофе.",
+     "en": "I'd like a coffee."
+    },
+    "t": "Ich m___chte einen Kaffee.",
+    "a": "ö",
+    "o": [
+     "o",
+     "e",
+     "ü"
+    ]
+   },
+   {
+    "id": "36",
+    "k": "type",
+    "e": "ä ö ü",
+    "v": "ü",
+    "tr": {
+     "ru": "Мы упражняемся каждый день.",
+     "en": "We practise every day."
+    },
+    "t": "Wir ___ben jeden Tag Deutsch.",
+    "a": "ü"
+   },
+   {
+    "id": "37",
+    "k": "pick",
+    "e": "ä ö ü",
+    "v": "ä",
+    "tr": {
+     "ru": "Он едет в Берлин.",
+     "en": "He's going to Berlin."
+    },
+    "t": "Er f___hrt nach Berlin.",
+    "a": "ä",
+    "o": [
+     "a",
+     "e",
+     "ö"
+    ]
+   },
+   {
+    "id": "38",
+    "k": "error",
+    "e": "ä ö ü",
+    "v": "ü",
+    "tr": {
+     "ru": "Я сегодня очень устал.",
+     "en": "I'm very tired today."
+    },
+    "t": "Ich bin heute sehr mude.",
+    "o": [
+     "mude"
+    ],
+    "a": "müde"
+   },
+   {
+    "id": "39",
+    "k": "pick",
+    "e": "ß",
+    "v": "ß",
+    "tr": {
+     "ru": "Я живу на Главной улице.",
+     "en": "I live on the High Street."
+    },
+    "t": "Ich wohne in der Hauptstra___e.",
+    "a": "ß",
+    "o": [
+     "ss",
+     "s",
+     "sz"
+    ]
+   },
+   {
+    "id": "40",
+    "k": "pick",
+    "e": "ß",
+    "v": "ss",
+    "tr": {
+     "ru": "Стакан воды, пожалуйста.",
+     "en": "A glass of water, please."
+    },
+    "t": "Ein Glas Wa___er, bitte.",
+    "a": "ss",
+    "o": [
+     "ß",
+     "s",
+     "sz"
+    ]
+   },
+   {
+    "id": "41",
+    "k": "type",
+    "e": "ß",
+    "v": "ß",
+    "tr": {
+     "ru": "Как тебя зовут?",
+     "en": "What's your name?"
+    },
+    "t": "Wie hei___t du?",
+    "a": "ß"
+   },
+   {
+    "id": "42",
+    "k": "error",
+    "e": "ß",
+    "v": "ß",
+    "tr": {
+     "ru": "Меня зовут Анна.",
+     "en": "My name is Anna."
+    },
+    "t": "Ich heise Anna.",
+    "o": [
+     "heise"
+    ],
+    "a": "heiße"
+   },
+   {
+    "id": "43",
+    "k": "pick",
+    "e": "ß",
+    "v": "ss",
+    "tr": {
+     "ru": "Чашку чая, пожалуйста.",
+     "en": "A cup of tea, please."
+    },
+    "t": "Eine Ta___e Tee, bitte.",
+    "a": "ss",
+    "o": [
+     "ß",
+     "s",
+     "sz"
+    ]
+   },
+   {
+    "id": "44",
+    "k": "type",
+    "e": "ß",
+    "v": "ß",
+    "tr": {
+     "ru": "Я иду пешком.",
+     "en": "I'm walking."
+    },
+    "t": "Ich gehe zu Fu___.",
+    "a": "ß"
+   },
+   {
+    "id": "45",
+    "k": "error",
+    "e": "ß",
+    "v": "ss",
+    "tr": {
+     "ru": "Где мой ключ?",
+     "en": "Where's my key?"
+    },
+    "t": "Wo ist mein Schlüßel?",
+    "o": [
+     "Schlüßel"
+    ],
+    "a": "Schlüssel"
+   },
+   {
+    "id": "46",
+    "k": "pick",
+    "e": "ß",
+    "v": "ß",
+    "tr": {
+     "ru": "Привет из Люнебурга!",
+     "en": "Greetings from Lüneburg!"
+    },
+    "t": "Viele Grü___e aus Lüneburg!",
+    "a": "ß",
+    "o": [
+     "ss",
+     "s",
+     "sz"
+    ]
+   },
+   {
+    "id": "47",
+    "k": "type",
+    "e": "ß",
+    "v": "ss",
+    "tr": {
+     "ru": "Я люблю есть пиццу.",
+     "en": "I like eating pizza."
+    },
+    "t": "Ich e___e gern Pizza.",
+    "a": "ss"
+   },
+   {
+    "id": "48",
+    "k": "error",
+    "e": "ß",
+    "v": "ß",
+    "tr": {
+     "ru": "Улица очень длинная.",
+     "en": "The street is very long."
+    },
+    "t": "Die Strase ist sehr lang.",
+    "o": [
+     "Strase"
+    ],
+    "a": "Straße"
+   },
+   {
+    "id": "49",
+    "k": "pick",
+    "e": "ß",
+    "v": "ss",
+    "tr": {
+     "ru": "Я этого не понимаю. Мне надо практиковаться.",
+     "en": "I don't understand that. I have to practise."
+    },
+    "t": "Ich verstehe das nicht. Ich mu___ üben.",
+    "a": "ss",
+    "o": [
+     "ß",
+     "s",
+     "sz"
+    ]
+   },
+   {
+    "id": "50",
+    "k": "type",
+    "e": "ß",
+    "v": "ß",
+    "tr": {
+     "ru": "Мяч большой.",
+     "en": "The ball is big."
+    },
+    "t": "Der Ball ist gro___.",
+    "a": "ß"
+   },
+   {
+    "id": "51",
+    "k": "pick",
+    "e": "ß",
+    "v": "ss",
+    "tr": {
+     "ru": "Погода плохая и сырая.",
+     "en": "The weather is bad and wet."
+    },
+    "t": "Das Wetter ist schlecht und na___.",
+    "a": "ss",
+    "o": [
+     "ß",
+     "s",
+     "sz"
+    ]
+   },
+   {
+    "id": "52",
+    "k": "order",
+    "e": "ß",
+    "v": "ß",
+    "tr": {
+     "ru": "Привет: много приветов — из Берлина. — Привет из Берлина.",
+     "en": "Greeting: many greetings — from Berlin. — Greetings from Berlin."
+    },
+    "c": "Gruß: viele Grüße — aus Berlin",
+    "a": "Viele Grüße aus Berlin."
+   }
+  ]
+ },
  "A1.2.0": {
   "b": {
    "ru": "<p><b>Правило</b></p><p>Для <b>er / sie / es</b> (он, она, оно — и любое существительное в ед. ч.: Anna, mein Vater, das Kind) к основе добавляем <b>-t</b>: er kommt. Если основа на -t или -d → <b>-et</b> (er arbeitet). Для <b>sie</b> (они) и вежливого <b>Sie</b> → <b>-en</b>, как инфинитив: sie kommen. sein и haben — неправильные: ist / sind, hat / haben.</p><div class=\"tw\"><table><tr><th></th><th>kommen</th><th>arbeiten</th><th>sein</th><th>haben</th></tr><tr><td>er / sie / es</td><td><b>er kommt</b></td><td><b>er arbeitet</b></td><td>ist</td><td><b>er hat</b></td></tr><tr><td>sie / Sie</td><td><b>sie kommen</b></td><td>arbeiten</td><td>sind</td><td>haben</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>Один человек / вещь → <b>-t</b>: Anna wohnt, das Kind spielt.</li><li>arbeiten, finden, warten, kosten → <b>-et</b>.</li><li>Несколько / Sie → <b>-en</b>: Tom und Anna lernen.</li><li>er ist, er hat · sie sind, sie haben.</li></ul><p><b>Примеры</b></p><ul><li>Er kommt aus der Türkei.<br><i>Он из Турции.</i></li><li>Sie arbeitet bei Siemens.<br><i>Она работает в Siemens.</i></li><li>Meine Eltern wohnen in Kiew.<br><i>Мои родители живут в Киеве.</i></li><li>Anna hat zwei Kinder.<br><i>У Анны двое детей.</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ Maria <b>lernen</b> → ✓ Maria <b>lernt</b></li><li>✗ er <b>arbeit</b> → ✓ er <b>arbeitet</b></li><li>✗ Meine Eltern <b>wohnt</b> → ✓ … <b>wohnen</b></li><li>✗ Er <b>trinkst</b> → ✓ Er <b>trinkt</b></li></ul>",
