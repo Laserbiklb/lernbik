@@ -431,7 +431,12 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
                 TextSpan(text: parts[i]),
                 if (i < parts.length - 1)
                   TextSpan(
-                    text: filled ? ' ${t.answer} ' : (t.step?.mode == 'case' ? ' ${t.answer} ' : ' ____ '),
+                    // A gap inside a word (schön___) gets no spaces around it.
+                    text: () {
+                      final inWord = parts[i].isNotEmpty && RegExp(r'[A-Za-zÄÖÜäöüß]$').hasMatch(parts[i]);
+                      final pad = inWord ? '' : ' ';
+                      return filled || t.step?.mode == 'case' ? '$pad${t.answer}$pad' : (inWord ? '___' : ' ____ ');
+                    }(),
                     style: TextStyle(
                       color: filled ? L.das : L.sign,
                       fontWeight: FontWeight.w700,

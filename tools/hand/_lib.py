@@ -43,3 +43,49 @@ def sections(lang, rule, simple, examples, mistakes):
         f"<p><b>{names[2]}</b></p><ul>{ex}</ul>"
         f"<p><b>{names[3]}</b></p><ul>{''.join(f'<li>{x}</li>' for x in mistakes)}</ul>"
     )
+
+
+def parse(bank, text, els=None):
+    """Compact task lines, fields separated by |:
+    P|part|verb|sentence with ___|answer|wrong;wrong;wrong|ru|en
+    T|part|verb|sentence with ___|answer|alt;alt|ru|en
+    O|part|verb|context|sentence to build|alt;alt|ru|en
+    E|part|verb|sentence|wrong word|right word|ru|en
+    A line starting with # is a comment."""
+    for line in text.strip().splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        f = [x.strip() for x in line.split("|")]
+        # T/O without alternatives may have 7 fields; a T without answer takes the part's name.
+        if len(f) == 7 and f[0] in "TO":
+            f.insert(5, "")
+        if f[0] == "T" and len(f) == 8 and f[4] == "":
+            f[4] = f[1].capitalize() if f[3].startswith("___") else f[1]
+        if len(f) != 8:
+            raise ValueError(f"needs 8 fields: {line}")
+        k, el, verb, a, b, c, ru, en = f
+        if els is not None and el not in els:
+            raise ValueError(f"unknown part {el}: {line}")
+        lst = [x.strip() for x in c.split(";") if x.strip()]
+        if k == "P":
+            bank.pick(el, verb, a, b, lst, ru, en)
+        elif k == "T":
+            bank.typ(el, verb, a, b, ru, en, alt=lst)
+        elif k == "O":
+            bank.order(el, verb, a, b, ru, en, alt=lst)
+        elif k == "E":
+            bank.err(el, verb, a, b, c, ru, en)
+        else:
+            raise ValueError(f"unknown kind {k}: {line}")
+
+
+def note(ru, de, en):
+    return {"ru": ru, "de": de, "en": en}
+
+
+def rule(els, tasks_text, ex, bodies):
+    """bodies: {lang: (rule_html, [simple], [(example, translation)], [mistakes])}."""
+    b = Bank()
+    parse(b, tasks_text, els)
+    return {"b": {l: sections(l, *bodies[l]) for l in ("ru", "de", "en")}, "ex": ex, "els": els, "tasks": b.tasks}
