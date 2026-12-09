@@ -49,7 +49,7 @@ P|geht|Wie geht es …?|Wie ___ es dir?|geht|gehst;ist;gehen|Как у тебя 
 P|geht|es geht mir gut|Danke, es geht ___ gut.|mir|mich;ich;mein|Спасибо, у меня всё хорошо.|Thanks, I'm fine.
 T|geht|Wie geht es …?|Wie geht ___ Ihnen?|es||Как у вас дела?|How are you?
 E|geht|es geht mir gut|Danke, mir geht gut.|geht|geht es|Спасибо, у меня всё хорошо.|Thanks, I'm fine.
-P|geht|Wie geht es …?|Wie geht es ___ Mutter?|deiner|deine;dein;deinen|Как дела у твоей мамы?|How is your mother?
+P|geht|Wie geht es …?|Wie geht es ___ Oma?|deiner|deine;dein;deinen|Как дела у твоей бабушки?|How is your grandma?
 T|geht|es geht|Es ___ mir nicht so gut. (gehen)|geht||Мне не очень хорошо.|I'm not feeling so good.
 P|geht|Wie geht es …?|Hallo Herr Klein, wie geht es ___?|Ihnen|Sie;Ihr;du|Здравствуйте, господин Кляйн, как у вас дела?|Hello Mr Klein, how are you?
 O|geht|Wie geht es …?|Begrüßung|Wie geht es dir?||Приветствие. — Как у тебя дела?|Greeting. — How are you?

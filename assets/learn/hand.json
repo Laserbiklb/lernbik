@@ -1,4 +1,4614 @@
 {
+ "A1.10.0": {
+  "b": {
+   "ru": "<p><b>Правило</b></p><p>Perfekt — разговорное прошедшее время: <b>haben</b> или <b>sein</b> (на 2-м месте) + Partizip II (в конце). Почти все глаголы берут <b>haben</b>. <b>sein</b> берут глаголы движения из точки А в точку Б (gehen, fahren, fliegen, kommen) и изменения состояния (aufstehen, einschlafen, aufwachen), а также bleiben, sein, passieren.</p><div class=\"tw\"><table><tr><th>Когда</th><th>Пример</th></tr><tr><td>haben</td><td>Ich <b>habe</b> gearbeitet. · Wir <b>haben</b> gegessen.</td></tr><tr><td>sein: A → B</td><td>Ich <b>bin</b> gefahren / gegangen / geflogen / gekommen.</td></tr><tr><td>sein: aufstehen, einschlafen, bleiben, sein</td><td>Ich <b>bin</b> aufgestanden / geblieben / gewesen.</td></tr><tr><td>Satz</td><td>Ich <b>habe</b> gestern lange <b>gearbeitet</b>. (Partizip am Ende)</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>По умолчанию → <b>haben</b>.</li><li>Куда-то пошёл / поехал / прилетел → <b>sein</b>.</li><li>Встал, уснул, проснулся, остался, был, случилось → <b>sein</b>.</li><li>Partizip II — в самом конце предложения.</li></ul><p><b>Примеры</b></p><ul><li>Ich habe gestern lange gearbeitet.<br><i>Я вчера долго работал.</i></li><li>Wir sind nach Spanien geflogen.<br><i>Мы полетели в Испанию.</i></li><li>Ich bin um sechs aufgestanden.<br><i>Я встал в шесть.</i></li><li>Wir sind zu Hause geblieben.<br><i>Мы остались дома.</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ Ich <b>bin</b> Kaffee getrunken → ✓ Ich <b>habe</b> …</li><li>✗ Er <b>hat</b> in die Stadt gegangen → ✓ Er <b>ist</b> …</li><li>✗ Ich <b>habe</b> zwei Wochen geblieben → ✓ Ich <b>bin</b> …</li><li>✗ Ich habe <b>gearbeitet gestern</b> → ✓ Ich habe gestern <b>gearbeitet</b></li></ul>",
+   "de": "<p><b>Regel</b></p><p>Perfekt = <b>haben</b> oder <b>sein</b> (Position 2) + Partizip II (am Ende). Die meisten Verben → <b>haben</b>. <b>sein</b>: Bewegung von A nach B (gehen, fahren, fliegen, kommen), Zustandsänderung (aufstehen, einschlafen, aufwachen) und bleiben, sein, passieren.</p><div class=\"tw\"><table><tr><th>Wann</th><th>Beispiel</th></tr><tr><td>haben</td><td>Ich <b>habe</b> gearbeitet. · Wir <b>haben</b> gegessen.</td></tr><tr><td>sein: A → B</td><td>Ich <b>bin</b> gefahren / gegangen / geflogen / gekommen.</td></tr><tr><td>sein: aufstehen, einschlafen, bleiben, sein</td><td>Ich <b>bin</b> aufgestanden / geblieben / gewesen.</td></tr><tr><td>Satz</td><td>Ich <b>habe</b> gestern lange <b>gearbeitet</b>. (Partizip am Ende)</td></tr></table></div><p><b>Einfach gesagt</b></p><ul><li>Normalfall → <b>haben</b>.</li><li>A → B → <b>sein</b>.</li><li>aufstehen, einschlafen, bleiben, sein, passieren → <b>sein</b>.</li><li>Partizip II am Ende.</li></ul><p><b>Beispiele</b></p><ul><li>Ich habe gestern lange gearbeitet.</li><li>Wir sind nach Spanien geflogen.</li><li>Ich bin um sechs aufgestanden.</li><li>Wir sind zu Hause geblieben.</li></ul><p><b>Typischer Fehler</b></p><ul><li>✗ Ich <b>bin</b> Kaffee getrunken → ✓ Ich <b>habe</b> …</li><li>✗ Er <b>hat</b> in die Stadt gegangen → ✓ Er <b>ist</b> …</li><li>✗ Ich <b>habe</b> zwei Wochen geblieben → ✓ Ich <b>bin</b> …</li><li>✗ Ich habe <b>gearbeitet gestern</b> → ✓ Ich habe gestern <b>gearbeitet</b></li></ul>",
+   "en": "<p><b>Rule</b></p><p>The Perfekt is the spoken past tense: <b>haben</b> or <b>sein</b> (in position 2) + the past participle (at the end). Almost all verbs take <b>haben</b>. <b>sein</b> is used for movement from A to B (gehen, fahren, fliegen, kommen), changes of state (aufstehen, einschlafen, aufwachen), and bleiben, sein, passieren.</p><div class=\"tw\"><table><tr><th>When</th><th>Example</th></tr><tr><td>haben</td><td>Ich <b>habe</b> gearbeitet. · Wir <b>haben</b> gegessen.</td></tr><tr><td>sein: A → B</td><td>Ich <b>bin</b> gefahren / gegangen / geflogen / gekommen.</td></tr><tr><td>sein: aufstehen, einschlafen, bleiben, sein</td><td>Ich <b>bin</b> aufgestanden / geblieben / gewesen.</td></tr><tr><td>Satz</td><td>Ich <b>habe</b> gestern lange <b>gearbeitet</b>. (Partizip am Ende)</td></tr></table></div><p><b>Put simply</b></p><ul><li>Default → <b>haben</b>.</li><li>Went / drove / flew somewhere → <b>sein</b>.</li><li>Got up, fell asleep, woke up, stayed, was, happened → <b>sein</b>.</li><li>The participle goes at the very end.</li></ul><p><b>Examples</b></p><ul><li>Ich habe gestern lange gearbeitet.<br><i>I worked for a long time yesterday.</i></li><li>Wir sind nach Spanien geflogen.<br><i>We flew to Spain.</i></li><li>Ich bin um sechs aufgestanden.<br><i>I got up at six.</i></li><li>Wir sind zu Hause geblieben.<br><i>We stayed at home.</i></li></ul><p><b>Common mistake</b></p><ul><li>✗ Ich <b>bin</b> Kaffee getrunken → ✓ Ich <b>habe</b> …</li><li>✗ Er <b>hat</b> in die Stadt gegangen → ✓ Er <b>ist</b> …</li><li>✗ Ich <b>habe</b> zwei Wochen geblieben → ✓ Ich <b>bin</b> …</li><li>✗ Ich habe <b>gearbeitet gestern</b> → ✓ Ich habe gestern <b>gearbeitet</b></li></ul>"
+  },
+  "ex": "Ich habe gearbeitet. · Ich bin gefahren.",
+  "els": {
+   "haben": {
+    "ru": "Большинство глаголов → <b>haben</b>: Ich <b>habe</b> gearbeitet / gegessen / gekauft.",
+    "de": "Die meisten Verben → <b>haben</b>: Ich habe gearbeitet.",
+    "en": "Most verbs → <b>haben</b>: Ich <b>habe</b> gearbeitet / gegessen / gekauft."
+   },
+   "sein": {
+    "ru": "Движение из А в Б → <b>sein</b>: gehen, fahren, fliegen, kommen, laufen: Ich <b>bin</b> gefahren.",
+    "de": "Bewegung von A nach B → <b>sein</b>: Ich bin gefahren.",
+    "en": "Movement from A to B → <b>sein</b>: gehen, fahren, fliegen, kommen, laufen: Ich <b>bin</b> gefahren."
+   },
+   "aufstehen": {
+    "ru": "Изменение состояния и bleiben / sein / passieren → тоже <b>sein</b>: Ich bin <b>aufgestanden</b>, eingeschlafen, geblieben.",
+    "de": "Zustandsänderung + bleiben, sein, passieren → <b>sein</b>: Ich bin <b>aufgestanden</b>.",
+    "en": "Change of state, plus bleiben / sein / passieren → also <b>sein</b>: Ich bin <b>aufgestanden</b>, geblieben."
+   },
+   "Ende": {
+    "ru": "haben / sein на 2-м месте, Partizip II — в самом <b>конце</b> (Ende).",
+    "de": "haben / sein auf Position 2, Partizip II am <b>Ende</b>.",
+    "en": "haben / sein in position 2, the participle at the very <b>end</b> (Ende)."
+   }
+  },
+  "tasks": [
+   {
+    "id": "1",
+    "k": "pick",
+    "e": "haben",
+    "v": "haben",
+    "tr": {
+     "ru": "Я вчера долго работал.",
+     "en": "I worked for a long time yesterday."
+    },
+    "t": "Ich ___ gestern lange gearbeitet.",
+    "a": "habe",
+    "o": [
+     "bin",
+     "hat",
+     "ist"
+    ]
+   },
+   {
+    "id": "2",
+    "k": "pick",
+    "e": "haben",
+    "v": "haben",
+    "tr": {
+     "ru": "Мы съели пиццу.",
+     "en": "We ate a pizza."
+    },
+    "t": "Wir ___ eine Pizza gegessen.",
+    "a": "haben",
+    "o": [
+     "sind",
+     "hat",
+     "ist"
+    ]
+   },
+   {
+    "id": "3",
+    "k": "type",
+    "e": "haben",
+    "v": "haben",
+    "tr": {
+     "ru": "Ты видел этот фильм?",
+     "en": "Have you seen the film?"
+    },
+    "t": "___ du den Film gesehen? (haben)",
+    "a": "Hast"
+   },
+   {
+    "id": "4",
+    "k": "error",
+    "e": "haben",
+    "v": "haben",
+    "tr": {
+     "ru": "Я выпил кофе.",
+     "en": "I drank coffee."
+    },
+    "t": "Ich bin Kaffee getrunken.",
+    "o": [
+     "bin"
+    ],
+    "a": "habe"
+   },
+   {
+    "id": "5",
+    "k": "pick",
+    "e": "haben",
+    "v": "haben",
+    "tr": {
+     "ru": "Он позвонил маме.",
+     "en": "He rang his mother."
+    },
+    "t": "Er ___ seine Mutter angerufen.",
+    "a": "hat",
+    "o": [
+     "ist",
+     "habe",
+     "hast"
+    ]
+   },
+   {
+    "id": "6",
+    "k": "type",
+    "e": "haben",
+    "v": "haben",
+    "tr": {
+     "ru": "На выходных мы играли в футбол.",
+     "en": "We played football at the weekend."
+    },
+    "t": "Am Wochenende ___ wir Fußball gespielt. (haben)",
+    "a": "haben"
+   },
+   {
+    "id": "7",
+    "k": "order",
+    "e": "haben",
+    "v": "haben",
+    "tr": {
+     "ru": "Вчера — я — учить немецкий. — Я вчера учил немецкий.",
+     "en": "Yesterday — I — learn German. — I learned German yesterday."
+    },
+    "c": "gestern — ich — Deutsch lernen",
+    "a": "Ich habe gestern Deutsch gelernt."
+   },
+   {
+    "id": "8",
+    "k": "error",
+    "e": "haben",
+    "v": "haben",
+    "tr": {
+     "ru": "Она прочитала книгу.",
+     "en": "She read the book."
+    },
+    "t": "Sie ist das Buch gelesen.",
+    "o": [
+     "ist"
+    ],
+    "a": "hat"
+   },
+   {
+    "id": "9",
+    "k": "pick",
+    "e": "haben",
+    "v": "haben",
+    "tr": {
+     "ru": "Вы уже сходили за покупками?",
+     "en": "Have you (all) done the shopping yet?"
+    },
+    "t": "___ ihr schon eingekauft?",
+    "a": "Habt",
+    "o": [
+     "Seid",
+     "Hat",
+     "Haben"
+    ]
+   },
+   {
+    "id": "10",
+    "k": "type",
+    "e": "haben",
+    "v": "haben",
+    "tr": {
+     "ru": "Что ты делал в воскресенье?",
+     "en": "What did you do on Sunday?"
+    },
+    "t": "Was ___ du am Sonntag gemacht? (haben)",
+    "a": "hast"
+   },
+   {
+    "id": "11",
+    "k": "pick",
+    "e": "haben",
+    "v": "haben",
+    "tr": {
+     "ru": "Я хорошо спал.",
+     "en": "I slept well."
+    },
+    "t": "Ich ___ gut geschlafen.",
+    "a": "habe",
+    "o": [
+     "bin",
+     "hat",
+     "ist"
+    ]
+   },
+   {
+    "id": "12",
+    "k": "order",
+    "e": "haben",
+    "v": "haben",
+    "tr": {
+     "ru": "На прошлой неделе — мы — найти квартиру. — На прошлой неделе мы нашли квартиру.",
+     "en": "Last week — we — find a flat. — We found a flat last week."
+    },
+    "c": "letzte Woche — wir — eine Wohnung finden",
+    "a": "Wir haben letzte Woche eine Wohnung gefunden."
+   },
+   {
+    "id": "13",
+    "k": "pick",
+    "e": "haben",
+    "v": "haben",
+    "tr": {
+     "ru": "Анна написала мне письмо.",
+     "en": "Anna wrote me an email."
+    },
+    "t": "Anna ___ mir eine Mail geschrieben.",
+    "a": "hat",
+    "o": [
+     "ist",
+     "habe",
+     "hast"
+    ]
+   },
+   {
+    "id": "14",
+    "k": "pick",
+    "e": "sein",
+    "v": "sein",
+    "tr": {
+     "ru": "Я поехал на автобусе.",
+     "en": "I went by bus."
+    },
+    "t": "Ich ___ mit dem Bus gefahren.",
+    "a": "bin",
+    "o": [
+     "habe",
+     "ist",
+     "hat"
+    ]
+   },
+   {
+    "id": "15",
+    "k": "pick",
+    "e": "sein",
+    "v": "sein",
+    "tr": {
+     "ru": "Мы полетели в Испанию.",
+     "en": "We flew to Spain."
+    },
+    "t": "Wir ___ nach Spanien geflogen.",
+    "a": "sind",
+    "o": [
+     "haben",
+     "seid",
+     "hat"
+    ]
+   },
+   {
+    "id": "16",
+    "k": "type",
+    "e": "sein",
+    "v": "sein",
+    "tr": {
+     "ru": "Когда ты пришёл домой?",
+     "en": "When did you come home?"
+    },
+    "t": "Wann ___ du nach Hause gekommen? (sein)",
+    "a": "bist"
+   },
+   {
+    "id": "17",
+    "k": "error",
+    "e": "sein",
+    "v": "sein",
+    "tr": {
+     "ru": "Он пошёл в город.",
+     "en": "He went into town."
+    },
+    "t": "Er hat in die Stadt gegangen.",
+    "o": [
+     "hat"
+    ],
+    "a": "ist"
+   },
+   {
+    "id": "18",
+    "k": "pick",
+    "e": "sein",
+    "v": "sein",
+    "tr": {
+     "ru": "Дети побежали в парк.",
+     "en": "The children ran to the park."
+    },
+    "t": "Die Kinder ___ in den Park gelaufen.",
+    "a": "sind",
+    "o": [
+     "haben",
+     "ist",
+     "hat"
+    ]
+   },
+   {
+    "id": "19",
+    "k": "type",
+    "e": "sein",
+    "v": "sein",
+    "tr": {
+     "ru": "Вчера я ходил в кино.",
+     "en": "I went to the cinema yesterday."
+    },
+    "t": "Gestern ___ ich ins Kino gegangen. (sein)",
+    "a": "bin"
+   },
+   {
+    "id": "20",
+    "k": "order",
+    "e": "sein",
+    "v": "sein",
+    "tr": {
+     "ru": "В понедельник — он — ехать в Берлин. — В понедельник он поехал в Берлин.",
+     "en": "On Monday — he — go to Berlin. — He went to Berlin on Monday."
+    },
+    "c": "am Montag — er — nach Berlin fahren",
+    "a": "Er ist am Montag nach Berlin gefahren."
+   },
+   {
+    "id": "21",
+    "k": "error",
+    "e": "sein",
+    "v": "sein",
+    "tr": {
+     "ru": "Мы пошли пешком.",
+     "en": "We walked."
+    },
+    "t": "Wir haben zu Fuß gegangen.",
+    "o": [
+     "haben"
+    ],
+    "a": "sind"
+   },
+   {
+    "id": "22",
+    "k": "pick",
+    "e": "sein",
+    "v": "sein",
+    "tr": {
+     "ru": "Вы приехали на поезде?",
+     "en": "Did you (all) come by train?"
+    },
+    "t": "___ ihr mit dem Zug gekommen?",
+    "a": "Seid",
+    "o": [
+     "Habt",
+     "Sind",
+     "Ist"
+    ]
+   },
+   {
+    "id": "23",
+    "k": "type",
+    "e": "sein",
+    "v": "sein",
+    "tr": {
+     "ru": "Мои родители переехали в Гамбург.",
+     "en": "My parents moved to Hamburg."
+    },
+    "t": "Meine Eltern ___ nach Hamburg umgezogen. (sein)",
+    "a": "sind"
+   },
+   {
+    "id": "24",
+    "k": "pick",
+    "e": "sein",
+    "v": "sein",
+    "tr": {
+     "ru": "Она быстро побежала домой.",
+     "en": "She ran home quickly."
+    },
+    "t": "Sie ___ schnell nach Hause gelaufen.",
+    "a": "ist",
+    "o": [
+     "hat",
+     "bin",
+     "habe"
+    ]
+   },
+   {
+    "id": "25",
+    "k": "order",
+    "e": "sein",
+    "v": "sein",
+    "tr": {
+     "ru": "В прошлом году — мы — ехать в Италию. — В прошлом году мы ездили в Италию.",
+     "en": "Last year — we — travel to Italy. — We travelled to Italy last year."
+    },
+    "c": "letztes Jahr — wir — nach Italien reisen",
+    "a": "Wir sind letztes Jahr nach Italien gereist."
+   },
+   {
+    "id": "26",
+    "k": "pick",
+    "e": "sein",
+    "v": "sein",
+    "tr": {
+     "ru": "Мой дедушка каждый день ходил гулять.",
+     "en": "My grandad went for a walk every day."
+    },
+    "t": "Mein Opa ___ jeden Tag spazieren gegangen.",
+    "a": "ist",
+    "o": [
+     "hat",
+     "sind",
+     "haben"
+    ]
+   },
+   {
+    "id": "27",
+    "k": "type",
+    "e": "haben",
+    "v": "haben",
+    "tr": {
+     "ru": "Вчера вечером мы слушали музыку.",
+     "en": "We listened to music last night."
+    },
+    "t": "Wir ___ gestern Abend Musik gehört. (haben)",
+    "a": "haben"
+   },
+   {
+    "id": "28",
+    "k": "pick",
+    "e": "sein",
+    "v": "sein",
+    "tr": {
+     "ru": "Поезд прибыл вовремя.",
+     "en": "The train arrived on time."
+    },
+    "t": "Der Zug ___ pünktlich angekommen.",
+    "a": "ist",
+    "o": [
+     "hat",
+     "sind",
+     "haben"
+    ]
+   },
+   {
+    "id": "29",
+    "k": "pick",
+    "e": "aufstehen",
+    "v": "sein",
+    "tr": {
+     "ru": "Я сегодня встал в шесть.",
+     "en": "I got up at six today."
+    },
+    "t": "Ich ___ heute um sechs aufgestanden.",
+    "a": "bin",
+    "o": [
+     "habe",
+     "ist",
+     "hat"
+    ]
+   },
+   {
+    "id": "30",
+    "k": "pick",
+    "e": "aufstehen",
+    "v": "bleiben",
+    "tr": {
+     "ru": "Мы остались дома.",
+     "en": "We stayed at home."
+    },
+    "t": "Wir ___ zu Hause geblieben.",
+    "a": "sind",
+    "o": [
+     "haben",
+     "seid",
+     "hat"
+    ]
+   },
+   {
+    "id": "31",
+    "k": "type",
+    "e": "aufstehen",
+    "v": "einschlafen",
+    "tr": {
+     "ru": "Малыш наконец уснул.",
+     "en": "The baby has finally fallen asleep."
+    },
+    "t": "Das Baby ___ endlich eingeschlafen. (sein)",
+    "a": "ist"
+   },
+   {
+    "id": "32",
+    "k": "error",
+    "e": "aufstehen",
+    "v": "bleiben",
+    "tr": {
+     "ru": "Я пробыл две недели в Польше.",
+     "en": "I stayed in Poland for two weeks."
+    },
+    "t": "Ich habe zwei Wochen in Polen geblieben.",
+    "o": [
+     "habe"
+    ],
+    "a": "bin"
+   },
+   {
+    "id": "33",
+    "k": "pick",
+    "e": "aufstehen",
+    "v": "passieren",
+    "tr": {
+     "ru": "Что случилось?",
+     "en": "What happened?"
+    },
+    "t": "Was ___ passiert?",
+    "a": "ist",
+    "o": [
+     "hat",
+     "bist",
+     "habe"
+    ]
+   },
+   {
+    "id": "34",
+    "k": "type",
+    "e": "aufstehen",
+    "v": "sein",
+    "tr": {
+     "ru": "В прошлом году я был в Париже.",
+     "en": "I was in Paris last year."
+    },
+    "t": "Ich ___ letztes Jahr in Paris gewesen. (sein)",
+    "a": "bin"
+   },
+   {
+    "id": "35",
+    "k": "order",
+    "e": "aufstehen",
+    "v": "aufwachen",
+    "tr": {
+     "ru": "Сегодня — я — рано проснуться. — Сегодня я рано проснулся.",
+     "en": "Today — I — wake up early. — I woke up early today."
+    },
+    "c": "heute — ich — früh aufwachen",
+    "a": "Ich bin heute früh aufgewacht."
+   },
+   {
+    "id": "36",
+    "k": "error",
+    "e": "aufstehen",
+    "v": "aufstehen",
+    "tr": {
+     "ru": "Он встал в семь.",
+     "en": "He got up at seven."
+    },
+    "t": "Er hat um sieben aufgestanden.",
+    "o": [
+     "hat"
+    ],
+    "a": "ist"
+   },
+   {
+    "id": "37",
+    "k": "pick",
+    "e": "aufstehen",
+    "v": "bleiben",
+    "tr": {
+     "ru": "Как долго вы пробыли в Вене?",
+     "en": "How long did you (all) stay in Vienna?"
+    },
+    "t": "Wie lange ___ ihr in Wien geblieben?",
+    "a": "seid",
+    "o": [
+     "habt",
+     "sind",
+     "hat"
+    ]
+   },
+   {
+    "id": "38",
+    "k": "type",
+    "e": "aufstehen",
+    "v": "einschlafen",
+    "tr": {
+     "ru": "Я уснул перед телевизором.",
+     "en": "I fell asleep in front of the TV."
+    },
+    "t": "Ich ___ vor dem Fernseher eingeschlafen. (sein)",
+    "a": "bin"
+   },
+   {
+    "id": "39",
+    "k": "pick",
+    "e": "aufstehen",
+    "v": "sein",
+    "tr": {
+     "ru": "Ты уже бывал в Гамбурге?",
+     "en": "Have you ever been to Hamburg?"
+    },
+    "t": "___ du schon mal in Hamburg gewesen?",
+    "a": "Bist",
+    "o": [
+     "Hast",
+     "Ist",
+     "Hat"
+    ]
+   },
+   {
+    "id": "40",
+    "k": "order",
+    "e": "aufstehen",
+    "v": "bleiben",
+    "tr": {
+     "ru": "Вчера — она — остаться в постели. — Вчера она осталась в постели.",
+     "en": "Yesterday — she — stay in bed. — She stayed in bed yesterday."
+    },
+    "c": "gestern — sie — im Bett bleiben",
+    "a": "Sie ist gestern im Bett geblieben."
+   },
+   {
+    "id": "41",
+    "k": "pick",
+    "e": "aufstehen",
+    "v": "aufwachen",
+    "tr": {
+     "ru": "Во сколько ты проснулся?",
+     "en": "What time did you wake up?"
+    },
+    "t": "Um wie viel Uhr ___ du aufgewacht?",
+    "a": "bist",
+    "o": [
+     "hast",
+     "ist",
+     "hat"
+    ]
+   },
+   {
+    "id": "42",
+    "k": "pick",
+    "e": "Ende",
+    "v": "Partizip am Ende",
+    "tr": {
+     "ru": "Вчера я готовил.",
+     "en": "I cooked yesterday."
+    },
+    "t": "Ich habe gestern ___.",
+    "a": "gekocht",
+    "o": [
+     "koche",
+     "kochen",
+     "gekochen"
+    ]
+   },
+   {
+    "id": "43",
+    "k": "order",
+    "e": "Ende",
+    "v": "Partizip am Ende",
+    "tr": {
+     "ru": "Иметь — я — вечером — смотреть ТВ. — Вечером я смотрел телевизор.",
+     "en": "Have — I — in the evening — watch TV. — I watched TV in the evening."
+    },
+    "c": "haben — ich — am Abend — fernsehen",
+    "a": "Ich habe am Abend ferngesehen."
+   },
+   {
+    "id": "44",
+    "k": "error",
+    "e": "Ende",
+    "v": "Partizip am Ende",
+    "tr": {
+     "ru": "Мы вчера работали.",
+     "en": "We worked yesterday."
+    },
+    "t": "Wir haben gestern gearbeiten.",
+    "o": [
+     "gearbeiten"
+    ],
+    "a": "gearbeitet"
+   },
+   {
+    "id": "45",
+    "k": "type",
+    "e": "Ende",
+    "v": "Partizip am Ende",
+    "tr": {
+     "ru": "Он поехал на работу на велосипеде.",
+     "en": "He cycled to work."
+    },
+    "t": "Er ist mit dem Rad zur Arbeit ___. (fahren)",
+    "a": "gefahren"
+   },
+   {
+    "id": "46",
+    "k": "order",
+    "e": "Ende",
+    "v": "Partizip am Ende",
+    "tr": {
+     "ru": "Быть — мы — в субботу — в город — идти. — В субботу мы ходили в город.",
+     "en": "Be — we — on Saturday — into town — go. — We went into town on Saturday."
+    },
+    "c": "sein — wir — am Samstag — in die Stadt — gehen",
+    "a": "Wir sind am Samstag in die Stadt gegangen."
+   },
+   {
+    "id": "47",
+    "k": "pick",
+    "e": "Ende",
+    "v": "Partizip am Ende",
+    "tr": {
+     "ru": "Ты сделал домашнее задание?",
+     "en": "Have you done your homework?"
+    },
+    "t": "Hast du die Hausaufgaben ___?",
+    "a": "gemacht",
+    "o": [
+     "machst",
+     "machen",
+     "gemachen"
+    ]
+   },
+   {
+    "id": "48",
+    "k": "type",
+    "e": "Ende",
+    "v": "Partizip am Ende",
+    "tr": {
+     "ru": "Я навестил подругу.",
+     "en": "I visited my friend."
+    },
+    "t": "Ich habe meine Freundin ___. (besuchen)",
+    "a": "besucht"
+   },
+   {
+    "id": "49",
+    "k": "order",
+    "e": "Ende",
+    "v": "Partizip am Ende",
+    "tr": {
+     "ru": "Иметь — ты — ключ — найти? — Ты нашёл ключ?",
+     "en": "Have — you — the key — find? — Did you find the key?"
+    },
+    "c": "haben — du — den Schlüssel — finden?",
+    "a": "Hast du den Schlüssel gefunden?"
+   },
+   {
+    "id": "50",
+    "k": "pick",
+    "e": "Ende",
+    "v": "Partizip am Ende",
+    "tr": {
+     "ru": "Она пришла в восемь.",
+     "en": "She came at eight."
+    },
+    "t": "Sie ist um acht ___.",
+    "a": "gekommen",
+    "o": [
+     "kommt",
+     "kommen",
+     "gekommt"
+    ]
+   },
+   {
+    "id": "51",
+    "k": "type",
+    "e": "Ende",
+    "v": "Partizip am Ende",
+    "tr": {
+     "ru": "Мы поели в ресторане.",
+     "en": "We ate at the restaurant."
+    },
+    "t": "Wir haben im Restaurant ___. (essen)",
+    "a": "gegessen"
+   }
+  ]
+ },
+ "A1.10.1": {
+  "b": {
+   "ru": "<p><b>Правило</b></p><p>Partizip II — вторая часть Perfekt. Правильные глаголы: <b>ge-</b> + основа + <b>-t</b> (gemacht). Неправильные: <b>ge-</b> + основа (часто с новой гласной) + <b>-en</b> (getrunken). У отделяемых глаголов (trennbar) <b>ge</b> встаёт между приставкой и основой (aufgeräumt). Глаголы на <b>-ieren</b> и с приставками be-, ver-, er- получают <b>без ge-</b>.</p><div class=\"tw\"><table><tr><th>Тип</th><th>Пример</th></tr><tr><td>ge-…-t</td><td>machen → <b>ge</b>mach<b>t</b> · arbeiten → <b>ge</b>arbeit<b>et</b></td></tr><tr><td>ge-…-en</td><td>essen → <b>ge</b>gess<b>en</b> · trinken → <b>ge</b>trunk<b>en</b></td></tr><tr><td>trennbar</td><td>aufräumen → auf<b>ge</b>räumt · anrufen → an<b>ge</b>rufen</td></tr><tr><td>-ieren, be-, ver-, er-</td><td>telefoniert · besucht · verkauft (ohne ge-)</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>Обычный глагол → ge…t: gekauft, gespielt.</li><li>Неправильный → ge…en, учим наизусть: gegessen, gesehen, geschrieben.</li><li>auf-/an-/ein-/mit- … → auf<b>ge</b>räumt.</li><li>-ieren, be-, ver-, er- → без ge: telefoniert, besucht, verkauft.</li></ul><p><b>Примеры</b></p><ul><li>Ich habe einen Kuchen gemacht.<br><i>Я испёк пирог.</i></li><li>Wir haben Tee getrunken.<br><i>Мы пили чай.</i></li><li>Ich habe mein Zimmer aufgeräumt.<br><i>Я убрал комнату.</i></li><li>Wir haben unsere Eltern besucht.<br><i>Мы навестили родителей.</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ ge<b>aufräumt</b> → ✓ auf<b>ge</b>räumt</li><li>✗ geschreib<b>t</b> → ✓ geschrieb<b>en</b></li><li>✗ <b>ge</b>besucht → ✓ besucht</li><li>✗ <b>ge</b>telefoniert → ✓ telefoniert</li></ul>",
+   "de": "<p><b>Regel</b></p><p>Regelmäßig: <b>ge-</b> + Stamm + <b>-t</b> (gemacht). Unregelmäßig: <b>ge-</b> + Stamm (oft neuer Vokal) + <b>-en</b> (getrunken). Trennbar: <b>ge</b> in der Mitte (aufgeräumt). Verben auf <b>-ieren</b> und mit be-, ver-, er- haben <b>kein ge-</b>.</p><div class=\"tw\"><table><tr><th>Typ</th><th>Beispiel</th></tr><tr><td>ge-…-t</td><td>machen → <b>ge</b>mach<b>t</b> · arbeiten → <b>ge</b>arbeit<b>et</b></td></tr><tr><td>ge-…-en</td><td>essen → <b>ge</b>gess<b>en</b> · trinken → <b>ge</b>trunk<b>en</b></td></tr><tr><td>trennbar</td><td>aufräumen → auf<b>ge</b>räumt · anrufen → an<b>ge</b>rufen</td></tr><tr><td>-ieren, be-, ver-, er-</td><td>telefoniert · besucht · verkauft (ohne ge-)</td></tr></table></div><p><b>Einfach gesagt</b></p><ul><li>Regelmäßig → ge…t.</li><li>Unregelmäßig → ge…en (lernen!).</li><li>Trennbar → auf<b>ge</b>räumt.</li><li>-ieren, be-, ver-, er- → ohne ge.</li></ul><p><b>Beispiele</b></p><ul><li>Ich habe einen Kuchen gemacht.</li><li>Wir haben Tee getrunken.</li><li>Ich habe mein Zimmer aufgeräumt.</li><li>Wir haben unsere Eltern besucht.</li></ul><p><b>Typischer Fehler</b></p><ul><li>✗ ge<b>aufräumt</b> → ✓ auf<b>ge</b>räumt</li><li>✗ geschreib<b>t</b> → ✓ geschrieb<b>en</b></li><li>✗ <b>ge</b>besucht → ✓ besucht</li><li>✗ <b>ge</b>telefoniert → ✓ telefoniert</li></ul>",
+   "en": "<p><b>Rule</b></p><p>The past participle is the second part of the Perfekt. Regular verbs: <b>ge-</b> + stem + <b>-t</b> (gemacht). Irregular: <b>ge-</b> + stem (often a new vowel) + <b>-en</b> (getrunken). Separable verbs (trennbar) put <b>ge</b> between prefix and stem (aufgeräumt). Verbs ending in <b>-ieren</b> and with be-, ver-, er- take <b>no ge-</b>.</p><div class=\"tw\"><table><tr><th>Type</th><th>Example</th></tr><tr><td>ge-…-t</td><td>machen → <b>ge</b>mach<b>t</b> · arbeiten → <b>ge</b>arbeit<b>et</b></td></tr><tr><td>ge-…-en</td><td>essen → <b>ge</b>gess<b>en</b> · trinken → <b>ge</b>trunk<b>en</b></td></tr><tr><td>trennbar</td><td>aufräumen → auf<b>ge</b>räumt · anrufen → an<b>ge</b>rufen</td></tr><tr><td>-ieren, be-, ver-, er-</td><td>telefoniert · besucht · verkauft (ohne ge-)</td></tr></table></div><p><b>Put simply</b></p><ul><li>Normal verb → ge…t: gekauft, gespielt.</li><li>Irregular → ge…en, learn by heart: gegessen, gesehen, geschrieben.</li><li>auf-/an-/ein-/mit- … → auf<b>ge</b>räumt.</li><li>-ieren, be-, ver-, er- → no ge: telefoniert, besucht, verkauft.</li></ul><p><b>Examples</b></p><ul><li>Ich habe einen Kuchen gemacht.<br><i>I made a cake.</i></li><li>Wir haben Tee getrunken.<br><i>We drank tea.</i></li><li>Ich habe mein Zimmer aufgeräumt.<br><i>I tidied my room.</i></li><li>Wir haben unsere Eltern besucht.<br><i>We visited our parents.</i></li></ul><p><b>Common mistake</b></p><ul><li>✗ ge<b>aufräumt</b> → ✓ auf<b>ge</b>räumt</li><li>✗ geschreib<b>t</b> → ✓ geschrieb<b>en</b></li><li>✗ <b>ge</b>besucht → ✓ besucht</li><li>✗ <b>ge</b>telefoniert → ✓ telefoniert</li></ul>"
+  },
+  "ex": "machen → gemacht · aufräumen → aufgeräumt",
+  "els": {
+   "-t": {
+    "ru": "Правильные глаголы → <b>ge</b> + основа + <b>-t</b>: machen → gemacht, kaufen → gekauft (arbeiten → gearbeit<b>et</b>).",
+    "de": "Regelmäßig → <b>ge</b> + Stamm + <b>-t</b>: gemacht, gekauft, gearbeitet.",
+    "en": "Regular verbs → <b>ge</b> + stem + <b>-t</b>: machen → gemacht, kaufen → gekauft (arbeiten → gearbeit<b>et</b>)."
+   },
+   "-en": {
+    "ru": "Неправильные → <b>ge</b> + (часто другая гласная) + <b>-en</b>: essen → gegessen, trinken → getrunken. Учим наизусть.",
+    "de": "Unregelmäßig → <b>ge</b> + Stamm (oft neuer Vokal) + <b>-en</b>: gegessen, getrunken.",
+    "en": "Irregular → <b>ge</b> + stem (often a new vowel) + <b>-en</b>: essen → gegessen, trinken → getrunken. Learn them."
+   },
+   "trennbar": {
+    "ru": "Отделяемые: <b>ge</b> встаёт в середину: aufräumen → auf<b>ge</b>räumt, anrufen → an<b>ge</b>rufen (trennbar).",
+    "de": "Trennbar: <b>ge</b> in der Mitte: auf<b>ge</b>räumt, an<b>ge</b>rufen.",
+    "en": "Separable (trennbar): <b>ge</b> goes in the middle: aufräumen → auf<b>ge</b>räumt, anrufen → an<b>ge</b>rufen."
+   },
+   "-ieren": {
+    "ru": "Без <b>ge-</b>: глаголы на <b>-ieren</b> (telefoniert) и с be-, ver-, er- (besucht, verkauft).",
+    "de": "Ohne <b>ge-</b>: Verben auf <b>-ieren</b> und mit be-, ver-, er-: telefoniert, besucht.",
+    "en": "No <b>ge-</b>: verbs ending in <b>-ieren</b> (telefoniert) and with be-, ver-, er- (besucht, verkauft)."
+   }
+  },
+  "tasks": [
+   {
+    "id": "1",
+    "k": "pick",
+    "e": "-t",
+    "v": "ge-…-t",
+    "tr": {
+     "ru": "Я сделал пирог.",
+     "en": "I made a cake."
+    },
+    "t": "Ich habe einen Kuchen ___. (machen)",
+    "a": "gemacht",
+    "o": [
+     "gemachen",
+     "machte",
+     "gemachtet"
+    ]
+   },
+   {
+    "id": "2",
+    "k": "pick",
+    "e": "-t",
+    "v": "ge-…-t",
+    "tr": {
+     "ru": "Мы купили хлеб.",
+     "en": "We bought bread."
+    },
+    "t": "Wir haben Brot ___. (kaufen)",
+    "a": "gekauft",
+    "o": [
+     "gekaufen",
+     "kaufte",
+     "gekauf"
+    ]
+   },
+   {
+    "id": "3",
+    "k": "type",
+    "e": "-t",
+    "v": "ge-…-t",
+    "tr": {
+     "ru": "Ты сегодня работал?",
+     "en": "Did you work today?"
+    },
+    "t": "Hast du heute ___? (arbeiten)",
+    "a": "gearbeitet"
+   },
+   {
+    "id": "4",
+    "k": "error",
+    "e": "-t",
+    "v": "ge-…-t",
+    "tr": {
+     "ru": "Он много учился.",
+     "en": "He studied a lot."
+    },
+    "t": "Er hat viel gelernen.",
+    "o": [
+     "gelernen"
+    ],
+    "a": "gelernt"
+   },
+   {
+    "id": "5",
+    "k": "pick",
+    "e": "-t",
+    "v": "ge-…-t",
+    "tr": {
+     "ru": "Она долго ждала.",
+     "en": "She waited a long time."
+    },
+    "t": "Sie hat lange ___. (warten)",
+    "a": "gewartet",
+    "o": [
+     "gewartt",
+     "gewarten",
+     "wartet"
+    ]
+   },
+   {
+    "id": "6",
+    "k": "type",
+    "e": "-t",
+    "v": "ge-…-t",
+    "tr": {
+     "ru": "Мы играли в футбол.",
+     "en": "We played football."
+    },
+    "t": "Wir haben Fußball ___. (spielen)",
+    "a": "gespielt"
+   },
+   {
+    "id": "7",
+    "k": "order",
+    "e": "-t",
+    "v": "ge-…-t",
+    "tr": {
+     "ru": "Готовить — я — суп. — Я сварил суп.",
+     "en": "Cook — I — soup. — I made soup."
+    },
+    "c": "kochen — ich — Suppe",
+    "a": "Ich habe Suppe gekocht."
+   },
+   {
+    "id": "8",
+    "k": "error",
+    "e": "-t",
+    "v": "ge-…-t",
+    "tr": {
+     "ru": "Что ты сказал?",
+     "en": "What did you say?"
+    },
+    "t": "Was hast du gesagen?",
+    "o": [
+     "gesagen"
+    ],
+    "a": "gesagt"
+   },
+   {
+    "id": "9",
+    "k": "pick",
+    "e": "-t",
+    "v": "ge-…-t",
+    "tr": {
+     "ru": "Где вы жили?",
+     "en": "Where did you (all) live?"
+    },
+    "t": "Wo habt ihr ___? (wohnen)",
+    "a": "gewohnt",
+    "o": [
+     "gewohnen",
+     "wohnt",
+     "gewohntet"
+    ]
+   },
+   {
+    "id": "10",
+    "k": "type",
+    "e": "-t",
+    "v": "ge-…-t",
+    "tr": {
+     "ru": "Я слушал музыку.",
+     "en": "I listened to music."
+    },
+    "t": "Ich habe Musik ___. (hören)",
+    "a": "gehört"
+   },
+   {
+    "id": "11",
+    "k": "pick",
+    "e": "-t",
+    "v": "ge-…-t",
+    "tr": {
+     "ru": "Он открыл дверь.",
+     "en": "He opened the door."
+    },
+    "t": "Er hat die Tür ___. (öffnen)",
+    "a": "geöffnet",
+    "o": [
+     "geöffnt",
+     "geöffen",
+     "öffnet"
+    ]
+   },
+   {
+    "id": "12",
+    "k": "order",
+    "e": "-t",
+    "v": "ge-…-t",
+    "tr": {
+     "ru": "Танцевать — мы — всю ночь. — Мы танцевали всю ночь.",
+     "en": "Dance — we — all night. — We danced all night."
+    },
+    "c": "tanzen — wir — die ganze Nacht",
+    "a": "Wir haben die ganze Nacht getanzt."
+   },
+   {
+    "id": "13",
+    "k": "type",
+    "e": "-t",
+    "v": "ge-…-t",
+    "tr": {
+     "ru": "Что вы делали на выходных?",
+     "en": "What did you (all) do at the weekend?"
+    },
+    "t": "Was habt ihr am Wochenende ___? (machen)",
+    "a": "gemacht"
+   },
+   {
+    "id": "14",
+    "k": "pick",
+    "e": "-en",
+    "v": "ge-…-en",
+    "tr": {
+     "ru": "Я съел пиццу.",
+     "en": "I ate a pizza."
+    },
+    "t": "Ich habe eine Pizza ___. (essen)",
+    "a": "gegessen",
+    "o": [
+     "geesst",
+     "gegesst",
+     "geessen"
+    ]
+   },
+   {
+    "id": "15",
+    "k": "pick",
+    "e": "-en",
+    "v": "ge-…-en",
+    "tr": {
+     "ru": "Мы пили чай.",
+     "en": "We drank tea."
+    },
+    "t": "Wir haben Tee ___. (trinken)",
+    "a": "getrunken",
+    "o": [
+     "getrinkt",
+     "getrinken",
+     "getrunkt"
+    ]
+   },
+   {
+    "id": "16",
+    "k": "type",
+    "e": "-en",
+    "v": "ge-…-en",
+    "tr": {
+     "ru": "Я прочитал книгу.",
+     "en": "I read the book."
+    },
+    "t": "Ich habe das Buch ___. (lesen)",
+    "a": "gelesen"
+   },
+   {
+    "id": "17",
+    "k": "error",
+    "e": "-en",
+    "v": "ge-…-en",
+    "tr": {
+     "ru": "Он написал письмо.",
+     "en": "He wrote a letter."
+    },
+    "t": "Er hat einen Brief geschreibt.",
+    "o": [
+     "geschreibt"
+    ],
+    "a": "geschrieben"
+   },
+   {
+    "id": "18",
+    "k": "pick",
+    "e": "-en",
+    "v": "ge-…-en",
+    "tr": {
+     "ru": "Ты хорошо спал?",
+     "en": "Did you sleep well?"
+    },
+    "t": "Hast du gut ___? (schlafen)",
+    "a": "geschlafen",
+    "o": [
+     "geschlaft",
+     "geschliefen",
+     "geschläft"
+    ]
+   },
+   {
+    "id": "19",
+    "k": "type",
+    "e": "-en",
+    "v": "ge-…-en",
+    "tr": {
+     "ru": "Мы поехали в Берлин.",
+     "en": "We went to Berlin."
+    },
+    "t": "Wir sind nach Berlin ___. (fahren)",
+    "a": "gefahren"
+   },
+   {
+    "id": "20",
+    "k": "order",
+    "e": "-en",
+    "v": "ge-…-en",
+    "tr": {
+     "ru": "Видеть — я — фильм. — Я посмотрел фильм.",
+     "en": "See — I — the film. — I saw the film."
+    },
+    "c": "sehen — ich — den Film",
+    "a": "Ich habe den Film gesehen."
+   },
+   {
+    "id": "21",
+    "k": "error",
+    "e": "-en",
+    "v": "ge-…-en",
+    "tr": {
+     "ru": "Она пошла домой.",
+     "en": "She went home."
+    },
+    "t": "Sie ist nach Hause gegeht.",
+    "o": [
+     "gegeht"
+    ],
+    "a": "gegangen"
+   },
+   {
+    "id": "22",
+    "k": "pick",
+    "e": "-en",
+    "v": "ge-…-en",
+    "tr": {
+     "ru": "Он дал мне подарок.",
+     "en": "He gave me a present."
+    },
+    "t": "Er hat mir ein Geschenk ___. (geben)",
+    "a": "gegeben",
+    "o": [
+     "gegebt",
+     "gegibt",
+     "gegiben"
+    ]
+   },
+   {
+    "id": "23",
+    "k": "type",
+    "e": "-en",
+    "v": "ge-…-en",
+    "tr": {
+     "ru": "Когда ты пришёл?",
+     "en": "When did you come?"
+    },
+    "t": "Wann bist du ___? (kommen)",
+    "a": "gekommen"
+   },
+   {
+    "id": "24",
+    "k": "pick",
+    "e": "-en",
+    "v": "ge-…-en",
+    "tr": {
+     "ru": "Мы нашли парковку.",
+     "en": "We found a parking space."
+    },
+    "t": "Wir haben einen Parkplatz ___. (finden)",
+    "a": "gefunden",
+    "o": [
+     "gefindet",
+     "gefinden",
+     "gefundet"
+    ]
+   },
+   {
+    "id": "25",
+    "k": "order",
+    "e": "-en",
+    "v": "ge-…-en",
+    "tr": {
+     "ru": "Встретить — мы — друзей. — Мы встретили друзей.",
+     "en": "Meet — we — friends. — We met friends."
+    },
+    "c": "treffen — wir — Freunde",
+    "a": "Wir haben Freunde getroffen."
+   },
+   {
+    "id": "26",
+    "k": "error",
+    "e": "-en",
+    "v": "ge-…-en",
+    "tr": {
+     "ru": "Он говорил по-немецки.",
+     "en": "He spoke German."
+    },
+    "t": "Er hat Deutsch gesprecht.",
+    "o": [
+     "gesprecht"
+    ],
+    "a": "gesprochen"
+   },
+   {
+    "id": "27",
+    "k": "pick",
+    "e": "-en",
+    "v": "ge-…-en",
+    "tr": {
+     "ru": "Мы полетели в Рим.",
+     "en": "We flew to Rome."
+    },
+    "t": "Wir sind nach Rom ___. (fliegen)",
+    "a": "geflogen",
+    "o": [
+     "gefliegt",
+     "gefliegen",
+     "geflogt"
+    ]
+   },
+   {
+    "id": "28",
+    "k": "pick",
+    "e": "trennbar",
+    "v": "auf-ge-…",
+    "tr": {
+     "ru": "Я убрал свою комнату.",
+     "en": "I tidied my room."
+    },
+    "t": "Ich habe mein Zimmer ___. (aufräumen)",
+    "a": "aufgeräumt",
+    "o": [
+     "geaufräumt",
+     "aufräumt",
+     "aufgeräumen"
+    ]
+   },
+   {
+    "id": "29",
+    "k": "pick",
+    "e": "trennbar",
+    "v": "an-ge-…",
+    "tr": {
+     "ru": "Ты мне звонил?",
+     "en": "Did you call me?"
+    },
+    "t": "Hast du mich ___? (anrufen)",
+    "a": "angerufen",
+    "o": [
+     "geanrufen",
+     "anrufen",
+     "angeruft"
+    ]
+   },
+   {
+    "id": "30",
+    "k": "type",
+    "e": "trennbar",
+    "v": "ein-ge-…",
+    "tr": {
+     "ru": "Мы сделали покупки в супермаркете.",
+     "en": "We did the shopping at the supermarket."
+    },
+    "t": "Wir haben im Supermarkt ___. (einkaufen)",
+    "a": "eingekauft"
+   },
+   {
+    "id": "31",
+    "k": "error",
+    "e": "trennbar",
+    "v": "auf-ge-…",
+    "tr": {
+     "ru": "Я встал в шесть.",
+     "en": "I got up at six."
+    },
+    "t": "Ich bin um sechs geaufstanden.",
+    "o": [
+     "geaufstanden"
+    ],
+    "a": "aufgestanden"
+   },
+   {
+    "id": "32",
+    "k": "pick",
+    "e": "trennbar",
+    "v": "fern-ge-…",
+    "tr": {
+     "ru": "Мы вчера смотрели телевизор.",
+     "en": "We watched TV yesterday."
+    },
+    "t": "Wir haben gestern ___. (fernsehen)",
+    "a": "ferngesehen",
+    "o": [
+     "gefernsehen",
+     "fernsehen",
+     "ferngesieht"
+    ]
+   },
+   {
+    "id": "33",
+    "k": "type",
+    "e": "trennbar",
+    "v": "ab-ge-…",
+    "tr": {
+     "ru": "Поезд уже ушёл.",
+     "en": "The train has already left."
+    },
+    "t": "Der Zug ist schon ___. (abfahren)",
+    "a": "abgefahren"
+   },
+   {
+    "id": "34",
+    "k": "order",
+    "e": "trennbar",
+    "v": "ein-ge-…",
+    "tr": {
+     "ru": "Пригласить — я — друзей. — Я пригласил друзей.",
+     "en": "Invite — I — my friends. — I invited my friends."
+    },
+    "c": "einladen — ich — meine Freunde",
+    "a": "Ich habe meine Freunde eingeladen."
+   },
+   {
+    "id": "35",
+    "k": "error",
+    "e": "trennbar",
+    "v": "an-ge-…",
+    "tr": {
+     "ru": "Автобус прибыл вовремя.",
+     "en": "The bus arrived on time."
+    },
+    "t": "Der Bus ist pünktlich geankommen.",
+    "o": [
+     "geankommen"
+    ],
+    "a": "angekommen"
+   },
+   {
+    "id": "36",
+    "k": "pick",
+    "e": "trennbar",
+    "v": "mit-ge-…",
+    "tr": {
+     "ru": "Ты что-то принёс?",
+     "en": "Did you bring something?"
+    },
+    "t": "Hast du etwas ___? (mitbringen)",
+    "a": "mitgebracht",
+    "o": [
+     "gemitbracht",
+     "mitbringt",
+     "mitgebringt"
+    ]
+   },
+   {
+    "id": "37",
+    "k": "type",
+    "e": "trennbar",
+    "v": "auf-ge-…",
+    "tr": {
+     "ru": "Когда ты сегодня встал?",
+     "en": "When did you get up today?"
+    },
+    "t": "Wann bist du heute ___? (aufstehen)",
+    "a": "aufgestanden"
+   },
+   {
+    "id": "38",
+    "k": "pick",
+    "e": "trennbar",
+    "v": "zu-ge-…",
+    "tr": {
+     "ru": "Он закрыл дверь.",
+     "en": "He closed the door."
+    },
+    "t": "Er hat die Tür ___. (zumachen)",
+    "a": "zugemacht",
+    "o": [
+     "gezumacht",
+     "zumacht",
+     "zugemachen"
+    ]
+   },
+   {
+    "id": "39",
+    "k": "order",
+    "e": "trennbar",
+    "v": "aus-ge-…",
+    "tr": {
+     "ru": "Выспаться — мы — в воскресенье. — В воскресенье мы выспались.",
+     "en": "Sleep in — we — on Sunday. — We had a lie-in on Sunday."
+    },
+    "c": "ausschlafen — wir — am Sonntag",
+    "a": "Wir haben am Sonntag ausgeschlafen."
+   },
+   {
+    "id": "40",
+    "k": "pick",
+    "e": "-ieren",
+    "v": "-iert",
+    "tr": {
+     "ru": "Я говорил с бабушкой по телефону.",
+     "en": "I talked to Grandma on the phone."
+    },
+    "t": "Ich habe mit Oma ___. (telefonieren)",
+    "a": "telefoniert",
+    "o": [
+     "getelefoniert",
+     "telefonieren",
+     "getelefonierten"
+    ]
+   },
+   {
+    "id": "41",
+    "k": "pick",
+    "e": "-ieren",
+    "v": "be-",
+    "tr": {
+     "ru": "Мы навестили родителей.",
+     "en": "We visited our parents."
+    },
+    "t": "Wir haben unsere Eltern ___. (besuchen)",
+    "a": "besucht",
+    "o": [
+     "gebesucht",
+     "besuchen",
+     "besuchtet"
+    ]
+   },
+   {
+    "id": "42",
+    "k": "type",
+    "e": "-ieren",
+    "v": "ver-",
+    "tr": {
+     "ru": "Он продал свою машину.",
+     "en": "He sold his car."
+    },
+    "t": "Er hat sein Auto ___. (verkaufen)",
+    "a": "verkauft"
+   },
+   {
+    "id": "43",
+    "k": "error",
+    "e": "-ieren",
+    "v": "-iert",
+    "tr": {
+     "ru": "Мы отремонтировали квартиру.",
+     "en": "We renovated the flat."
+    },
+    "t": "Wir haben die Wohnung gerenoviert.",
+    "o": [
+     "gerenoviert"
+    ],
+    "a": "renoviert"
+   },
+   {
+    "id": "44",
+    "k": "pick",
+    "e": "-ieren",
+    "v": "ver-",
+    "tr": {
+     "ru": "Я этого не понял.",
+     "en": "I didn't understand that."
+    },
+    "t": "Ich habe das nicht ___. (verstehen)",
+    "a": "verstanden",
+    "o": [
+     "geverstanden",
+     "verstehen",
+     "verstandet"
+    ]
+   },
+   {
+    "id": "45",
+    "k": "type",
+    "e": "-ieren",
+    "v": "-iert",
+    "tr": {
+     "ru": "Что случилось?",
+     "en": "What happened?"
+    },
+    "t": "Was ist ___? (passieren)",
+    "a": "passiert"
+   },
+   {
+    "id": "46",
+    "k": "order",
+    "e": "-ieren",
+    "v": "be-",
+    "tr": {
+     "ru": "Оплатить — мы — еду. — Мы оплатили еду.",
+     "en": "Pay — we — the meal. — We paid for the meal."
+    },
+    "c": "bezahlen — wir — das Essen",
+    "a": "Wir haben das Essen bezahlt."
+   },
+   {
+    "id": "47",
+    "k": "error",
+    "e": "-ieren",
+    "v": "ver-",
+    "tr": {
+     "ru": "Я потерял ключ.",
+     "en": "I lost my key."
+    },
+    "t": "Ich habe meinen Schlüssel geverloren.",
+    "o": [
+     "geverloren"
+    ],
+    "a": "verloren"
+   },
+   {
+    "id": "48",
+    "k": "pick",
+    "e": "-ieren",
+    "v": "-iert",
+    "tr": {
+     "ru": "Ты уже учился в университете?",
+     "en": "Have you already studied (at university)?"
+    },
+    "t": "Hast du schon ___? (studieren)",
+    "a": "studiert",
+    "o": [
+     "gestudiert",
+     "studieren",
+     "gestudieren"
+    ]
+   },
+   {
+    "id": "49",
+    "k": "type",
+    "e": "-ieren",
+    "v": "er-",
+    "tr": {
+     "ru": "Учитель всё хорошо объяснил.",
+     "en": "The teacher explained everything well."
+    },
+    "t": "Der Lehrer hat alles gut ___. (erklären)",
+    "a": "erklärt"
+   },
+   {
+    "id": "50",
+    "k": "order",
+    "e": "-ieren",
+    "v": "-iert",
+    "tr": {
+     "ru": "Фотографировать — мы — церковь. — Мы сфотографировали церковь.",
+     "en": "Photograph — we — the church. — We photographed the church."
+    },
+    "c": "fotografieren — wir — die Kirche",
+    "a": "Wir haben die Kirche fotografiert."
+   },
+   {
+    "id": "51",
+    "k": "pick",
+    "e": "-ieren",
+    "v": "be-",
+    "tr": {
+     "ru": "Что ты получил на день рождения?",
+     "en": "What did you get for your birthday?"
+    },
+    "t": "Was hast du zum Geburtstag ___? (bekommen)",
+    "a": "bekommen",
+    "o": [
+     "gebekommen",
+     "bekommt",
+     "bekamen"
+    ]
+   }
+  ]
+ },
+ "A1.10.2": {
+  "b": {
+   "ru": "<p><b>Правило</b></p><p><b>seit</b> = «уже, с (какого-то момента)». После seit всегда <b>Dativ</b>: einem / dem (der, das), einer / der (die), во множественном числе к слову добавляется <b>-n</b>. Действие ещё продолжается, поэтому глагол — в <b>Präsens</b>, а не в прошедшем: Ich <b>wohne</b> seit einem Jahr hier.</p><div class=\"tw\"><table><tr><th></th><th>seit + Dativ</th></tr><tr><td>der / das</td><td>seit <b>einem</b> Jahr · seit <b>dem</b> Sommer</td></tr><tr><td>die</td><td>seit <b>einer</b> Woche · seit <b>der</b> Prüfung</td></tr><tr><td>Plural</td><td>seit drei <b>Monaten</b> · seit zwei Jahre<b>n</b></td></tr><tr><td>Verb</td><td>Ich <b>wohne</b> seit 2022 hier. (Präsens)</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>seit → Dativ: seit <b>einem</b> Jahr, seit <b>einer</b> Woche.</li><li>Много: seit drei Monate<b>n</b>, seit zwei Jahre<b>n</b>, seit vier Tage<b>n</b>.</li><li>Глагол в настоящем времени: Ich <b>lerne</b> seit … (по-русски тоже «учу»).</li><li>Seit wann …? = С каких пор / как давно?</li></ul><p><b>Примеры</b></p><ul><li>Ich wohne seit einem Jahr in Lüneburg.<br><i>Я живу в Люнебурге уже год.</i></li><li>Er ist seit einer Woche krank.<br><i>Он болеет уже неделю.</i></li><li>Ich lerne seit drei Monaten Deutsch.<br><i>Я учу немецкий три месяца.</i></li><li>Seit wann wohnst du hier?<br><i>Как давно ты здесь живёшь?</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ seit <b>ein</b> Jahr → ✓ seit <b>einem</b> Jahr</li><li>✗ seit <b>eine</b> Woche → ✓ seit <b>einer</b> Woche</li><li>✗ seit fünf <b>Jahre</b> → ✓ seit fünf <b>Jahren</b></li><li>✗ Ich <b>habe</b> seit 2022 hier <b>gewohnt</b> (и живу) → ✓ Ich <b>wohne</b> seit 2022 hier</li></ul>",
+   "de": "<p><b>Regel</b></p><p>Nach <b>seit</b> steht immer der <b>Dativ</b>: einem / dem (der, das), einer / der (die), im Plural + <b>-n</b>. Es dauert noch an, deshalb steht das Verb im <b>Präsens</b>: Ich wohne seit einem Jahr hier.</p><div class=\"tw\"><table><tr><th></th><th>seit + Dativ</th></tr><tr><td>der / das</td><td>seit <b>einem</b> Jahr · seit <b>dem</b> Sommer</td></tr><tr><td>die</td><td>seit <b>einer</b> Woche · seit <b>der</b> Prüfung</td></tr><tr><td>Plural</td><td>seit drei <b>Monaten</b> · seit zwei Jahre<b>n</b></td></tr><tr><td>Verb</td><td>Ich <b>wohne</b> seit 2022 hier. (Präsens)</td></tr></table></div><p><b>Einfach gesagt</b></p><ul><li>seit → Dativ: seit <b>einem</b> Jahr, seit <b>einer</b> Woche.</li><li>Plural: seit drei Monate<b>n</b>.</li><li>Verb im Präsens: Ich lerne seit …</li><li>Seit wann …?</li></ul><p><b>Beispiele</b></p><ul><li>Ich wohne seit einem Jahr in Lüneburg.</li><li>Er ist seit einer Woche krank.</li><li>Ich lerne seit drei Monaten Deutsch.</li><li>Seit wann wohnst du hier?</li></ul><p><b>Typischer Fehler</b></p><ul><li>✗ seit <b>ein</b> Jahr → ✓ seit <b>einem</b> Jahr</li><li>✗ seit <b>eine</b> Woche → ✓ seit <b>einer</b> Woche</li><li>✗ seit fünf <b>Jahre</b> → ✓ seit fünf <b>Jahren</b></li><li>✗ Ich <b>habe</b> seit 2022 hier <b>gewohnt</b> → ✓ Ich <b>wohne</b> seit 2022 hier</li></ul>",
+   "en": "<p><b>Rule</b></p><p><b>seit</b> = \"for / since\" (something that started in the past and is still going on). It's always followed by the <b>dative</b>: einem / dem (der, das), einer / der (die), and plurals add <b>-n</b>. Because it's still going on, the verb is in the <b>Präsens</b> (present), not the past: Ich <b>wohne</b> seit einem Jahr hier = I've lived here for a year.</p><div class=\"tw\"><table><tr><th></th><th>seit + Dativ</th></tr><tr><td>der / das</td><td>seit <b>einem</b> Jahr · seit <b>dem</b> Sommer</td></tr><tr><td>die</td><td>seit <b>einer</b> Woche · seit <b>der</b> Prüfung</td></tr><tr><td>Plural</td><td>seit drei <b>Monaten</b> · seit zwei Jahre<b>n</b></td></tr><tr><td>Verb</td><td>Ich <b>wohne</b> seit 2022 hier. (Präsens)</td></tr></table></div><p><b>Put simply</b></p><ul><li>seit → dative: seit <b>einem</b> Jahr, seit <b>einer</b> Woche.</li><li>Plural: seit drei Monate<b>n</b>, seit zwei Jahre<b>n</b>, seit vier Tage<b>n</b>.</li><li>Present tense in German where English says \"have been\": Ich <b>lerne</b> seit …</li><li>Seit wann …? = How long / since when?</li></ul><p><b>Examples</b></p><ul><li>Ich wohne seit einem Jahr in Lüneburg.<br><i>I've lived in Lüneburg for a year.</i></li><li>Er ist seit einer Woche krank.<br><i>He's been ill for a week.</i></li><li>Ich lerne seit drei Monaten Deutsch.<br><i>I've been learning German for three months.</i></li><li>Seit wann wohnst du hier?<br><i>How long have you lived here?</i></li></ul><p><b>Common mistake</b></p><ul><li>✗ seit <b>ein</b> Jahr → ✓ seit <b>einem</b> Jahr</li><li>✗ seit <b>eine</b> Woche → ✓ seit <b>einer</b> Woche</li><li>✗ seit fünf <b>Jahre</b> → ✓ seit fünf <b>Jahren</b></li><li>✗ Ich <b>habe</b> seit 2022 hier <b>gewohnt</b> (and still do) → ✓ Ich <b>wohne</b> seit 2022 hier</li></ul>"
+  },
+  "ex": "seit einem Jahr · seit drei Monaten",
+  "els": {
+   "einem": {
+    "ru": "der / das → seit <b>einem</b> / dem: seit einem Jahr, seit einem Monat, seit dem Sommer.",
+    "de": "der / das → seit <b>einem</b> / dem: seit einem Jahr, seit dem Sommer.",
+    "en": "der / das → seit <b>einem</b> / dem: seit einem Jahr, seit einem Monat, seit dem Sommer."
+   },
+   "einer": {
+    "ru": "die → seit <b>einer</b> / der: seit einer Woche, seit einer Stunde.",
+    "de": "die → seit <b>einer</b> / der: seit einer Woche.",
+    "en": "die → seit <b>einer</b> / der: seit einer Woche, seit einer Stunde."
+   },
+   "Monaten": {
+    "ru": "Множественное число: Dativ + <b>-n</b>: seit drei <b>Monaten</b>, seit zwei Jahren, seit vier Tagen.",
+    "de": "Plural: Dativ + <b>-n</b>: seit drei <b>Monaten</b>, seit zwei Jahren.",
+    "en": "Plural: dative + <b>-n</b>: seit drei <b>Monaten</b>, seit zwei Jahren, seit vier Tagen."
+   },
+   "Präsens": {
+    "ru": "Действие ещё длится → глагол в <b>Präsens</b> (настоящем): Ich <b>wohne</b> seit 2020 hier.",
+    "de": "Es dauert noch an → <b>Präsens</b>: Ich wohne seit 2020 hier.",
+    "en": "Still going on → the verb is in the <b>Präsens</b> (present): Ich <b>wohne</b> seit 2020 hier."
+   }
+  },
+  "tasks": [
+   {
+    "id": "1",
+    "k": "pick",
+    "e": "einem",
+    "v": "seit + einem",
+    "tr": {
+     "ru": "Я живу в Люнебурге уже год.",
+     "en": "I've lived in Lüneburg for a year."
+    },
+    "t": "Ich wohne seit ___ Jahr in Lüneburg.",
+    "a": "einem",
+    "o": [
+     "ein",
+     "einen",
+     "einer"
+    ]
+   },
+   {
+    "id": "2",
+    "k": "pick",
+    "e": "einem",
+    "v": "seit + einem",
+    "tr": {
+     "ru": "Он учит немецкий уже месяц.",
+     "en": "He's been learning German for a month."
+    },
+    "t": "Er lernt seit ___ Monat Deutsch.",
+    "a": "einem",
+    "o": [
+     "ein",
+     "einen",
+     "einer"
+    ]
+   },
+   {
+    "id": "3",
+    "k": "type",
+    "e": "einem",
+    "v": "seit + dem",
+    "tr": {
+     "ru": "Мы ждём с утра.",
+     "en": "We've been waiting since the morning."
+    },
+    "t": "Wir warten seit ___ Morgen. (der Morgen)",
+    "a": "dem"
+   },
+   {
+    "id": "4",
+    "k": "error",
+    "e": "einem",
+    "v": "seit + einem",
+    "tr": {
+     "ru": "Я работаю в Siemens уже год.",
+     "en": "I've worked at Siemens for a year."
+    },
+    "t": "Ich arbeite seit ein Jahr bei Siemens.",
+    "o": [
+     "ein"
+    ],
+    "a": "einem"
+   },
+   {
+    "id": "5",
+    "k": "pick",
+    "e": "einem",
+    "v": "seit + dem",
+    "tr": {
+     "ru": "С лета я играю в теннис.",
+     "en": "I've played tennis since the summer."
+    },
+    "t": "Seit ___ Sommer spiele ich Tennis.",
+    "a": "dem",
+    "o": [
+     "der",
+     "den",
+     "die"
+    ]
+   },
+   {
+    "id": "6",
+    "k": "type",
+    "e": "einem",
+    "v": "seit + einem",
+    "tr": {
+     "ru": "Она замужем уже год.",
+     "en": "She's been married for a year."
+    },
+    "t": "Sie ist seit ___ Jahr verheiratet. (ein)",
+    "a": "einem"
+   },
+   {
+    "id": "7",
+    "k": "order",
+    "e": "einem",
+    "v": "seit + einem",
+    "tr": {
+     "ru": "Месяц — я — жить здесь. — Я живу здесь уже месяц.",
+     "en": "A month — I — live here. — I've lived here for a month."
+    },
+    "c": "ein Monat — ich — hier wohnen",
+    "a": "Ich wohne seit einem Monat hier."
+   },
+   {
+    "id": "8",
+    "k": "error",
+    "e": "einem",
+    "v": "seit + dem",
+    "tr": {
+     "ru": "С весны я езжу на велосипеде.",
+     "en": "Since the spring I've been cycling."
+    },
+    "t": "Seit den Frühling fahre ich mit dem Rad.",
+    "o": [
+     "den"
+    ],
+    "a": "dem"
+   },
+   {
+    "id": "9",
+    "k": "pick",
+    "e": "einem",
+    "v": "seit + dem",
+    "tr": {
+     "ru": "Малыш спит с полудня.",
+     "en": "The baby has been asleep since midday."
+    },
+    "t": "Das Baby schläft seit ___ Mittag.",
+    "a": "dem",
+    "o": [
+     "der",
+     "den",
+     "die"
+    ]
+   },
+   {
+    "id": "10",
+    "k": "type",
+    "e": "einem",
+    "v": "seit + dem",
+    "tr": {
+     "ru": "С переезда у меня нет времени.",
+     "en": "Since the move I haven't had any time."
+    },
+    "t": "Seit ___ Umzug habe ich keine Zeit. (der Umzug)",
+    "a": "dem"
+   },
+   {
+    "id": "11",
+    "k": "pick",
+    "e": "einem",
+    "v": "seit + dem",
+    "tr": {
+     "ru": "Я болею с выходных.",
+     "en": "I've been ill since the weekend."
+    },
+    "t": "Ich bin seit ___ Wochenende krank.",
+    "a": "dem",
+    "o": [
+     "das",
+     "den",
+     "der"
+    ]
+   },
+   {
+    "id": "12",
+    "k": "order",
+    "e": "einem",
+    "v": "seit + dem",
+    "tr": {
+     "ru": "Зима — мы — учить немецкий. — Мы учим немецкий с зимы.",
+     "en": "The winter — we — learn German. — We've been learning German since the winter."
+    },
+    "c": "der Winter — wir — Deutsch lernen",
+    "a": "Wir lernen seit dem Winter Deutsch."
+   },
+   {
+    "id": "13",
+    "k": "pick",
+    "e": "einer",
+    "v": "seit + einer",
+    "tr": {
+     "ru": "Я жду уже час.",
+     "en": "I've been waiting for an hour."
+    },
+    "t": "Ich warte seit ___ Stunde.",
+    "a": "einer",
+    "o": [
+     "einem",
+     "eine",
+     "einen"
+    ]
+   },
+   {
+    "id": "14",
+    "k": "pick",
+    "e": "einer",
+    "v": "seit + einer",
+    "tr": {
+     "ru": "Мы в отпуске уже неделю.",
+     "en": "We've been on holiday for a week."
+    },
+    "t": "Wir sind seit ___ Woche im Urlaub.",
+    "a": "einer",
+    "o": [
+     "einem",
+     "eine",
+     "einen"
+    ]
+   },
+   {
+    "id": "15",
+    "k": "type",
+    "e": "einer",
+    "v": "seit + der",
+    "tr": {
+     "ru": "Со свадьбы они живут в Гамбурге.",
+     "en": "Since the wedding they've lived in Hamburg."
+    },
+    "t": "Seit ___ Hochzeit wohnen sie in Hamburg. (die Hochzeit)",
+    "a": "der"
+   },
+   {
+    "id": "16",
+    "k": "error",
+    "e": "einer",
+    "v": "seit + einer",
+    "tr": {
+     "ru": "Он болеет уже неделю.",
+     "en": "He's been ill for a week."
+    },
+    "t": "Er ist seit eine Woche krank.",
+    "o": [
+     "eine"
+    ],
+    "a": "einer"
+   },
+   {
+    "id": "17",
+    "k": "pick",
+    "e": "einer",
+    "v": "seit + der",
+    "tr": {
+     "ru": "С рождения Макса мы мало спим.",
+     "en": "Since Max was born we haven't slept much."
+    },
+    "t": "Seit ___ Geburt von Max schlafen wir wenig.",
+    "a": "der",
+    "o": [
+     "die",
+     "dem",
+     "den"
+    ]
+   },
+   {
+    "id": "18",
+    "k": "type",
+    "e": "einer",
+    "v": "seit + einer",
+    "tr": {
+     "ru": "Я знаю её неделю.",
+     "en": "I've known her for a week."
+    },
+    "t": "Ich kenne sie seit ___ Woche. (eine)",
+    "a": "einer"
+   },
+   {
+    "id": "19",
+    "k": "order",
+    "e": "einer",
+    "v": "seit + einer",
+    "tr": {
+     "ru": "Час — автобус — не приходить. — Автобуса нет уже час.",
+     "en": "An hour — the bus — not come. — The bus hasn't come for an hour."
+    },
+    "c": "eine Stunde — der Bus — nicht kommen",
+    "a": "Der Bus kommt seit einer Stunde nicht."
+   },
+   {
+    "id": "20",
+    "k": "error",
+    "e": "einer",
+    "v": "seit + der",
+    "tr": {
+     "ru": "После операции мне лучше.",
+     "en": "Since the operation I've been feeling better."
+    },
+    "t": "Seit die Operation geht es mir besser.",
+    "o": [
+     "die"
+    ],
+    "a": "der"
+   },
+   {
+    "id": "21",
+    "k": "pick",
+    "e": "einer",
+    "v": "seit + einer",
+    "tr": {
+     "ru": "Телефон звонит уже минуту.",
+     "en": "The phone has been ringing for a minute."
+    },
+    "t": "Seit ___ Minute klingelt das Telefon.",
+    "a": "einer",
+    "o": [
+     "einem",
+     "eine",
+     "einen"
+    ]
+   },
+   {
+    "id": "22",
+    "k": "type",
+    "e": "einer",
+    "v": "seit + der",
+    "tr": {
+     "ru": "После экзамена я свободен.",
+     "en": "I've been free since the exam."
+    },
+    "t": "Seit ___ Prüfung habe ich frei. (die Prüfung)",
+    "a": "der"
+   },
+   {
+    "id": "23",
+    "k": "order",
+    "e": "einer",
+    "v": "seit + der",
+    "tr": {
+     "ru": "Вечеринка — он — уставший. — Он уставший после вечеринки.",
+     "en": "The party — he — be tired. — He's been tired since the party."
+    },
+    "c": "die Party — er — müde sein",
+    "a": "Er ist seit der Party müde."
+   },
+   {
+    "id": "24",
+    "k": "pick",
+    "e": "einer",
+    "v": "seit + der",
+    "tr": {
+     "ru": "После перерыва очень тихо.",
+     "en": "It's been very quiet since the break."
+    },
+    "t": "Seit ___ Pause ist es sehr ruhig.",
+    "a": "der",
+    "o": [
+     "die",
+     "dem",
+     "den"
+    ]
+   },
+   {
+    "id": "25",
+    "k": "pick",
+    "e": "Monaten",
+    "v": "seit + Pl. -n",
+    "tr": {
+     "ru": "Я учу немецкий три месяца.",
+     "en": "I've been learning German for three months."
+    },
+    "t": "Ich lerne seit drei ___ Deutsch.",
+    "a": "Monaten",
+    "o": [
+     "Monate",
+     "Monat",
+     "Monats"
+    ]
+   },
+   {
+    "id": "26",
+    "k": "pick",
+    "e": "Monaten",
+    "v": "seit + Pl. -n",
+    "tr": {
+     "ru": "Мы живём здесь два года.",
+     "en": "We've lived here for two years."
+    },
+    "t": "Wir wohnen seit zwei ___ hier.",
+    "a": "Jahren",
+    "o": [
+     "Jahre",
+     "Jahr",
+     "Jahres"
+    ]
+   },
+   {
+    "id": "27",
+    "k": "type",
+    "e": "Monaten",
+    "v": "seit + Pl. -n",
+    "tr": {
+     "ru": "Он болеет четыре дня.",
+     "en": "He's been ill for four days."
+    },
+    "t": "Er ist seit vier ___ krank. (die Tage)",
+    "a": "Tagen"
+   },
+   {
+    "id": "28",
+    "k": "error",
+    "e": "Monaten",
+    "v": "seit + Pl. -n",
+    "tr": {
+     "ru": "Я работаю поваром пять лет.",
+     "en": "I've worked as a cook for five years."
+    },
+    "t": "Ich arbeite seit fünf Jahre als Koch.",
+    "o": [
+     "Jahre"
+    ],
+    "a": "Jahren"
+   },
+   {
+    "id": "29",
+    "k": "pick",
+    "e": "Monaten",
+    "v": "seit + Pl. -n",
+    "tr": {
+     "ru": "Они вместе две недели.",
+     "en": "They've been together for two weeks."
+    },
+    "t": "Sie sind seit zwei ___ zusammen.",
+    "a": "Wochen",
+    "o": [
+     "Woche",
+     "Wochens",
+     "Wochenen"
+    ]
+   },
+   {
+    "id": "30",
+    "k": "type",
+    "e": "Monaten",
+    "v": "seit + Pl. -n",
+    "tr": {
+     "ru": "Я жду уже десять минут!",
+     "en": "I've been waiting for ten minutes!"
+    },
+    "t": "Ich warte seit zehn ___! (die Minuten)",
+    "a": "Minuten"
+   },
+   {
+    "id": "31",
+    "k": "order",
+    "e": "Monaten",
+    "v": "seit + Pl. -n",
+    "tr": {
+     "ru": "Три года — она — жить в Германии. — Она живёт в Германии три года.",
+     "en": "Three years — she — live in Germany. — She's lived in Germany for three years."
+    },
+    "c": "drei Jahre — sie — in Deutschland leben",
+    "a": "Sie lebt seit drei Jahren in Deutschland."
+   },
+   {
+    "id": "32",
+    "k": "error",
+    "e": "Monaten",
+    "v": "seit + Pl. -n",
+    "tr": {
+     "ru": "Мы знакомы много месяцев.",
+     "en": "We've known each other for many months."
+    },
+    "t": "Wir kennen uns seit vielen Monate.",
+    "o": [
+     "Monate"
+    ],
+    "a": "Monaten"
+   },
+   {
+    "id": "33",
+    "k": "pick",
+    "e": "Monaten",
+    "v": "seit + Pl. -n",
+    "tr": {
+     "ru": "Дождь идёт уже два часа.",
+     "en": "It's been raining for two hours."
+    },
+    "t": "Seit zwei ___ regnet es.",
+    "a": "Stunden",
+    "o": [
+     "Stunde",
+     "Stundes",
+     "Stundenen"
+    ]
+   },
+   {
+    "id": "34",
+    "k": "type",
+    "e": "Monaten",
+    "v": "seit + Pl. -n",
+    "tr": {
+     "ru": "Я играю на гитаре восемь лет.",
+     "en": "I've played the guitar for eight years."
+    },
+    "t": "Ich spiele seit acht ___ Gitarre. (die Jahre)",
+    "a": "Jahren"
+   },
+   {
+    "id": "35",
+    "k": "order",
+    "e": "Monaten",
+    "v": "seit + Pl. -n",
+    "tr": {
+     "ru": "Шесть месяцев — он — работать здесь. — Он работает здесь полгода.",
+     "en": "Six months — he — work here. — He's worked here for six months."
+    },
+    "c": "sechs Monate — er — hier arbeiten",
+    "a": "Er arbeitet seit sechs Monaten hier."
+   },
+   {
+    "id": "36",
+    "k": "pick",
+    "e": "Monaten",
+    "v": "seit + Pl. -n",
+    "tr": {
+     "ru": "Дедушка давно на пенсии.",
+     "en": "Grandad has been retired for many years."
+    },
+    "t": "Mein Opa ist seit vielen ___ Rentner.",
+    "a": "Jahren",
+    "o": [
+     "Jahre",
+     "Jahr",
+     "Jahrs"
+    ]
+   },
+   {
+    "id": "37",
+    "k": "pick",
+    "e": "Präsens",
+    "v": "Präsens",
+    "tr": {
+     "ru": "Я живу в Германии с 2022 года.",
+     "en": "I've lived in Germany since 2022."
+    },
+    "t": "Ich ___ seit 2022 in Deutschland.",
+    "a": "wohne",
+    "o": [
+     "habe gewohnt",
+     "wohnte",
+     "bin gewohnt"
+    ]
+   },
+   {
+    "id": "38",
+    "k": "pick",
+    "e": "Präsens",
+    "v": "Präsens",
+    "tr": {
+     "ru": "Как давно ты учишь немецкий?",
+     "en": "How long have you been learning German?"
+    },
+    "t": "Wie lange ___ du schon Deutsch?",
+    "a": "lernst",
+    "o": [
+     "hast gelernt",
+     "lerntest",
+     "bist gelernt"
+    ]
+   },
+   {
+    "id": "39",
+    "k": "type",
+    "e": "Präsens",
+    "v": "Präsens",
+    "tr": {
+     "ru": "Он работает в Lidl уже год.",
+     "en": "He's worked at Lidl for a year."
+    },
+    "t": "Er ___ seit einem Jahr bei Lidl. (arbeiten)",
+    "a": "arbeitet"
+   },
+   {
+    "id": "40",
+    "k": "error",
+    "e": "Präsens",
+    "v": "Präsens",
+    "tr": {
+     "ru": "Он работает у нас с мая и всё ещё здесь.",
+     "en": "He's worked for us since May and is still here."
+    },
+    "t": "Er arbeitete seit Mai bei uns und ist immer noch da.",
+    "o": [
+     "arbeitete"
+    ],
+    "a": "arbeitet"
+   },
+   {
+    "id": "41",
+    "k": "pick",
+    "e": "Präsens",
+    "v": "Präsens",
+    "tr": {
+     "ru": "С какого времени вы женаты?",
+     "en": "How long have you (all) been married?"
+    },
+    "t": "Seit wann ___ ihr verheiratet?",
+    "a": "seid",
+    "o": [
+     "wart",
+     "habt",
+     "sind"
+    ]
+   },
+   {
+    "id": "42",
+    "k": "type",
+    "e": "Präsens",
+    "v": "Präsens",
+    "tr": {
+     "ru": "Мы знакомы со школы.",
+     "en": "We've known each other since school."
+    },
+    "t": "Wir ___ uns seit der Schule. (kennen)",
+    "a": "kennen"
+   },
+   {
+    "id": "43",
+    "k": "order",
+    "e": "Präsens",
+    "v": "Präsens",
+    "tr": {
+     "ru": "С каких пор — ты — жить здесь? — Как давно ты здесь живёшь?",
+     "en": "Since when — you — live here? — How long have you lived here?"
+    },
+    "c": "seit wann — du — hier wohnen?",
+    "a": "Seit wann wohnst du hier?"
+   },
+   {
+    "id": "44",
+    "k": "error",
+    "e": "Präsens",
+    "v": "Präsens",
+    "tr": {
+     "ru": "Она болеет с понедельника и всё ещё болеет.",
+     "en": "She's been ill since Monday and still is."
+    },
+    "t": "Sie war seit Montag krank und ist es immer noch.",
+    "o": [
+     "war"
+    ],
+    "a": "ist"
+   },
+   {
+    "id": "45",
+    "k": "pick",
+    "e": "Präsens",
+    "v": "Präsens",
+    "tr": {
+     "ru": "Мои родители живут в Киеве 30 лет.",
+     "en": "My parents have lived in Kyiv for 30 years."
+    },
+    "t": "Meine Eltern ___ seit 30 Jahren in Kiew.",
+    "a": "leben",
+    "o": [
+     "haben gelebt",
+     "lebten",
+     "sind gelebt"
+    ]
+   },
+   {
+    "id": "46",
+    "k": "type",
+    "e": "Präsens",
+    "v": "Präsens",
+    "tr": {
+     "ru": "С какого времени ты вегетарианец?",
+     "en": "Since when have you been a vegetarian?"
+    },
+    "t": "Seit wann ___ du Vegetarier? (sein)",
+    "a": "bist"
+   },
+   {
+    "id": "47",
+    "k": "order",
+    "e": "Präsens",
+    "v": "Präsens",
+    "tr": {
+     "ru": "С января — я — иметь работу. — У меня есть работа с января.",
+     "en": "Since January — I — have a job. — I've had a job since January."
+    },
+    "c": "seit Januar — ich — einen Job haben",
+    "a": "Ich habe seit Januar einen Job."
+   },
+   {
+    "id": "48",
+    "k": "pick",
+    "e": "Präsens",
+    "v": "Präsens",
+    "tr": {
+     "ru": "Он не курит уже неделю.",
+     "en": "He hasn't smoked for a week."
+    },
+    "t": "Er ___ seit einer Woche nicht mehr.",
+    "a": "raucht",
+    "o": [
+     "hat geraucht",
+     "rauchte",
+     "ist geraucht"
+    ]
+   },
+   {
+    "id": "49",
+    "k": "type",
+    "e": "Präsens",
+    "v": "Präsens",
+    "tr": {
+     "ru": "Как долго вы уже живёте в Люнебурге?",
+     "en": "How long have you been living in Lüneburg?"
+    },
+    "t": "Wie lange ___ Sie schon in Lüneburg? (wohnen)",
+    "a": "wohnen"
+   },
+   {
+    "id": "50",
+    "k": "pick",
+    "e": "Präsens",
+    "v": "Präsens",
+    "tr": {
+     "ru": "У меня отпуск с понедельника.",
+     "en": "I've been on holiday since Monday."
+    },
+    "t": "Ich ___ seit Montag Urlaub.",
+    "a": "habe",
+    "o": [
+     "hatte",
+     "habe gehabt",
+     "bin"
+    ]
+   }
+  ]
+ },
+ "A1.11.0": {
+  "b": {
+   "ru": "<p><b>Правило</b></p><p>Dativ отвечает на вопрос <b>кому?</b> (wem?). Местоимения в Dativ: mir, dir, ihm, ihr, uns, euch, ihnen, Ihnen. Некоторые глаголы всегда требуют Dativ: <i>helfen, danken, gefallen, gehören, schmecken, passen, antworten, gratulieren · geben, schenken, zeigen, erklären (wem? + was?)</i>.</p><div class=\"tw\"><table><tr><th>Nom</th><th>Dativ</th></tr><tr><td>ich / du</td><td><b>mir</b> / <b>dir</b></td></tr><tr><td>er / es / sie</td><td><b>ihm</b> / <b>ihm</b> / <b>ihr</b></td></tr><tr><td>wir / ihr</td><td><b>uns</b> / <b>euch</b></td></tr><tr><td>sie / Sie</td><td><b>ihnen</b> / <b>Ihnen</b></td></tr></table></div><p><b>Проще говоря</b></p><ul><li>«Мне, тебе, ему …» → Dativ: <b>mir</b>, <b>dir</b>, <b>ihm</b> …</li><li>helfen, gefallen, schmecken, gehören, passen, danken → всегда Dativ: Ich helfe <b>dir</b> (не dich!).</li><li>geben / schenken / zeigen: кому → Dativ, что → Akkusativ: Ich gebe <b>dir</b> das Buch.</li><li>Gefällt dir …? = Тебе нравится …? (кто нравится — подлежащее).</li></ul><p><b>Примеры</b></p><ul><li>Kannst du mir helfen?<br><i>Можешь мне помочь?</i></li><li>Die Jacke gefällt ihr.<br><i>Ей нравится куртка.</i></li><li>Das Essen schmeckt uns.<br><i>Нам нравится еда.</i></li><li>Wie geht es Ihnen?<br><i>Как у вас дела?</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ hilft <b>mich</b> → ✓ hilft <b>mir</b></li><li>✗ ich bringe <b>ihn</b> Suppe → ✓ <b>ihm</b></li><li>✗ Ich danke <b>Sie</b> → ✓ <b>Ihnen</b></li><li>✗ wir gratulieren <b>sie</b> → ✓ <b>ihr</b></li></ul>",
+   "de": "<p><b>Regel</b></p><p>Der Dativ antwortet auf <b>Wem?</b>. Pronomen: mir, dir, ihm, ihr, uns, euch, ihnen, Ihnen. Diese Verben brauchen den Dativ: <i>helfen, danken, gefallen, gehören, schmecken, passen, antworten, gratulieren · geben, schenken, zeigen, erklären (wem? + was?)</i>.</p><div class=\"tw\"><table><tr><th>Nom</th><th>Dativ</th></tr><tr><td>ich / du</td><td><b>mir</b> / <b>dir</b></td></tr><tr><td>er / es / sie</td><td><b>ihm</b> / <b>ihm</b> / <b>ihr</b></td></tr><tr><td>wir / ihr</td><td><b>uns</b> / <b>euch</b></td></tr><tr><td>sie / Sie</td><td><b>ihnen</b> / <b>Ihnen</b></td></tr></table></div><p><b>Einfach gesagt</b></p><ul><li>Wem? → <b>mir</b>, <b>dir</b>, <b>ihm</b> …</li><li>helfen, gefallen, schmecken, gehören, passen, danken → Dativ.</li><li>geben / schenken / zeigen: wem → Dativ, was → Akkusativ.</li><li>Gefällt dir …? — das Ding ist das Subjekt.</li></ul><p><b>Beispiele</b></p><ul><li>Kannst du mir helfen?</li><li>Die Jacke gefällt ihr.</li><li>Das Essen schmeckt uns.</li><li>Wie geht es Ihnen?</li></ul><p><b>Typischer Fehler</b></p><ul><li>✗ hilft <b>mich</b> → ✓ hilft <b>mir</b></li><li>✗ ich bringe <b>ihn</b> Suppe → ✓ <b>ihm</b></li><li>✗ Ich danke <b>Sie</b> → ✓ <b>Ihnen</b></li><li>✗ wir gratulieren <b>sie</b> → ✓ <b>ihr</b></li></ul>",
+   "en": "<p><b>Rule</b></p><p>The dative answers <b>to whom?</b> (wem?). Dative pronouns: mir, dir, ihm, ihr, uns, euch, ihnen, Ihnen. Some verbs always take the dative: <i>helfen, danken, gefallen, gehören, schmecken, passen, antworten, gratulieren · geben, schenken, zeigen, erklären (wem? + was?)</i>.</p><div class=\"tw\"><table><tr><th>Nom</th><th>Dativ</th></tr><tr><td>ich / du</td><td><b>mir</b> / <b>dir</b></td></tr><tr><td>er / es / sie</td><td><b>ihm</b> / <b>ihm</b> / <b>ihr</b></td></tr><tr><td>wir / ihr</td><td><b>uns</b> / <b>euch</b></td></tr><tr><td>sie / Sie</td><td><b>ihnen</b> / <b>Ihnen</b></td></tr></table></div><p><b>Put simply</b></p><ul><li>\"To me, to you, to him …\" → dative: <b>mir</b>, <b>dir</b>, <b>ihm</b> …</li><li>helfen, gefallen, schmecken, gehören, passen, danken → always dative: Ich helfe <b>dir</b> (not dich!).</li><li>geben / schenken / zeigen: to whom → dative, what → accusative: Ich gebe <b>dir</b> das Buch.</li><li>Gefällt dir …? = Do you like …? (the thing liked is the subject).</li></ul><p><b>Examples</b></p><ul><li>Kannst du mir helfen?<br><i>Can you help me?</i></li><li>Die Jacke gefällt ihr.<br><i>She likes the jacket.</i></li><li>Das Essen schmeckt uns.<br><i>We like the food.</i></li><li>Wie geht es Ihnen?<br><i>How are you?</i></li></ul><p><b>Common mistake</b></p><ul><li>✗ hilft <b>mich</b> → ✓ hilft <b>mir</b></li><li>✗ ich bringe <b>ihn</b> Suppe → ✓ <b>ihm</b></li><li>✗ Ich danke <b>Sie</b> → ✓ <b>Ihnen</b></li><li>✗ wir gratulieren <b>sie</b> → ✓ <b>ihr</b></li></ul>"
+  },
+  "ex": "Kannst du mir helfen?",
+  "els": {
+   "mir": {
+    "ru": "ich → <b>mir</b>, du → <b>dir</b>: Kannst du <b>mir</b> helfen? Das gefällt <b>dir</b>.",
+    "de": "ich → <b>mir</b>, du → <b>dir</b>.",
+    "en": "ich → <b>mir</b>, du → <b>dir</b>: Kannst du <b>mir</b> helfen?"
+   },
+   "ihm": {
+    "ru": "er / es → <b>ihm</b>, sie → <b>ihr</b>: Ich helfe <b>ihm</b>. Das Kleid steht <b>ihr</b>.",
+    "de": "er / es → <b>ihm</b>, sie → <b>ihr</b>.",
+    "en": "er / es → <b>ihm</b>, sie → <b>ihr</b>: Ich helfe <b>ihm</b>."
+   },
+   "uns": {
+    "ru": "wir → <b>uns</b>, ihr → <b>euch</b>: Das schmeckt <b>uns</b>. Gefällt <b>euch</b> die Stadt?",
+    "de": "wir → <b>uns</b>, ihr → <b>euch</b>.",
+    "en": "wir → <b>uns</b>, ihr → <b>euch</b>: Das schmeckt <b>uns</b>."
+   },
+   "Ihnen": {
+    "ru": "Sie (вежливо) → <b>Ihnen</b>, sie (они) → <b>ihnen</b>: Wie geht es <b>Ihnen</b>?",
+    "de": "Sie → <b>Ihnen</b>, sie (Plural) → <b>ihnen</b>.",
+    "en": "Sie (polite) → <b>Ihnen</b>, sie (they) → <b>ihnen</b>: Wie geht es <b>Ihnen</b>?"
+   }
+  },
+  "tasks": [
+   {
+    "id": "1",
+    "k": "pick",
+    "e": "mir",
+    "v": "ich → mir",
+    "tr": {
+     "ru": "Ты можешь мне завтра помочь?",
+     "en": "Can you help me tomorrow?"
+    },
+    "t": "Kannst du ___ morgen helfen?",
+    "a": "mir",
+    "o": [
+     "mich",
+     "ich",
+     "mein"
+    ]
+   },
+   {
+    "id": "2",
+    "k": "pick",
+    "e": "mir",
+    "v": "du → dir",
+    "tr": {
+     "ru": "Тебе нравится новая лампа?",
+     "en": "Do you like the new lamp?"
+    },
+    "t": "Gefällt ___ die neue Lampe?",
+    "a": "dir",
+    "o": [
+     "dich",
+     "du",
+     "dein"
+    ]
+   },
+   {
+    "id": "3",
+    "k": "type",
+    "e": "mir",
+    "v": "ich → mir",
+    "tr": {
+     "ru": "Суп мне очень нравится.",
+     "en": "I really like the soup."
+    },
+    "t": "Die Suppe schmeckt ___ sehr gut. (ich)",
+    "a": "mir"
+   },
+   {
+    "id": "4",
+    "k": "error",
+    "e": "mir",
+    "v": "ich → mir",
+    "tr": {
+     "ru": "Брат помогает мне с домашкой.",
+     "en": "My brother helps me with my homework."
+    },
+    "t": "Mein Bruder hilft mich bei den Hausaufgaben.",
+    "o": [
+     "mich"
+    ],
+    "a": "mir"
+   },
+   {
+    "id": "5",
+    "k": "pick",
+    "e": "mir",
+    "v": "du → dir",
+    "tr": {
+     "ru": "Я дам тебе книгу завтра.",
+     "en": "I'll give you the book tomorrow."
+    },
+    "t": "Ich gebe ___ das Buch morgen.",
+    "a": "dir",
+    "o": [
+     "dich",
+     "du",
+     "deiner"
+    ]
+   },
+   {
+    "id": "6",
+    "k": "type",
+    "e": "mir",
+    "v": "du → dir",
+    "tr": {
+     "ru": "Как у тебя дела?",
+     "en": "How are you?"
+    },
+    "t": "Hallo Lena! Wie geht es ___? (du)",
+    "a": "dir"
+   },
+   {
+    "id": "7",
+    "k": "order",
+    "e": "mir",
+    "v": "ich → mir",
+    "tr": {
+     "ru": "Нравиться — куртка — я. — Мне нравится куртка.",
+     "en": "Like — the jacket — me. — I like the jacket."
+    },
+    "c": "gefallen — die Jacke — ich",
+    "a": "Die Jacke gefällt mir."
+   },
+   {
+    "id": "8",
+    "k": "error",
+    "e": "mir",
+    "v": "du → dir",
+    "tr": {
+     "ru": "Это твой велосипед?",
+     "en": "Does the bike belong to you?"
+    },
+    "t": "Gehört dich das Fahrrad?",
+    "o": [
+     "dich"
+    ],
+    "a": "dir"
+   },
+   {
+    "id": "9",
+    "k": "pick",
+    "e": "mir",
+    "v": "ich → mir",
+    "tr": {
+     "ru": "Туфли мне не подходят.",
+     "en": "The shoes don't fit me."
+    },
+    "t": "Die Schuhe passen ___ nicht.",
+    "a": "mir",
+    "o": [
+     "mich",
+     "ich",
+     "meine"
+    ]
+   },
+   {
+    "id": "10",
+    "k": "type",
+    "e": "mir",
+    "v": "du → dir",
+    "tr": {
+     "ru": "Спасибо тебе!",
+     "en": "Thank you!"
+    },
+    "t": "Ich danke ___! (du)",
+    "a": "dir"
+   },
+   {
+    "id": "11",
+    "k": "pick",
+    "e": "mir",
+    "v": "ich → mir",
+    "tr": {
+     "ru": "Дай мне, пожалуйста, соль!",
+     "en": "Pass me the salt, please!"
+    },
+    "t": "Gib ___ bitte das Salz!",
+    "a": "mir",
+    "o": [
+     "mich",
+     "ich",
+     "mein"
+    ]
+   },
+   {
+    "id": "12",
+    "k": "order",
+    "e": "mir",
+    "v": "du → dir",
+    "tr": {
+     "ru": "Помощь — я — ты. — Я помогу тебе.",
+     "en": "Help — I — you. — I'll help you."
+    },
+    "c": "Hilfe — ich — du",
+    "a": "Ich helfe dir."
+   },
+   {
+    "id": "13",
+    "k": "type",
+    "e": "mir",
+    "v": "ich → mir",
+    "tr": {
+     "ru": "Можешь мне это объяснить?",
+     "en": "Can you explain that to me?"
+    },
+    "t": "Kannst du ___ das erklären? (ich)",
+    "a": "mir"
+   },
+   {
+    "id": "14",
+    "k": "pick",
+    "e": "ihm",
+    "v": "er → ihm",
+    "tr": {
+     "ru": "Это Том. Я ему помогаю.",
+     "en": "That's Tom. I'm helping him."
+    },
+    "t": "Das ist Tom. Ich helfe ___.",
+    "a": "ihm",
+    "o": [
+     "ihn",
+     "er",
+     "ihr"
+    ]
+   },
+   {
+    "id": "15",
+    "k": "pick",
+    "e": "ihm",
+    "v": "sie → ihr",
+    "tr": {
+     "ru": "Это Анна. Платье ей идёт.",
+     "en": "That's Anna. The dress suits her."
+    },
+    "t": "Das ist Anna. Das Kleid steht ___ gut.",
+    "a": "ihr",
+    "o": [
+     "sie",
+     "ihm",
+     "ihnen"
+    ]
+   },
+   {
+    "id": "16",
+    "k": "type",
+    "e": "ihm",
+    "v": "er → ihm",
+    "tr": {
+     "ru": "У дедушки день рождения. Я дарю ему книгу.",
+     "en": "It's my grandad's birthday. I'm giving him a book."
+    },
+    "t": "Mein Opa hat Geburtstag. Ich schenke ___ ein Buch. (er)",
+    "a": "ihm"
+   },
+   {
+    "id": "17",
+    "k": "error",
+    "e": "ihm",
+    "v": "er → ihm",
+    "tr": {
+     "ru": "Петер болен. Я приношу ему суп.",
+     "en": "Peter is ill. I'm bringing him soup."
+    },
+    "t": "Peter ist krank. Ich bringe ihn Suppe.",
+    "o": [
+     "ihn"
+    ],
+    "a": "ihm"
+   },
+   {
+    "id": "18",
+    "k": "pick",
+    "e": "ihm",
+    "v": "sie → ihr",
+    "tr": {
+     "ru": "Мария голодна. Пицца ей нравится.",
+     "en": "Maria is hungry. She likes the pizza."
+    },
+    "t": "Maria hat Hunger. Die Pizza schmeckt ___.",
+    "a": "ihr",
+    "o": [
+     "sie",
+     "ihm",
+     "ihre"
+    ]
+   },
+   {
+    "id": "19",
+    "k": "type",
+    "e": "ihm",
+    "v": "sie → ihr",
+    "tr": {
+     "ru": "Как дела у твоей мамы? — У неё всё хорошо.",
+     "en": "How is your mother? — She's fine."
+    },
+    "t": "Wie geht es deiner Mutter? — Es geht ___ gut. (sie)",
+    "a": "ihr"
+   },
+   {
+    "id": "20",
+    "k": "order",
+    "e": "ihm",
+    "v": "er → ihm",
+    "tr": {
+     "ru": "Отвечать — я — он. — Я отвечаю ему.",
+     "en": "Answer — I — he. — I answer him."
+    },
+    "c": "antworten — ich — er",
+    "a": "Ich antworte ihm."
+   },
+   {
+    "id": "21",
+    "k": "error",
+    "e": "ihm",
+    "v": "sie → ihr",
+    "tr": {
+     "ru": "У Лизы день рождения. Мы её поздравляем.",
+     "en": "It's Lisa's birthday. We congratulate her."
+    },
+    "t": "Lisa hat Geburtstag. Wir gratulieren sie.",
+    "o": [
+     "sie"
+    ],
+    "a": "ihr"
+   },
+   {
+    "id": "22",
+    "k": "pick",
+    "e": "ihm",
+    "v": "es → ihm",
+    "tr": {
+     "ru": "Ребёнок плачет. Что с ним?",
+     "en": "The child is crying. What's wrong with it?"
+    },
+    "t": "Das Kind weint. Was fehlt ___?",
+    "a": "ihm",
+    "o": [
+     "ihn",
+     "es",
+     "ihr"
+    ]
+   },
+   {
+    "id": "23",
+    "k": "type",
+    "e": "ihm",
+    "v": "er → ihm",
+    "tr": {
+     "ru": "Машина принадлежит господину Кляйну? — Да, ему.",
+     "en": "Does the car belong to Mr Klein? — Yes, it belongs to him."
+    },
+    "t": "Gehört das Auto Herrn Klein? — Ja, es gehört ___. (er)",
+    "a": "ihm"
+   },
+   {
+    "id": "24",
+    "k": "pick",
+    "e": "ihm",
+    "v": "sie → ihr",
+    "tr": {
+     "ru": "Госпожа Вебер ищет дорогу. Я показываю ей дорогу.",
+     "en": "Mrs Weber is looking for the way. I show her the way."
+    },
+    "t": "Frau Weber sucht den Weg. Ich zeige ___ den Weg.",
+    "a": "ihr",
+    "o": [
+     "sie",
+     "ihm",
+     "Ihnen"
+    ]
+   },
+   {
+    "id": "25",
+    "k": "order",
+    "e": "ihm",
+    "v": "sie → ihr",
+    "tr": {
+     "ru": "Нравиться — город — она. — Ей нравится город.",
+     "en": "Like — the town — she. — She likes the town."
+    },
+    "c": "gefallen — die Stadt — sie (Anna)",
+    "a": "Die Stadt gefällt ihr."
+   },
+   {
+    "id": "26",
+    "k": "pick",
+    "e": "ihm",
+    "v": "er → ihm",
+    "tr": {
+     "ru": "Бен хочет пить. Дай ему стакан воды.",
+     "en": "Ben is thirsty. Give him a glass of water."
+    },
+    "t": "Ben hat Durst. Gib ___ ein Glas Wasser.",
+    "a": "ihm",
+    "o": [
+     "ihn",
+     "er",
+     "sein"
+    ]
+   },
+   {
+    "id": "27",
+    "k": "pick",
+    "e": "uns",
+    "v": "wir → uns",
+    "tr": {
+     "ru": "Еда нам очень нравится.",
+     "en": "We really like the food."
+    },
+    "t": "Das Essen schmeckt ___ sehr gut.",
+    "a": "uns",
+    "o": [
+     "wir",
+     "unser",
+     "euch"
+    ]
+   },
+   {
+    "id": "28",
+    "k": "pick",
+    "e": "uns",
+    "v": "ihr → euch",
+    "tr": {
+     "ru": "Вам нравится новая квартира?",
+     "en": "Do you (all) like the new flat?"
+    },
+    "t": "Gefällt ___ die neue Wohnung?",
+    "a": "euch",
+    "o": [
+     "ihr",
+     "euer",
+     "uns"
+    ]
+   },
+   {
+    "id": "29",
+    "k": "type",
+    "e": "uns",
+    "v": "wir → uns",
+    "tr": {
+     "ru": "Вы можете нам помочь?",
+     "en": "Can you help us?"
+    },
+    "t": "Könnt ihr ___ helfen? (wir)",
+    "a": "uns"
+   },
+   {
+    "id": "30",
+    "k": "error",
+    "e": "uns",
+    "v": "ihr → euch",
+    "tr": {
+     "ru": "Я дам вам книги завтра, дети.",
+     "en": "I'll give you the books tomorrow, children."
+    },
+    "t": "Ich gebe ihr morgen die Bücher, Kinder.",
+    "o": [
+     "ihr"
+    ],
+    "a": "euch"
+   },
+   {
+    "id": "31",
+    "k": "pick",
+    "e": "uns",
+    "v": "ihr → euch",
+    "tr": {
+     "ru": "Как у вас дела, дети?",
+     "en": "How are you, children?"
+    },
+    "t": "Wie geht es ___, Kinder?",
+    "a": "euch",
+    "o": [
+     "ihr",
+     "euer",
+     "uns"
+    ]
+   },
+   {
+    "id": "32",
+    "k": "type",
+    "e": "uns",
+    "v": "wir → uns",
+    "tr": {
+     "ru": "Учитель объясняет нам грамматику.",
+     "en": "The teacher explains the grammar to us."
+    },
+    "t": "Der Lehrer erklärt ___ die Grammatik. (wir)",
+    "a": "uns"
+   },
+   {
+    "id": "33",
+    "k": "order",
+    "e": "uns",
+    "v": "wir → uns",
+    "tr": {
+     "ru": "Принадлежать — сад — мы. — Сад принадлежит нам.",
+     "en": "Belong — the garden — we. — The garden belongs to us."
+    },
+    "c": "gehören — der Garten — wir",
+    "a": "Der Garten gehört uns."
+   },
+   {
+    "id": "34",
+    "k": "error",
+    "e": "uns",
+    "v": "wir → uns",
+    "tr": {
+     "ru": "Пирог нам очень нравится.",
+     "en": "We really like the cake."
+    },
+    "t": "Der Kuchen schmeckt wir sehr.",
+    "o": [
+     "wir"
+    ],
+    "a": "uns"
+   },
+   {
+    "id": "35",
+    "k": "pick",
+    "e": "uns",
+    "v": "ihr → euch",
+    "tr": {
+     "ru": "Спасибо вам за помощь!",
+     "en": "Thank you (all) for your help!"
+    },
+    "t": "Ich danke ___ für die Hilfe!",
+    "a": "euch",
+    "o": [
+     "ihr",
+     "euer",
+     "eure"
+    ]
+   },
+   {
+    "id": "36",
+    "k": "type",
+    "e": "uns",
+    "v": "ihr → euch",
+    "tr": {
+     "ru": "Вам подходит встреча в понедельник?",
+     "en": "Does the appointment on Monday suit you (all)?"
+    },
+    "t": "Passt ___ der Termin am Montag? (ihr)",
+    "a": "euch"
+   },
+   {
+    "id": "37",
+    "k": "order",
+    "e": "uns",
+    "v": "ihr → euch",
+    "tr": {
+     "ru": "Показать — я — вы — фото. — Я покажу вам фото.",
+     "en": "Show — I — you (all) — the photos. — I'll show you the photos."
+    },
+    "c": "zeigen — ich — ihr — die Fotos",
+    "a": "Ich zeige euch die Fotos."
+   },
+   {
+    "id": "38",
+    "k": "pick",
+    "e": "uns",
+    "v": "wir → uns",
+    "tr": {
+     "ru": "Родители дарят нам машину.",
+     "en": "Our parents are giving us a car."
+    },
+    "t": "Unsere Eltern schenken ___ ein Auto.",
+    "a": "uns",
+    "o": [
+     "wir",
+     "unser",
+     "euch"
+    ]
+   },
+   {
+    "id": "39",
+    "k": "pick",
+    "e": "Ihnen",
+    "v": "Sie → Ihnen",
+    "tr": {
+     "ru": "Как у вас дела, господин Мюллер?",
+     "en": "How are you, Mr Müller?"
+    },
+    "t": "Wie geht es ___, Herr Müller?",
+    "a": "Ihnen",
+    "o": [
+     "Sie",
+     "Ihr",
+     "ihnen"
+    ]
+   },
+   {
+    "id": "40",
+    "k": "pick",
+    "e": "Ihnen",
+    "v": "Sie → Ihnen",
+    "tr": {
+     "ru": "Могу я вам помочь?",
+     "en": "Can I help you?"
+    },
+    "t": "Kann ich ___ helfen?",
+    "a": "Ihnen",
+    "o": [
+     "Sie",
+     "Ihr",
+     "Ihre"
+    ]
+   },
+   {
+    "id": "41",
+    "k": "type",
+    "e": "Ihnen",
+    "v": "Sie → Ihnen",
+    "tr": {
+     "ru": "Вам нравится отель, госпожа Шмидт?",
+     "en": "Do you like the hotel, Mrs Schmidt?"
+    },
+    "t": "Gefällt ___ das Hotel, Frau Schmidt? (Sie)",
+    "a": "Ihnen"
+   },
+   {
+    "id": "42",
+    "k": "error",
+    "e": "Ihnen",
+    "v": "Sie → Ihnen",
+    "tr": {
+     "ru": "Благодарю вас за помощь.",
+     "en": "Thank you for your help."
+    },
+    "t": "Ich danke Sie für Ihre Hilfe.",
+    "o": [
+     "Sie"
+    ],
+    "a": "Ihnen"
+   },
+   {
+    "id": "43",
+    "k": "pick",
+    "e": "Ihnen",
+    "v": "sie → ihnen",
+    "tr": {
+     "ru": "Дети играют. Игра им нравится.",
+     "en": "The children are playing. They like the game."
+    },
+    "t": "Die Kinder spielen. Das Spiel gefällt ___.",
+    "a": "ihnen",
+    "o": [
+     "sie",
+     "ihr",
+     "Ihnen"
+    ]
+   },
+   {
+    "id": "44",
+    "k": "type",
+    "e": "Ihnen",
+    "v": "sie → ihnen",
+    "tr": {
+     "ru": "Мои родители приезжают. Я покажу им город.",
+     "en": "My parents are coming. I'll show them the town."
+    },
+    "t": "Meine Eltern kommen. Ich zeige ___ die Stadt. (sie, Plural)",
+    "a": "ihnen"
+   },
+   {
+    "id": "45",
+    "k": "order",
+    "e": "Ihnen",
+    "v": "Sie → Ihnen",
+    "tr": {
+     "ru": "Нравиться (вкус) — кофе — вы? — Вам нравится кофе?",
+     "en": "Taste — the coffee — you? — Do you like the coffee?"
+    },
+    "c": "schmecken — der Kaffee — Sie?",
+    "a": "Schmeckt Ihnen der Kaffee?"
+   },
+   {
+    "id": "46",
+    "k": "error",
+    "e": "Ihnen",
+    "v": "sie → ihnen",
+    "tr": {
+     "ru": "Гости голодны. Мы даём им хлеб.",
+     "en": "The guests are hungry. We give them bread."
+    },
+    "t": "Die Gäste haben Hunger. Wir geben sie Brot.",
+    "o": [
+     "sie"
+    ],
+    "a": "ihnen"
+   },
+   {
+    "id": "47",
+    "k": "pick",
+    "e": "Ihnen",
+    "v": "Sie → Ihnen",
+    "tr": {
+     "ru": "Вам подходит 10 часов, доктор?",
+     "en": "Does 10 o'clock suit you, doctor?"
+    },
+    "t": "Passt ___ 10 Uhr, Frau Doktor?",
+    "a": "Ihnen",
+    "o": [
+     "Sie",
+     "Ihr",
+     "ihr"
+    ]
+   },
+   {
+    "id": "48",
+    "k": "type",
+    "e": "Ihnen",
+    "v": "Sie → Ihnen",
+    "tr": {
+     "ru": "Я дам вам свой номер телефона.",
+     "en": "I'll give you my phone number."
+    },
+    "t": "Ich gebe ___ meine Telefonnummer. (Sie)",
+    "a": "Ihnen"
+   },
+   {
+    "id": "49",
+    "k": "order",
+    "e": "Ihnen",
+    "v": "sie → ihnen",
+    "tr": {
+     "ru": "Принадлежать — дома — они. — Дома принадлежат им.",
+     "en": "Belong — the houses — they. — The houses belong to them."
+    },
+    "c": "gehören — die Häuser — sie (Plural)",
+    "a": "Die Häuser gehören ihnen."
+   },
+   {
+    "id": "50",
+    "k": "pick",
+    "e": "Ihnen",
+    "v": "sie → ihnen",
+    "tr": {
+     "ru": "Соседи уезжают. Я поливаю им цветы.",
+     "en": "The neighbours are going away. I water their flowers for them."
+    },
+    "t": "Die Nachbarn fahren weg. Ich gieße ___ die Blumen.",
+    "a": "ihnen",
+    "o": [
+     "sie",
+     "ihr",
+     "Ihnen"
+    ]
+   }
+  ]
+ },
+ "A1.11.1": {
+  "b": {
+   "ru": "<p><b>Правило</b></p><p>Дата — это порядковое число. Числа до 19 получают <b>-te</b>, от 20 — <b>-ste</b>. Исключения: der <b>erste</b>, der <b>dritte</b>, der <b>siebte</b>, der <b>achte</b>. «Сегодня …» → <b>Heute ist der</b> zweite Mai. «Когда? (какого числа)» → <b>am</b> + окончание <b>-ten / -sten</b>: am zweiten Mai.</p><div class=\"tw\"><table><tr><th>Что</th><th>Как</th></tr><tr><td>1.–19.: -te</td><td>der zwei<b>te</b>, der zehn<b>te</b> · <b>erste, dritte, siebte, achte</b></td></tr><tr><td>ab 20.: -ste</td><td>der zwanzig<b>ste</b>, der einunddreißig<b>ste</b></td></tr><tr><td>Wann? am …-ten</td><td><b>am</b> zwei<b>ten</b> Mai · <b>am</b> zwanzig<b>sten</b> Juni</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>Какое сегодня число? → Heute ist <b>der</b> …-te / …-ste.</li><li>Когда? → <b>am</b> …-ten / …-sten.</li><li>До 19 → -te, от 20 → -ste.</li><li>1 = erste, 3 = dritte, 7 = siebte, 8 = achte — запомни.</li></ul><p><b>Примеры</b></p><ul><li>Heute ist der dritte Mai.<br><i>Сегодня третье мая.</i></li><li>Mein Geburtstag ist am ersten Juni.<br><i>Мой день рождения первого июня.</i></li><li>Heute ist der zwanzigste März.<br><i>Сегодня двадцатое марта.</i></li><li>am einunddreißigsten Dezember<br><i>тридцать первого декабря</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ der <b>einte</b> → ✓ der <b>erste</b></li><li>✗ der <b>dreiste</b> / dreite → ✓ der <b>dritte</b></li><li>✗ der dreißig<b>te</b> → ✓ der dreißig<b>ste</b></li><li>✗ <b>im</b> zwölften Juni → ✓ <b>am</b> zwölften Juni</li></ul>",
+   "de": "<p><b>Regel</b></p><p>Das Datum ist eine Ordnungszahl: bis 19 <b>-te</b>, ab 20 <b>-ste</b>. Unregelmäßig: der <b>erste</b>, der dritte, der siebte, der achte. Heute ist <b>der</b> zweite Mai. Wann? → <b>am</b> + -ten / -sten: am zweiten Mai.</p><div class=\"tw\"><table><tr><th>Was</th><th>Wie</th></tr><tr><td>1.–19.: -te</td><td>der zwei<b>te</b>, der zehn<b>te</b> · <b>erste, dritte, siebte, achte</b></td></tr><tr><td>ab 20.: -ste</td><td>der zwanzig<b>ste</b>, der einunddreißig<b>ste</b></td></tr><tr><td>Wann? am …-ten</td><td><b>am</b> zwei<b>ten</b> Mai · <b>am</b> zwanzig<b>sten</b> Juni</td></tr></table></div><p><b>Einfach gesagt</b></p><ul><li>Heute ist <b>der</b> …-te / …-ste.</li><li>Wann? → <b>am</b> …-ten / …-sten.</li><li>Bis 19 → -te, ab 20 → -ste.</li><li>erste, dritte, siebte, achte.</li></ul><p><b>Beispiele</b></p><ul><li>Heute ist der dritte Mai.</li><li>Mein Geburtstag ist am ersten Juni.</li><li>Heute ist der zwanzigste März.</li><li>am einunddreißigsten Dezember</li></ul><p><b>Typischer Fehler</b></p><ul><li>✗ der <b>einte</b> → ✓ der <b>erste</b></li><li>✗ der <b>dreite</b> → ✓ der <b>dritte</b></li><li>✗ der dreißig<b>te</b> → ✓ der dreißig<b>ste</b></li><li>✗ <b>im</b> zwölften Juni → ✓ <b>am</b> zwölften Juni</li></ul>",
+   "en": "<p><b>Rule</b></p><p>A date is an ordinal number. Up to 19 it takes <b>-te</b>, from 20 <b>-ste</b>. Irregular: der <b>erste</b>, der <b>dritte</b>, der <b>siebte</b>, der <b>achte</b>. \"Today is …\" → <b>Heute ist der</b> zweite Mai. \"When? (on what date)\" → <b>am</b> + ending <b>-ten / -sten</b>: am zweiten Mai.</p><div class=\"tw\"><table><tr><th>What</th><th>How</th></tr><tr><td>1.–19.: -te</td><td>der zwei<b>te</b>, der zehn<b>te</b> · <b>erste, dritte, siebte, achte</b></td></tr><tr><td>ab 20.: -ste</td><td>der zwanzig<b>ste</b>, der einunddreißig<b>ste</b></td></tr><tr><td>Wann? am …-ten</td><td><b>am</b> zwei<b>ten</b> Mai · <b>am</b> zwanzig<b>sten</b> Juni</td></tr></table></div><p><b>Put simply</b></p><ul><li>What's the date? → Heute ist <b>der</b> …-te / …-ste.</li><li>When? → <b>am</b> …-ten / …-sten.</li><li>Up to 19 → -te, from 20 → -ste.</li><li>1 = erste, 3 = dritte, 7 = siebte, 8 = achte — learn them.</li></ul><p><b>Examples</b></p><ul><li>Heute ist der dritte Mai.<br><i>Today is the third of May.</i></li><li>Mein Geburtstag ist am ersten Juni.<br><i>My birthday is on the first of June.</i></li><li>Heute ist der zwanzigste März.<br><i>Today is the twentieth of March.</i></li><li>am einunddreißigsten Dezember<br><i>on the thirty-first of December</i></li></ul><p><b>Common mistake</b></p><ul><li>✗ der <b>einte</b> → ✓ der <b>erste</b></li><li>✗ der <b>dreite</b> → ✓ der <b>dritte</b></li><li>✗ der dreißig<b>te</b> → ✓ der dreißig<b>ste</b></li><li>✗ <b>im</b> zwölften Juni → ✓ <b>am</b> zwölften Juni</li></ul>"
+  },
+  "ex": "Heute ist der 3. Mai. · am 3. Mai",
+  "els": {
+   "-te": {
+    "ru": "От 2 до 19: число + <b>-te</b>: zwei → der zwei<b>te</b>, zehn → der zehn<b>te</b>.",
+    "de": "2–19: Zahl + <b>-te</b>: der zweite, der zehnte.",
+    "en": "2 to 19: number + <b>-te</b>: der zweite, der zehnte."
+   },
+   "-ste": {
+    "ru": "От 20: число + <b>-ste</b>: zwanzig → der zwanzig<b>ste</b>, einunddreißig → der einunddreißig<b>ste</b>.",
+    "de": "Ab 20: Zahl + <b>-ste</b>: der zwanzigste.",
+    "en": "From 20: number + <b>-ste</b>: der zwanzigste, der einunddreißigste."
+   },
+   "erste": {
+    "ru": "Исключения: 1. = der <b>erste</b>, 3. = der <b>dritte</b>, 7. = der <b>siebte</b>, 8. = der <b>achte</b>.",
+    "de": "Unregelmäßig: der <b>erste</b>, der dritte, der siebte, der achte.",
+    "en": "Irregular: 1st = der <b>erste</b>, 3rd = der <b>dritte</b>, 7th = der <b>siebte</b>, 8th = der <b>achte</b>."
+   },
+   "am": {
+    "ru": "«Когда?» → <b>am</b> … <b>-ten</b> / <b>-sten</b>: am zweiten Mai, am zwanzigsten Juni.",
+    "de": "Wann? → <b>am</b> …-ten / -sten: am zweiten Mai.",
+    "en": "When? → <b>am</b> … <b>-ten</b> / <b>-sten</b>: am zweiten Mai, am zwanzigsten Juni."
+   }
+  },
+  "tasks": [
+   {
+    "id": "1",
+    "k": "pick",
+    "e": "-te",
+    "v": "-te",
+    "tr": {
+     "ru": "Сегодня второе мая.",
+     "en": "Today is the second of May."
+    },
+    "t": "Heute ist der ___ Mai. (2.)",
+    "a": "zweite",
+    "o": [
+     "zweiste",
+     "zweit",
+     "zwei"
+    ]
+   },
+   {
+    "id": "2",
+    "k": "pick",
+    "e": "-te",
+    "v": "-te",
+    "tr": {
+     "ru": "Сегодня четвёртое июня.",
+     "en": "Today is the fourth of June."
+    },
+    "t": "Heute ist der ___ Juni. (4.)",
+    "a": "vierte",
+    "o": [
+     "vierste",
+     "viert",
+     "vier"
+    ]
+   },
+   {
+    "id": "3",
+    "k": "type",
+    "e": "-te",
+    "v": "-te",
+    "tr": {
+     "ru": "Сегодня десятое октября.",
+     "en": "Today is the tenth of October."
+    },
+    "t": "Heute ist der ___ Oktober. (10.)",
+    "a": "zehnte"
+   },
+   {
+    "id": "4",
+    "k": "error",
+    "e": "-te",
+    "v": "-te",
+    "tr": {
+     "ru": "Сегодня пятое марта.",
+     "en": "Today is the fifth of March."
+    },
+    "t": "Heute ist der fünfste März.",
+    "o": [
+     "fünfste"
+    ],
+    "a": "fünfte"
+   },
+   {
+    "id": "5",
+    "k": "pick",
+    "e": "-te",
+    "v": "-te",
+    "tr": {
+     "ru": "Завтра двенадцатое июля.",
+     "en": "Tomorrow is the twelfth of July."
+    },
+    "t": "Morgen ist der ___ Juli. (12.)",
+    "a": "zwölfte",
+    "o": [
+     "zwölfste",
+     "zwölften",
+     "zwölf"
+    ]
+   },
+   {
+    "id": "6",
+    "k": "type",
+    "e": "-te",
+    "v": "-te",
+    "tr": {
+     "ru": "Сегодня шестое апреля.",
+     "en": "Today is the sixth of April."
+    },
+    "t": "Heute ist der ___ April. (6.)",
+    "a": "sechste"
+   },
+   {
+    "id": "7",
+    "k": "order",
+    "e": "-te",
+    "v": "-te",
+    "tr": {
+     "ru": "Дата: 9.9. — Сегодня девятое сентября.",
+     "en": "Date: 9/9. — Today is the ninth of September."
+    },
+    "c": "Datum: 9.9.",
+    "a": "Heute ist der neunte September."
+   },
+   {
+    "id": "8",
+    "k": "error",
+    "e": "-te",
+    "v": "-te",
+    "tr": {
+     "ru": "Сегодня пятнадцатое августа.",
+     "en": "Today is the fifteenth of August."
+    },
+    "t": "Heute ist der fünfzehnste August.",
+    "o": [
+     "fünfzehnste"
+    ],
+    "a": "fünfzehnte"
+   },
+   {
+    "id": "9",
+    "k": "pick",
+    "e": "-te",
+    "v": "-te",
+    "tr": {
+     "ru": "Четырнадцатое февраля — понедельник.",
+     "en": "The fourteenth of February is a Monday."
+    },
+    "t": "Der ___ Februar ist ein Montag. (14.)",
+    "a": "vierzehnte",
+    "o": [
+     "vierzehnste",
+     "vierzehn",
+     "vierzehnten"
+    ]
+   },
+   {
+    "id": "10",
+    "k": "type",
+    "e": "-te",
+    "v": "-te",
+    "tr": {
+     "ru": "Сегодня одиннадцатое января.",
+     "en": "Today is the eleventh of January."
+    },
+    "t": "Heute ist der ___ Januar. (11.)",
+    "a": "elfte"
+   },
+   {
+    "id": "11",
+    "k": "pick",
+    "e": "-te",
+    "v": "-te",
+    "tr": {
+     "ru": "Какое сегодня число? — Пятое.",
+     "en": "What's the date today? — The fifth."
+    },
+    "t": "Welcher Tag ist heute? — Der ___. (5.)",
+    "a": "fünfte",
+    "o": [
+     "fünfste",
+     "fünften",
+     "fünf"
+    ]
+   },
+   {
+    "id": "12",
+    "k": "order",
+    "e": "-te",
+    "v": "-te",
+    "tr": {
+     "ru": "Дата: 16.11. — Сегодня шестнадцатое ноября.",
+     "en": "Date: 16/11. — Today is the sixteenth of November."
+    },
+    "c": "Datum: 16.11.",
+    "a": "Heute ist der sechzehnte November."
+   },
+   {
+    "id": "13",
+    "k": "type",
+    "e": "-te",
+    "v": "-te",
+    "tr": {
+     "ru": "Сегодня девятнадцатое декабря.",
+     "en": "Today is the nineteenth of December."
+    },
+    "t": "Heute ist der ___ Dezember. (19.)",
+    "a": "neunzehnte"
+   },
+   {
+    "id": "14",
+    "k": "pick",
+    "e": "-ste",
+    "v": "-ste",
+    "tr": {
+     "ru": "Сегодня двадцатое мая.",
+     "en": "Today is the twentieth of May."
+    },
+    "t": "Heute ist der ___ Mai. (20.)",
+    "a": "zwanzigste",
+    "o": [
+     "zwanzigte",
+     "zwanzig",
+     "zwanzigsten"
+    ]
+   },
+   {
+    "id": "15",
+    "k": "pick",
+    "e": "-ste",
+    "v": "-ste",
+    "tr": {
+     "ru": "Сегодня двадцать первое июня.",
+     "en": "Today is the twenty-first of June."
+    },
+    "t": "Heute ist der ___ Juni. (21.)",
+    "a": "einundzwanzigste",
+    "o": [
+     "einundzwanzigte",
+     "einundzwanzig",
+     "einundzwanzigsten"
+    ]
+   },
+   {
+    "id": "16",
+    "k": "type",
+    "e": "-ste",
+    "v": "-ste",
+    "tr": {
+     "ru": "Новый год (канун) — тридцать первого декабря.",
+     "en": "New Year's Eve is on the thirty-first of December."
+    },
+    "t": "Silvester ist am ___ Dezember. (31., am)",
+    "a": "einunddreißigsten"
+   },
+   {
+    "id": "17",
+    "k": "error",
+    "e": "-ste",
+    "v": "-ste",
+    "tr": {
+     "ru": "Сегодня тридцатое апреля.",
+     "en": "Today is the thirtieth of April."
+    },
+    "t": "Heute ist der dreißigte April.",
+    "o": [
+     "dreißigte"
+    ],
+    "a": "dreißigste"
+   },
+   {
+    "id": "18",
+    "k": "pick",
+    "e": "-ste",
+    "v": "-ste",
+    "tr": {
+     "ru": "Завтра двадцать пятое марта.",
+     "en": "Tomorrow is the twenty-fifth of March."
+    },
+    "t": "Morgen ist der ___ März. (25.)",
+    "a": "fünfundzwanzigste",
+    "o": [
+     "fünfundzwanzigte",
+     "fünfundzwanzig",
+     "fünfundzwanzigsten"
+    ]
+   },
+   {
+    "id": "19",
+    "k": "type",
+    "e": "-ste",
+    "v": "-ste",
+    "tr": {
+     "ru": "Сегодня тридцатое июля.",
+     "en": "Today is the thirtieth of July."
+    },
+    "t": "Heute ist der ___ Juli. (30.)",
+    "a": "dreißigste"
+   },
+   {
+    "id": "20",
+    "k": "order",
+    "e": "-ste",
+    "v": "-ste",
+    "tr": {
+     "ru": "Дата: 24.12. — Сегодня двадцать четвёртое декабря.",
+     "en": "Date: 24/12. — Today is the twenty-fourth of December."
+    },
+    "c": "Datum: 24.12.",
+    "a": "Heute ist der vierundzwanzigste Dezember."
+   },
+   {
+    "id": "21",
+    "k": "error",
+    "e": "-ste",
+    "v": "-ste",
+    "tr": {
+     "ru": "Мой день рождения двадцать второго мая.",
+     "en": "My birthday is on the twenty-second of May."
+    },
+    "t": "Mein Geburtstag ist am zweiundzwanzigten Mai.",
+    "o": [
+     "zweiundzwanzigten"
+    ],
+    "a": "zweiundzwanzigsten"
+   },
+   {
+    "id": "22",
+    "k": "pick",
+    "e": "-ste",
+    "v": "-ste",
+    "tr": {
+     "ru": "Тридцать первое октября — праздник.",
+     "en": "The thirty-first of October is a holiday."
+    },
+    "t": "Der ___ Oktober ist ein Feiertag. (31.)",
+    "a": "einunddreißigste",
+    "o": [
+     "einunddreißigte",
+     "einunddreißig",
+     "einunddreißigsten"
+    ]
+   },
+   {
+    "id": "23",
+    "k": "type",
+    "e": "-ste",
+    "v": "-ste",
+    "tr": {
+     "ru": "Сегодня двадцать восьмое января.",
+     "en": "Today is the twenty-eighth of January."
+    },
+    "t": "Heute ist der ___ Januar. (28.)",
+    "a": "achtundzwanzigste"
+   },
+   {
+    "id": "24",
+    "k": "order",
+    "e": "-ste",
+    "v": "-ste",
+    "tr": {
+     "ru": "Дата: 23.8. — Сегодня двадцать третье августа.",
+     "en": "Date: 23/8. — Today is the twenty-third of August."
+    },
+    "c": "Datum: 23.8.",
+    "a": "Heute ist der dreiundzwanzigste August."
+   },
+   {
+    "id": "25",
+    "k": "pick",
+    "e": "-ste",
+    "v": "-ste",
+    "tr": {
+     "ru": "Мы едем в отпуск двадцать шестого июля.",
+     "en": "We're going on holiday on the twenty-sixth of July."
+    },
+    "t": "Wir fahren am ___ Juli in Urlaub. (26.)",
+    "a": "sechsundzwanzigsten",
+    "o": [
+     "sechsundzwanzigten",
+     "sechsundzwanzigste",
+     "sechsundzwanzig"
+    ]
+   },
+   {
+    "id": "26",
+    "k": "pick",
+    "e": "erste",
+    "v": "erste",
+    "tr": {
+     "ru": "Сегодня первое мая.",
+     "en": "Today is the first of May."
+    },
+    "t": "Heute ist der ___ Mai. (1.)",
+    "a": "erste",
+    "o": [
+     "einte",
+     "einste",
+     "eins"
+    ]
+   },
+   {
+    "id": "27",
+    "k": "pick",
+    "e": "erste",
+    "v": "dritte",
+    "tr": {
+     "ru": "Сегодня третье октября.",
+     "en": "Today is the third of October."
+    },
+    "t": "Heute ist der ___ Oktober. (3.)",
+    "a": "dritte",
+    "o": [
+     "dreite",
+     "dreiste",
+     "drei"
+    ]
+   },
+   {
+    "id": "28",
+    "k": "type",
+    "e": "erste",
+    "v": "siebte",
+    "tr": {
+     "ru": "Сегодня седьмое июня.",
+     "en": "Today is the seventh of June."
+    },
+    "t": "Heute ist der ___ Juni. (7.)",
+    "a": "siebte"
+   },
+   {
+    "id": "29",
+    "k": "error",
+    "e": "erste",
+    "v": "erste",
+    "tr": {
+     "ru": "Сегодня первое января.",
+     "en": "Today is the first of January."
+    },
+    "t": "Heute ist der einte Januar.",
+    "o": [
+     "einte"
+    ],
+    "a": "erste"
+   },
+   {
+    "id": "30",
+    "k": "pick",
+    "e": "erste",
+    "v": "achte",
+    "tr": {
+     "ru": "Сегодня восьмое марта.",
+     "en": "Today is the eighth of March."
+    },
+    "t": "Heute ist der ___ März. (8.)",
+    "a": "achte",
+    "o": [
+     "achtte",
+     "achtste",
+     "acht"
+    ]
+   },
+   {
+    "id": "31",
+    "k": "type",
+    "e": "erste",
+    "v": "dritte",
+    "tr": {
+     "ru": "Мой день рождения третьего апреля.",
+     "en": "My birthday is on the third of April."
+    },
+    "t": "Mein Geburtstag ist am ___ April. (3., am)",
+    "a": "dritten"
+   },
+   {
+    "id": "32",
+    "k": "order",
+    "e": "erste",
+    "v": "erste",
+    "tr": {
+     "ru": "Дата: 1.1. — Сегодня первое января.",
+     "en": "Date: 1/1. — Today is the first of January."
+    },
+    "c": "Datum: 1.1.",
+    "a": "Heute ist der erste Januar."
+   },
+   {
+    "id": "33",
+    "k": "error",
+    "e": "erste",
+    "v": "dritte",
+    "tr": {
+     "ru": "Мы приедем третьего июня.",
+     "en": "We're coming on the third of June."
+    },
+    "t": "Wir kommen am dreiten Juni.",
+    "o": [
+     "dreiten"
+    ],
+    "a": "dritten"
+   },
+   {
+    "id": "34",
+    "k": "pick",
+    "e": "erste",
+    "v": "siebte",
+    "tr": {
+     "ru": "Курс начинается седьмого сентября.",
+     "en": "The course starts on the seventh of September."
+    },
+    "t": "Der Kurs beginnt am ___ September. (7.)",
+    "a": "siebten",
+    "o": [
+     "siebtsten",
+     "siebte",
+     "sieben"
+    ]
+   },
+   {
+    "id": "35",
+    "k": "type",
+    "e": "erste",
+    "v": "erste",
+    "tr": {
+     "ru": "Встреча первого августа.",
+     "en": "The appointment is on the first of August."
+    },
+    "t": "Der Termin ist am ___ August. (1., am)",
+    "a": "ersten"
+   },
+   {
+    "id": "36",
+    "k": "pick",
+    "e": "erste",
+    "v": "achte",
+    "tr": {
+     "ru": "Восьмого мая у меня выходной.",
+     "en": "I'm off on the eighth of May."
+    },
+    "t": "Am ___ Mai habe ich frei. (8.)",
+    "a": "achten",
+    "o": [
+     "achtten",
+     "achte",
+     "achtsten"
+    ]
+   },
+   {
+    "id": "37",
+    "k": "error",
+    "e": "erste",
+    "v": "siebte",
+    "tr": {
+     "ru": "Сегодня седьмое июля.",
+     "en": "Today is the seventh of July."
+    },
+    "t": "Heute ist der siebenste Juli.",
+    "o": [
+     "siebenste"
+    ],
+    "a": "siebte"
+   },
+   {
+    "id": "38",
+    "k": "order",
+    "e": "erste",
+    "v": "dritte",
+    "tr": {
+     "ru": "Дата: 3.3. — Сегодня третье марта.",
+     "en": "Date: 3/3. — Today is the third of March."
+    },
+    "c": "Datum: 3.3.",
+    "a": "Heute ist der dritte März."
+   },
+   {
+    "id": "39",
+    "k": "pick",
+    "e": "am",
+    "v": "am + -ten",
+    "tr": {
+     "ru": "Мой день рождения второго мая.",
+     "en": "My birthday is on the second of May."
+    },
+    "t": "Mein Geburtstag ist ___ zweiten Mai.",
+    "a": "am",
+    "o": [
+     "im",
+     "um",
+     "der"
+    ]
+   },
+   {
+    "id": "40",
+    "k": "pick",
+    "e": "am",
+    "v": "am + -ten",
+    "tr": {
+     "ru": "Мы летим пятого июля.",
+     "en": "We're flying on the fifth of July."
+    },
+    "t": "Wir fliegen am ___ Juli. (5.)",
+    "a": "fünften",
+    "o": [
+     "fünfte",
+     "fünf",
+     "fünfsten"
+    ]
+   },
+   {
+    "id": "41",
+    "k": "type",
+    "e": "am",
+    "v": "am + -ten",
+    "tr": {
+     "ru": "Приём у врача десятого июня.",
+     "en": "The doctor's appointment is on the tenth of June."
+    },
+    "t": "Der Arzttermin ist am ___ Juni. (10.)",
+    "a": "zehnten"
+   },
+   {
+    "id": "42",
+    "k": "error",
+    "e": "am",
+    "v": "am + -ten",
+    "tr": {
+     "ru": "Вечеринка четвёртого февраля.",
+     "en": "The party is on the fourth of February."
+    },
+    "t": "Die Party ist am vierte Februar.",
+    "o": [
+     "vierte"
+    ],
+    "a": "vierten"
+   },
+   {
+    "id": "43",
+    "k": "pick",
+    "e": "am",
+    "v": "am + -sten",
+    "tr": {
+     "ru": "Мы женимся двадцатого августа.",
+     "en": "We're getting married on the twentieth of August."
+    },
+    "t": "Wir heiraten am ___ August. (20.)",
+    "a": "zwanzigsten",
+    "o": [
+     "zwanzigste",
+     "zwanzigten",
+     "zwanzig"
+    ]
+   },
+   {
+    "id": "44",
+    "k": "type",
+    "e": "am",
+    "v": "am",
+    "tr": {
+     "ru": "Когда у тебя день рождения? — Девятого марта.",
+     "en": "When's your birthday? — On the ninth of March."
+    },
+    "t": "Wann hast du Geburtstag? — ___ neunten März.",
+    "a": "Am"
+   },
+   {
+    "id": "45",
+    "k": "order",
+    "e": "am",
+    "v": "am + -ten",
+    "tr": {
+     "ru": "Когда? — 6 мая — экзамен. — Экзамен шестого мая.",
+     "en": "When? — 6 May — the exam. — The exam is on the sixth of May."
+    },
+    "c": "Wann? — 6. Mai — die Prüfung",
+    "a": "Die Prüfung ist am sechsten Mai."
+   },
+   {
+    "id": "46",
+    "k": "error",
+    "e": "am",
+    "v": "am",
+    "tr": {
+     "ru": "Я приду двенадцатого июня.",
+     "en": "I'm coming on the twelfth of June."
+    },
+    "t": "Ich komme im zwölften Juni.",
+    "o": [
+     "im"
+    ],
+    "a": "am"
+   },
+   {
+    "id": "47",
+    "k": "pick",
+    "e": "am",
+    "v": "am + -ten",
+    "tr": {
+     "ru": "Каникулы начинаются пятнадцатого июля.",
+     "en": "The holidays start on the fifteenth of July."
+    },
+    "t": "Die Ferien beginnen am ___ Juli. (15.)",
+    "a": "fünfzehnten",
+    "o": [
+     "fünfzehnte",
+     "fünfzehnsten",
+     "fünfzehn"
+    ]
+   },
+   {
+    "id": "48",
+    "k": "type",
+    "e": "am",
+    "v": "am + -sten",
+    "tr": {
+     "ru": "Мы переезжаем тридцатого октября.",
+     "en": "We're moving on the thirtieth of October."
+    },
+    "t": "Wir ziehen am ___ Oktober um. (30.)",
+    "a": "dreißigsten"
+   },
+   {
+    "id": "49",
+    "k": "order",
+    "e": "am",
+    "v": "am + -ten",
+    "tr": {
+     "ru": "Когда? — 11 ноября — курс начинается. — Курс начинается одиннадцатого ноября.",
+     "en": "When? — 11 November — the course starts. — The course starts on the eleventh of November."
+    },
+    "c": "Wann? — 11. November — der Kurs beginnt",
+    "a": "Der Kurs beginnt am elften November."
+   },
+   {
+    "id": "50",
+    "k": "pick",
+    "e": "am",
+    "v": "am + -ten",
+    "tr": {
+     "ru": "Четырнадцатого февраля — День святого Валентина.",
+     "en": "The fourteenth of February is Valentine's Day."
+    },
+    "t": "Am ___ Februar ist Valentinstag. (14.)",
+    "a": "vierzehnten",
+    "o": [
+     "vierzehnte",
+     "vierzehn",
+     "vierzehnsten"
+    ]
+   },
+   {
+    "id": "51",
+    "k": "pick",
+    "e": "am",
+    "v": "der / am",
+    "tr": {
+     "ru": "Сегодня второе июня.",
+     "en": "Today is the second of June."
+    },
+    "t": "Heute ist ___ zweite Juni.",
+    "a": "der",
+    "o": [
+     "am",
+     "den",
+     "dem"
+    ]
+   }
+  ]
+ },
+ "A1.11.2": {
+  "b": {
+   "ru": "<p><b>Правило</b></p><p>После <b>für</b> (для, за) всегда <b>Akkusativ</b>. Меняется только мужской род: der → <b>den</b>, ein → <b>einen</b>, mein → <b>meinen</b>. Местоимения: mich, dich, ihn, sie, uns, euch, Sie. Вопрос — Für <b>wen</b>?</p><div class=\"tw\"><table><tr><th></th><th>für + Akkusativ</th></tr><tr><td>der</td><td><b>für den</b> Vater · für <b>einen</b> Freund · für <b>meinen</b> Sohn</td></tr><tr><td>die / das / Plural</td><td><b>für die</b> Mutter · für das Kind · für die Kinder</td></tr><tr><td>Pronomen</td><td><b>für mich</b> · dich · ihn · sie · es · uns · euch · sie / Sie</td></tr><tr><td>Frage</td><td>Für <b>wen</b>?</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>für → Akkusativ, всегда.</li><li>Мужской род: <b>für den / einen / meinen</b>.</li><li>die, das, множественное число — без изменений.</li><li>Для меня = <b>für mich</b> (не für mir).</li></ul><p><b>Примеры</b></p><ul><li>Das Geschenk ist für meinen Vater.<br><i>Подарок для моего папы.</i></li><li>Ich koche für die Kinder.<br><i>Я готовлю для детей.</i></li><li>Ist das für mich?<br><i>Это для меня?</i></li><li>Für wen ist der Kuchen?<br><i>Для кого пирог?</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ für <b>deinem</b> Bruder → ✓ für <b>deinen</b> Bruder</li><li>✗ für <b>mir</b> → ✓ für <b>mich</b></li><li>✗ für <b>dem</b> Kind → ✓ für <b>das</b> Kind</li><li>✗ Für <b>wem</b>? → ✓ Für <b>wen</b>?</li></ul>",
+   "de": "<p><b>Regel</b></p><p>Nach <b>für</b> steht immer der <b>Akkusativ</b>. Nur maskulin ändert sich: der → <b>den</b>, ein → einen, mein → meinen. Pronomen: mich, dich, ihn, sie, uns, euch, Sie. Frage: Für <b>wen</b>?</p><div class=\"tw\"><table><tr><th></th><th>für + Akkusativ</th></tr><tr><td>der</td><td><b>für den</b> Vater · für <b>einen</b> Freund · für <b>meinen</b> Sohn</td></tr><tr><td>die / das / Plural</td><td><b>für die</b> Mutter · für das Kind · für die Kinder</td></tr><tr><td>Pronomen</td><td><b>für mich</b> · dich · ihn · sie · es · uns · euch · sie / Sie</td></tr><tr><td>Frage</td><td>Für <b>wen</b>?</td></tr></table></div><p><b>Einfach gesagt</b></p><ul><li>für → Akkusativ.</li><li>Maskulin: <b>für den / einen / meinen</b>.</li><li>die, das, Plural bleiben.</li><li><b>für mich</b>, nicht für mir.</li></ul><p><b>Beispiele</b></p><ul><li>Das Geschenk ist für meinen Vater.</li><li>Ich koche für die Kinder.</li><li>Ist das für mich?</li><li>Für wen ist der Kuchen?</li></ul><p><b>Typischer Fehler</b></p><ul><li>✗ für <b>deinem</b> Bruder → ✓ für <b>deinen</b> Bruder</li><li>✗ für <b>mir</b> → ✓ für <b>mich</b></li><li>✗ für <b>dem</b> Kind → ✓ für <b>das</b> Kind</li><li>✗ Für <b>wem</b>? → ✓ Für <b>wen</b>?</li></ul>",
+   "en": "<p><b>Rule</b></p><p><b>für</b> (for) is always followed by the <b>accusative</b>. Only the masculine changes: der → <b>den</b>, ein → <b>einen</b>, mein → <b>meinen</b>. Pronouns: mich, dich, ihn, sie, uns, euch, Sie. The question is Für <b>wen</b>?</p><div class=\"tw\"><table><tr><th></th><th>für + Akkusativ</th></tr><tr><td>der</td><td><b>für den</b> Vater · für <b>einen</b> Freund · für <b>meinen</b> Sohn</td></tr><tr><td>die / das / Plural</td><td><b>für die</b> Mutter · für das Kind · für die Kinder</td></tr><tr><td>Pronomen</td><td><b>für mich</b> · dich · ihn · sie · es · uns · euch · sie / Sie</td></tr><tr><td>Frage</td><td>Für <b>wen</b>?</td></tr></table></div><p><b>Put simply</b></p><ul><li>für → accusative, always.</li><li>Masculine: <b>für den / einen / meinen</b>.</li><li>die, das, plural — no change.</li><li>For me = <b>für mich</b> (not für mir).</li></ul><p><b>Examples</b></p><ul><li>Das Geschenk ist für meinen Vater.<br><i>The present is for my father.</i></li><li>Ich koche für die Kinder.<br><i>I'm cooking for the children.</i></li><li>Ist das für mich?<br><i>Is that for me?</i></li><li>Für wen ist der Kuchen?<br><i>Who is the cake for?</i></li></ul><p><b>Common mistake</b></p><ul><li>✗ für <b>deinem</b> Bruder → ✓ für <b>deinen</b> Bruder</li><li>✗ für <b>mir</b> → ✓ für <b>mich</b></li><li>✗ für <b>dem</b> Kind → ✓ für <b>das</b> Kind</li><li>✗ Für <b>wem</b>? → ✓ Für <b>wen</b>?</li></ul>"
+  },
+  "ex": "für meinen Sohn · für dich",
+  "els": {
+   "für den": {
+    "ru": "Мужской род меняется: der → <b>für den</b>, ein → für <b>einen</b>, mein → für <b>meinen</b>.",
+    "de": "Maskulin ändert sich: der → <b>für den</b>, für einen, für meinen.",
+    "en": "Masculine changes: der → <b>für den</b>, für <b>einen</b>, für <b>meinen</b>."
+   },
+   "für die": {
+    "ru": "die / das / множественное число не меняются: <b>für die</b> Mutter, für das Kind, für die Kinder.",
+    "de": "die / das / Plural bleiben: <b>für die</b> Mutter, für das Kind.",
+    "en": "die / das / plural stay the same: <b>für die</b> Mutter, für das Kind, für die Kinder."
+   },
+   "für mich": {
+    "ru": "Местоимения в Akkusativ: <b>für mich</b>, für dich, für ihn, für sie, für uns, für euch, für Sie.",
+    "de": "Pronomen im Akkusativ: <b>für mich</b>, für dich, für ihn …",
+    "en": "Accusative pronouns: <b>für mich</b>, für dich, für ihn, für sie, für uns, für euch, für Sie."
+   },
+   "wen": {
+    "ru": "Вопрос «для кого?» → Für <b>wen</b>? (не wem).",
+    "de": "Frage: Für <b>wen</b>? (nicht wem).",
+    "en": "Question \"for whom?\" → Für <b>wen</b>? (not wem)."
+   }
+  },
+  "tasks": [
+   {
+    "id": "1",
+    "k": "pick",
+    "e": "für den",
+    "v": "für + den",
+    "tr": {
+     "ru": "Я готовлю для мужа.",
+     "en": "I'm cooking for my husband."
+    },
+    "t": "Ich koche für ___ Mann.",
+    "a": "meinen",
+    "o": [
+     "meinem",
+     "mein",
+     "meiner"
+    ]
+   },
+   {
+    "id": "2",
+    "k": "pick",
+    "e": "für den",
+    "v": "für + den",
+    "tr": {
+     "ru": "Цветы для учителя.",
+     "en": "The flowers are for the teacher."
+    },
+    "t": "Die Blumen sind für ___ Lehrer.",
+    "a": "den",
+    "o": [
+     "dem",
+     "der",
+     "des"
+    ]
+   },
+   {
+    "id": "3",
+    "k": "type",
+    "e": "für den",
+    "v": "für + einen",
+    "tr": {
+     "ru": "Я ищу подарок для друга.",
+     "en": "I'm looking for a present for a friend."
+    },
+    "t": "Ich suche ein Geschenk für ___ Freund. (ein)",
+    "a": "einen"
+   },
+   {
+    "id": "4",
+    "k": "error",
+    "e": "für den",
+    "v": "für + den",
+    "tr": {
+     "ru": "Письмо для твоего брата.",
+     "en": "The letter is for your brother."
+    },
+    "t": "Der Brief ist für deinem Bruder.",
+    "o": [
+     "deinem"
+    ],
+    "a": "deinen"
+   },
+   {
+    "id": "5",
+    "k": "pick",
+    "e": "für den",
+    "v": "für + den",
+    "tr": {
+     "ru": "Мы покупаем мяч для нашего сына.",
+     "en": "We're buying a ball for our son."
+    },
+    "t": "Wir kaufen einen Ball für ___ Sohn.",
+    "a": "unseren",
+    "o": [
+     "unserem",
+     "unser",
+     "unserer"
+    ]
+   },
+   {
+    "id": "6",
+    "k": "order",
+    "e": "für den",
+    "v": "für + den",
+    "tr": {
+     "ru": "Подарок — дедушка. — Подарок для дедушки.",
+     "en": "The present — Grandpa. — The present is for Grandpa."
+    },
+    "c": "das Geschenk — der Opa",
+    "a": "Das Geschenk ist für den Opa."
+   },
+   {
+    "id": "7",
+    "k": "type",
+    "e": "für den",
+    "v": "für + den",
+    "tr": {
+     "ru": "Мне нужна запись для моей собаки.",
+     "en": "I need an appointment for my dog."
+    },
+    "t": "Ich brauche einen Termin für ___ Hund. (mein)",
+    "a": "meinen"
+   },
+   {
+    "id": "8",
+    "k": "pick",
+    "e": "für den",
+    "v": "für + den",
+    "tr": {
+     "ru": "Комната для гостя.",
+     "en": "The room is for the guest."
+    },
+    "t": "Das Zimmer ist für ___ Gast.",
+    "a": "den",
+    "o": [
+     "dem",
+     "der",
+     "die"
+    ]
+   },
+   {
+    "id": "9",
+    "k": "error",
+    "e": "für den",
+    "v": "für + den",
+    "tr": {
+     "ru": "Вода для шефа?",
+     "en": "Is the water for the boss?"
+    },
+    "t": "Ist das Wasser für der Chef?",
+    "o": [
+     "der"
+    ],
+    "a": "den"
+   },
+   {
+    "id": "10",
+    "k": "type",
+    "e": "für den",
+    "v": "für + den",
+    "tr": {
+     "ru": "Мы собираем деньги для детского сада.",
+     "en": "We're collecting money for the nursery."
+    },
+    "t": "Wir sammeln Geld für ___ Kindergarten. (der)",
+    "a": "den"
+   },
+   {
+    "id": "11",
+    "k": "order",
+    "e": "für den",
+    "v": "für + einen",
+    "tr": {
+     "ru": "Столик — клиент — зарезервировать. — Я резервирую столик для клиента.",
+     "en": "A table — a customer — reserve. — I'm reserving a table for a customer."
+    },
+    "c": "ein Tisch — ein Kunde — reservieren",
+    "a": "Ich reserviere einen Tisch für einen Kunden."
+   },
+   {
+    "id": "12",
+    "k": "pick",
+    "e": "für den",
+    "v": "für + den",
+    "tr": {
+     "ru": "У меня есть фото для твоего папы.",
+     "en": "I have a photo for your father."
+    },
+    "t": "Ich habe ein Foto für ___ Vater.",
+    "a": "deinen",
+    "o": [
+     "deinem",
+     "dein",
+     "deiner"
+    ]
+   },
+   {
+    "id": "13",
+    "k": "pick",
+    "e": "für die",
+    "v": "für + die",
+    "tr": {
+     "ru": "Подарок для моей мамы.",
+     "en": "The present is for my mother."
+    },
+    "t": "Das Geschenk ist für ___ Mutter.",
+    "a": "meine",
+    "o": [
+     "meiner",
+     "meinen",
+     "meinem"
+    ]
+   },
+   {
+    "id": "14",
+    "k": "pick",
+    "e": "für die",
+    "v": "für + das",
+    "tr": {
+     "ru": "Я покупаю молоко для малыша.",
+     "en": "I'm buying milk for the baby."
+    },
+    "t": "Ich kaufe Milch für ___ Baby.",
+    "a": "das",
+    "o": [
+     "dem",
+     "den",
+     "der"
+    ]
+   },
+   {
+    "id": "15",
+    "k": "type",
+    "e": "für die",
+    "v": "für + die",
+    "tr": {
+     "ru": "Торт для вечеринки.",
+     "en": "The cake is for the party."
+    },
+    "t": "Die Torte ist für ___ Party. (die)",
+    "a": "die"
+   },
+   {
+    "id": "16",
+    "k": "error",
+    "e": "für die",
+    "v": "für + die",
+    "tr": {
+     "ru": "Я покупаю книги для дочери.",
+     "en": "I'm buying books for my daughter."
+    },
+    "t": "Ich kaufe Bücher für meiner Tochter.",
+    "o": [
+     "meiner"
+    ],
+    "a": "meine"
+   },
+   {
+    "id": "17",
+    "k": "pick",
+    "e": "für die",
+    "v": "für + Plural",
+    "tr": {
+     "ru": "Сладости для детей.",
+     "en": "The sweets are for the children."
+    },
+    "t": "Die Süßigkeiten sind für ___ Kinder.",
+    "a": "die",
+    "o": [
+     "den",
+     "der",
+     "dem"
+    ]
+   },
+   {
+    "id": "18",
+    "k": "order",
+    "e": "für die",
+    "v": "für + die",
+    "tr": {
+     "ru": "Пирог — бабушка — испечь. — Я пеку пирог для бабушки.",
+     "en": "A cake — Grandma — bake. — I'm baking a cake for Grandma."
+    },
+    "c": "ein Kuchen — die Oma — backen",
+    "a": "Ich backe einen Kuchen für die Oma."
+   },
+   {
+    "id": "19",
+    "k": "type",
+    "e": "für die",
+    "v": "für + die",
+    "tr": {
+     "ru": "Мы планируем отпуск для нашей семьи.",
+     "en": "We're planning the holiday for our family."
+    },
+    "t": "Wir planen den Urlaub für ___ Familie. (unser)",
+    "a": "unsere"
+   },
+   {
+    "id": "20",
+    "k": "error",
+    "e": "für die",
+    "v": "für + das",
+    "tr": {
+     "ru": "Игрушка для ребёнка.",
+     "en": "The toy is for the child."
+    },
+    "t": "Das Spielzeug ist für dem Kind.",
+    "o": [
+     "dem"
+    ],
+    "a": "das"
+   },
+   {
+    "id": "21",
+    "k": "pick",
+    "e": "für die",
+    "v": "für + die",
+    "tr": {
+     "ru": "Спасибо за приглашение!",
+     "en": "Thanks for the invitation!"
+    },
+    "t": "Danke für ___ Einladung!",
+    "a": "die",
+    "o": [
+     "der",
+     "den",
+     "dem"
+    ]
+   },
+   {
+    "id": "22",
+    "k": "type",
+    "e": "für die",
+    "v": "für + Plural",
+    "tr": {
+     "ru": "Я готовлю для гостей.",
+     "en": "I'm cooking for the guests."
+    },
+    "t": "Ich koche für ___ Gäste. (die)",
+    "a": "die"
+   },
+   {
+    "id": "23",
+    "k": "order",
+    "e": "für die",
+    "v": "für + Plural",
+    "tr": {
+     "ru": "Билеты — дети. — Билеты для детей.",
+     "en": "The tickets — the children. — The tickets are for the children."
+    },
+    "c": "die Fahrkarten — die Kinder",
+    "a": "Die Fahrkarten sind für die Kinder."
+   },
+   {
+    "id": "24",
+    "k": "pick",
+    "e": "für die",
+    "v": "für + das",
+    "tr": {
+     "ru": "У тебя есть время для игры?",
+     "en": "Have you got time for the game?"
+    },
+    "t": "Hast du Zeit für ___ Spiel?",
+    "a": "das",
+    "o": [
+     "dem",
+     "den",
+     "der"
+    ]
+   },
+   {
+    "id": "25",
+    "k": "pick",
+    "e": "für mich",
+    "v": "für + mich",
+    "tr": {
+     "ru": "Посылка для меня?",
+     "en": "Is the parcel for me?"
+    },
+    "t": "Ist das Paket für ___?",
+    "a": "mich",
+    "o": [
+     "mir",
+     "ich",
+     "mein"
+    ]
+   },
+   {
+    "id": "26",
+    "k": "pick",
+    "e": "für mich",
+    "v": "für + dich",
+    "tr": {
+     "ru": "У меня есть подарок для тебя.",
+     "en": "I have a present for you."
+    },
+    "t": "Ich habe ein Geschenk für ___.",
+    "a": "dich",
+    "o": [
+     "dir",
+     "du",
+     "dein"
+    ]
+   },
+   {
+    "id": "27",
+    "k": "type",
+    "e": "für mich",
+    "v": "für + ihn",
+    "tr": {
+     "ru": "У Тома день рождения. Я покупаю что-то для него.",
+     "en": "It's Tom's birthday. I'm buying something for him."
+    },
+    "t": "Tom hat Geburtstag. Ich kaufe etwas für ___. (er)",
+    "a": "ihn"
+   },
+   {
+    "id": "28",
+    "k": "error",
+    "e": "für mich",
+    "v": "für + uns",
+    "tr": {
+     "ru": "Ты сегодня готовишь для нас?",
+     "en": "Are you cooking for us today?"
+    },
+    "t": "Kochst du heute für wir?",
+    "o": [
+     "wir"
+    ],
+    "a": "uns"
+   },
+   {
+    "id": "29",
+    "k": "pick",
+    "e": "für mich",
+    "v": "für + sie",
+    "tr": {
+     "ru": "Анна болеет. Я хожу за покупками для неё.",
+     "en": "Anna is ill. I go shopping for her."
+    },
+    "t": "Anna ist krank. Ich gehe für ___ einkaufen.",
+    "a": "sie",
+    "o": [
+     "ihr",
+     "ihm",
+     "ihn"
+    ]
+   },
+   {
+    "id": "30",
+    "k": "type",
+    "e": "für mich",
+    "v": "für + euch",
+    "tr": {
+     "ru": "Дети, пицца для вас!",
+     "en": "Kids, the pizza is for you!"
+    },
+    "t": "Kinder, die Pizza ist für ___! (ihr)",
+    "a": "euch"
+   },
+   {
+    "id": "31",
+    "k": "order",
+    "e": "für mich",
+    "v": "für + Sie",
+    "tr": {
+     "ru": "Письмо — вы, госпожа Ланг. — Вот письмо для вас.",
+     "en": "A letter — you, Mrs Lang. — Here's a letter for you."
+    },
+    "c": "ein Brief — Sie, Frau Lang",
+    "a": "Hier ist ein Brief für Sie."
+   },
+   {
+    "id": "32",
+    "k": "error",
+    "e": "für mich",
+    "v": "für + mich",
+    "tr": {
+     "ru": "У тебя сегодня есть время для меня?",
+     "en": "Do you have time for me today?"
+    },
+    "t": "Hast du heute Zeit für mir?",
+    "o": [
+     "mir"
+    ],
+    "a": "mich"
+   },
+   {
+    "id": "33",
+    "k": "pick",
+    "e": "für mich",
+    "v": "für + ihn",
+    "tr": {
+     "ru": "Кофе для господина Брауна. Кофе для него.",
+     "en": "The coffee is for Mr Braun. The coffee is for him."
+    },
+    "t": "Der Kaffee ist für Herrn Braun. Der Kaffee ist für ___.",
+    "a": "ihn",
+    "o": [
+     "ihm",
+     "er",
+     "sein"
+    ]
+   },
+   {
+    "id": "34",
+    "k": "type",
+    "e": "für mich",
+    "v": "für + uns",
+    "tr": {
+     "ru": "Наш сосед работает на нас.",
+     "en": "Our neighbour works for us."
+    },
+    "t": "Unser Nachbar arbeitet für ___. (wir)",
+    "a": "uns"
+   },
+   {
+    "id": "35",
+    "k": "pick",
+    "e": "für mich",
+    "v": "für + Sie",
+    "tr": {
+     "ru": "Доктор, это для вас.",
+     "en": "Doctor, this is for you."
+    },
+    "t": "Herr Doktor, das ist für ___.",
+    "a": "Sie",
+    "o": [
+     "Ihnen",
+     "Ihr",
+     "sie"
+    ]
+   },
+   {
+    "id": "36",
+    "k": "order",
+    "e": "für mich",
+    "v": "für + mich",
+    "tr": {
+     "ru": "Чай — я — пожалуйста. — Чай для меня, пожалуйста.",
+     "en": "Tea — me — please. — A tea for me, please."
+    },
+    "c": "Tee — ich — bitte",
+    "a": "Einen Tee für mich, bitte."
+   },
+   {
+    "id": "37",
+    "k": "type",
+    "e": "für mich",
+    "v": "für + dich",
+    "tr": {
+     "ru": "Я делаю это только для тебя.",
+     "en": "I'm only doing this for you."
+    },
+    "t": "Ich mache das nur für ___. (du)",
+    "a": "dich"
+   },
+   {
+    "id": "38",
+    "k": "pick",
+    "e": "wen",
+    "v": "Für wen?",
+    "tr": {
+     "ru": "Для кого подарок?",
+     "en": "Who is the present for?"
+    },
+    "t": "Für ___ ist das Geschenk?",
+    "a": "wen",
+    "o": [
+     "wem",
+     "wer",
+     "wessen"
+    ]
+   },
+   {
+    "id": "39",
+    "k": "type",
+    "e": "wen",
+    "v": "Für wen?",
+    "tr": {
+     "ru": "Для кого ты сегодня готовишь? — Для друзей.",
+     "en": "Who are you cooking for today? — For my friends."
+    },
+    "t": "Für ___ kochst du heute? — Für meine Freunde.",
+    "a": "wen"
+   },
+   {
+    "id": "40",
+    "k": "error",
+    "e": "wen",
+    "v": "Für wen?",
+    "tr": {
+     "ru": "Для кого цветы?",
+     "en": "Who are the flowers for?"
+    },
+    "t": "Für wem sind die Blumen?",
+    "o": [
+     "wem"
+    ],
+    "a": "wen"
+   },
+   {
+    "id": "41",
+    "k": "pick",
+    "e": "wen",
+    "v": "Für wen?",
+    "tr": {
+     "ru": "На кого вы работаете?",
+     "en": "Who do you work for?"
+    },
+    "t": "___ wen arbeiten Sie?",
+    "a": "Für",
+    "o": [
+     "Mit",
+     "Bei",
+     "Zu"
+    ]
+   },
+   {
+    "id": "42",
+    "k": "order",
+    "e": "wen",
+    "v": "Für wen?",
+    "tr": {
+     "ru": "Билеты — кто? — Для кого билеты?",
+     "en": "The tickets — who? — Who are the tickets for?"
+    },
+    "c": "die Karten — wer?",
+    "a": "Für wen sind die Karten?"
+   },
+   {
+    "id": "43",
+    "k": "type",
+    "e": "wen",
+    "v": "Für wen?",
+    "tr": {
+     "ru": "Для кого пирог? — Для тебя!",
+     "en": "Who's the cake for? — For you!"
+    },
+    "t": "Für ___ ist der Kuchen? — Für dich! (wer)",
+    "a": "wen"
+   },
+   {
+    "id": "44",
+    "k": "pick",
+    "e": "wen",
+    "v": "Für wen?",
+    "tr": {
+     "ru": "Для кого письмо? — Для шефа.",
+     "en": "Who's the letter for? — For the boss."
+    },
+    "t": "Für wen ist der Brief? — Für ___ Chef.",
+    "a": "den",
+    "o": [
+     "dem",
+     "der",
+     "wen"
+    ]
+   },
+   {
+    "id": "45",
+    "k": "error",
+    "e": "wen",
+    "v": "Für wen?",
+    "tr": {
+     "ru": "Для кого чай?",
+     "en": "Who is the tea for?"
+    },
+    "t": "Für wer ist der Tee?",
+    "o": [
+     "wer"
+    ],
+    "a": "wen"
+   },
+   {
+    "id": "46",
+    "k": "order",
+    "e": "wen",
+    "v": "Für wen?",
+    "tr": {
+     "ru": "Покупать — ты — кто — шоколад? — Для кого ты покупаешь шоколад?",
+     "en": "Buy — you — who — the chocolate? — Who are you buying the chocolate for?"
+    },
+    "c": "kaufen — du — wer — die Schokolade?",
+    "a": "Für wen kaufst du die Schokolade?"
+   },
+   {
+    "id": "47",
+    "k": "pick",
+    "e": "wen",
+    "v": "Für wen?",
+    "tr": {
+     "ru": "Для кого зарезервировано место?",
+     "en": "Who is the seat reserved for?"
+    },
+    "t": "Für ___ ist der Platz reserviert?",
+    "a": "wen",
+    "o": [
+     "wem",
+     "wer",
+     "was"
+    ]
+   },
+   {
+    "id": "48",
+    "k": "type",
+    "e": "wen",
+    "v": "Für wen?",
+    "tr": {
+     "ru": "Для кого ты это делаешь? — Для сына.",
+     "en": "Who are you doing that for? — For my son."
+    },
+    "t": "Für ___ machst du das? — Für meinen Sohn.",
+    "a": "wen"
+   },
+   {
+    "id": "49",
+    "k": "pick",
+    "e": "für den",
+    "v": "für + keinen",
+    "tr": {
+     "ru": "У меня сегодня нет времени на кофе.",
+     "en": "I don't have time for a coffee today."
+    },
+    "t": "Ich habe heute keine Zeit für ___ Kaffee.",
+    "a": "einen",
+    "o": [
+     "einem",
+     "ein",
+     "einer"
+    ]
+   },
+   {
+    "id": "50",
+    "k": "pick",
+    "e": "für mich",
+    "v": "für + euch",
+    "tr": {
+     "ru": "Места для вас, Анна и Бен.",
+     "en": "The seats are for you, Anna and Ben."
+    },
+    "t": "Die Plätze sind für ___, Anna und Ben.",
+    "a": "euch",
+    "o": [
+     "ihr",
+     "eure",
+     "euer"
+    ]
+   }
+  ]
+ },
  "A1.12.0": {
   "b": {
    "ru": "<p><b>Правило</b></p><p>Прилагательное <b>после глагола</b> (ist, sind, finden, aussehen) не меняется: Der Mantel ist blau. Прилагательное <b>перед существительным</b> после der / die / das получает окончание: <b>-e</b> в единственном числе (der/die/das, а также die/das в Akkusativ), <b>-en</b> после <b>den</b> (Akkusativ мужского рода) и во множественном числе.</p><div class=\"tw\"><table><tr><th>Где</th><th>Пример</th></tr><tr><td>sein / finden + Adj.</td><td>Der Mantel <b>ist blau</b>. (без окончания / ohne Endung / no ending)</td></tr><tr><td>der / die / das + Adj.</td><td><b>der</b> blau<b>e</b> Mantel · <b>die</b> rot<b>e</b> Jacke · <b>das</b> grün<b>e</b> Kleid</td></tr><tr><td>den + Adj. (Akk)</td><td>Ich kaufe <b>den</b> blau<b>en</b> Mantel.</td></tr><tr><td>Plural die + Adj.</td><td><b>die</b> schwarz<b>en</b> Schuhe</td></tr></table></div><p><b>Проще говоря</b></p><ul><li>После ist / sind / finden → без окончания: Die Jacke <b>ist</b> rot.</li><li>der / die / das + прилагательное → <b>-e</b>: die rot<b>e</b> Jacke.</li><li><b>den</b> или множественное число → <b>-en</b>: den rot<b>en</b> Rock, die rot<b>en</b> Schuhe.</li><li>Подсказка: если артикль den или речь о многих — почти всегда -en.</li></ul><p><b>Примеры</b></p><ul><li>Der Mantel ist blau.<br><i>Пальто синее.</i></li><li>Der blaue Mantel kostet 90 Euro.<br><i>Синее пальто стоит 90 евро.</i></li><li>Ich kaufe den blauen Mantel.<br><i>Я покупаю синее пальто.</i></li><li>Die schwarzen Schuhe sind bequem.<br><i>Чёрные туфли удобные.</i></li></ul><p><b>Частая ошибка</b></p><ul><li>✗ Die Schuhe sind <b>bequeme</b> → ✓ sind <b>bequem</b></li><li>✗ der <b>schwarzen</b> Pullover (кто?) → ✓ der <b>schwarze</b> Pullover</li><li>✗ den <b>grüne</b> Schal → ✓ den <b>grünen</b> Schal</li><li>✗ die <b>neue</b> Schuhe → ✓ die <b>neuen</b> Schuhe</li></ul>",
@@ -2945,10 +7555,10 @@
     "e": "geht",
     "v": "Wie geht es …?",
     "tr": {
-     "ru": "Как дела у твоей мамы?",
-     "en": "How is your mother?"
+     "ru": "Как дела у твоей бабушки?",
+     "en": "How is your grandma?"
     },
-    "t": "Wie geht es ___ Mutter?",
+    "t": "Wie geht es ___ Oma?",
     "a": "deiner",
     "o": [
      "deine",
