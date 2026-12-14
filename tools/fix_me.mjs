@@ -8,7 +8,11 @@ initializeApp({ credential: cert(JSON.parse(process.env.FIREBASE_SA)) });
 const db = getFirestore();
 const NICK = 'laserbik';
 const nk = await db.collection('nicks').doc(NICK).get();
-if (!nk.exists) { console.log('nick not found:', NICK); process.exit(1); }
+if (!nk.exists) {
+  const all = await db.collection('nicks').get();
+  console.log('nick not found:', NICK, '— nicks:', all.docs.map((x) => x.data().nick).join(', '));
+  process.exit(1);
+}
 const key = nk.data().key;
 const ref = db.collection('wk').doc(key);
 const snap = await ref.get();
