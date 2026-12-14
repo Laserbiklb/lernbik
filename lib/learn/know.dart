@@ -200,9 +200,9 @@ class _KnowScreenState extends State<KnowScreen> {
           const SizedBox(height: 8),
           Text(
             l(
-              '${known.length} Wörter kennst du schon: sie gelten als „kann ich“ und kommen in einer Woche zur Wiederholung.',
-              'Слов, которые вы уже знаете: ${known.length}. Они отмечены как «знаю» и придут на повторение через неделю.',
-              'You already know ${known.length} words: they count as "known" and come back for review in a week.',
+              '${known.length} Wörter kennst du schon: sie gelten als „sicher“ und kommen in drei Wochen zur Wiederholung.',
+              'Слов, которые вы уже знаете: ${known.length}. Они отмечены как «закреплено» и придут на повторение через 3 недели.',
+              'You already know ${known.length} words: they count as "solid" and come back for review in three weeks.',
             ),
             style: L.t(15),
           ),

@@ -479,12 +479,14 @@ class Progress extends ChangeNotifier {
 
   /// "I know these already": words answered right in the quick check count as known (box 2) and
   /// come back for review in a week. No XP — it is a check, not learning.
+  /// Words passed in the quick check count as fully learned (top level) and come back in 3 weeks.
   void markKnown(Iterable<Word> ws) {
-    final due = DateTime.now().add(const Duration(days: 7)).millisecondsSinceEpoch;
+    final top = iv.length - 1;
+    final due = DateTime.now().add(iv[top]).millisecondsSinceEpoch;
     var n = 0;
     for (final w in ws) {
-      if (prog[w.k] != null) continue;
-      prog[w.k] = Box(2, due);
+      if ((prog[w.k]?.b ?? -1) >= top) continue;
+      prog[w.k] = Box(top, due);
       n++;
     }
     if (n > 0) save();
