@@ -9,12 +9,18 @@ const db = getFirestore();
 const NICK = 'laserbik';
 const users = await db.collection('users').get();
 const hits = users.docs.filter((u) => String(u.data().nick ?? '').toLowerCase().includes('laser'));
-if (hits.length !== 1) {
-  console.log('users found:', hits.length, '— all user nicks:', users.docs.map((u) => u.data().nick).join(', '));
-  process.exit(1);
+if (!hits.length) { console.log('no user'); process.exit(1); }
+// Two accounts with this name: take the one learnt on most recently.
+let best = null;
+for (const u of hits) {
+  const w = await db.collection('wk').doc(u.id).get();
+  const t = w.data()?.ts ?? 0;
+  const pr = w.data()?.json ? Object.keys(JSON.parse(w.data().json).prog ?? {}).length : 0;
+  console.log(`account: group ${u.data().gid ? 'yes' : 'no'}, last sync ${t ? new Date(t).toISOString() : '-'}, words ${pr}`);
+  if (!best || t > best.t) best = { u, t };
 }
-const key = hits[0].id;
-const nk = { data: () => ({ nick: hits[0].data().nick }) };
+const key = best.u.id;
+const nk = { data: () => ({ nick: best.u.data().nick }) };
 const ref = db.collection('wk').doc(key);
 const snap = await ref.get();
 const d = snap.data() ?? {};
