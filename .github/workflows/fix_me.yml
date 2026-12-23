@@ -1,0 +1,20 @@
+# One-time fix, removed after use.
+name: Fix me
+on:
+  push:
+    paths: [".github/workflows/fix_me.yml", "tools/fix_me.mjs"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install --prefix tools --no-audit --no-fund
+      - run: node tools/fix_me.mjs
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
