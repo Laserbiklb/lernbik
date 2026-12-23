@@ -18,7 +18,7 @@ T|kein|ein → kein|Er hat ___ Fahrrad. (kein)|kein||У него нет вело
 P|kein|ein → kein|In der Wohnung ist ___ Bad.|kein|keine;keinen;nicht|В квартире нет ванной.|There's no bathroom in the flat.
 E|kein|ein → kein|Das ist keine Zimmer, das ist eine Küche.|keine|kein|Это не комната, это кухня.|That's not a room, it's a kitchen.
 O|kein|ein → kein|ich — ein Handy — haben — nicht|Ich habe kein Handy.||Я — телефон — иметь — нет. — У меня нет мобильного.|I — a mobile — have — not. — I don't have a mobile.
-P|kein|ein → kein|Das ist ___ Wein, das ist Saft.|kein|keine;keinen;nicht|Это не вино, это сок.|That's not wine, it's juice.
+P|kein|ein → kein|Das ist ___ Wein.|kein|keine;keinen;nicht|Это не вино.|That's not wine.
 T|kein|ein → kein|Heute habe ich ___ Geld. (kein)|kein||Сегодня у меня нет денег.|I don't have any money today.
 P|keine|eine → keine|Ich habe ___ Zeit.|keine|kein;keinen;nicht|У меня нет времени.|I don't have time.
 P|keine|Plural → keine|Wir haben ___ Kinder.|keine|kein;keinen;nicht|У нас нет детей.|We don't have any children.
@@ -30,14 +30,14 @@ T|keine|Plural → keine|Hier gibt es ___ Geschäfte. (kein)|keine||Здесь �
 E|keine|Plural → keine|Ich habe keinen Fragen.|keinen|keine|У меня нет вопросов.|I don't have any questions.
 O|keine|eine → keine|die Wohnung — eine Küche — haben — nicht|Die Wohnung hat keine Küche.||Квартира — кухня — иметь — нет. — В квартире нет кухни.|The flat — a kitchen — have — not. — The flat doesn't have a kitchen.
 P|keine|eine → keine|Ich habe heute ___ Lust.|keine|kein;keinen;nicht|Сегодня у меня нет желания.|I don't feel like it today.
-T|keine|eine → keine|Das ist ___ gute Idee. (kein)|keine||Это не очень хорошая идея.|That's not a good idea.
+T|keine|eine → keine|Das ist ___ gute Idee. (kein)|keine||Это не лучшая идея.|That's not a good idea.
 P|keine|Plural → keine|Sie isst ___ Tomaten.|keine|kein;keinen;nicht|Она не ест помидоры.|She doesn't eat tomatoes.
 P|keinen|einen → keinen|Ich habe ___ Balkon.|keinen|kein;keine;nicht|У меня нет балкона.|I don't have a balcony.
 P|keinen|einen → keinen|Er hat ___ Hunger.|keinen|kein;keine;nicht|Он не голоден.|He isn't hungry.
 T|keinen|einen → keinen|Wir haben ___ Garten. (kein)|keinen||У нас нет сада.|We don't have a garden.
 E|keinen|einen → keinen|Ich trinke kein Kaffee.|kein|keinen|Я не пью кофе.|I don't drink coffee.
 O|keinen|einen → keinen|ich — einen Fernseher — haben — nicht|Ich habe keinen Fernseher.||Я — телевизор — иметь — нет. — У меня нет телевизора.|I — a TV — have — not. — I don't have a TV.
-P|keinen|einen → keinen|Die Wohnung hat ___ Aufzug.|keinen|kein;keine;nicht|В доме нет лифта.|The building doesn't have a lift.
+P|keinen|einen → keinen|Das Haus hat ___ Aufzug.|keinen|kein;keine;nicht|В доме нет лифта.|The building doesn't have a lift.
 T|keinen|einen → keinen|Ich brauche ___ Stuhl. (kein)|keinen||Мне не нужен стул.|I don't need a chair.
 E|keinen|einen → keinen|Sie hat keine Bruder.|keine|keinen|У неё нет брата.|She doesn't have a brother.
 O|keinen|einen → keinen|er — einen Termin — haben — nicht|Er hat keinen Termin.||Он — запись — иметь — нет. — У него нет записи.|He — an appointment — have — not. — He doesn't have an appointment.
@@ -47,13 +47,13 @@ P|keinen|einen → keinen|Es gibt hier ___ Parkplatz.|keinen|kein;keine;nicht|З
 P|nicht/kein|nicht|Ich komme heute ___.|nicht|kein;keine;keinen|Сегодня я не приду.|I'm not coming today.
 P|nicht/kein|nicht + Adjektiv|Die Wohnung ist ___ groß.|nicht|kein;keine;keinen|Квартира небольшая.|The flat isn't big.
 T|nicht/kein|kein + Nomen|Mein Bruder hat ___ Auto.|kein||У моего брата нет машины.|My brother doesn't have a car.
-E|nicht/kein|nicht + Verb|Ich arbeite kein am Montag.|kein|nicht|Я не работаю в понедельник.|I don't work on Monday.
+E|nicht/kein|nicht + Verb|Am Montag arbeite ich kein.|kein|nicht|В понедельник я не работаю.|I don't work on Mondays.
 O|nicht/kein|nicht + der|das — der Bus — nach Hamburg — sein — nicht|Das ist nicht der Bus nach Hamburg.||Это — автобус — в Гамбург — быть — не. — Это не тот автобус, что в Гамбург.|That — the bus — to Hamburg — be — not. — That's not the bus to Hamburg.
 P|nicht/kein|nicht + Name|Das ist ___ Anna, das ist Lisa.|nicht|kein;keine;keinen|Это не Анна, это Лиза.|That's not Anna, it's Lisa.
 T|nicht/kein|nicht + Adjektiv|Der Kaffee ist ___ heiß.|nicht||Кофе не горячий.|The coffee isn't hot.
 E|nicht/kein|kein + Nomen|Ich habe nicht Geschwister.|nicht|keine|У меня нет братьев и сестёр.|I don't have any brothers or sisters.
 P|nicht/kein|nicht + mein|Das ist ___ mein Handy.|nicht|kein;keine;keinen|Это не мой телефон.|That's not my phone.
-O|nicht/kein|nicht + Verb|er — heute — arbeiten — nicht|Er arbeitet heute nicht.||Он — сегодня — работать — не. — Он сегодня не работает.|He — today — work — not. — He isn't working today.
+O|nicht/kein|nicht + Verb|er — heute — arbeiten — nicht|Er arbeitet heute nicht.|Heute arbeitet er nicht.|Он — сегодня — работать — не. — Он сегодня не работает.|He — today — work — not. — He isn't working today.
 P|nicht/kein|kein + Nomen|Im Kühlschrank ist ___ Butter.|keine|nicht;kein;keinen|В холодильнике нет масла.|There's no butter in the fridge.
 T|nicht/kein|nicht + Verb|Ich verstehe das ___.|nicht||Я этого не понимаю.|I don't understand that.
 E|nicht/kein|nicht + Adjektiv|Das Zimmer ist kein hell.|kein|nicht|Комната не светлая.|The room isn't bright.

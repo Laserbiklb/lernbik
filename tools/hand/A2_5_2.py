@@ -13,7 +13,7 @@ T = """
 P|mir|helfen + Dat|Kannst du ___ helfen?|mir|mich;ich;mein|Можешь мне помочь?|Can you help me?
 P|mir|gefallen + Dat|Das Kleid gefällt ___ sehr.|mir|mich;ich;meiner|Платье мне очень нравится.|I really like the dress.
 T|mir|geben + Dat|Gib ___ bitte das Salz! (ich)|mir||Дай мне, пожалуйста, соль!|Pass me the salt, please!
-E|mir|danken|Danke, dass du mich geholfen hast.|mich|mir|Спасибо, что помог мне.|Thanks for helping me.
+E|mir|helfen|Danke, dass du mich geholfen hast.|mich|mir|Спасибо, что помог мне.|Thanks for helping me.
 P|mir|schmecken + Dat|Der Kuchen schmeckt ___ nicht.|mir|mich;ich;mein|Мне не нравится пирог.|I don't like the cake.
 T|mir|zeigen + Dat|Zeig ___ bitte den Weg! (ich)|mir||Покажи мне, пожалуйста, дорогу!|Show me the way, please!
 P|mir|gehören + Dat|Das Fahrrad gehört ___.|mir|mich;ich;mein|Велосипед мой.|The bike is mine.
@@ -30,7 +30,7 @@ E|dir|antworten|Ich antworte dich morgen.|dich|dir|Я отвечу тебе за
 P|dir|passen + Dat|Passt ___ der Termin am Montag?|dir|dich;du;dein|Тебе подходит встреча в понедельник?|Does Monday's appointment suit you?
 P|ihm|helfen + Dat|Mein Bruder hat Probleme. Ich helfe ___.|ihm|ihn;er;sein|У брата проблемы. Я ему помогаю.|My brother has problems. I'm helping him.
 P|ihm|gehören + Dat|Das Auto gehört ___ (Herr Weber).|ihm|ihn;er;ihr|Машина принадлежит ему (господину Веберу).|The car belongs to him (Mr Weber).
-T|ihm|schenken + Dat|Was schenkst du ___? (dein Vater)|ihm||Что ты подаришь ему (папе)?|What are you giving him (your father)?
+T|ihm|schenken + Dat|Was schenkst du ___? (dein Vater)|ihm|deinem Vater|Что ты подаришь ему (папе)?|What are you giving him (your father)?
 E|ihm|gratulieren|Tom hat Geburtstag. Ich gratuliere ihn.|ihn|ihm|У Тома день рождения. Я его поздравляю.|It's Tom's birthday. I'm congratulating him.
 P|ihm|schmecken + Dat|Das Baby isst nicht. Der Brei schmeckt ___ nicht.|ihm|ihn;es;sein|Малыш не ест. Ему не нравится каша.|The baby isn't eating. It doesn't like the porridge.
 T|ihm|antworten + Dat|Hast du ___ schon geantwortet? (er)|ihm||Ты ему уже ответил?|Have you replied to him yet?
@@ -39,19 +39,19 @@ E|ihm|danken|Er hat mir geholfen. Ich danke ihn.|ihn|ihm|Он мне помог.
 P|ihm|zeigen + Dat|Der Kunde sucht den Ausgang. Zeig ___ den Weg!|ihm|ihn;er;ihr|Клиент ищет выход. Покажи ему дорогу!|The customer is looking for the exit. Show him the way!
 P|ihr|helfen + Dat|Meine Oma ist alt. Ich helfe ___.|ihr|sie;ihm;ihre|Моя бабушка старенькая. Я ей помогаю.|My grandma is old. I help her.
 P|ihr|gefallen + Dat|Das Geschenk gefällt ___ (meiner Frau).|ihr|sie;ihm;ihre|Подарок ей (жене) нравится.|She (my wife) likes the present.
-T|ihr|schreiben + Dat|Ich schreibe ___ eine E-Mail. (meine Kollegin)|ihr||Я пишу ей письмо (коллеге).|I'm writing her (my colleague) an email.
+T|ihr|schreiben + Dat|Ich schreibe ___ eine E-Mail. (meine Kollegin)|ihr|meiner Kollegin|Я пишу ей письмо (коллеге).|I'm writing her (my colleague) an email.
 E|ihr|gratulieren|Anna hat heute Geburtstag. Wir gratulieren sie.|sie|ihr|У Анны сегодня день рождения. Мы её поздравляем.|It's Anna's birthday today. We're congratulating her.
 P|ihr|gehören + Dat|Die Tasche gehört ___ (der Lehrerin).|ihr|sie;ihm;ihre|Сумка принадлежит ей (учительнице).|The bag belongs to her (the teacher).
-T|ihr|Wie geht es …?|Wie geht es ___? (deine Mutter)|ihr||Как у неё (у мамы) дела?|How is she (your mother)?
+T|ihr|Wie geht es …?|Wie geht es ___? (deine Mutter)|ihr|deiner Mutter|Как у неё (у мамы) дела?|How is she (your mother)?
 P|ihr|antworten + Dat|Die Kundin hat gefragt. Hast du ___ geantwortet?|ihr|sie;ihm;ihre|Клиентка спросила. Ты ей ответил?|The customer asked. Did you answer her?
 E|ihr|danken|Sie hat mir die Stadt gezeigt. Ich danke sie sehr.|sie|ihr|Она показала мне город. Я ей очень благодарен.|She showed me the town. I'm very grateful to her.
 P|uns|helfen + Dat|Kannst du ___ beim Umzug helfen?|uns|wir;unser;unsere|Можешь помочь нам с переездом?|Can you help us with the move?
 P|uns|gefallen + Dat|Die Stadt gefällt ___ sehr.|uns|wir;unser;unsere|Город нам очень нравится.|We really like the town.
 T|uns|Wie geht es …?|Wie geht es euch? — ___ geht es gut. (wir)|Uns||Как у вас дела? — У нас всё хорошо.|How are you? — We're fine.
 E|uns|zeigen|Zeig wir bitte die Fotos!|wir|uns|Покажи нам, пожалуйста, фото!|Show us the photos, please!
-P|uns|danken|Wir danken ___ für die Einladung. (ihr)|euch|ihr;eure;euer|Благодарим вас за приглашение.|We thank you for the invitation.
+P|uns|danken|Liebe Freunde, wir danken ___ für die Einladung.|euch|uns;eure;euer|Дорогие друзья, благодарим вас за приглашение.|Dear friends, we thank you for the invitation.
 T|uns|bringen + Dat|Bringt ihr ___ etwas mit? (wir)|uns||Принесёте нам что-нибудь?|Will you bring us something?
-P|uns|schmecken + Dat|Schmeckt ___ das Essen, Kinder?|euch|ihr;eure;euer|Вам нравится еда, дети?|Do you like the food, children?
+P|uns|schmecken + Dat|Schmeckt ___ das Essen, Kinder?|euch|dich;eure;euer|Вам нравится еда, дети?|Do you like the food, children?
 E|uns|gehören|Der Garten gehört wir nicht, er ist nur gemietet.|wir|uns|Сад не наш, он арендованный.|The garden doesn't belong to us, it's only rented.
 P|Ihnen|helfen + Dat|Kann ich ___ helfen? (Sie)|Ihnen|Sie;Ihr;Ihre|Могу я вам помочь?|Can I help you?
 P|Ihnen|Wie geht es …?|Wie geht es ___, Frau Klein?|Ihnen|Sie;Ihr;Ihre|Как у вас дела, госпожа Кляйн?|How are you, Ms Klein?

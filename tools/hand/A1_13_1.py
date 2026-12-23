@@ -39,7 +39,7 @@ T|durch|durch + Akk|Er kommt durch ___ Tür. (die)|die||Он входит чер
 E|durch|durch + Akk|Wir fahren durch dem Tunnel.|dem|den|Мы едем через туннель.|We drive through the tunnel.
 P|durch|durch + Akk|Die Katze springt durch ___ Fenster.|das|dem;den;der|Кошка прыгает через окно.|The cat jumps through the window.
 O|durch|durch + Akk|Weg — der Wald — von einer Seite zur anderen|Wir gehen durch den Wald.||Путь — лес — с одной стороны на другую. — Мы идём через лес.|The way — the forest — from one side to the other. — We walk through the forest.
-P|durch|durch|Der Fluss fließt ___ die Stadt.|durch|um;für;ohne|Река течёт через город.|The river flows through the town.
+P|durch|durch|Der Fluss fließt ___ die Stadt.|durch|mit;für;ohne|Река течёт через город.|The river flows through the town.
 T|durch|durch + Akk|Ich gehe schnell durch ___ Regen. (der)|den||Я быстро иду сквозь дождь.|I walk quickly through the rain.
 E|durch|durch + Akk|Der Zug fährt durch der Bahnhof.|der|den|Поезд проезжает через вокзал.|The train goes through the station.
 P|durch|durch + Akk|Wir machen eine Tour durch ___ Altstadt.|die|der;den;dem|Мы устраиваем экскурсию по старому городу.|We're doing a tour through the old town.
@@ -49,7 +49,7 @@ T|ohne|ohne + Akk|Ohne ___ Kaffee bin ich morgens müde. (mein, der Kaffee)|mein
 P|ohne|ohne + Akk|Er fährt ohne ___ Frau in den Urlaub.|seine|seiner;seinen;seinem|Он едет в отпуск без жены.|He's going on holiday without his wife.
 T|ohne|ohne + Akk|Ich gehe nicht ohne ___. (du)|dich||Я не пойду без тебя.|I'm not going without you.
 E|ohne|ohne + Akk|Wir fahren ohne unserem Sohn.|unserem|unseren|Мы едем без нашего сына.|We're going without our son.
-O|ohne|ohne|Pizza — keine Zwiebeln|Eine Pizza ohne Zwiebeln, bitte.||Пицца — без лука. — Пиццу без лука, пожалуйста.|Pizza — no onions. — A pizza without onions, please.
+O|ohne|ohne|Pizza — keine Zwiebeln|Eine Pizza ohne Zwiebeln, bitte.|Bitte eine Pizza ohne Zwiebeln.|Пицца — без лука. — Пиццу без лука, пожалуйста.|Pizza — no onions. — A pizza without onions, please.
 P|ohne|ohne|Geh nicht ___ Jacke raus, es ist kalt!|ohne|für;um;durch|Не выходи без куртки, холодно!|Don't go out without a jacket, it's cold!
 T|ohne|ohne + Akk|Ohne ___ Brille sehe ich nichts. (mein)|meine||Без очков я ничего не вижу.|I can't see anything without my glasses.
 P|gegen|gegen + Akk|Das Auto fährt gegen ___ Baum.|einen|einem;ein;einer|Машина врезается в дерево.|The car crashes into a tree.

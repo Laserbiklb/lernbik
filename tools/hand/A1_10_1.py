@@ -19,7 +19,7 @@ E|-t|ge-…-t|Was hast du gesagen?|gesagen|gesagt|Что ты сказал?|What
 P|-t|ge-…-t|Wo habt ihr ___? (wohnen)|gewohnt|gewohnen;wohnt;gewohntet|Где вы жили?|Where did you (all) live?
 T|-t|ge-…-t|Ich habe Musik ___. (hören)|gehört||Я слушал музыку.|I listened to music.
 P|-t|ge-…-t|Er hat die Tür ___. (öffnen)|geöffnet|geöffnt;geöffen;öffnet|Он открыл дверь.|He opened the door.
-O|-t|ge-…-t|tanzen — wir — die ganze Nacht|Wir haben die ganze Nacht getanzt.||Танцевать — мы — всю ночь. — Мы танцевали всю ночь.|Dance — we — all night. — We danced all night.
+O|-t|ge-…-t|tanzen — wir — die ganze Nacht|Wir haben die ganze Nacht getanzt.|Die ganze Nacht haben wir getanzt.|Танцевать — мы — всю ночь. — Мы танцевали всю ночь.|Dance — we — all night. — We danced all night.
 T|-t|ge-…-t|Was habt ihr am Wochenende ___? (machen)|gemacht||Что вы делали на выходных?|What did you (all) do at the weekend?
 P|-en|ge-…-en|Ich habe eine Pizza ___. (essen)|gegessen|geesst;gegesst;geessen|Я съел пиццу.|I ate a pizza.
 P|-en|ge-…-en|Wir haben Tee ___. (trinken)|getrunken|getrinkt;getrinken;getrunkt|Мы пили чай.|We drank tea.
@@ -46,7 +46,7 @@ E|trennbar|an-ge-…|Der Bus ist pünktlich geankommen.|geankommen|angekommen|А
 P|trennbar|mit-ge-…|Hast du etwas ___? (mitbringen)|mitgebracht|gemitbracht;mitbringt;mitgebringt|Ты что-то принёс?|Did you bring something?
 T|trennbar|auf-ge-…|Wann bist du heute ___? (aufstehen)|aufgestanden||Когда ты сегодня встал?|When did you get up today?
 P|trennbar|zu-ge-…|Er hat die Tür ___. (zumachen)|zugemacht|gezumacht;zumacht;zugemachen|Он закрыл дверь.|He closed the door.
-O|trennbar|aus-ge-…|ausschlafen — wir — am Sonntag|Wir haben am Sonntag ausgeschlafen.||Выспаться — мы — в воскресенье. — В воскресенье мы выспались.|Sleep in — we — on Sunday. — We had a lie-in on Sunday.
+O|trennbar|aus-ge-…|ausschlafen — wir — am Sonntag|Wir haben am Sonntag ausgeschlafen.|Am Sonntag haben wir ausgeschlafen.|Выспаться — мы — в воскресенье. — В воскресенье мы выспались.|Sleep in — we — on Sunday. — We had a lie-in on Sunday.
 P|-ieren|-iert|Ich habe mit Oma ___. (telefonieren)|telefoniert|getelefoniert;telefonieren;getelefonierten|Я говорил с бабушкой по телефону.|I talked to Grandma on the phone.
 P|-ieren|be-|Wir haben unsere Eltern ___. (besuchen)|besucht|gebesucht;besuchen;besuchtet|Мы навестили родителей.|We visited our parents.
 T|-ieren|ver-|Er hat sein Auto ___. (verkaufen)|verkauft||Он продал свою машину.|He sold his car.
@@ -66,18 +66,18 @@ def B(lang):
     if lang == "ru":
         return ("<p>Partizip II — вторая часть Perfekt. Правильные глаголы: <b>ge-</b> + основа + <b>-t</b> (gemacht). Неправильные: <b>ge-</b> + основа (часто с новой гласной) + <b>-en</b> (getrunken). "
                 "У отделяемых глаголов (trennbar) <b>ge</b> встаёт между приставкой и основой (aufgeräumt). Глаголы на <b>-ieren</b> и с приставками be-, ver-, er- получают <b>без ge-</b>.</p>" + TAB(t),
-                ["Обычный глагол → ge…t: gekauft, gespielt.", "Неправильный → ge…en, учим наизусть: gegessen, gesehen, geschrieben.", "auf-/an-/ein-/mit- … → auf<b>ge</b>räumt.", "-ieren, be-, ver-, er- → без ge: telefoniert, besucht, verkauft."],
+                ["Обычный глагол → ge…t: gekauft, gespielt.", "Неправильный → ge…en, учим наизусть: gegessen, gesehen, geschrieben. Смешанные: bringen → gebracht, denken → gedacht — тоже наизусть.", "auf-/an-/ein-/mit- … → auf<b>ge</b>räumt.", "-ieren, be-, ver-, er- → без ge: telefoniert, besucht, verkauft."],
                 [("Ich habe einen Kuchen gemacht.", "Я испёк пирог."), ("Wir haben Tee getrunken.", "Мы пили чай."), ("Ich habe mein Zimmer aufgeräumt.", "Я убрал комнату."), ("Wir haben unsere Eltern besucht.", "Мы навестили родителей.")],
                 ["✗ ge<b>aufräumt</b> → ✓ auf<b>ge</b>räumt", "✗ geschreib<b>t</b> → ✓ geschrieb<b>en</b>", "✗ <b>ge</b>besucht → ✓ besucht", "✗ <b>ge</b>telefoniert → ✓ telefoniert"])
     if lang == "de":
         return ("<p>Regelmäßig: <b>ge-</b> + Stamm + <b>-t</b> (gemacht). Unregelmäßig: <b>ge-</b> + Stamm (oft neuer Vokal) + <b>-en</b> (getrunken). "
                 "Trennbar: <b>ge</b> in der Mitte (aufgeräumt). Verben auf <b>-ieren</b> und mit be-, ver-, er- haben <b>kein ge-</b>.</p>" + TAB(t),
-                ["Regelmäßig → ge…t.", "Unregelmäßig → ge…en (lernen!).", "Trennbar → auf<b>ge</b>räumt.", "-ieren, be-, ver-, er- → ohne ge."],
+                ["Regelmäßig → ge…t.", "Unregelmäßig → ge…en (lernen!). Gemischt: gebracht, gedacht.", "Trennbar → auf<b>ge</b>räumt.", "-ieren, be-, ver-, er- → ohne ge."],
                 [("Ich habe einen Kuchen gemacht.", ""), ("Wir haben Tee getrunken.", ""), ("Ich habe mein Zimmer aufgeräumt.", ""), ("Wir haben unsere Eltern besucht.", "")],
                 ["✗ ge<b>aufräumt</b> → ✓ auf<b>ge</b>räumt", "✗ geschreib<b>t</b> → ✓ geschrieb<b>en</b>", "✗ <b>ge</b>besucht → ✓ besucht", "✗ <b>ge</b>telefoniert → ✓ telefoniert"])
     return ("<p>The past participle is the second part of the Perfekt. Regular verbs: <b>ge-</b> + stem + <b>-t</b> (gemacht). Irregular: <b>ge-</b> + stem (often a new vowel) + <b>-en</b> (getrunken). "
             "Separable verbs (trennbar) put <b>ge</b> between prefix and stem (aufgeräumt). Verbs ending in <b>-ieren</b> and with be-, ver-, er- take <b>no ge-</b>.</p>" + TAB(t),
-            ["Normal verb → ge…t: gekauft, gespielt.", "Irregular → ge…en, learn by heart: gegessen, gesehen, geschrieben.", "auf-/an-/ein-/mit- … → auf<b>ge</b>räumt.", "-ieren, be-, ver-, er- → no ge: telefoniert, besucht, verkauft."],
+            ["Normal verb → ge…t: gekauft, gespielt.", "Irregular → ge…en, learn by heart: gegessen, gesehen, geschrieben. Mixed: bringen → gebracht, denken → gedacht — learn them too.", "auf-/an-/ein-/mit- … → auf<b>ge</b>räumt.", "-ieren, be-, ver-, er- → no ge: telefoniert, besucht, verkauft."],
             [("Ich habe einen Kuchen gemacht.", "I made a cake."), ("Wir haben Tee getrunken.", "We drank tea."), ("Ich habe mein Zimmer aufgeräumt.", "I tidied my room."), ("Wir haben unsere Eltern besucht.", "We visited our parents.")],
             ["✗ ge<b>aufräumt</b> → ✓ auf<b>ge</b>räumt", "✗ geschreib<b>t</b> → ✓ geschrieb<b>en</b>", "✗ <b>ge</b>besucht → ✓ besucht", "✗ <b>ge</b>telefoniert → ✓ telefoniert"])
 

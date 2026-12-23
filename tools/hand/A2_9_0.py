@@ -10,13 +10,13 @@ ELS = {
  "Ende": note("sollte — на 2-м месте, <b>инфинитив в конце</b>.", "sollte auf Platz 2, <b>Infinitiv am Ende</b>.", "sollte in position 2, <b>infinitive at the end</b>."),
 }
 T = """
-P|sollte|ich|Ich ___ mehr Sport machen.|sollte|solltest;sollten;soll|Мне стоило бы больше заниматься спортом.|I should do more sport.
+P|sollte|ich|Ich ___ mehr Sport machen.|sollte|solltest;sollten;solltet|Мне стоило бы больше заниматься спортом.|I should do more sport.
 P|sollte|er|Er hustet. Er ___ zum Arzt gehen.|sollte|solltest;sollten;solltet|Он кашляет. Ему стоило бы сходить к врачу.|He's coughing. He should go to the doctor.
 T|sollte|sie (Sg.)|Meine Mutter ___ weniger arbeiten.||Маме стоило бы меньше работать.|My mother should work less.
 E|sollte|ich|Ich solltest früher ins Bett gehen.|solltest|sollte|Мне стоило бы ложиться спать раньше.|I should go to bed earlier.
 P|sollte|man|Man ___ jeden Tag genug Wasser trinken.|sollte|sollten;solltest;solltet|Каждый день стоит пить достаточно воды.|You should drink enough water every day.
 T|sollte|ich|Ich ___ mehr Obst essen.||Мне стоило бы есть больше фруктов.|I should eat more fruit.
-P|sollte|es|Das Kind hat Fieber. Es ___ im Bett bleiben.|sollte|sollten;solltest;soll|У ребёнка температура. Ему стоило бы полежать в постели.|The child has a temperature. It should stay in bed.
+P|sollte|es|Das Kind hat Fieber. Es ___ im Bett bleiben.|sollte|sollten;solltest;solltet|У ребёнка температура. Ему стоило бы полежать в постели.|The child has a temperature. It should stay in bed.
 E|sollte|er|Dein Bruder sollten nicht so viel rauchen.|sollten|sollte|Твоему брату не стоило бы столько курить.|Your brother shouldn't smoke so much.
 P|sollte|sie (Sg.)|Sie ist immer müde. Sie ___ mehr schlafen.|sollte|solltest;solltet;sollen|Она всё время уставшая. Ей стоило бы больше спать.|She's always tired. She should sleep more.
 T|sollte|man|Bei Erkältung ___ man viel Tee trinken.||При простуде стоит пить много чая.|With a cold you should drink lots of tea.
@@ -28,9 +28,9 @@ P|solltest|du|___ du nicht lieber zu Hause bleiben?|Solltest|Sollte;Sollten;Soll
 T|solltest|du|Du bist erkältet. Du ___ einen Schal tragen.||Ты простужен. Тебе стоило бы надеть шарф.|You've got a cold. You should wear a scarf.
 P|solltest|du|Du ___ öfter zu Fuß gehen.|solltest|sollte;solltet;sollten|Тебе стоило бы чаще ходить пешком.|You should walk more often.
 E|solltest|du|Du sollten weniger Süßigkeiten essen.|sollten|solltest|Тебе стоило бы есть меньше сладкого.|You should eat fewer sweets.
-P|solltest|du|Du hast Rückenschmerzen? Du ___ Yoga machen.|solltest|sollte;solltet;sollst|У тебя болит спина? Тебе стоило бы заниматься йогой.|Your back hurts? You should do yoga.
+P|solltest|du|Du hast Rückenschmerzen? Du ___ Yoga machen.|solltest|sollte;solltet;sollten|У тебя болит спина? Тебе стоило бы заниматься йогой.|Your back hurts? You should do yoga.
 T|solltest|du|Du ___ dich gesund ernähren.||Тебе стоило бы правильно питаться.|You should eat healthily.
-P|sollten|Sie|Sie ___ weniger Zucker essen.|sollten|solltet;sollte;solltest|Вам стоило бы есть меньше сахара.|You should eat less sugar.
+P|sollten|Sie|Herr Weber, Sie ___ weniger Zucker essen.|sollten|solltet;sollte;solltest|Господин Вебер, вам стоило бы есть меньше сахара.|Mr Weber, you should eat less sugar.
 P|sollten|wir|Wir ___ öfter spazieren gehen.|sollten|solltet;sollte;solltest|Нам стоило бы чаще гулять.|We should go for walks more often.
 T|sollten|Sie|___ Sie nicht einen Termin beim Arzt machen?||Не стоило бы вам записаться к врачу?|Shouldn't you make an appointment with the doctor?
 E|sollten|sie (Pl.)|Die Kinder solltet mehr draußen spielen.|solltet|sollten|Детям стоило бы больше играть на улице.|The children should play outside more.
@@ -45,7 +45,7 @@ T|solltet|ihr|Ihr ___ nicht so spät ins Bett gehen.||Вам не стоило �
 E|solltet|ihr|Ihr sollten euch warm anziehen.|sollten|solltet|Вам стоило бы тепло одеться.|You should dress warmly.
 P|solltet|ihr|Kinder, ihr ___ jetzt die Zähne putzen!|solltet|sollten;solltest;sollte|Дети, вам пора почистить зубы!|Children, you should brush your teeth now!
 T|solltet|ihr|___ ihr nicht lieber den Bus nehmen?||Не лучше ли вам поехать на автобусе?|Shouldn't you rather take the bus?
-P|solltet|ihr|Ihr ___ am Wochenende mal Sport treiben.|solltet|sollten;solltest;sollt|Вам стоило бы на выходных позаниматься спортом.|You should do some sport at the weekend.
+P|solltet|ihr|Ihr ___ am Wochenende mal Sport treiben.|solltet|sollten;solltest;sollte|Вам стоило бы на выходных позаниматься спортом.|You should do some sport at the weekend.
 E|solltet|ihr|Solltest ihr nicht mehr lernen?|Solltest|Solltet|Не стоило бы вам больше учиться?|Shouldn't you study more?
 T|solltet|ihr|Ihr ___ mehr Gemüse kochen.||Вам стоило бы готовить больше овощей.|You should cook more vegetables.
 O|Ende|sollte … Infinitiv|Rat: mehr schlafen|Du solltest mehr schlafen.||Совет: больше спать. — Тебе стоило бы больше спать.|Advice: sleep more. — You should sleep more.
@@ -58,7 +58,7 @@ O|Ende|sollte … Infinitiv|Rat: Tee trinken|Ihr solltet viel Tee trinken.||Со
 O|Ende|Solltest du … ?|Frage: Termin?|Solltest du nicht einen Termin machen?||Вопрос: запись? — Не стоило бы тебе записаться?|Question: appointment? — Shouldn't you make an appointment?
 T|Ende|sollte … Infinitiv|Du solltest mehr Wasser ___. (trinken)|trinken||Тебе стоило бы пить больше воды.|You should drink more water.
 T|Ende|sollte … Infinitiv|Er sollte nicht so viel ___. (arbeiten)|arbeiten||Ему не стоило бы столько работать.|He shouldn't work so much.
-O|Ende|sollte … Infinitiv|Rat: Hände waschen|Ihr solltet oft die Hände waschen.||Совет: мыть руки. — Вам стоило бы часто мыть руки.|Advice: wash hands. — You should wash your hands often.
+O|Ende|sollte … Infinitiv|Rat: Hände waschen|Ihr solltet oft die Hände waschen.|Ihr solltet die Hände oft waschen.|Совет: мыть руки. — Вам стоило бы часто мыть руки.|Advice: wash hands. — You should wash your hands often.
 T|Ende|sollte … Infinitiv|Wir sollten jeden Tag eine halbe Stunde ___. (laufen)|laufen||Нам стоило бы каждый день полчаса бегать.|We should run for half an hour every day.
 """
 

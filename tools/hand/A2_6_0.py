@@ -36,7 +36,7 @@ E|lassen|wir|Wir lässt die Kinder bei Oma.|lässt|lassen|Мы оставляе�
 P|lassen|sie (Pl.)|Viele Leute ___ ihre Steuererklärung machen.|lassen|lässt;lasst;lasse|Многие поручают заполнение налоговой декларации.|Many people have their tax return done for them.
 T|lassen|wir|Wir ___ uns eine Pizza liefern.||Мы заказываем доставку пиццы.|We're having a pizza delivered.
 P|lassen|Sie|Bitte ___ Sie mich ausreden!|lassen|lasst;lässt;lasse|Пожалуйста, дайте мне договорить!|Please let me finish!
-E|lassen|sie (Pl.)|Die Nachbarn lasst den Baum fällen.|lasst|lassen|Соседи заказали спилить дерево.|The neighbours are having the tree cut down.
+E|lassen|sie (Pl.)|Die Nachbarn lasst den Baum fällen.|lasst|lassen|Соседи заказывают спил дерева.|The neighbours are having the tree cut down.
 P|lassen|wir|Heute ___ wir das Essen kommen.|lassen|lasst;lässt;lasse|Сегодня мы закажем еду на дом.|Today we're having food delivered.
 T|lassen|Sie|___ Sie Ihr Auto regelmäßig prüfen?||Вы регулярно проверяете машину (у мастеров)?|Do you have your car checked regularly?
 P|lasst|ihr|___ ihr die Möbel liefern?|Lasst|Lässt;Lassen;Lasse|Вы заказываете доставку мебели?|Are you having the furniture delivered?
@@ -52,7 +52,7 @@ O|Ende|lassen + Infinitiv|Die Haare sind zu lang.|Er lässt sich die Haare schne
 O|Ende|lassen + Infinitiv|Die Wohnung ist alt.|Wir lassen die Wohnung renovieren.||Квартира старая. — Мы делаем ремонт с мастерами.|The flat is old. — We're having the flat renovated.
 O|Ende|lassen + Infinitiv|Keine Zeit zum Kochen|Wir lassen uns eine Pizza liefern.||Нет времени готовить. — Мы закажем пиццу.|No time to cook. — We're having a pizza delivered.
 O|Ende|selbst ↔ lassen|Der Elektriker kommt morgen.|Ich lasse die Lampe montieren.||Электрик придёт завтра. — Я поручу ему повесить лампу.|The electrician is coming tomorrow. — I'm having the lamp fitted.
-O|Ende|lassen + Infinitiv|Bitte nicht unterbrechen!|Lass mich bitte ausreden!||Не перебивай, пожалуйста! — Дай мне договорить!|Please don't interrupt! — Let me finish, please!
+O|Ende|lassen + Infinitiv|Bitte nicht unterbrechen!|Lass mich bitte ausreden!|Bitte lass mich ausreden!|Не перебивай, пожалуйста! — Дай мне договорить!|Please don't interrupt! — Let me finish, please!
 P|Ende|selbst ↔ lassen|Ich habe keine Zeit, das Auto selbst zu waschen. Ich lasse es ___.|waschen|wasche;gewaschen;zu waschen|У меня нет времени мыть машину самому. Я отдам её на мойку.|I have no time to wash the car myself. I'm having it washed.
 T|Ende|lassen + Infinitiv|Sie lässt ihr Kleid ___. (ändern)|ändern||Она отдаёт платье переделать.|She's having her dress altered.
 P|Ende|selbst ↔ lassen|Renovierst du selbst? — Nein, ich lasse die Wohnung ___.|renovieren|renoviere;renoviert;zu renovieren|Ты делаешь ремонт сам? — Нет, нанимаю мастеров.|Are you renovating yourself? — No, I'm having the flat renovated.

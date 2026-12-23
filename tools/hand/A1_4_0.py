@@ -19,41 +19,41 @@ E|mein|du → dein|Wo wohnt deine Bruder?|deine|dein|Где живёт твой 
 P|mein|ich → meine|___ Kinder sind schon groß.|Meine|Mein;Meinen;Meiner|Мои дети уже большие.|My children are already grown up.
 T|mein|du → deine|Sind das ___ Schuhe? (du)|deine||Это твои туфли?|Are these your shoes?
 P|mein|du → dein|Wie alt ist ___ Opa?|dein|deine;deinen;deiner|Сколько лет твоему дедушке?|How old is your grandad?
-O|mein|ich → mein|der Mann — ich — arbeiten — bei der Bahn|Mein Mann arbeitet bei der Bahn.||Муж — я — работать — на железной дороге. — Мой муж работает на железной дороге.|The husband — I — work — for the railway. — My husband works for the railway.
+O|mein|ich → mein|der Mann — ich — arbeiten — bei der Bahn|Mein Mann arbeitet bei der Bahn.|Bei der Bahn arbeitet mein Mann.|Муж — я — работать — на железной дороге. — Мой муж работает на железной дороге.|The husband — I — work — for the railway. — My husband works for the railway.
 P|mein|ich → meine|Das ist ___ Wohnung.|meine|mein;meinen;meinem|Это моя квартира.|This is my flat.
 P|ihr|er → sein|Tom und ___ Frau wohnen in Lüneburg.|seine|sein;ihre;ihr|Том и его жена живут в Люнебурге.|Tom and his wife live in Lüneburg.
 P|ihr|sie → ihr|Anna und ___ Mann kommen heute.|ihr|ihre;sein;seine|Анна и её муж придут сегодня.|Anna and her husband are coming today.
 T|ihr|sie → ihre|Maria sucht ___ Brille. (sie)|ihre||Мария ищет свои очки.|Maria is looking for her glasses.
 E|ihr|sie → ihr|Lisa ruft sein Vater an.|sein|ihren|Лиза звонит своему папе.|Lisa calls her father.
-P|ihr|er → sein|Peter spielt mit ___ Hund.|seinem|ihrem;sein;seinen|Петер играет со своей собакой.|Peter is playing with his dog.
+P|ihr|er → sein|Peter und ___ Hund spielen im Park.|sein|ihr;seine;seinen|Петер и его собака играют в парке.|Peter and his dog are playing in the park.
 T|ihr|er → sein|Das ist Herr Klein und das ist ___ Auto. (er)|sein||Это господин Кляйн, а это его машина.|This is Mr Klein and this is his car.
-O|ihr|sie → ihre|Frau Berg — die Tochter — studieren — in Hamburg|Ihre Tochter studiert in Hamburg.||Госпожа Берг — дочь — учиться — в Гамбурге. — Её дочь учится в Гамбурге.|Mrs Berg — the daughter — study — in Hamburg. — Her daughter studies in Hamburg.
-E|ihr|er → seine|Max liebt ihre Katze.|ihre|seine|Макс любит свою кошку.|Max loves his cat.
-P|ihr|sie → ihr|Das Mädchen und ___ Bruder spielen.|ihr|sein;ihre;seine|Девочка и её брат играют.|The girl and her brother are playing.
+O|ihr|sie → ihre|Frau Berg — die Tochter — studieren — in Hamburg|Ihre Tochter studiert in Hamburg.|In Hamburg studiert ihre Tochter.|Госпожа Берг — дочь — учиться — в Гамбурге. — Её дочь учится в Гамбурге.|Mrs Berg — the daughter — study — in Hamburg. — Her daughter studies in Hamburg.
+E|ihr|er → seine|Max hat eine Katze. Er liebt ihre Katze sehr.|ihre|seine|У Макса есть кошка. Он очень любит свою кошку.|Max has a cat. He loves his cat very much.
+P|ihr|sie → ihr|Lena und ___ Bruder spielen.|ihr|sein;ihre;seine|Лена и её брат играют.|Lena and her brother are playing.
 T|ihr|er → seine|Ben besucht ___ Oma. (er)|seine||Бен навещает свою бабушку.|Ben visits his grandma.
 O|ihr|er → sein|Jan — das Fahrrad — er — ist neu|Sein Fahrrad ist neu.||Ян — велосипед — он — новый. — Его велосипед новый.|Jan — the bike — he — is new. — His bike is new.
 P|ihr|sie → ihre|Wo sind Annas Kinder? — ___ Kinder sind in der Schule.|Ihre|Seine;Ihr;Sein|Где дети Анны? — Её дети в школе.|Where are Anna's children? — Her children are at school.
 P|ihr|es → sein|Das Kind sucht ___ Ball.|seinen|ihren;sein;seiner|Ребёнок ищет свой мяч.|The child is looking for its ball.
-P|unser|wir → unser|Das ist ___ Haus.|unser|unsere;unseren;euer|Это наш дом.|This is our house.
-P|unser|wir → unsere|___ Kinder gehen in die Schule.|Unsere|Unser;Unseren;Eure|Наши дети ходят в школу.|Our children go to school.
+P|unser|wir → unser|Das ist ___ Haus.|unser|unsere;unseren;unserer|Это наш дом.|This is our house.
+P|unser|wir → unsere|___ Kinder gehen in die Schule.|Unsere|Unser;Unseren;Unserem|Наши дети ходят в школу.|Our children go to school.
 T|unser|ihr → euer|Ist das ___ Auto? (ihr)|euer||Это ваша машина?|Is this your car?
 E|unser|ihr → eure|Wo ist euer Wohnung?|euer|eure|Где ваша квартира?|Where's your flat?
 P|unser|Sie → Ihr|Herr Wolf, ist das ___ Koffer?|Ihr|Ihre;Sein;Euer|Господин Вольф, это ваш чемодан?|Mr Wolf, is this your suitcase?
 T|unser|Sie → Ihre|Wie ist ___ Adresse, Frau Kurz? (Sie)|Ihre||Какой у вас адрес, госпожа Курц?|What's your address, Mrs Kurz?
 O|unser|wir → unsere|die Wohnung — wir — sein — klein|Unsere Wohnung ist klein.||Квартира — мы — быть — маленькая. — Наша квартира маленькая.|The flat — we — be — small. — Our flat is small.
 E|unser|ihr → eure|Kinder, wo sind euer Jacken?|euer|eure|Дети, где ваши куртки?|Kids, where are your jackets?
-P|unser|sie → ihr|Die Nachbarn verkaufen ___ Auto.|ihr|ihre;sein;euer|Соседи продают свою машину.|The neighbours are selling their car.
+P|unser|sie → ihr|Die Nachbarn verkaufen ___ Auto.|ihr|ihre;ihren;ihrem|Соседи продают свою машину.|The neighbours are selling their car.
 T|unser|wir → unser|___ Lehrer heißt Herr Schmidt. (wir)|Unser||Нашего учителя зовут господин Шмидт.|Our teacher is called Mr Schmidt.
 O|unser|Sie → Ihr|der Name — Sie — wie|Wie ist Ihr Name?||Имя — вы — как. — Как ваше имя?|The name — you — how. — What's your name?
 P|unser|ihr → eure|Wo wohnen ___ Eltern, Anna und Ben?|eure|euer;euren;eurer|Где живут ваши родители, Анна и Бен?|Where do your parents live, Anna and Ben?
 P|unser|Sie → Ihre|Ihre ___ ist schön, Frau Lang.|Wohnung|Haus;Garten;Zimmer|Ваша квартира красивая, госпожа Ланг.|Your flat is nice, Mrs Lang.
 P|meinen|Akk: meinen|Morgen besuche ich ___ Cousin.|meinen|mein;meine;meinem|Завтра я навещу двоюродного брата.|Tomorrow I'm visiting my cousin.
-P|meinen|Akk: deinen|Hast du ___ Schlüssel?|deinen|dein;deine;deinem|У тебя есть твой ключ?|Have you got your key?
+P|meinen|Akk: deinen|Hast du ___ Pass dabei?|deinen|dein;deine;deinem|Паспорт у тебя с собой?|Have you got your passport with you?
 T|meinen|Akk: seinen|Er sucht ___ Pass. (er)|seinen||Он ищет свой паспорт.|He's looking for his passport.
 E|meinen|Akk: meinen|Ich vermisse mein Sohn sehr.|mein|meinen|Я очень скучаю по сыну.|I miss my son a lot.
 P|meinen|Akk: meine|Ich rufe ___ Mutter an.|meine|meinen;mein;meinem|Я звоню маме.|I'm calling my mother.
 T|meinen|Akk: unseren|Wir verkaufen ___ Tisch. (wir)|unseren||Мы продаём наш стол.|We're selling our table.
-O|meinen|Akk: meinen|ich — der Mantel — nicht — finden|Ich finde meinen Mantel nicht.||Я — пальто — не — найти. — Я не могу найти своё пальто.|I — the coat — not — find. — I can't find my coat.
+O|meinen|Akk: meinen|ich — der Mantel — nicht — finden|Ich finde meinen Mantel nicht.|Meinen Mantel finde ich nicht.|Я — пальто — не — найти. — Я не могу найти своё пальто.|I — the coat — not — find. — I can't find my coat.
 E|meinen|Akk: ihren|Sie besucht ihr Vater.|ihr|ihren|Она навещает своего папу.|She's visiting her father.
 P|meinen|Akk: das bleibt|Ich verkaufe ___ Auto.|mein|meinen;meine;meinem|Я продаю свою машину.|I'm selling my car.
 T|meinen|Akk: deinen|Kennst du ___ Nachbarn? (du, der Nachbar)|deinen||Ты знаешь своего соседа?|Do you know your neighbour?

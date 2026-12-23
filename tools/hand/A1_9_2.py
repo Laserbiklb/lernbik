@@ -8,30 +8,30 @@ ELS = {
  "Darf ich": note("Вежливо спросить разрешения → <b>Darf ich</b> …? Darf ich das Fenster öffnen?", "Um Erlaubnis bitten → <b>Darf ich</b> …?", "Asking permission politely → <b>Darf ich</b> …? Darf ich das Fenster öffnen?"),
 }
 T = """
-P|darf|ich darf|Ich ___ heute früher gehen.|darf|darfe;dürfe;darft|Мне можно сегодня уйти раньше.|I'm allowed to leave earlier today.
+P|darf|ich darf|Ich ___ heute früher gehen.|darf|darfe;dürft;darft|Мне можно сегодня уйти раньше.|I'm allowed to leave earlier today.
 P|darf|du darfst|___ du am Abend fernsehen?|Darfst|Darf;Dürfst;Darft|Тебе можно вечером смотреть телевизор?|Are you allowed to watch TV in the evening?
 T|darf|er darf|Mein Sohn ___ noch nicht Auto fahren. (dürfen)|darf||Моему сыну ещё нельзя водить машину.|My son isn't allowed to drive yet.
 E|darf|wir dürfen|Wir darfen hier nicht spielen.|darfen|dürfen|Нам нельзя здесь играть.|We're not allowed to play here.
 P|darf|ihr dürft|Kinder, ihr ___ jetzt rausgehen.|dürft|darft;dürfen;darfst|Дети, теперь вам можно выйти на улицу.|Children, you can go outside now.
 T|darf|man darf|Hier ___ man parken. (dürfen)|darf||Здесь можно парковаться.|You can park here.
-O|darf|sie darf|Anna — heute — länger bleiben|Anna darf heute länger bleiben.||Анна — сегодня — дольше остаться. — Анне сегодня можно остаться подольше.|Anna — today — stay longer. — Anna is allowed to stay longer today.
+O|darf|sie darf|Anna — heute — länger bleiben|Anna darf heute länger bleiben.|Heute darf Anna länger bleiben.|Анна — сегодня — дольше остаться. — Анне сегодня можно остаться подольше.|Anna — today — stay longer. — Anna is allowed to stay longer today.
 E|darf|er darf|Er darft am Wochenende lange schlafen.|darft|darf|Ему можно на выходных долго спать.|He's allowed to sleep in at the weekend.
-P|darf|Sie dürfen|Sie ___ hier warten.|dürfen|darf;darfen;dürft|Вы можете подождать здесь.|You may wait here.
+P|darf|Sie dürfen|Sie ___ hier warten.|dürfen|darfst;darfen;dürft|Вы можете подождать здесь.|You may wait here.
 T|darf|du darfst|Du ___ das Eis essen. (dürfen)|darfst||Тебе можно съесть мороженое.|You can have the ice cream.
 P|darf|sie dürfen|Die Schüler ___ das Handy nicht benutzen.|dürfen|darf;darfen;dürft|Ученикам нельзя пользоваться телефоном.|The pupils aren't allowed to use their phones.
-O|darf|ich darf|ich — am Sonntag — ausschlafen|Ich darf am Sonntag ausschlafen.||Я — в воскресенье — выспаться. — В воскресенье мне можно выспаться.|I — on Sunday — sleep in. — I'm allowed to sleep in on Sunday.
+O|darf|ich darf|ich — am Sonntag — ausschlafen|Ich darf am Sonntag ausschlafen.|Am Sonntag darf ich ausschlafen.|Я — в воскресенье — выспаться. — В воскресенье мне можно выспаться.|I — on Sunday — sleep in. — I'm allowed to sleep in on Sunday.
 T|darf|ihr dürft|___ ihr Hunde mitbringen? (dürfen)|Dürft||Вам можно приводить собак?|Are you (all) allowed to bring dogs?
 P|darf|er darf|Der Hund ___ nicht ins Schlafzimmer.|darf|darft;dürft;darfst|Собаке нельзя в спальню.|The dog isn't allowed in the bedroom.
 E|nicht|nicht dürfen|Am Steuer darf man nichts telefonieren.|nichts|nicht|За рулём нельзя говорить по телефону.|You mustn't make phone calls while driving.
 P|Infinitiv|Infinitiv am Ende|Hier darf man nicht ___.|rauchen|raucht;geraucht;rauchst|Здесь нельзя курить.|You're not allowed to smoke here.
-P|Infinitiv|Infinitiv am Ende|Darf ich hier ___?|sitzen|sitze;sitzt;gesessen|Можно мне здесь сесть?|May I sit here?
+P|Infinitiv|Infinitiv am Ende|Darf ich hier ___?|sitzen|sitze;sitzt;gesessen|Можно мне здесь посидеть?|May I sit here?
 T|Infinitiv|Infinitiv am Ende|Im Kurs dürfen wir Wörterbücher ___. (benutzen)|benutzen||На курсе нам можно пользоваться словарями.|We're allowed to use dictionaries in the course.
 E|Infinitiv|Infinitiv am Ende|Du darfst mit uns kommst.|kommst|kommen|Тебе можно пойти с нами.|You can come with us.
-O|Infinitiv|Infinitiv am Ende|dürfen — man — im Park — grillen|Man darf im Park grillen.||Можно — человек — в парке — жарить гриль. — В парке можно жарить на гриле.|Be allowed — one — in the park — barbecue. — You can barbecue in the park.
+O|Infinitiv|Infinitiv am Ende|dürfen — man — im Park — grillen|Man darf im Park grillen.|Im Park darf man grillen.|Можно — человек — в парке — жарить гриль. — В парке можно жарить на гриле.|Be allowed — one — in the park — barbecue. — You can barbecue in the park.
 P|Infinitiv|Infinitiv am Ende|Mit 18 darf man ___.|wählen|wählt;gewählt;wählst|С 18 лет можно голосовать.|At 18 you're allowed to vote.
 T|Infinitiv|Infinitiv am Ende|Die Kinder dürfen heute lange ___. (aufbleiben)|aufbleiben||Детям сегодня можно долго не ложиться.|The children can stay up late today.
 E|Infinitiv|Infinitiv am Ende|Wir dürfen hier schwimmt.|schwimmt|schwimmen|Нам здесь можно плавать.|We're allowed to swim here.
-O|Infinitiv|Infinitiv am Ende|dürfen — ihr — jetzt — spielen|Ihr dürft jetzt spielen.||Можно — вы — сейчас — играть. — Теперь вам можно играть.|Be allowed — you (all) — now — play. — You can play now.
+O|Infinitiv|Infinitiv am Ende|dürfen — ihr — jetzt — spielen|Ihr dürft jetzt spielen.|Jetzt dürft ihr spielen.|Можно — вы — сейчас — играть. — Теперь вам можно играть.|Be allowed — you (all) — now — play. — You can play now.
 P|Infinitiv|Infinitiv am Ende|Im Museum darf man nicht ___.|fotografieren|fotografiert;fotografierst;fotografiere|В музее нельзя фотографировать.|You're not allowed to take photos in the museum.
 T|Infinitiv|Infinitiv am Ende|Du darfst morgen mit dem Auto ___. (fahren)|fahren||Завтра тебе можно поехать на машине.|You can take the car tomorrow.
 P|Infinitiv|Infinitiv am Ende|Er darf noch kein Bier ___.|trinken|trinkt;getrunken;trinke|Ему ещё нельзя пить пиво.|He's not allowed to drink beer yet.
@@ -39,22 +39,22 @@ P|nicht|nicht dürfen|Hier darf man ___ parken. (Verbot)|nicht|kein;nichts;keine
 P|nicht|kein … dürfen|Im Bus darf man ___ Eis essen.|kein|nicht;keine;keinen|В автобусе нельзя есть мороженое.|You're not allowed to eat ice cream on the bus.
 T|nicht|nicht dürfen|Du darfst das ___ machen! (Verbot)|nicht||Тебе нельзя это делать!|You're not allowed to do that!
 E|nicht|nicht dürfen|Hier darf man keine laut sein.|keine|nicht|Здесь нельзя шуметь.|You mustn't be loud here.
-O|nicht|nicht dürfen|Schild: Rauchen verboten|Hier darf man nicht rauchen.||Табличка: курить запрещено. — Здесь нельзя курить.|Sign: no smoking. — You're not allowed to smoke here.
+O|nicht|nicht dürfen|Schild: Rauchen verboten|Hier darf man nicht rauchen.|Man darf hier nicht rauchen.|Табличка: курить запрещено. — Здесь нельзя курить.|Sign: no smoking. — You're not allowed to smoke here.
 P|nicht|nicht dürfen|Mit Fieber darfst du ___ zur Schule gehen.|nicht|kein;keine;nichts|С температурой тебе нельзя идти в школу.|You can't go to school with a temperature.
 T|nicht|kein … dürfen|In der Bibliothek dürfen wir ___ Handys benutzen. (kein)|keine||В библиотеке нам нельзя пользоваться телефонами.|We're not allowed to use phones in the library.
-O|nicht|nicht dürfen|Schild: Hunde verboten — im Laden|Hunde dürfen nicht in den Laden.||Табличка: собаки запрещены — в магазине. — Собакам нельзя в магазин.|Sign: no dogs — in the shop. — Dogs aren't allowed in the shop.
+O|nicht|nicht dürfen|Schild: Hunde verboten — in den Laden|Hunde dürfen nicht in den Laden.||Табличка: собаки запрещены — в магазин. — Собакам нельзя в магазин.|Sign: no dogs — into the shop. — Dogs aren't allowed in the shop.
 E|nicht|nicht dürfen|Der Patient darf nichts aufstehen.|nichts|nicht|Пациенту нельзя вставать.|The patient isn't allowed to get up.
 P|nicht|nicht dürfen|Du darfst den Hund ___ füttern.|nicht|kein;keinen;nichts|Тебе нельзя кормить собаку.|You mustn't feed the dog.
 T|nicht|nicht dürfen|Hier dürfen Sie ___ telefonieren. (Verbot)|nicht||Здесь нельзя говорить по телефону.|You're not allowed to make phone calls here.
-O|nicht|nicht dürfen|Schild: Baden verboten — im See|Im See darf man nicht baden.||Табличка: купаться запрещено — в озере. — В озере нельзя купаться.|Sign: no swimming — in the lake. — You're not allowed to swim in the lake.
+O|nicht|nicht dürfen|Schild: Baden verboten — im See|Im See darf man nicht baden.|Man darf im See nicht baden.;Man darf nicht im See baden.|Табличка: купаться запрещено — в озере. — В озере нельзя купаться.|Sign: no swimming — in the lake. — You're not allowed to swim in the lake.
 P|Darf ich|Darf ich …?|___ ich das Fenster öffnen?|Darf|Darfst;Dürfe;Dürfen|Можно мне открыть окно?|May I open the window?
 P|Darf ich|Darf ich …?|Darf ich Sie etwas ___?|fragen|frage;fragst;gefragt|Можно вас кое-что спросить?|May I ask you something?
-T|Darf ich|Darf ich …?|___ ich kurz Ihren Stift benutzen?|Darf||Можно мне ненадолго взять вашу ручку?|May I borrow your pen for a moment?
+T|Darf ich|Darf ich …?|___ ich kurz Ihren Stift benutzen? (dürfen)|Darf||Можно мне ненадолго взять вашу ручку?|May I borrow your pen for a moment?
 E|Darf ich|Darf ich …?|Darfst ich hereinkommen?|Darfst|Darf|Можно войти?|May I come in?
 O|Darf ich|Darf ich …?|Bitte — ich — mich setzen|Darf ich mich setzen?||Просьба — я — сесть. — Можно мне сесть?|Request — I — sit down. — May I sit down?
-P|Darf ich|Darf ich …?|Darf ich ___ vorstellen? Das ist Anna.|Ihnen|Sie;Ihr;ihnen|Позвольте вам представить: это Анна.|May I introduce you? This is Anna.
+P|Darf ich|Darf ich …?|Darf ich Ihnen meine Frau ___?|vorstellen|stelle vor;vorgestellt;stellst vor|Позвольте представить вам мою жену.|May I introduce my wife to you?
 T|Darf ich|Darf ich …?|Darf ich noch ein Stück Kuchen ___? (nehmen)|nehmen||Можно мне ещё кусочек пирога?|May I have another piece of cake?
-O|Darf ich|Darf ich …?|Bitte im Restaurant — die Speisekarte — bringen|Darf ich die Speisekarte bringen?||Просьба в ресторане — меню — принести. — Можно принести меню?|Request in a restaurant — the menu — bring. — May I bring the menu?
+O|Darf ich|Darf ich …?|Bitte im Restaurant — die Speisekarte — haben|Darf ich die Speisekarte haben?||Просьба в ресторане — меню — получить. — Можно мне меню?|Request in a restaurant — the menu — have. — May I have the menu?
 P|Darf ich|Darf ich …?|___ wir hier fotografieren?|Dürfen|Darf;Darfen;Dürft|Нам можно здесь фотографировать?|Are we allowed to take photos here?
 E|Darf ich|Darf ich …?|Darf ich Sie helfen?|Sie|Ihnen|Могу я вам помочь?|May I help you?
 P|Darf ich|Darf ich …?|Entschuldigung, ___ ich mal vorbei?|darf|darfst;dürfe;dürfen|Извините, можно пройти?|Excuse me, may I get past?

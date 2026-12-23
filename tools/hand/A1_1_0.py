@@ -13,7 +13,7 @@ P|buchstabieren|Buchstaben|Ha – A – Em – Be – U – Er – Ge → ___|Ha
 P|buchstabieren|Buchstabe V|Der Buchstabe V heißt ___.|Fau|We;Vi;Ef|Буква V называется «фау».|The letter V is called "fow".
 P|buchstabieren|Buchstabe W|Der Buchstabe W heißt ___.|We|Fau;Dabbelju;Wu|Буква W называется «ве».|The letter W is called "vay".
 T|buchstabieren|Buchstaben|Ka – O – Ce – Ha → ___|Koch||Повар — по буквам|Koch (cook), spelled out
-O|buchstabieren|buchstabieren|Bitte: Sie — Ihren Namen — buchstabieren|Buchstabieren Sie bitte Ihren Namen.||Просьба: вы — имя — по буквам. — Продиктуйте, пожалуйста, имя по буквам.|Request: you — your name — spell. — Please spell your name.
+O|buchstabieren|buchstabieren|Bitte: Sie — Ihren Namen — buchstabieren|Buchstabieren Sie bitte Ihren Namen.|Bitte buchstabieren Sie Ihren Namen.;Buchstabieren Sie Ihren Namen bitte.|Просьба: вы — имя — по буквам. — Продиктуйте, пожалуйста, имя по буквам.|Request: you — your name — spell. — Please spell your name.
 P|buchstabieren|Buchstabe J|Der Buchstabe J heißt ___.|Jot|Dschei;Je;Ji|Буква J называется «йот».|The letter J is called "yot".
 P|buchstabieren|Buchstabe Z|Der Buchstabe Z heißt ___.|Zett|Sed;Zi;Es|Буква Z называется «цет».|The letter Z is called "tset".
 T|buchstabieren|Buchstaben|Es – O – Ef – A → ___|Sofa||Диван — по буквам|Sofa, spelled out
@@ -42,22 +42,22 @@ P|ä ö ü|ü|Bis morgen! Tsch___ss!|ü|u;ue;ö|До завтра! Пока!|See
 T|ä ö ü|ü|Ich habe zwei Br___der.|ü||У меня два брата.|I have two brothers.
 P|ä ö ü|ä|Wir kaufen K___se und Brot.|ä|a;e;ö|Мы покупаем сыр и хлеб.|We're buying cheese and bread.
 E|ä ö ü|ü|Der Schlussel ist weg.|Schlussel|Schlüssel|Ключ пропал.|The key is gone.
-P|ä ö ü|ö|Ich m___chte einen Kaffee.|ö|o;e;ü|Я бы хотел кофе.|I'd like a coffee.
-T|ä ö ü|ü|Wir ___ben jeden Tag Deutsch.|ü||Мы упражняемся каждый день.|We practise every day.
+P|ä ö ü|ö|Ich m___chte bitte einen Kaffee.|ö|u;e;ü|Я бы хотел кофе, пожалуйста.|I'd like a coffee, please.
+T|ä ö ü|ü|Das Geschenk ist f___r dich.|ü||Этот подарок для тебя.|The present is for you.
 P|ä ö ü|ä|Er f___hrt nach Berlin.|ä|a;e;ö|Он едет в Берлин.|He's going to Berlin.
 E|ä ö ü|ü|Ich bin heute sehr mude.|mude|müde|Я сегодня очень устал.|I'm very tired today.
 P|ß|ß|Ich wohne in der Hauptstra___e.|ß|ss;s;sz|Я живу на Главной улице.|I live on the High Street.
 P|ß|ss|Ein Glas Wa___er, bitte.|ss|ß;s;sz|Стакан воды, пожалуйста.|A glass of water, please.
-T|ß|ß|Wie hei___t du?|ß||Как тебя зовут?|What's your name?
+P|ß|ß|Wie hei___t du?|ß|ss;s;sz|Как тебя зовут?|What's your name?
 E|ß|ß|Ich heise Anna.|heise|heiße|Меня зовут Анна.|My name is Anna.
 P|ß|ss|Eine Ta___e Tee, bitte.|ss|ß;s;sz|Чашку чая, пожалуйста.|A cup of tea, please.
-T|ß|ß|Ich gehe zu Fu___.|ß||Я иду пешком.|I'm walking.
+P|ß|ß|Ich gehe zu Fu___.|ß|ss;s;sz|Я иду пешком.|I'm walking.
 E|ß|ss|Wo ist mein Schlüßel?|Schlüßel|Schlüssel|Где мой ключ?|Where's my key?
 P|ß|ß|Viele Grü___e aus Lüneburg!|ß|ss;s;sz|Привет из Люнебурга!|Greetings from Lüneburg!
 T|ß|ss|Ich e___e gern Pizza.|ss||Я люблю есть пиццу.|I like eating pizza.
 E|ß|ß|Die Strase ist sehr lang.|Strase|Straße|Улица очень длинная.|The street is very long.
 P|ß|ss|Ich verstehe das nicht. Ich mu___ üben.|ss|ß;s;sz|Я этого не понимаю. Мне надо практиковаться.|I don't understand that. I have to practise.
-T|ß|ß|Der Ball ist gro___.|ß||Мяч большой.|The ball is big.
+P|ß|ß|Der Ball ist gro___.|ß|ss;s;sz|Мяч большой.|The ball is big.
 P|ß|ss|Das Wetter ist schlecht und na___.|ss|ß;s;sz|Погода плохая и сырая.|The weather is bad and wet.
 O|ß|ß|Gruß: viele Grüße — aus Berlin|Viele Grüße aus Berlin.||Привет: много приветов — из Берлина. — Привет из Берлина.|Greeting: many greetings — from Berlin. — Greetings from Berlin.
 """
@@ -72,7 +72,7 @@ def B(lang):
                 [("Wie schreibt man das?", "Как это пишется?"), ("Buchstabieren Sie bitte!", "Продиктуйте по буквам, пожалуйста!"), ("drei · vier", "три · четыре"), ("die Straße · das Wasser", "улица · вода")],
                 ["✗ <b>fier</b> → ✓ <b>vier</b>", "✗ ich <b>heise</b> → ✓ ich <b>heiße</b>", "✗ <b>schon</b> (погода) → ✓ <b>schön</b>", "✗ <b>Schlüßel</b> → ✓ <b>Schlüssel</b>"])
     if lang == "de":
-        return ("<p>Das Alphabet hat 26 Buchstaben plus <b>ä, ö, ü</b> und <b>ß</b>. Beim <b>buchstabieren</b> wichtig: V = Fau, W = We, J = Jot, Z = Zett. <b>ei</b> = [ai], <b>ie</b> = [i:]. Nach langem Vokal <b>ß</b>, nach kurzem ss.</p>" + TAB(t) + "<p>" + ABC + "</p>",
+        return ("<p>Das Alphabet hat 26 Buchstaben plus <b>ä, ö, ü</b> und <b>ß</b>. Beim <b>Buchstabieren</b> wichtig: V = Fau, W = We, J = Jot, Z = Zett. <b>ei</b> = [ai], <b>ie</b> = [i:]. Nach langem Vokal <b>ß</b>, nach kurzem ss.</p>" + TAB(t) + "<p>" + ABC + "</p>",
                 ["Be – E – Er – El – I – En.", "ei [ai], ie [i:].", "schon ≠ schön.", "Straße / Wasser."],
                 [("Wie schreibt man das?", ""), ("Buchstabieren Sie bitte!", ""), ("drei · vier", ""), ("die Straße · das Wasser", "")],
                 ["✗ <b>fier</b> → ✓ <b>vier</b>", "✗ ich <b>heise</b> → ✓ ich <b>heiße</b>", "✗ <b>schon</b> → ✓ <b>schön</b>", "✗ <b>Schlüßel</b> → ✓ <b>Schlüssel</b>"])

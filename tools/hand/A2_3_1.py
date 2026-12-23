@@ -37,7 +37,7 @@ P|doch|− Frage, + Antwort|Hast du keine Zeit? — ___, ich habe Zeit.|Doch|{o(
 P|doch|− Frage, + Antwort|Kommst du nicht mit? — ___, ich komme mit!|Doch|{o('Doch')}|Ты не пойдёшь с нами? — Пойду!|Aren't you coming along? — Yes, I am!
 T|doch|− Frage, + Antwort|Isst du kein Fleisch? — ___, ich esse gern Fleisch.||Ты не ешь мясо? — Ем, и с удовольствием.|Don't you eat meat? — Yes, I like meat.
 E|doch|− Frage, + Antwort|Hast du keinen Hunger? — Ja, großen Hunger!|Ja|Doch|Ты не голоден? — Ещё как голоден!|Aren't you hungry? — Yes, very hungry!
-P|doch|− Frage, + Antwort|Ist das nicht dein Auto? — ___, das ist meins.|Doch|{o('Doch')}|Разве это не твоя машина? — Моя.|Isn't that your car? — Yes, it's mine.
+P|doch|− Frage, + Antwort|Das ist nicht dein Auto, oder? — ___, das ist meins.|Doch|Ja;Nein|Это ведь не твоя машина? — Моя.|That isn't your car, is it? — Yes, it's mine.
 T|doch|− Frage, + Antwort|Hast du die Hausaufgaben nicht gemacht? — ___, sie sind fertig!||Ты не сделал домашку? — Сделал, она готова!|Haven't you done your homework? — Yes, it's done!
 P|doch|− Frage, + Antwort|Du kommst nicht aus Polen, oder? — ___, aus Warschau.|Doch|{o('Doch')}|Ты ведь не из Польши? — Из Польши, из Варшавы.|You're not from Poland, are you? — Yes I am, from Warsaw.
 E|doch|− Frage, + Antwort|Hast du keine Geschwister? — Ja, einen Bruder.|Ja|Doch|У тебя нет братьев и сестёр? — Есть, брат.|Don't you have any brothers or sisters? — Yes, a brother.
@@ -47,7 +47,7 @@ P|doch|− Frage, + Antwort|Hast du nicht angerufen? — ___, zweimal!|Doch|{o('
 P|doch|− Frage, + Antwort|Gibt es hier keinen Supermarkt? — ___, gleich um die Ecke.|Doch|{o('Doch')}|Здесь нет супермаркета? — Есть, прямо за углом.|Isn't there a supermarket here? — Yes, just round the corner.
 E|doch|− Frage, + Antwort|Hast du kein Auto? — Ja, ein kleines.|Ja|Doch|У тебя нет машины? — Есть, маленькая.|Don't you have a car? — Yes, a small one.
 T|doch|− Frage, + Antwort|Gehst du heute nicht zur Arbeit? — ___, um zehn.||Ты сегодня не идёшь на работу? — Иду, в десять.|Aren't you going to work today? — Yes, at ten.
-P|doch|− Frage, + Antwort|Ist der Laden nicht geschlossen? — ___, leider ist er schon zu.|Doch|{o('Doch')}|Разве магазин не закрыт? — Закрыт, к сожалению.|Isn't the shop closed? — Yes, unfortunately it is.
+P|doch|− Frage, + Antwort|Der Laden ist nicht geschlossen, oder? — ___, leider ist er schon zu.|Doch|Ja;Nein|Магазин ведь не закрыт? — Закрыт, к сожалению.|The shop isn't closed, is it? — Yes, unfortunately it is.
 P|doch|− Frage, + Antwort|Warst du noch nie in Berlin? — ___, schon dreimal!|Doch|{o('Doch')}|Ты ни разу не был в Берлине? — Был, уже трижды!|Have you never been to Berlin? — Yes, three times!
 P|nein|− Frage, − Antwort|Ist der Laden nicht geöffnet? — ___, er ist schon zu.|Nein|{o('Nein')}|Магазин не открыт? — Нет, уже закрыт.|Isn't the shop open? — No, it's already closed.
 O|doch|doch|Hast du keine Zeit?|Doch, ich habe Zeit.||У тебя нет времени? — Есть!|Don't you have time? — Yes, I do.

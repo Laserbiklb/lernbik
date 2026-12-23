@@ -18,7 +18,7 @@ O|-te|-te|Datum: 9.9.|Heute ist der neunte September.||Дата: 9.9. — Сег
 E|-te|-te|Heute ist der fünfzehnste August.|fünfzehnste|fünfzehnte|Сегодня пятнадцатое августа.|Today is the fifteenth of August.
 P|-te|-te|Der ___ Februar ist ein Montag. (14.)|vierzehnte|vierzehnste;vierzehn;vierzehnten|Четырнадцатое февраля — понедельник.|The fourteenth of February is a Monday.
 T|-te|-te|Heute ist der ___ Januar. (11.)|elfte||Сегодня одиннадцатое января.|Today is the eleventh of January.
-P|-te|-te|Welcher Tag ist heute? — Der ___. (5.)|fünfte|fünfste;fünften;fünf|Какое сегодня число? — Пятое.|What's the date today? — The fifth.
+P|-te|-te|Welches Datum ist heute? — Der ___. (5.)|fünfte|fünfste;fünften;fünf|Какое сегодня число? — Пятое.|What's the date today? — The fifth.
 O|-te|-te|Datum: 16.11.|Heute ist der sechzehnte November.||Дата: 16.11. — Сегодня шестнадцатое ноября.|Date: 16/11. — Today is the sixteenth of November.
 T|-te|-te|Heute ist der ___ Dezember. (19.)|neunzehnte||Сегодня девятнадцатое декабря.|Today is the nineteenth of December.
 P|-ste|-ste|Heute ist der ___ Mai. (20.)|zwanzigste|zwanzigte;zwanzig;zwanzigsten|Сегодня двадцатое мая.|Today is the twentieth of May.
@@ -52,11 +52,11 @@ T|am|am + -ten|Der Arzttermin ist am ___ Juni. (10.)|zehnten||Приём у вр
 E|am|am + -ten|Die Party ist am vierte Februar.|vierte|vierten|Вечеринка четвёртого февраля.|The party is on the fourth of February.
 P|am|am + -sten|Wir heiraten am ___ August. (20.)|zwanzigsten|zwanzigste;zwanzigten;zwanzig|Мы женимся двадцатого августа.|We're getting married on the twentieth of August.
 T|am|am|Wann hast du Geburtstag? — ___ neunten März.|Am||Когда у тебя день рождения? — Девятого марта.|When's your birthday? — On the ninth of March.
-O|am|am + -ten|Wann? — 6. Mai — die Prüfung|Die Prüfung ist am sechsten Mai.||Когда? — 6 мая — экзамен. — Экзамен шестого мая.|When? — 6 May — the exam. — The exam is on the sixth of May.
+O|am|am + -ten|Wann? — 6. Mai — die Prüfung|Die Prüfung ist am sechsten Mai.|Am sechsten Mai ist die Prüfung.|Когда? — 6 мая — экзамен. — Экзамен шестого мая.|When? — 6 May — the exam. — The exam is on the sixth of May.
 E|am|am|Ich komme im zwölften Juni.|im|am|Я приду двенадцатого июня.|I'm coming on the twelfth of June.
 P|am|am + -ten|Die Ferien beginnen am ___ Juli. (15.)|fünfzehnten|fünfzehnte;fünfzehnsten;fünfzehn|Каникулы начинаются пятнадцатого июля.|The holidays start on the fifteenth of July.
 T|am|am + -sten|Wir ziehen am ___ Oktober um. (30.)|dreißigsten||Мы переезжаем тридцатого октября.|We're moving on the thirtieth of October.
-O|am|am + -ten|Wann? — 11. November — der Kurs beginnt|Der Kurs beginnt am elften November.||Когда? — 11 ноября — курс начинается. — Курс начинается одиннадцатого ноября.|When? — 11 November — the course starts. — The course starts on the eleventh of November.
+O|am|am + -ten|Wann? — 11. November — der Kurs beginnt|Der Kurs beginnt am elften November.|Am elften November beginnt der Kurs.|Когда? — 11 ноября — курс начинается. — Курс начинается одиннадцатого ноября.|When? — 11 November — the course starts. — The course starts on the eleventh of November.
 P|am|am + -ten|Am ___ Februar ist Valentinstag. (14.)|vierzehnten|vierzehnte;vierzehn;vierzehnsten|Четырнадцатого февраля — День святого Валентина.|The fourteenth of February is Valentine's Day.
 P|am|der / am|Heute ist ___ zweite Juni.|der|am;den;dem|Сегодня второе июня.|Today is the second of June.
 """

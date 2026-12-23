@@ -41,15 +41,15 @@ P|dieses|das Wort|Was bedeutet ___ Wort?|dieses|{o('dieses')}|Что значи�
 E|dieses|das Handy|Dieser Handy ist zu teuer.|Dieser|Dieses|Этот телефон слишком дорогой.|This mobile is too expensive.
 P|dieses|das Restaurant|___ Restaurant ist immer voll.|Dieses|Dieser;Diese;Diesem|Этот ресторан всегда полный.|This restaurant is always full.
 T|dieses|das Formular|Bitte füllen Sie ___ Formular aus.|dieses||Пожалуйста, заполните этот бланк.|Please fill in this form.
-P|diesen|der Ordner (Akk)|Brauchst du ___ Ordner noch?|diesen|{o('diesen')}|Тебе ещё нужна эта папка?|Do you still need this folder?
+P|diesen|der Ordner (Akk)|Brauchst du ___ Ordner noch?|diesen|dieser;dieses;diesem|Тебе ещё нужна эта папка?|Do you still need this folder?
 P|diesen|der Mantel (Akk)|Ich kaufe ___ Mantel.|diesen|{o('diesen')}|Я куплю это пальто.|I'll buy this coat.
 T|diesen|der Film (Akk)|Hast du ___ Film schon gesehen?|diesen||Ты уже смотрел этот фильм?|Have you seen this film yet?
 E|diesen|der Kuchen (Akk)|Probier mal dieser Kuchen!|dieser|diesen|Попробуй этот пирог!|Try this cake!
 P|diesen|der Monat (Akk)|___ Monat habe ich viel zu tun.|Diesen|Dieser;Diesem;Dieses|В этом месяце у меня много дел.|I have a lot to do this month.
 T|diesen|der Drucker (Akk)|Können Sie ___ Drucker reparieren?|diesen||Можете починить этот принтер?|Can you repair this printer?
-P|diesen|für + Akk|Der Brief ist für ___ Kunden.|diesen|{o('diesen')}|Письмо для этого клиента.|The letter is for this customer.
+P|diesen|für + Akk|Der Brief ist für ___ Kunden.|diesen|dieser;dieses;diesem|Письмо для этого клиента.|The letter is for this customer.
 E|diesen|der Weg (Akk)|Nimm dieses Weg, er ist kürzer.|dieses|diesen|Иди этим путём, он короче.|Take this way, it's shorter.
-P|diesen|der Kollegen (Akk)|Kennst du ___ Kollegen?|diesen|{o('diesen')}|Ты знаешь этого коллегу?|Do you know this colleague?
+P|diesen|der Kollege (Akk)|Kennst du ___ Kollegen?|diesen|dieser;dieses;diesem|Ты знаешь этого коллегу?|Do you know this colleague?
 P|diesem|mit + Dat|Mit ___ Gerät kann man Kaffee machen.|diesem|{o('diesem')}|Этим прибором можно сделать кофе.|You can make coffee with this device.
 P|diesem|in + Dat|In ___ Haus wohnen viele Familien.|diesem|{o('diesem')}|В этом доме живёт много семей.|Lots of families live in this house.
 T|diesem|bei + Dat|Ich arbeite gern bei ___ Chef.|diesem||Мне нравится работать с этим начальником.|I like working for this boss.
@@ -60,8 +60,8 @@ T|diesem|von + Dat|Ich habe von ___ Buch viel gelernt.|diesem||Я многому
 E|diesem|in + Dat|In dieses Zimmer ist es kalt.|dieses|diesem|В этой комнате холодно.|It's cold in this room.
 P|diesem|zu + Dat|Wie komme ich zu ___ Hotel?|diesem|{o('diesem')}|Как мне добраться до этого отеля?|How do I get to this hotel?
 O|dieser|dieser|Welcher Drucker?|Dieser Drucker ist kaputt.||Какой принтер? — Этот принтер сломан.|Which printer? — This printer is broken.
-O|diesen|diesen|Welchen Mantel nimmst du?|Ich nehme diesen Mantel.||Какое пальто ты берёшь? — Я беру это пальто.|Which coat are you taking? — I'm taking this coat.
-O|diesem|diesem|Wo wohnst du?|Ich wohne in diesem Haus.||Где ты живёшь? — Я живу в этом доме.|Where do you live? — I live in this house.
+O|diesen|diesen|Welchen Mantel nimmst du?|Ich nehme diesen Mantel.|Diesen Mantel nehme ich.|Какое пальто ты берёшь? — Я беру это пальто.|Which coat are you taking? — I'm taking this coat.
+O|diesem|diesem|Wo wohnst du?|Ich wohne in diesem Haus.|In diesem Haus wohne ich.|Где ты живёшь? — Я живу в этом доме.|Where do you live? — I live in this house.
 """
 T = T.replace("P|dieses|das Haus|In ___ Haus wohne ich. — Nein: Ich wohne in ___ … Wähle: ___ Haus ist alt.|", "P|dieses|das Haus|___ Haus ist alt.|")
 TAB = lambda: table(["", "m", "f", "n", "Pl."], [["Nom", "<b>dieser</b>", "<b>diese</b>", "<b>dieses</b>", "<b>diese</b>"], ["Akk", "<b>diesen</b>", "diese", "dieses", "diese"], ["Dat", "<b>diesem</b>", "dieser", "diesem", "diesen"]])

@@ -13,11 +13,11 @@ P|den|der → den|Wir nehmen ___ Schrank.|den|der;dem;das|Мы берём это
 T|den|der → den|Siehst du ___ Hund? (der)|den||Ты видишь собаку?|Can you see the dog?
 E|den|der → den|Ich finde der Stuhl sehr schön.|der|den|Мне очень нравится этот стул.|I think the chair is really nice.
 P|den|der → den|Er sucht ___ Schlüssel.|den|der;dem;des|Он ищет ключ.|He's looking for the key.
-O|den|der → den|ich — der Kühlschrank — brauchen|Ich brauche den Kühlschrank.||Я — холодильник — нуждаться. — Мне нужен холодильник.|I — the fridge — need. — I need the fridge.
+O|den|der → den|ich — der Kühlschrank — brauchen|Ich brauche den Kühlschrank.|Den Kühlschrank brauche ich.|Я — холодильник — нуждаться. — Мне нужен холодильник.|I — the fridge — need. — I need the fridge.
 T|den|der → den|Wie findest du ___ Teppich? (der)|den||Как тебе ковёр?|What do you think of the carpet?
 E|den|der → den|Kennst du der Mann dort?|der|den|Ты знаешь того мужчину?|Do you know the man over there?
 P|den|der → den|Ich trinke ___ Kaffee ohne Zucker.|den|der;dem;die|Я пью кофе без сахара.|I drink the coffee without sugar.
-O|den|der → den|wir — der Fernseher — verkaufen|Wir verkaufen den Fernseher.||Мы — телевизор — продавать. — Мы продаём телевизор.|We — the TV — sell. — We're selling the TV.
+O|den|der → den|wir — der Fernseher — verkaufen|Wir verkaufen den Fernseher.|Den Fernseher verkaufen wir.|Мы — телевизор — продавать. — Мы продаём телевизор.|We — the TV — sell. — We're selling the TV.
 P|den|der → den|Hast du ___ Brief gelesen?|den|der;dem;das|Ты прочитал письмо?|Have you read the letter?
 T|den|der → den|Ich mag ___ Sommer. (der)|den||Я люблю лето.|I like summer.
 P|den|Nominativ bleibt|___ Tisch ist neu.|Der|Den;Dem;Einen|Стол новый.|The table is new.
@@ -33,7 +33,7 @@ O|einen|ein → einen|sie — ein Sohn — haben|Sie hat einen Sohn.||Она —
 P|einen|ein → einen|Ich schreibe ___ Brief.|einen|ein;eine;einem|Я пишу письмо.|I'm writing a letter.
 T|einen|ein → einen|Brauchst du ___ Regenschirm? (ein)|einen||Тебе нужен зонт?|Do you need an umbrella?
 P|einen|ein → einen|Die Wohnung hat ___ Keller.|einen|ein;eine;einer|В квартире есть подвал.|The flat has a cellar.
-O|einen|ein → einen|wir — ein Tisch — für vier Personen — suchen|Wir suchen einen Tisch für vier Personen.||Мы — стол — на четверых — искать. — Мы ищем стол на четверых.|We — a table — for four people — look for. — We're looking for a table for four.
+O|einen|ein → einen|wir — ein Tisch — für vier Personen — suchen|Wir suchen einen Tisch für vier Personen.|Für vier Personen suchen wir einen Tisch.|Мы — стол — на четверых — искать. — Мы ищем стол на четверых.|We — a table — for four people — look for. — We're looking for a table for four.
 P|eine|die bleibt|Ich kaufe ___ Lampe.|eine|einen;ein;einer|Я покупаю лампу.|I'm buying a lamp.
 P|eine|das bleibt|Wir brauchen ___ Sofa.|ein|einen;eine;einem|Нам нужен диван.|We need a sofa.
 T|eine|die bleibt|Ich nehme ___ Tasche. (die)|die||Я возьму эту сумку.|I'll take the bag.

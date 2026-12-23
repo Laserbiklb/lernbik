@@ -9,7 +9,7 @@ ELS = {
  "hängen": note("<b>hängen</b>: Wohin? (вешаю) + Akkusativ — Wo? (висит) + Dativ.", "<b>hängen</b>: Wohin? (Handlung) + Akkusativ — Wo? (Ergebnis) + Dativ.", "<b>hängen</b>: where to? (hang up) + accusative — where? (is hanging) + dative."),
 }
 T = """
-P|legen|Wohin?|Ich ___ das Buch auf den Tisch.|lege|liege;stelle;stehe|Я кладу книгу на стол.|I'm putting the book on the table.
+P|legen|Wohin?|Ich ___ das Buch auf den Tisch.|lege|liege;stehe;legt|Я кладу книгу на стол.|I'm putting the book on the table.
 P|legen|Wohin? + Akk|Leg die Zeitung auf ___ Sofa!|das|dem;den;der|Положи газету на диван!|Put the newspaper on the sofa!
 T|legen|Wohin?|Wohin hast du meine Brille ___? (legen)|gelegt||Куда ты положил мои очки?|Where have you put my glasses?
 E|legen|Wohin?|Ich liege den Schlüssel in die Schublade.|liege|lege|Я кладу ключ в ящик.|I'm putting the key in the drawer.
@@ -19,11 +19,11 @@ P|legen|Wohin?|Wohin ___ ich die Teller?|lege|liege;stehe;liegt|Куда мне 
 E|legen|Wohin? + Akk|Leg die Jacke auf dem Stuhl!|dem|den|Положи куртку на стул!|Put the jacket on the chair!
 P|legen|Wohin?|Er hat den Teppich in den Flur ___.|gelegt|gelegen;gestellt;gestanden|Он постелил ковёр в прихожей.|He's put the carpet in the hall.
 T|legen|Wohin?|___ das Handy bitte nicht aufs Bett! (legen, du)|Leg|Lege|Не клади, пожалуйста, телефон на кровать!|Please don't put the phone on the bed!
-P|liegen|Wo?|Das Buch ___ auf dem Tisch.|liegt|legt;steht;stellt|Книга лежит на столе.|The book is on the table.
+P|liegen|Wo?|Das Buch ___ auf dem Tisch.|liegt|legt;stellt;lege|Книга лежит на столе.|The book is on the table.
 P|liegen|Wo? + Dat|Der Schlüssel liegt in ___ Schublade.|der|die;den;das|Ключ лежит в ящике.|The key is in the drawer.
 T|liegen|Wo?|Wo ___ meine Brille? (liegen)|liegt||Где мои очки?|Where are my glasses?
 E|liegen|Wo?|Die Zeitung legt auf dem Sofa.|legt|liegt|Газета лежит на диване.|The newspaper is on the sofa.
-P|liegen|Wo?|Das Baby ___ schon im Bett.|liegt|legt;steht;stellt|Малыш уже лежит в кроватке.|The baby is already in bed.
+P|liegen|Wo?|Das Baby ___ schon im Bett.|liegt|legt;stellt;liege|Малыш уже лежит в кроватке.|The baby is already in bed.
 T|liegen|Wo? + Dat|Die Handtücher liegen in ___ Schrank. (der)|dem||Полотенца лежат в шкафу.|The towels are in the cupboard.
 P|liegen|Wo?|Mein Handy hat gestern auf dem Bett ___.|gelegen|gelegt;gestanden;gestellt|Мой телефон вчера лежал на кровати.|My phone was on the bed yesterday.
 E|liegen|Wo? + Dat|Der Teppich liegt in den Flur.|den|dem|Ковёр лежит в прихожей.|The carpet is in the hall.
@@ -35,7 +35,7 @@ T|stellen|Wohin?|Wohin soll ich die Blumen ___? (stellen)|stellen||Куда мн
 E|stellen|Wohin?|Er steht das Fahrrad in den Keller.|steht|stellt|Он ставит велосипед в подвал.|He's putting the bike in the cellar.
 P|stellen|Wohin?|Wir ___ den Tisch ans Fenster.|stellen|stehen;legen;liegen|Мы ставим стол к окну.|We're putting the table by the window.
 T|stellen|Wohin? + Akk|Ich stelle die Tassen auf ___ Tisch. (der)|den||Я ставлю чашки на стол.|I'm putting the cups on the table.
-P|stellen|Wohin?|Hast du die Milch in den Kühlschrank ___?|gestellt|gestanden;gelegt;gelegen|Ты поставил молоко в холодильник?|Have you put the milk in the fridge?
+P|stellen|Wohin?|Hast du die Milch in den Kühlschrank ___?|gestellt|gestanden;gelegen;stellen|Ты поставил молоко в холодильник?|Have you put the milk in the fridge?
 E|stellen|Wohin? + Akk|Stell den Stuhl neben dem Schrank!|dem|den|Поставь стул рядом со шкафом!|Put the chair next to the cupboard!
 P|stellen|Wohin?|Sie ___ die Vase auf das Regal.|stellt|steht;legt;liegt|Она ставит вазу на полку.|She's putting the vase on the shelf.
 T|stellen|Wohin?|___ die Schuhe bitte vor die Tür! (stellen, ihr)|Stellt||Поставьте, пожалуйста, обувь за дверь!|Please put your shoes outside the door!
@@ -57,9 +57,9 @@ P|hängen|Wohin?|Wir haben die Lampe über den Tisch ___.|gehängt|gehangen;gele
 T|hängen|Wo? + Dat|Die Lampe hängt über ___ Tisch. (der)|dem||Лампа висит над столом.|The lamp hangs above the table.
 P|hängen|Wo?|Der Kalender hat immer in der Küche ___.|gehangen|gehängt;gelegen;gestanden|Календарь всегда висел на кухне.|The calendar always hung in the kitchen.
 E|hängen|Wohin? + Akk|Ich hänge den Spiegel neben der Tür.|der|die|Я вешаю зеркало рядом с дверью.|I'm hanging the mirror next to the door.
-O|liegen|legen → liegen|Ich lege das Buch auf den Tisch.|Jetzt liegt es auf dem Tisch.||Я кладу книгу на стол. — Теперь она лежит на столе.|I put the book on the table. — Now it's on the table.
-O|stehen|stellen → stehen|Ich stelle die Lampe in die Ecke.|Jetzt steht sie in der Ecke.||Я ставлю лампу в угол. — Теперь она стоит в углу.|I put the lamp in the corner. — Now it's in the corner.
-O|hängen|hängen → hängen|Ich hänge das Bild an die Wand.|Jetzt hängt es an der Wand.||Я вешаю картину на стену. — Теперь она висит на стене.|I hang the picture on the wall. — Now it's on the wall.
+O|liegen|legen → liegen|Ich lege das Buch auf den Tisch.|Jetzt liegt es auf dem Tisch.|Es liegt jetzt auf dem Tisch.|Я кладу книгу на стол. — Теперь она лежит на столе.|I put the book on the table. — Now it's on the table.
+O|stehen|stellen → stehen|Ich stelle die Lampe in die Ecke.|Jetzt steht sie in der Ecke.|Sie steht jetzt in der Ecke.|Я ставлю лампу в угол. — Теперь она стоит в углу.|I put the lamp in the corner. — Now it's in the corner.
+O|hängen|hängen → hängen|Ich hänge das Bild an die Wand.|Jetzt hängt es an der Wand.|Es hängt jetzt an der Wand.|Я вешаю картину на стену. — Теперь она висит на стене.|I hang the picture on the wall. — Now it's on the wall.
 O|legen|liegen → legen|Wo ist der Schlüssel? Er liegt nicht im Regal.|Ich lege ihn ins Regal.||Где ключ? Его нет на полке. — Я кладу его на полку.|Where's the key? It isn't on the shelf. — I'm putting it on the shelf.
 """
 TAB = lambda h: table(h, [["legen (+ Akk)", "liegen (+ Dat)", "Ich <b>lege</b> das Buch auf <b>den</b> Tisch. → Es <b>liegt</b> auf <b>dem</b> Tisch."],

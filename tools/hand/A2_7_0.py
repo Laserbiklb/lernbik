@@ -5,7 +5,7 @@ ELS = {
  "am": note("Когда? → <b>am</b> + число на <b>-ten</b> (1–19): am zweiten Mai.", "Wann? → <b>am</b> + Zahl auf <b>-ten</b> (1–19): am zweiten Mai.", "When? → <b>am</b> + number in <b>-ten</b> (1–19): am zweiten Mai."),
  "-sten": note("С 20 и дальше — <b>-sten</b>: am zwanzig<b>sten</b>, am einunddreißig<b>sten</b>.", "Ab 20 — <b>-sten</b>: am zwanzig<b>sten</b>, am einunddreißig<b>sten</b>.", "From 20 on — <b>-sten</b>: am zwanzig<b>sten</b>, am einunddreißig<b>sten</b>."),
  "der": note("Какое сегодня число? → Heute ist <b>der</b> … <b>-te</b>: der dritte Mai.", "Welches Datum ist heute? → Heute ist <b>der</b> … <b>-te</b>: der dritte Mai.", "What's the date? → Heute ist <b>der</b> … <b>-te</b>: der dritte Mai."),
- "erste": note("Особые формы: <b>erste</b>, dritte, siebte, achte (не einte, dreite, siebente).", "Besondere Formen: <b>erste</b>, dritte, siebte, achte.", "Special forms: <b>erste</b>, dritte, siebte, achte (not einte, dreite)."),
+ "erste": note("Особые формы: <b>erste</b>, dritte, siebte, achte (не einte, dreite; siebente тоже правильно, но реже).", "Besondere Formen: <b>erste</b>, dritte, siebte, achte.", "Special forms: <b>erste</b>, dritte, siebte, achte (not einte, dreite)."),
  "vom": note("С … по … → <b>vom</b> … <b>bis zum</b> … -ten.", "Von … bis … → <b>vom</b> … <b>bis zum</b> … -ten.", "From … to … → <b>vom</b> … <b>bis zum</b> … -ten."),
 }
 T = """
@@ -46,7 +46,7 @@ E|erste|1.|Am einten Mai ist ein Feiertag.|einten|ersten|Первое мая —
 P|erste|8.|Der Arzttermin ist am ___ November. (8.)|achten|achtten;achte;achtsten|Приём у врача восьмого ноября.|The doctor's appointment is on the eighth of November.
 T|erste|3.|Heute ist der ___ Oktober — Tag der Deutschen Einheit. (3.)|dritte||Сегодня третье октября — День германского единства.|Today is the third of October — German Unity Day.
 E|erste|3.|Mein Sohn hat am dreiten April Geburtstag.|dreiten|dritten|У сына день рождения третьего апреля.|My son's birthday is on the third of April.
-P|erste|7.|Heute ist der ___ Mai. (7.)|siebte|siebente;siebten;siebtste|Сегодня седьмое мая.|Today is the seventh of May.
+P|erste|7.|Heute ist der ___ Mai. (7.)|siebte|siebten;siebtste;siebenste|Сегодня седьмое мая.|Today is the seventh of May.
 T|erste|1.|Am ___ jedes Monats bekomme ich mein Gehalt. (1.)|ersten||Первого числа каждого месяца я получаю зарплату.|I get my salary on the first of every month.
 P|erste|1.|Der ___ April ist ein Sonntag. (1.)|erste|ersten;einte;einste|Первое апреля — воскресенье.|The first of April is a Sunday.
 P|vom|1.–5.|Ich habe ___ ersten bis zum fünften Mai Urlaub.|vom|am;von;im|У меня отпуск с первого по пятое мая.|I'm on holiday from the first to the fifth of May.
@@ -55,10 +55,10 @@ T|vom|3.–8.|Die Praxis ist ___ dritten bis zum achten Juli geschlossen.|vom||�
 E|vom|2.–9.|Wir sind von zweiten bis zum neunten in Italien.|von|vom|Мы в Италии со второго по девятое.|We're in Italy from the second to the ninth.
 P|vom|15.–30.|Vom fünfzehnten bis zum ___ arbeite ich nachts. (30.)|dreißigsten|dreißigste;dreißigten;dreißig|С пятнадцатого по тридцатое я работаю ночью.|From the fifteenth to the thirtieth I work nights.
 T|vom|1.–14.|Die Ferien sind vom ersten bis ___ vierzehnten August.|zum||Каникулы с первого по четырнадцатое августа.|The holidays are from the first to the fourteenth of August.
-O|vom|vom … bis zum|Urlaub: 1. bis 10. Mai|Ich habe vom ersten bis zum zehnten Mai Urlaub.||Отпуск: с 1 по 10 мая. — У меня отпуск с первого по десятое мая.|Holiday: 1st to 10th May. — I'm on holiday from the first to the tenth of May.
-O|am|am … -ten|Geburtstag: 6. Juli|Mein Geburtstag ist am sechsten Juli.||День рождения: 6 июля. — Мой день рождения шестого июля.|Birthday: 6th July. — My birthday is on the sixth of July.
+O|vom|vom … bis zum|Urlaub: 1. bis 10. Mai|Ich habe vom ersten bis zum zehnten Mai Urlaub.|Vom ersten bis zum zehnten Mai habe ich Urlaub.;Ich habe Urlaub vom ersten bis zum zehnten Mai.|Отпуск: с 1 по 10 мая. — У меня отпуск с первого по десятое мая.|Holiday: 1st to 10th May. — I'm on holiday from the first to the tenth of May.
+O|am|am … -ten|Geburtstag: 6. Juli|Mein Geburtstag ist am sechsten Juli.|Am sechsten Juli ist mein Geburtstag.|День рождения: 6 июля. — Мой день рождения шестого июля.|Birthday: 6th July. — My birthday is on the sixth of July.
 O|der|der … -te|Heute: 2. März|Heute ist der zweite März.||Сегодня 2 марта. — Сегодня второе марта.|Today: 2nd March. — Today is the second of March.
-O|-sten|am … -sten|Hochzeit: 27. August|Wir heiraten am siebenundzwanzigsten August.||Свадьба: 27 августа. — Мы женимся двадцать седьмого августа.|Wedding: 27th August. — We're getting married on the twenty-seventh of August.
+O|-sten|am … -sten|Hochzeit: 27. August|Wir heiraten am siebenundzwanzigsten August.|Am siebenundzwanzigsten August heiraten wir.|Свадьба: 27 августа. — Мы женимся двадцать седьмого августа.|Wedding: 27th August. — We're getting married on the twenty-seventh of August.
 """
 TAB = lambda h: table(h, [["1", "der <b>erste</b>", "am <b>ersten</b>"], ["2", "der zweite", "am zweiten"], ["3", "der <b>dritte</b>", "am <b>dritten</b>"], ["7", "der <b>siebte</b>", "am <b>siebten</b>"],
                           ["8", "der <b>achte</b>", "am <b>achten</b>"], ["19", "der neunzehnte", "am neunzehnten"], ["20", "der zwanzig<b>ste</b>", "am zwanzig<b>sten</b>"], ["31", "der einunddreißig<b>ste</b>", "am einunddreißig<b>sten</b>"]])

@@ -14,7 +14,7 @@ T|mir|ich → mir|Die Suppe schmeckt ___ sehr gut. (ich)|mir||Суп мне оч
 E|mir|ich → mir|Mein Bruder hilft mich bei den Hausaufgaben.|mich|mir|Брат помогает мне с домашкой.|My brother helps me with my homework.
 P|mir|du → dir|Ich gebe ___ das Buch morgen.|dir|dich;du;deiner|Я дам тебе книгу завтра.|I'll give you the book tomorrow.
 T|mir|du → dir|Hallo Lena! Wie geht es ___? (du)|dir||Как у тебя дела?|How are you?
-O|mir|ich → mir|gefallen — die Jacke — ich|Die Jacke gefällt mir.||Нравиться — куртка — я. — Мне нравится куртка.|Like — the jacket — me. — I like the jacket.
+O|mir|ich → mir|gefallen — die Jacke — ich|Die Jacke gefällt mir.|Mir gefällt die Jacke.|Нравиться — куртка — я. — Мне нравится куртка.|Like — the jacket — me. — I like the jacket.
 E|mir|du → dir|Gehört dich das Fahrrad?|dich|dir|Это твой велосипед?|Does the bike belong to you?
 P|mir|ich → mir|Die Schuhe passen ___ nicht.|mir|mich;ich;meine|Туфли мне не подходят.|The shoes don't fit me.
 T|mir|du → dir|Ich danke ___! (du)|dir||Спасибо тебе!|Thank you!
@@ -32,21 +32,21 @@ E|ihm|sie → ihr|Lisa hat Geburtstag. Wir gratulieren sie.|sie|ihr|У Лизы 
 P|ihm|es → ihm|Das Kind weint. Was fehlt ___?|ihm|ihn;es;ihr|Ребёнок плачет. Что с ним?|The child is crying. What's wrong with it?
 T|ihm|er → ihm|Gehört das Auto Herrn Klein? — Ja, es gehört ___. (er)|ihm||Машина принадлежит господину Кляйну? — Да, ему.|Does the car belong to Mr Klein? — Yes, it belongs to him.
 P|ihm|sie → ihr|Frau Weber sucht den Weg. Ich zeige ___ den Weg.|ihr|sie;ihm;Ihnen|Госпожа Вебер ищет дорогу. Я показываю ей дорогу.|Mrs Weber is looking for the way. I show her the way.
-O|ihm|sie → ihr|gefallen — die Stadt — sie (Anna)|Die Stadt gefällt ihr.||Нравиться — город — она. — Ей нравится город.|Like — the town — she. — She likes the town.
+O|ihm|sie → ihr|gefallen — die Stadt — sie (Anna)|Die Stadt gefällt ihr.|Ihr gefällt die Stadt.|Нравиться — город — она. — Ей нравится город.|Like — the town — she. — She likes the town.
 P|ihm|er → ihm|Ben hat Durst. Gib ___ ein Glas Wasser.|ihm|ihn;er;sein|Бен хочет пить. Дай ему стакан воды.|Ben is thirsty. Give him a glass of water.
-P|uns|wir → uns|Das Essen schmeckt ___ sehr gut.|uns|wir;unser;euch|Еда нам очень нравится.|We really like the food.
-P|uns|ihr → euch|Gefällt ___ die neue Wohnung?|euch|ihr;euer;uns|Вам нравится новая квартира?|Do you (all) like the new flat?
+P|uns|wir → uns|Das Essen schmeckt ___ sehr gut.|uns|wir;unser;unsere|Еда нам очень нравится.|We really like the food.
+P|uns|ihr → euch|Gefällt ___ die neue Wohnung?|euch|euer;eure;eurem|Вам нравится новая квартира?|Do you (all) like the new flat?
 T|uns|wir → uns|Könnt ihr ___ helfen? (wir)|uns||Вы можете нам помочь?|Can you help us?
-E|uns|ihr → euch|Ich gebe ihr morgen die Bücher, Kinder.|ihr|euch|Я дам вам книги завтра, дети.|I'll give you the books tomorrow, children.
-P|uns|ihr → euch|Wie geht es ___, Kinder?|euch|ihr;euer;uns|Как у вас дела, дети?|How are you, children?
+E|uns|ihr → euch|Kinder, ich helfe eure gleich bei den Hausaufgaben.|eure|euch|Дети, я сейчас помогу вам с домашним заданием.|Kids, I'll help you with your homework in a moment.
+P|uns|ihr → euch|Wie geht es ___, Kinder?|euch|eure;euer;eurem|Как у вас дела, дети?|How are you, children?
 T|uns|wir → uns|Der Lehrer erklärt ___ die Grammatik. (wir)|uns||Учитель объясняет нам грамматику.|The teacher explains the grammar to us.
-O|uns|wir → uns|gehören — der Garten — wir|Der Garten gehört uns.||Принадлежать — сад — мы. — Сад принадлежит нам.|Belong — the garden — we. — The garden belongs to us.
+O|uns|wir → uns|gehören — der Garten — wir|Der Garten gehört uns.|Uns gehört der Garten.|Принадлежать — сад — мы. — Сад принадлежит нам.|Belong — the garden — we. — The garden belongs to us.
 E|uns|wir → uns|Der Kuchen schmeckt wir sehr.|wir|uns|Пирог нам очень нравится.|We really like the cake.
-P|uns|ihr → euch|Ich danke ___ für die Hilfe!|euch|ihr;euer;eure|Спасибо вам за помощь!|Thank you (all) for your help!
+P|uns|ihr → euch|Ich danke ___ für die Hilfe!|euch|eure;euer;eurer|Спасибо вам за помощь!|Thank you (all) for your help!
 T|uns|ihr → euch|Passt ___ der Termin am Montag? (ihr)|euch||Вам подходит встреча в понедельник?|Does the appointment on Monday suit you (all)?
 O|uns|ihr → euch|zeigen — ich — ihr — die Fotos|Ich zeige euch die Fotos.||Показать — я — вы — фото. — Я покажу вам фото.|Show — I — you (all) — the photos. — I'll show you the photos.
-P|uns|wir → uns|Unsere Eltern schenken ___ ein Auto.|uns|wir;unser;euch|Родители дарят нам машину.|Our parents are giving us a car.
-P|Ihnen|Sie → Ihnen|Wie geht es ___, Herr Müller?|Ihnen|Sie;Ihr;ihnen|Как у вас дела, господин Мюллер?|How are you, Mr Müller?
+P|uns|wir → uns|Unsere Eltern schenken ___ ein Auto.|uns|wir;unser;unsere|Родители дарят нам машину.|Our parents are giving us a car.
+P|Ihnen|Sie → Ihnen|Wie geht es ___, Herr Müller?|Ihnen|Sie;Ihr;Ihre|Как у вас дела, господин Мюллер?|How are you, Mr Müller?
 P|Ihnen|Sie → Ihnen|Kann ich ___ helfen?|Ihnen|Sie;Ihr;Ihre|Могу я вам помочь?|Can I help you?
 T|Ihnen|Sie → Ihnen|Gefällt ___ das Hotel, Frau Schmidt? (Sie)|Ihnen||Вам нравится отель, госпожа Шмидт?|Do you like the hotel, Mrs Schmidt?
 E|Ihnen|Sie → Ihnen|Ich danke Sie für Ihre Hilfe.|Sie|Ihnen|Благодарю вас за помощь.|Thank you for your help.
@@ -54,9 +54,9 @@ P|Ihnen|sie → ihnen|Die Kinder spielen. Das Spiel gefällt ___.|ihnen|sie;ihr;
 T|Ihnen|sie → ihnen|Meine Eltern kommen. Ich zeige ___ die Stadt. (sie, Plural)|ihnen||Мои родители приезжают. Я покажу им город.|My parents are coming. I'll show them the town.
 O|Ihnen|Sie → Ihnen|schmecken — der Kaffee — Sie?|Schmeckt Ihnen der Kaffee?||Нравиться (вкус) — кофе — вы? — Вам нравится кофе?|Taste — the coffee — you? — Do you like the coffee?
 E|Ihnen|sie → ihnen|Die Gäste haben Hunger. Wir geben sie Brot.|sie|ihnen|Гости голодны. Мы даём им хлеб.|The guests are hungry. We give them bread.
-P|Ihnen|Sie → Ihnen|Passt ___ 10 Uhr, Frau Doktor?|Ihnen|Sie;Ihr;ihr|Вам подходит 10 часов, доктор?|Does 10 o'clock suit you, doctor?
+P|Ihnen|Sie → Ihnen|Passt ___ 10 Uhr, Frau Doktor?|Ihnen|Sie;Ihr;Ihre|Вам подходит 10 часов, доктор?|Does 10 o'clock suit you, doctor?
 T|Ihnen|Sie → Ihnen|Ich gebe ___ meine Telefonnummer. (Sie)|Ihnen||Я дам вам свой номер телефона.|I'll give you my phone number.
-O|Ihnen|sie → ihnen|gehören — die Häuser — sie (Plural)|Die Häuser gehören ihnen.||Принадлежать — дома — они. — Дома принадлежат им.|Belong — the houses — they. — The houses belong to them.
+O|Ihnen|sie → ihnen|gehören — die Häuser — sie (Plural)|Die Häuser gehören ihnen.|Ihnen gehören die Häuser.|Принадлежать — дома — они. — Дома принадлежат им.|Belong — the houses — they. — The houses belong to them.
 P|Ihnen|sie → ihnen|Die Nachbarn fahren weg. Ich gieße ___ die Blumen.|ihnen|sie;ihr;Ihnen|Соседи уезжают. Я поливаю им цветы.|The neighbours are going away. I water their flowers for them.
 """
 TAB = lambda h: table(["Nom", "Dativ"], [["ich / du", "<b>mir</b> / <b>dir</b>"], ["er / es / sie", "<b>ihm</b> / <b>ihm</b> / <b>ihr</b>"], ["wir / ihr", "<b>uns</b> / <b>euch</b>"], ["sie / Sie", "<b>ihnen</b> / <b>Ihnen</b>"]])

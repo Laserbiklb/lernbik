@@ -37,9 +37,9 @@ T|-e|f|Wir suchen eine billig___ Wohnung.|e||Мы ищем дешёвую ква
 P|-e|f|Hast du eine weiß___ Bluse?|e|en;er;es|У тебя есть белая блузка?|Do you have a white blouse?
 E|-e|f|Das ist meine neues Adresse.|neues|neue|Это мой новый адрес.|That's my new address.
 P|-e|f|Eine nett___ Nachbarin hat uns Kuchen gebracht.|e|er;en;es|Милая соседка принесла нам пирог.|A nice neighbour brought us cake.
-T|-e|f|Ich habe keine gut___ Nachricht.|e||У меня нехорошая новость.|I have no good news.
+T|-e|f|Ich habe keine gut___ Nachricht.|e||У меня нет хороших новостей.|I have no good news.
 P|-en|Akk m|Ich wünsche dir einen schön___ Tag!|en|er;e;es|Желаю тебе хорошего дня!|Have a nice day!
-P|-en|Dat|Wir feiern mit einem groß___ Fest.|en|es;em;er|Мы празднуем большим праздником.|We're celebrating with a big party.
+P|-en|Dat|Wir feiern mit einem groß___ Fest.|en|es;em;er|Мы отмечаем это большим праздником.|We're celebrating with a big party.
 T|-en|Akk m|Ich habe einen neu___ Job.|en||У меня новая работа.|I have a new job.
 E|-en|Akk m|Er trägt einen schwarzer Anzug.|schwarzer|schwarzen|На нём чёрный костюм.|He's wearing a black suit.
 P|-en|Dat|Ich wohne in einer klein___ Wohnung.|en|e;er;es|Я живу в маленькой квартире.|I live in a small flat.

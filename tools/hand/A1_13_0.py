@@ -15,14 +15,14 @@ E|Wetter|es regnet|Heute regnet er den ganzen Tag.|er|es|Сегодня весь
 P|Wetter|es ist warm|Im Sommer ist ___ warm.|es|er;sie;das ist|Летом тепло.|It's warm in summer.
 T|Wetter|Wie ist das Wetter?|Wie ist das Wetter? — ___ ist sonnig.|Es||Какая погода? — Солнечно.|What's the weather like? — It's sunny.
 P|Wetter|es ist windig|Heute ist ___ windig.|es|er;sie;man|Сегодня ветрено.|It's windy today.
-O|Wetter|es regnet|Wetter heute: Regen|Heute regnet es.||Погода сегодня: дождь. — Сегодня идёт дождь.|Today's weather: rain. — It's raining today.
+O|Wetter|es regnet|Wetter heute: Regen|Heute regnet es.|Es regnet heute.|Погода сегодня: дождь. — Сегодня идёт дождь.|Today's weather: rain. — It's raining today.
 P|Wetter|es ist heiß|Im August ___ es sehr heiß.|ist|sind;bin;hat|В августе очень жарко.|It's very hot in August.
 T|Wetter|es schneit|Schau mal, es ___! (schneien)|schneit||Смотри, идёт снег!|Look, it's snowing!
-E|Wetter|es ist kalt|Ist kalt heute.|Ist|Es ist|Сегодня холодно.|It's cold today.
+E|Wetter|es ist kalt|Heute ist kalt.|ist|ist es|Сегодня холодно.|It's cold today.
 P|Wetter|es ist neblig|Am Morgen ist ___ oft neblig.|es|er;man;sie|По утрам часто туманно.|It's often foggy in the morning.
 P|Uhr|Es ist … Uhr|Wie spät ist es? — ___ ist acht Uhr.|Es|Er;Das ist;Sie|Который час? — Восемь.|What time is it? — It's eight o'clock.
 P|Uhr|es ist spät|Komm, ___ ist schon spät!|es|er;sie;man|Пойдём, уже поздно!|Come on, it's already late!
-T|Uhr|Es ist … Uhr|Wie viel Uhr ist ___? (es)|es||Который час?|What time is it?
+T|Uhr|Es ist … Uhr|Wie viel Uhr ist ___?|es||Который час?|What time is it?
 E|Uhr|Es ist … Uhr|Jetzt ist halb neun.|ist|ist es|Сейчас половина девятого.|It's half past eight now.
 P|Uhr|es ist früh|___ ist noch früh, wir haben Zeit.|Es|Er;Sie;Man|Ещё рано, у нас есть время.|It's still early, we have time.
 T|Uhr|es ist Mittag|___ ist zwölf Uhr, Mittagspause!|Es||Двенадцать часов, обеденный перерыв!|It's twelve o'clock, lunch break!
@@ -41,7 +41,7 @@ T|gibt|es gibt|Was ___ es heute zum Mittagessen? (geben)|gibt||Что сегод
 P|gibt|es gibt + Akk|Gibt es hier ___ Arzt?|einen|ein;eine;einem|Здесь есть врач?|Is there a doctor here?
 E|gibt|es gibt + Akk|In unserer Straße gibt es ein Supermarkt.|ein|einen|На нашей улице есть супермаркет.|There's a supermarket in our street.
 P|gibt|es gibt|In der Stadt ___ es zwei Kinos.|gibt|sind;haben;ist|В городе два кинотеатра.|There are two cinemas in town.
-O|gibt|es gibt|Im Dorf: eine Schule|Im Dorf gibt es eine Schule.||В деревне: школа. — В деревне есть школа.|In the village: a school. — There's a school in the village.
+O|gibt|es gibt|Im Dorf: eine Schule|Im Dorf gibt es eine Schule.|Es gibt im Dorf eine Schule.;Es gibt eine Schule im Dorf.|В деревне: школа. — В деревне есть школа.|In the village: a school. — There's a school in the village.
 T|gibt|es gibt + Akk|Hier gibt es ___ Bank. (kein, die Bank)|keine||Здесь нет банка.|There's no bank here.
 P|gibt|es gibt|Was ___ es Neues?|gibt|ist;hat;sind|Что нового?|What's new?
 O|gibt|es gibt|Frage: ein Restaurant in der Nähe?|Gibt es hier ein Restaurant?||Вопрос: рядом есть ресторан? — Здесь есть ресторан?|Question: a restaurant nearby? — Is there a restaurant here?
@@ -54,7 +54,7 @@ T|geht|es geht|Es ___ mir nicht so gut. (gehen)|geht||Мне не очень х�
 P|geht|Wie geht es …?|Hallo Herr Klein, wie geht es ___?|Ihnen|Sie;Ihr;du|Здравствуйте, господин Кляйн, как у вас дела?|Hello Mr Klein, how are you?
 O|geht|Wie geht es …?|Begrüßung|Wie geht es dir?||Приветствие. — Как у тебя дела?|Greeting. — How are you?
 P|geht|es geht|Und dir? — ___ geht so.|Es|Er;Das ist;Ich|А у тебя? — Так себе.|And you? — So-so.
-O|geht|es geht mir gut|Antwort: gut|Es geht mir gut.||Ответ: хорошо. — У меня всё хорошо.|Answer: fine. — I'm fine.
+O|geht|es geht mir gut|Antwort: gut|Es geht mir gut.|Mir geht es gut.|Ответ: хорошо. — У меня всё хорошо.|Answer: fine. — I'm fine.
 T|geht|Wie geht es …?|Wie geht es euren ___? (die Kinder, Dativ)|Kindern||Как дела у ваших детей?|How are your children?
 T|Wetter|es regnet|Im Herbst regnet ___ viel.|es||Осенью много дождей.|It rains a lot in autumn.
 P|gibt|es gibt|Morgen ___ es Regen.|gibt|ist;sind;regnet|Завтра будет дождь.|There will be rain tomorrow.

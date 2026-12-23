@@ -7,15 +7,15 @@ ELS = {
  "-en": note("После <b>den</b> (Akkusativ, муж. род) и во множественном числе → <b>-en</b>: den blau<b>en</b> Mantel, die schwarz<b>en</b> Schuhe.", "Nach <b>den</b> (Akk. mask.) und im Plural → <b>-en</b>: den blau<b>en</b> Mantel, die schwarz<b>en</b> Schuhe.", "After <b>den</b> (masc. accusative) and in the plural → <b>-en</b>: den blau<b>en</b> Mantel, die schwarz<b>en</b> Schuhe."),
 }
 T = """
-P|ist|ohne Endung|Der Mantel ist ___.|blau|blaue;blauen;blauer|Пальто синее.|The coat is blue.
+P|ist|ohne Endung|Der Mantel ist ___.|blau|blaue;blauen;blaues|Пальто синее.|The coat is blue.
 P|ist|ohne Endung|Die Jacke ist sehr ___.|schön|schöne;schönen;schöner|Куртка очень красивая.|The jacket is very nice.
 T|ist|ohne Endung|Das Kleid ist zu ___. (kurz)|kurz||Платье слишком короткое.|The dress is too short.
 E|ist|ohne Endung|Die Schuhe sind bequeme.|bequeme|bequem|Туфли удобные.|The shoes are comfortable.
-P|ist|ohne Endung|Ich finde die Hose ___.|toll|tolle;tollen;toller|Я считаю, брюки классные.|I think the trousers are great.
+P|ist|ohne Endung|Ich finde die Hose ___.|toll|tolle;tollen;tolles|Я считаю, брюки классные.|I think the trousers are great.
 T|ist|ohne Endung|Der Pullover sieht ___ aus. (warm)|warm||Свитер выглядит тёплым.|The jumper looks warm.
 O|ist|ohne Endung|die Bluse — weiß|Die Bluse ist weiß.||Блузка — белая. — Блузка белая.|The blouse — white. — The blouse is white.
 E|ist|ohne Endung|Das Hemd ist zu großes.|großes|groß|Рубашка слишком большая.|The shirt is too big.
-P|ist|ohne Endung|Die Stiefel sind ___.|neu|neue;neuen;neuer|Сапоги новые.|The boots are new.
+P|ist|ohne Endung|Die Stiefel sind ___.|neu|neue;neuen;neues|Сапоги новые.|The boots are new.
 T|ist|ohne Endung|Wie findest du den Rock? — ___. (hübsch)|Hübsch||Как тебе юбка? — Симпатичная.|What do you think of the skirt? — Pretty.
 O|ist|ohne Endung|der Schal — grün|Der Schal ist grün.||Шарф — зелёный. — Шарф зелёный.|The scarf — green. — The scarf is green.
 P|ist|ohne Endung|Das T-Shirt ist mir zu ___.|eng|enge;engen;enger|Футболка мне слишком тесная.|The T-shirt is too tight for me.
@@ -45,7 +45,7 @@ E|-en|Plural + -en|Die neue Schuhe sind zu klein.|neue|neuen|Новые туфл
 P|-en|den + -en|Siehst du den ___ Hut da?|grauen|graue;grau;grauer|Видишь вон ту серую шляпу?|Can you see the grey hat over there?
 T|-en|den + -en|Ich suche den ___ Gürtel. (braun)|braunen||Я ищу коричневый ремень.|I'm looking for the brown belt.
 O|-en|Plural + -en|die Handschuhe — dick — sind warm|Die dicken Handschuhe sind warm.||Перчатки — толстые — тёплые. — Толстые перчатки тёплые.|Gloves — thick — are warm. — The thick gloves are warm.
-P|-en|Plural + -en|Wie findest du die ___ Jeans?|neuen|neue;neu;neuer|Как тебе новые джинсы?|What do you think of the new jeans?
+P|-en|Plural + -en|Wie findest du die ___ Socken?|neuen|neue;neu;neuer|Как тебе новые носки?|What do you think of the new socks?
 T|-en|den + -en|Er trägt heute den ___ Anzug. (dunkel → dunkl-)|dunklen||Он сегодня в тёмном костюме.|He's wearing the dark suit today.
 E|-en|den + -en|Wir nehmen den große Tisch.|große|großen|Мы берём большой стол.|We'll take the big table.
 P|-en|Plural + -en|Die ___ Kinder spielen draußen.|kleinen|kleine;klein;kleiner|Маленькие дети играют на улице.|The little children are playing outside.

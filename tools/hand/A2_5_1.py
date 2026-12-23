@@ -16,13 +16,13 @@ T|weiß|ich|Das ___ ich schon.||Это я уже знаю.|I already know that.
 E|weiß|sie (Sg.)|Meine Kollegin weißt, wo der Drucker ist.|weißt|weiß|Моя коллега знает, где принтер.|My colleague knows where the printer is.
 P|weiß|ich|___ ich nicht, wann der Bus kommt.|Weiß|Weißt;Wissen;Wisst|Не знаю, когда придёт автобус.|I don't know when the bus is coming.
 T|weiß|man|Man ___ nie, was passiert.||Никогда не знаешь, что случится.|You never know what will happen.
-P|weiß|sie (Sg.)|Sie ___ viel über Computer.|weiß|{O4('weiß')}|Она много знает о компьютерах.|She knows a lot about computers.
+P|weiß|sie (Sg.)|Meine Schwester ___ viel über Computer.|weiß|{O4('weiß')}|Моя сестра много знает о компьютерах.|My sister knows a lot about computers.
 E|weiß|ich|Ich weiße das leider nicht.|weiße|weiß|К сожалению, я этого не знаю.|Unfortunately I don't know that.
 P|weiß|er|Weiß ___ schon, dass er die Stelle bekommt?|er|du;ihr;wir|Он уже знает, что получит это место?|Does he already know he's getting the job?
 T|weiß|ich|Ich ___ nicht mehr, wie er heißt.||Я уже не помню, как его зовут.|I can't remember what he's called any more.
 P|weißt|du|___ du, wo mein Handy ist?|Weißt|Weiß;Wisst;Wissen|Ты не знаешь, где мой телефон?|Do you know where my phone is?
 P|weißt|du|Du ___ doch alles!|weißt|{O4('weißt')}|Ты же всё знаешь!|You know everything!
-T|weißt|du|___ du die Telefonnummer von Anna?||Ты знаешь номер телефона Анны?|Do you know Anna's phone number?
+T|weißt|du|___ du die Telefonnummer von Anna?|Weißt|Kennst|Ты знаешь номер телефона Анны?|Do you know Anna's phone number?
 E|weißt|du|Weiß du, wann die Party beginnt?|Weiß|Weißt|Ты не знаешь, когда начинается вечеринка?|Do you know when the party starts?
 P|weißt|du|Woher ___ du das?|weißt|{O4('weißt')}|Откуда ты это знаешь?|How do you know that?
 T|weißt|du|Was ___ du über Lüneburg?||Что ты знаешь о Люнебурге?|What do you know about Lüneburg?
@@ -55,7 +55,7 @@ E|kennen|Person|Weißt du Frau Klein?|Weißt|Kennst|Ты знаешь госпо
 P|kennen|Sache|Wir ___ das Restaurant, es ist sehr gut.|kennen|wissen;weiß;kennt|Мы знаем этот ресторан, он очень хороший.|We know the restaurant, it's very good.
 P|kennen|Fakt|___ Sie, wann das Büro öffnet?|Wissen|Kennen;Kennst;Weiß|Вы не знаете, когда открывается офис?|Do you know when the office opens?
 E|kennen|Ort|Ich weiß die Stadt gut.|weiß|kenne|Я хорошо знаю этот город.|I know the town well.
-P|kennen|Fakt|Er ___ die Antwort nicht.|weiß|kennt;kennen;weißt|Он не знает ответа.|He doesn't know the answer.
+P|kennen|Fakt|Er ___ die Antwort nicht.|weiß|wisst;kennen;weißt|Он не знает ответа.|He doesn't know the answer.
 T|kennen|Person|Woher ___ ihr euch? (kennen)|kennt||Откуда вы знаете друг друга?|How do you know each other?
 P|kennen|Sache|___ du dieses Lied?|Kennst|Weißt;Kenne;Wisst|Ты знаешь эту песню?|Do you know this song?
 O|weiß|wissen|Wo ist der Schlüssel?|Ich weiß es nicht.||Где ключ? — Я не знаю.|Where's the key? — I don't know.

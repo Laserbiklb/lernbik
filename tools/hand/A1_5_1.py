@@ -13,23 +13,23 @@ T|gehe|er geht|Mein Opa ___ jeden Tag spazieren. (gehen)|geht||Мой дедуш
 E|gehe|wir gehen|Wir geht am Freitag tanzen.|geht|gehen|В пятницу мы идём танцевать.|We're going dancing on Friday.
 P|gehe|ihr geht|___ ihr heute Abend essen?|Geht|Gehst;Gehen;Gehe|Вы идёте сегодня вечером в ресторан?|Are you (all) going out to eat this evening?
 T|gehe|sie gehen|Die Kinder ___ draußen spielen. (gehen)|gehen||Дети идут играть на улицу.|The children are going out to play.
-O|gehe|ich gehe|ich — morgen — joggen|Ich gehe morgen joggen.||Я — завтра — бегать. — Завтра я иду на пробежку.|I — tomorrow — jog. — I'm going jogging tomorrow.
+O|gehe|ich gehe|ich — morgen — joggen|Ich gehe morgen joggen.|Morgen gehe ich joggen.|Я — завтра — бегать. — Завтра я иду на пробежку.|I — tomorrow — jog. — I'm going jogging tomorrow.
 E|gehe|du gehst|Gehen du oft schwimmen?|Gehen|Gehst|Ты часто ходишь плавать?|Do you often go swimming?
 P|gehe|sie geht|Anna ___ gern tanzen.|geht|gehen;gehst;gehe|Анна любит ходить на танцы.|Anna likes going dancing.
 T|gehe|wir gehen|Wir ___ heute Pizza essen. (gehen)|gehen||Мы сегодня идём есть пиццу.|We're going out for pizza today.
 P|gehe|Sie gehen|___ Sie heute noch einkaufen?|Gehen|Geht;Gehst;Gehe|Вы сегодня ещё пойдёте за покупками?|Are you going shopping today?
-O|gehe|wir gehen|wir — heute — schwimmen|Wir gehen heute schwimmen.||Мы — сегодня — плавать. — Сегодня мы идём плавать.|We — today — swim. — We're going swimming today.
+O|gehe|wir gehen|wir — heute — schwimmen|Wir gehen heute schwimmen.|Heute gehen wir schwimmen.|Мы — сегодня — плавать. — Сегодня мы идём плавать.|We — today — swim. — We're going swimming today.
 E|gehe|ich gehe|Ich gehst jetzt schlafen.|gehst|gehe|Я иду спать.|I'm going to bed now.
 P|gehe|er geht|Tom ___ heute nicht arbeiten, er ist krank.|geht|gehen;gehst;gehe|Том сегодня не идёт на работу, он болен.|Tom isn't going to work today, he's ill.
 T|gehe|ihr geht|Wann ___ ihr einkaufen? (gehen)|geht||Когда вы пойдёте за покупками?|When are you (all) going shopping?
-O|gehe|sie gehen|meine Eltern — am Sonntag — wandern|Meine Eltern gehen am Sonntag wandern.||Мои родители — в воскресенье — в поход. — Мои родители в воскресенье идут в поход.|My parents — on Sunday — hike. — My parents are going hiking on Sunday.
+O|gehe|sie gehen|meine Eltern — am Sonntag — wandern|Meine Eltern gehen am Sonntag wandern.|Am Sonntag gehen meine Eltern wandern.|Мои родители — в воскресенье — в поход. — Мои родители в воскресенье идут в поход.|My parents — on Sunday — hike. — My parents are going hiking on Sunday.
 P|schwimmen|Infinitiv am Ende|Wir gehen heute ___.|schwimmen|schwimmt;schwimme;geschwommen|Сегодня мы идём плавать.|We're going swimming today.
 P|schwimmen|Infinitiv am Ende|Gehst du mit mir ___?|einkaufen|kaufst ein;einkaufst;eingekauft|Пойдёшь со мной за покупками?|Will you go shopping with me?
 T|schwimmen|Infinitiv am Ende|Ich gehe jetzt ___. (schlafen)|schlafen||Я иду спать.|I'm going to bed now.
 E|schwimmen|Infinitiv am Ende|Wir gehen heute Abend tanzt.|tanzt|tanzen|Сегодня вечером мы идём танцевать.|We're going dancing tonight.
 P|schwimmen|Infinitiv am Ende|Am Wochenende gehen wir ___.|wandern|wandert;wander;gewandert|На выходных мы идём в поход.|We're going hiking at the weekend.
 T|schwimmen|Infinitiv am Ende|Gehen wir heute ___? (essen)|essen||Пойдём сегодня поесть (в ресторан)?|Shall we go out to eat today?
-O|schwimmen|Infinitiv am Ende|der Hund — ich — spazieren gehen|Ich gehe mit dem Hund spazieren.||Собака — я — гулять. — Я иду гулять с собакой.|The dog — I — go for a walk. — I'm taking the dog for a walk.
+O|schwimmen|Infinitiv am Ende|der Hund — ich — spazieren gehen|Ich gehe mit dem Hund spazieren.|Mit dem Hund gehe ich spazieren.|Собака — я — гулять. — Я иду гулять с собакой.|The dog — I — go for a walk. — I'm taking the dog for a walk.
 E|schwimmen|Infinitiv am Ende|Er geht jeden Morgen joggt.|joggt|joggen|Он каждое утро бегает.|He goes jogging every morning.
 P|schwimmen|Infinitiv am Ende|Die Kinder gehen im Park ___.|spielen|spielt;spiele;gespielt|Дети идут играть в парк.|The children are going to play in the park.
 T|schwimmen|Infinitiv am Ende|Ich gehe heute Abend ___. (tanzen)|tanzen||Сегодня вечером я иду танцевать.|I'm going dancing tonight.
@@ -38,19 +38,19 @@ P|schwimmen|Infinitiv am Ende|Nach der Arbeit gehe ich noch ___.|einkaufen|kaufe
 E|schwimmen|Infinitiv am Ende|Wir gehen morgen Ski fahrt.|fahrt|fahren|Завтра мы едем кататься на лыжах.|We're going skiing tomorrow.
 T|schwimmen|Infinitiv am Ende|Gehst du am Samstag mit ___? (schwimmen)|schwimmen||Пойдёшь в субботу с нами плавать?|Are you coming swimming on Saturday?
 P|schwimmen|Infinitiv am Ende|Opa geht jeden Tag ___.|spazieren|spaziert;spaziere;spaziergang|Дедушка каждый день ходит гулять.|Grandad goes for a walk every day.
-O|schwimmen|Infinitiv am Ende|Anna — heute — essen gehen — mit Freunden|Anna geht heute mit Freunden essen.||Анна — сегодня — в ресторан — с друзьями. — Анна сегодня идёт с друзьями в ресторан.|Anna — today — go out to eat — with friends. — Anna is going out to eat with friends today.
+O|schwimmen|Infinitiv am Ende|Anna — heute — essen gehen — mit Freunden|Anna geht heute mit Freunden essen.|Heute geht Anna mit Freunden essen.|Анна — сегодня — в ресторан — с друзьями. — Анна сегодня идёт с друзьями в ресторан.|Anna — today — go out to eat — with friends. — Anna is going out to eat with friends today.
 P|Samstag|Zeit + gehen|Am Samstag ___ wir tanzen.|gehen|wir gehen;geht;gehst|В субботу мы идём танцевать.|On Saturday we're going dancing.
 P|Samstag|Zeit + gehen|Heute Abend gehe ___ essen.|ich|mich;mir;mein|Сегодня вечером я иду в ресторан.|This evening I'm going out to eat.
 T|Samstag|Zeit + gehen|Morgen ___ ich schwimmen. (gehen)|gehe||Завтра я иду плавать.|Tomorrow I'm going swimming.
 P|Samstag|Zeit + gehen|Am Sonntag ___ wandern.|gehen wir|wir gehen;geht wir;gehen uns|В воскресенье мы идём в поход.|On Sunday we're going hiking.
-O|Samstag|Zeit + gehen|am Freitag — wir — tanzen gehen|Am Freitag gehen wir tanzen.||В пятницу — мы — на танцы. — В пятницу мы идём танцевать.|On Friday — we — go dancing. — On Friday we're going dancing.
+O|Samstag|Zeit + gehen|am Freitag — wir — tanzen gehen|Am Freitag gehen wir tanzen.|Wir gehen am Freitag tanzen.|В пятницу — мы — на танцы. — В пятницу мы идём танцевать.|On Friday — we — go dancing. — On Friday we're going dancing.
 P|Samstag|Zeit + gehen|Nach dem Kurs ___ wir einen Kaffee trinken.|gehen|wir gehen;geht;gehst|После курса мы идём пить кофе.|After the course we're going for a coffee.
 T|Samstag|Zeit + gehen|Jeden Morgen ___ er joggen. (gehen)|geht||Каждое утро он бегает.|He goes jogging every morning.
-O|Samstag|Zeit + gehen|heute — ich — früh — schlafen gehen|Heute gehe ich früh schlafen.||Сегодня — я — рано — ложиться спать. — Сегодня я рано лягу спать.|Today — I — early — go to bed. — I'm going to bed early today.
+O|Samstag|Zeit + gehen|heute — ich — früh — schlafen gehen|Heute gehe ich früh schlafen.|Ich gehe heute früh schlafen.|Сегодня — я — рано — ложиться спать. — Сегодня я рано лягу спать.|Today — I — early — go to bed. — I'm going to bed early today.
 P|Samstag|Zeit + gehen|Im Sommer ___ oft baden.|gehen wir|wir gehen;wir geht;geht uns|Летом мы часто ходим купаться.|In summer we often go swimming.
 P|Samstag|Zeit + gehen|Am Wochenende ___ du einkaufen?|gehst|du gehst;geht;gehen|На выходных ты идёшь за покупками?|Are you going shopping at the weekend?
 T|Samstag|Zeit + gehen|Um acht ___ die Kinder schlafen. (gehen)|gehen||В восемь дети идут спать.|At eight the children go to bed.
-O|Samstag|Zeit + gehen|nach der Arbeit — sie — spazieren gehen|Nach der Arbeit geht sie spazieren.||После работы — она — гулять. — После работы она идёт гулять.|After work — she — go for a walk. — After work she goes for a walk.
+O|Samstag|Zeit + gehen|nach der Arbeit — sie — spazieren gehen|Nach der Arbeit geht sie spazieren.|Sie geht nach der Arbeit spazieren.|После работы — она — гулять. — После работы она идёт гулять.|After work — she — go for a walk. — After work she goes for a walk.
 P|Samstag|Zeit + gehen|Heute ___ ihr nicht schwimmen, es ist zu kalt.|geht|ihr geht;gehst;gehen|Сегодня вы не пойдёте плавать, слишком холодно.|You're not going swimming today, it's too cold.
 T|Samstag|Zeit + gehen|Am Abend gehen wir ___. (tanzen)|tanzen||Вечером мы идём танцевать.|In the evening we're going dancing.
 O|Samstag|Zeit + gehen|morgen — ihr — einkaufen gehen?|Geht ihr morgen einkaufen?||Завтра — вы — за покупками? — Вы завтра идёте за покупками?|Tomorrow — you (all) — go shopping? — Are you going shopping tomorrow?

@@ -22,7 +22,7 @@ T|duzen|du|Kind, wie alt ___ du? (sein)|bist||Малыш, сколько теб�
 P|duzen|du|Sara, ___ du morgen mit ins Kino?|kommst|kommen;Sie kommen;kommt|Сара, ты пойдёшь завтра в кино?|Sara, are you coming to the cinema tomorrow?
 P|siezen|Sie|Guten Tag, Frau Weber. Wie geht es ___?|Ihnen|dir;Sie;du|Добрый день, госпожа Вебер. Как ваши дела?|Hello, Mrs Weber. How are you?
 P|siezen|Sie|Herr Doktor, ___ Sie mir helfen?|können|kannst;kann;könnt|Доктор, вы можете мне помочь?|Doctor, can you help me?
-T|siezen|Sie|Herr Wolf, wie heißen ___ mit Vornamen?|Sie||Как вас зовут?|What's your name?
+T|siezen|Sie|Herr Wolf, wie heißen ___ mit Vornamen?|Sie||Господин Вольф, как вас зовут (имя)?|Mr Wolf, what's your first name?
 E|siezen|Sie|Woher kommst Sie, Herr Novak?|kommst|kommen|Откуда вы, господин Новак?|Where are you from, Mr Novak?
 O|siezen|Sie|im Amt: Sie — hier — unterschreiben|Unterschreiben Sie hier.||В учреждении: вы — здесь — подписать. — Распишитесь здесь.|At the office: you — here — sign. — Sign here.
 P|siezen|Sie|Entschuldigung, ___ Sie Deutsch?|sprechen|sprichst;spricht;sprecht|Извините, вы говорите по-немецки?|Excuse me, do you speak German?
@@ -33,31 +33,31 @@ O|siezen|Sie|Arzt: Sie — viel — Wasser — trinken|Trinken Sie viel Wasser.|
 T|siezen|Sie|Was ___ Sie von Beruf? (sein)|sind||Кто вы по профессии?|What do you do for a living?
 P|siezen|Sie|Entschuldigung, ___ Sie, wo der Bahnhof ist?|wissen|weißt;weiß;wisst|Извините, вы знаете, где вокзал?|Excuse me, do you know where the station is?
 T|siezen|Sie|Möchten ___ einen Kaffee, Frau Doktor?|Sie||Хотите кофе, доктор?|Would you like a coffee, doctor?
-P|Ihr|Ihr|Herr Lang, ist das ___ Schirm?|Ihr|dein;ihr;euer|Господин Ланг, это ваш зонт?|Mr Lang, is this your umbrella?
-P|Ihr|dein|Tom, ist das ___ Handy?|dein|Ihr;sein;ihr|Том, это твой телефон?|Tom, is this your phone?
+P|Ihr|Ihr|Herr Lang, ist das ___ Schirm?|Ihr|dein;Ihre;euer|Господин Ланг, это ваш зонт?|Mr Lang, is this your umbrella?
+P|Ihr|dein|Tom, ist das ___ Handy?|dein|Ihr;deine;du|Том, это твой телефон?|Tom, is this your phone?
 T|Ihr|Ihr|Frau Klein, wie ist ___ Adresse? (Sie)|Ihre||Госпожа Кляйн, какой у вас адрес?|Mrs Klein, what's your address?
 E|Ihr|Ihr|Herr Doktor, wie ist deine Telefonnummer?|deine|Ihre|Доктор, какой у вас номер телефона?|Doctor, what's your phone number?
-O|Ihr|Ihr|Beamtin: Ihr Pass — bitte|Ihren Pass, bitte.||Служащая: ваш паспорт — пожалуйста. — Ваш паспорт, пожалуйста.|Official: your passport — please. — Your passport, please.
-P|Ihr|dein|Mia, wo ist ___ Mama?|deine|Ihre;dein;ihre|Мия, где твоя мама?|Mia, where's your mum?
+O|Ihr|Ihr|Beamtin: Ihr Pass — bitte|Ihren Pass, bitte.|Bitte Ihren Pass.|Служащая: ваш паспорт — пожалуйста. — Ваш паспорт, пожалуйста.|Official: your passport — please. — Your passport, please.
+P|Ihr|dein|Mia, wo ist ___ Mama?|deine|Ihre;dein;du|Мия, где твоя мама?|Mia, where's your mum?
 T|Ihr|dein|Lisa, wie heißt ___ Bruder? (du)|dein||Лиза, как зовут твоего брата?|Lisa, what's your brother called?
-E|Ihr|dein|Ben, ist das Ihr Fahrrad? Wir sind doch Freunde.|Ihr|dein|Бен, это твой велосипед?|Ben, is this your bike?
-P|Ihr|Ihr|Wie ist ___ Name, bitte?|Ihr|dein;ihr;Sie|Как ваше имя, пожалуйста?|What's your name, please?
-O|Ihr|Ihr|Arzt: Ihre Karte — bitte|Ihre Karte, bitte.||Врач: ваша карточка — пожалуйста. — Вашу карточку, пожалуйста.|Doctor: your card — please. — Your card, please.
-P|Ihr|Ihr|Frau Novak, sind das ___ Kinder?|Ihre|deine;ihre;eure|Госпожа Новак, это ваши дети?|Mrs Novak, are these your children?
+E|Ihr|dein|Ben, ist das Ihr Fahrrad? Wir sind doch Freunde.|Ihr|dein|Бен, это твой велосипед? Мы же друзья.|Ben, is this your bike? We're friends, after all.
+P|Ihr|Ihr|Herr Novak, wie ist ___ Name, bitte?|Ihr|dein;Sie;Ihnen|Господин Новак, как ваше имя, пожалуйста?|Mr Novak, what's your name, please?
+O|Ihr|Ihr|Arzt: Ihre Karte — bitte|Ihre Karte, bitte.|Bitte Ihre Karte.|Врач: ваша карточка — пожалуйста. — Вашу карточку, пожалуйста.|Doctor: your card — please. — Your card, please.
+P|Ihr|Ihr|Frau Novak, sind das ___ Kinder?|Ihre|deine;Ihr;eure|Госпожа Новак, это ваши дети?|Mrs Novak, are these your children?
 T|Ihr|dein|Hey Max, ist das ___ Jacke? (du)|deine||Эй, Макс, это твоя куртка?|Hey Max, is this your jacket?
 P|Tschüss|du|Bis morgen, Anna! ___!|Tschüss|Auf Wiedersehen, Frau Anna;Guten Tag;Sehr geehrte|До завтра, Анна! Пока!|See you tomorrow, Anna! Bye!
 P|Tschüss|Sie|Vielen Dank, Herr Doktor. ___!|Auf Wiedersehen|Tschüss;Hallo;Ciao|Большое спасибо, доктор. До свидания!|Thank you very much, doctor. Goodbye!
-T|Tschüss|du|___, Lea! Wie geht's?|Hallo||Привет, Леа! Как дела?|Hi Lea! How are you?
+T|Tschüss|du|___, Lea! Wie geht's?|Hallo|Hi;Hey;Moin;Servus;Na|Привет, Леа! Как дела?|Hi Lea! How are you?
 E|Tschüss|Sie|Guten Tag, Frau Schulz. Wie geht's dir?|dir|Ihnen|Добрый день, госпожа Шульц. Как ваши дела?|Hello, Mrs Schulz. How are you?
-O|Tschüss|Sie|Begrüßung: Herr Wolf — guten Morgen|Guten Morgen, Herr Wolf.||Приветствие: господин Вольф — доброе утро. — Доброе утро, господин Вольф.|Greeting: Mr Wolf — good morning. — Good morning, Mr Wolf.
+O|Tschüss|Sie|Begrüßung: Herr Wolf — guten Morgen|Guten Morgen, Herr Wolf.|Herr Wolf, guten Morgen.|Приветствие: господин Вольф — доброе утро. — Доброе утро, господин Вольф.|Greeting: Mr Wolf — good morning. — Good morning, Mr Wolf.
 P|Tschüss|Sie|Am Telefon (Amt): ___, hier ist Petrova.|Guten Tag|Hey;Tschüss;Hallo, Süße|По телефону (учреждение): Добрый день, это Петрова.|On the phone (office): Good afternoon, this is Petrova.
 T|Tschüss|Sie|Auf ___, Herr Becker!|Wiedersehen||До свидания, господин Беккер!|Goodbye, Mr Becker!
 E|Tschüss|du|Hallo Tim! Wie geht es Ihnen?|Ihnen|dir|Привет, Тим! Как дела?|Hi Tim! How are you?
-O|Tschüss|du|Freundin: bis bald — tschüss|Tschüss, bis bald!||Подруге: до скорого — пока. — Пока, до скорого!|To a friend: see you soon — bye. — Bye, see you soon!
+O|Tschüss|du|Freundin: bis bald — tschüss|Tschüss, bis bald!|Bis bald, tschüss!|Подруге: до скорого — пока. — Пока, до скорого!|To a friend: see you soon — bye. — Bye, see you soon!
 P|Tschüss|du|Hallo Jonas! Wie ___ es dir?|geht|gehst;gehen;geht's|Привет, Йонас! Как у тебя дела?|Hi Jonas! How are you?
 T|Tschüss|Sie|Wie geht es ___, Frau Berg? (Sie)|Ihnen||Как ваши дела, госпожа Берг?|How are you, Mrs Berg?
 P|Tschüss|du|Gute Nacht, mein Schatz! ___ gut!|Schlaf|Schlafen Sie;Schläfst;Schlaft|Спокойной ночи, солнышко! Спи сладко!|Good night, darling! Sleep well!
-P|Tschüss|Sie|Schönen Tag noch, Frau Meier! — ___, gleichfalls!|Danke|Bitte;Tschüss;Hallo|Хорошего дня, госпожа Майер! — Спасибо, и вам!|Have a nice day, Mrs Meier! — Thanks, you too!
+P|Tschüss|Sie|Schönen Tag noch, Frau Meier! — ___, gleichfalls!|Danke|Bitte;Entschuldigung;Hallo|Хорошего дня, госпожа Майер! — Спасибо, и вам!|Have a nice day, Mrs Meier! — Thanks, you too!
 """
 TAB = lambda h: table(["", "du (duzen)", "Sie (siezen)"], [["Кому / Wem / To whom", "Familie, Freunde, Kinder", "Fremde, Arzt, Chef, Amt"], ["Verb", "Wie heißt du?", "Wie heißen Sie?"], ["dir / Ihnen", "Wie geht's dir?", "Wie geht es Ihnen?"], ["dein / Ihr", "dein Handy", "<b>Ihr</b> Handy"], ["Gruß", "Hallo! · <b>Tschüss</b>!", "Guten Tag! · Auf Wiedersehen!"]])
 def B(lang):

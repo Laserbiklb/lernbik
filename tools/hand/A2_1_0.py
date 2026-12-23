@@ -9,7 +9,7 @@ ELS = {
  "Ende": note("haben / sein — на 2-м месте, <b>Partizip II — в конце</b>.", "haben / sein auf Platz 2, <b>Partizip II am Ende</b>.", "haben / sein in position 2, <b>Partizip II at the end</b>."),
 }
 T = """
-P|haben|lernen|Ich ___ in Kiew studiert.|habe|bin;hat;habt|Я учился в Киеве.|I studied in Kyiv.
+P|haben|studieren|Ich ___ in Kiew studiert.|habe|bin;hat;habt|Я учился в Киеве.|I studied in Kyiv.
 P|haben|essen|Wir ___ schon gegessen.|haben|sind;hat;habt|Мы уже поели.|We've already eaten.
 T|haben|machen|Was ___ du am Wochenende gemacht?|hast||Что ты делал на выходных?|What did you do at the weekend?
 E|haben|arbeiten|Er ist zehn Jahre als Koch gearbeitet.|ist|hat|Он десять лет работал поваром.|He worked as a cook for ten years.
@@ -19,15 +19,15 @@ P|haben|sehen|___ ihr den Film schon gesehen?|Habt|Seid;Hat;Haben|Вы уже в
 E|haben|treffen|Gestern bin ich meine Freundin getroffen.|bin|habe|Вчера я встретил подругу.|I met my friend yesterday.
 P|haben|lesen|Die Kinder ___ ein Buch gelesen.|haben|sind;hat;habt|Дети прочитали книгу.|The children read a book.
 T|haben|spielen|Wir ___ den ganzen Tag Fußball gespielt.|haben||Мы весь день играли в футбол.|We played football all day.
-P|sein|kommen|Ich ___ 2022 nach Deutschland gekommen.|bin|habe;ist;war|Я приехал в Германию в 2022 году.|I came to Germany in 2022.
+P|sein|kommen|Ich ___ 2022 nach Deutschland gekommen.|bin|habe;ist;bist|Я приехал в Германию в 2022 году.|I came to Germany in 2022.
 P|sein|fahren|Wir ___ mit dem Zug nach Hamburg gefahren.|sind|haben;ist;seid|Мы поехали в Гамбург на поезде.|We went to Hamburg by train.
 T|sein|aufstehen|Heute ___ ich um sechs aufgestanden.|bin||Сегодня я встал в шесть.|Today I got up at six.
 E|sein|gehen|Am Sonntag haben wir spazieren gegangen.|haben|sind|В воскресенье мы ходили гулять.|On Sunday we went for a walk.
 P|sein|bleiben|Gestern ___ sie zu Hause geblieben.|ist|hat;sind;bist|Вчера она осталась дома.|Yesterday she stayed at home.
 T|sein|fliegen|___ du schon mal nach Spanien geflogen?|Bist||Ты когда-нибудь летал в Испанию?|Have you ever flown to Spain?
-P|sein|werden|Mein Sohn ___ Arzt geworden.|ist|hat;wird;war|Мой сын стал врачом.|My son became a doctor.
+P|sein|werden|Mein Sohn ___ Arzt geworden.|ist|hat;wird;sind|Мой сын стал врачом.|My son became a doctor.
 E|sein|umziehen|Wir haben letztes Jahr umgezogen.|haben|sind|Мы переехали в прошлом году.|We moved last year.
-P|sein|sein|Ich ___ noch nie in Berlin gewesen.|bin|habe;war;ist|Я ещё ни разу не был в Берлине.|I've never been to Berlin.
+P|sein|sein|Ich ___ noch nie in Berlin gewesen.|bin|habe;bist;ist|Я ещё ни разу не был в Берлине.|I've never been to Berlin.
 T|sein|laufen|Er ___ zum Bahnhof gelaufen.|ist||Он побежал на вокзал.|He ran to the station.
 P|-t|machen|Was hast du gestern ___?|gemacht|gemachen;machte;macht|Что ты делал вчера?|What did you do yesterday?
 P|-t|kaufen|Ich habe Brot ___.|gekauft|gekaufen;kaufte;kauft|Я купил хлеба.|I bought some bread.
@@ -49,14 +49,14 @@ P|-en|sprechen|Wir haben am Telefon lange ___.|gesprochen|gesprecht;gesprechen;g
 E|-en|nehmen|Sie hat ein Taxi genehmt.|genehmt|genommen|Она взяла такси.|She took a taxi.
 P|-en|helfen|Er hat mir sehr ___.|geholfen|gehelft;gehilft;geholft|Он мне очень помог.|He helped me a lot.
 T|-en|treffen|Wir haben uns im Café ___. (treffen)|getroffen||Мы встретились в кафе.|We met at the café.
-O|Ende|Perfekt|Gestern: Pizza essen|Gestern habe ich Pizza gegessen.||Вчера: есть пиццу. — Вчера я ел пиццу.|Yesterday: eat pizza. — Yesterday I ate pizza.
-O|Ende|Perfekt|2022: nach Deutschland kommen|Ich bin 2022 nach Deutschland gekommen.||2022: приехать в Германию. — Я приехал в Германию в 2022 году.|2022: come to Germany. — I came to Germany in 2022.
-O|Ende|Perfekt|Am Wochenende: Freunde treffen|Am Wochenende habe ich Freunde getroffen.||На выходных: встреча с друзьями. — На выходных я встретился с друзьями.|At the weekend: meet friends. — At the weekend I met friends.
-O|Ende|Perfekt|Heute Morgen: früh aufstehen|Heute Morgen bin ich früh aufgestanden.||Сегодня утром: рано встать. — Сегодня утром я рано встал.|This morning: get up early. — This morning I got up early.
+O|Ende|Perfekt|Gestern: Pizza essen|Gestern habe ich Pizza gegessen.|Ich habe gestern Pizza gegessen.|Вчера: есть пиццу. — Вчера я ел пиццу.|Yesterday: eat pizza. — Yesterday I ate pizza.
+O|Ende|Perfekt|2022: nach Deutschland kommen|Ich bin 2022 nach Deutschland gekommen.|2022 bin ich nach Deutschland gekommen.|2022: приехать в Германию. — Я приехал в Германию в 2022 году.|2022: come to Germany. — I came to Germany in 2022.
+O|Ende|Perfekt|Am Wochenende: Freunde treffen|Am Wochenende habe ich Freunde getroffen.|Ich habe am Wochenende Freunde getroffen.|На выходных: встреча с друзьями. — На выходных я встретился с друзьями.|At the weekend: meet friends. — At the weekend I met friends.
+O|Ende|Perfekt|Heute Morgen: früh aufstehen|Heute Morgen bin ich früh aufgestanden.|Ich bin heute Morgen früh aufgestanden.|Сегодня утром: рано встать. — Сегодня утром я рано встал.|This morning: get up early. — This morning I got up early.
 O|Ende|Perfekt|Frage: Was machen? (gestern)|Was hast du gestern gemacht?||Вопрос: что делать? (вчера) — Что ты делал вчера?|Question: what did you do? (yesterday) — What did you do yesterday?
-O|Ende|Perfekt|Im Urlaub: viel schwimmen|Im Urlaub sind wir viel geschwommen.||В отпуске: много плавать. — В отпуске мы много плавали.|On holiday: swim a lot. — On holiday we swam a lot.
+O|Ende|Perfekt|Im Urlaub: viel schwimmen|Im Urlaub sind wir viel geschwommen.|Wir sind im Urlaub viel geschwommen.|В отпуске: много плавать. — В отпуске мы много плавали.|On holiday: swim a lot. — On holiday we swam a lot.
 O|Ende|Perfekt|Frage: Schon mal in Wien sein?|Bist du schon mal in Wien gewesen?||Вопрос: бывал в Вене? — Ты когда-нибудь был в Вене?|Question: ever been to Vienna? — Have you ever been to Vienna?
-O|Ende|Perfekt|In Kiew: Deutsch lernen|Ich habe in Kiew Deutsch gelernt.||В Киеве: учить немецкий. — Я учил немецкий в Киеве.|In Kyiv: learn German. — I learned German in Kyiv.
+O|Ende|Perfekt|In Kiew: Deutsch lernen|Ich habe in Kiew Deutsch gelernt.|In Kiew habe ich Deutsch gelernt.;Ich habe Deutsch in Kiew gelernt.|В Киеве: учить немецкий. — Я учил немецкий в Киеве.|In Kyiv: learn German. — I learned German in Kyiv.
 P|Ende|Perfekt|Ich habe gestern einen Brief ___.|geschrieben|schreiben;schrieb;geschreibt|Вчера я написал письмо.|I wrote a letter yesterday.
 T|Ende|Perfekt|Wir sind am Samstag ins Kino ___. (gehen)|gegangen||В субботу мы ходили в кино.|We went to the cinema on Saturday.
 """

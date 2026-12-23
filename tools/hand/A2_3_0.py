@@ -33,7 +33,7 @@ P|Akkusativ|Wohin? bringen|Ich bringe die Kinder in ___ Schule.|die|der;den;dem|
 T|Akkusativ|Wohin? legen|Leg den Schlüssel neben ___ Telefon! (das)|das||Положи ключ рядом с телефоном!|Put the key next to the phone!
 P|Akkusativ|Wohin? gehen|Wir gehen hinter ___ Haus in den Garten.|das|dem;den;der|Мы идём за дом в сад.|We're going behind the house into the garden.
 P|Akkusativ|Wohin? stellen|Stell die Lampe zwischen ___ Betten!|die|den;dem;der|Поставь лампу между кроватями!|Put the lamp between the beds!
-P|im|Wo? in + dem|Wir sind ___ Park.|im|in den;ins;am|Мы в парке.|We're in the park.
+P|im|Wo? in + dem|Wir sind ___ Park.|im|in den;ins;in die|Мы в парке.|We're in the park.
 P|im|Wo? in + dem|Das Essen ist ___ Kühlschrank.|im|ins;in den;am|Еда в холодильнике.|The food is in the fridge.
 T|im|Wo? in + dem|Ich arbeite ___ Büro.|im||Я работаю в офисе.|I work in the office.
 E|im|Wo? in + dem|Die Kinder schlafen ins Kinderzimmer.|ins|im|Дети спят в детской.|The children are sleeping in the children's room.
@@ -55,12 +55,12 @@ T|am|Wo? an + dem|Wir machen Urlaub ___ Meer.|am||Мы отдыхаем на м�
 E|am|Wohin? an + das|Im Sommer fahren wir am Meer.|am|ans|Летом мы едем на море.|In summer we go to the seaside.
 P|am|Wo? an + dem|Er sitzt ___ Computer.|am|ans;an den;im|Он сидит за компьютером.|He's sitting at the computer.
 T|am|Wohin? an + das|Komm bitte ___ Telefon!|ans||Подойди, пожалуйста, к телефону!|Come to the phone, please!
-P|am|Wo? an + dem|Treffen wir uns ___ Bahnhof?|am|ans;an den;im|Встретимся на вокзале?|Shall we meet at the station?
+P|am|Wo? an + dem|Treffen wir uns ___ Bahnhof?|am|ans;an den;in den|Встретимся на вокзале?|Shall we meet at the station?
 E|am|Wo? an + dem|Wir wohnen ans Meer.|ans|am|Мы живём у моря.|We live by the sea.
-O|Dativ|Wo?|Wo ist das Buch?|Das Buch liegt auf dem Tisch.||Где книга? — Книга лежит на столе.|Where is the book? — The book is on the table.
+O|Dativ|Wo?|Wo ist das Buch?|Das Buch liegt auf dem Tisch.|Auf dem Tisch liegt das Buch.|Где книга? — Книга лежит на столе.|Where is the book? — The book is on the table.
 O|Akkusativ|Wohin?|Wohin legst du das Buch?|Ich lege das Buch auf den Tisch.||Куда ты кладёшь книгу? — Я кладу книгу на стол.|Where are you putting the book? — I'm putting the book on the table.
-O|ins|Wohin?|Wohin geht ihr heute?|Wir gehen heute ins Kino.||Куда вы идёте сегодня? — Мы идём в кино.|Where are you going today? — We're going to the cinema.
-O|im|Wo?|Wo wart ihr gestern?|Wir waren gestern im Kino.||Где вы были вчера? — Мы были в кино.|Where were you yesterday? — We were at the cinema.
+O|ins|Wohin?|Wohin geht ihr heute?|Wir gehen heute ins Kino.|Heute gehen wir ins Kino.|Куда вы идёте сегодня? — Мы идём в кино.|Where are you going today? — We're going to the cinema.
+O|im|Wo?|Wo wart ihr gestern?|Wir waren gestern im Kino.|Gestern waren wir im Kino.|Где вы были вчера? — Мы были в кино.|Where were you yesterday? — We were at the cinema.
 """
 TAB = lambda h: table(h, [["Wo? (где?)", "<b>Dativ</b>", "Ich bin <b>im</b> Park. Das Buch liegt auf <b>dem</b> Tisch."], ["Wohin? (куда?)", "<b>Akkusativ</b>", "Ich gehe <b>in den</b> Park. Ich lege das Buch auf <b>den</b> Tisch."]])
 def B(lang):

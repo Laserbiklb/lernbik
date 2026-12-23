@@ -18,14 +18,14 @@ T|für den|für + den|Ich brauche einen Termin für ___ Hund. (mein)|meinen||М�
 P|für den|für + den|Das Zimmer ist für ___ Gast.|den|dem;der;die|Комната для гостя.|The room is for the guest.
 E|für den|für + den|Ist das Wasser für der Chef?|der|den|Вода для шефа?|Is the water for the boss?
 T|für den|für + den|Wir sammeln Geld für ___ Kindergarten. (der)|den||Мы собираем деньги для детского сада.|We're collecting money for the nursery.
-O|für den|für + einen|ein Tisch — ein Kunde — reservieren|Ich reserviere einen Tisch für einen Kunden.||Столик — клиент — зарезервировать. — Я резервирую столик для клиента.|A table — a customer — reserve. — I'm reserving a table for a customer.
+O|für den|für + einen|ein Tisch — ein Kunde — reservieren|Ich reserviere einen Tisch für einen Kunden.|Ich reserviere für einen Kunden einen Tisch.|Столик — клиент — зарезервировать. — Я резервирую столик для клиента.|A table — a customer — reserve. — I'm reserving a table for a customer.
 P|für den|für + den|Ich habe ein Foto für ___ Vater.|deinen|deinem;dein;deiner|У меня есть фото для твоего папы.|I have a photo for your father.
 P|für die|für + die|Das Geschenk ist für ___ Mutter.|meine|meiner;meinen;meinem|Подарок для моей мамы.|The present is for my mother.
 P|für die|für + das|Ich kaufe Milch für ___ Baby.|das|dem;den;der|Я покупаю молоко для малыша.|I'm buying milk for the baby.
 T|für die|für + die|Die Torte ist für ___ Party. (die)|die||Торт для вечеринки.|The cake is for the party.
 E|für die|für + die|Ich kaufe Bücher für meiner Tochter.|meiner|meine|Я покупаю книги для дочери.|I'm buying books for my daughter.
 P|für die|für + Plural|Die Süßigkeiten sind für ___ Kinder.|die|den;der;dem|Сладости для детей.|The sweets are for the children.
-O|für die|für + die|ein Kuchen — die Oma — backen|Ich backe einen Kuchen für die Oma.||Пирог — бабушка — испечь. — Я пеку пирог для бабушки.|A cake — Grandma — bake. — I'm baking a cake for Grandma.
+O|für die|für + die|ein Kuchen — die Oma — backen|Ich backe einen Kuchen für die Oma.|Ich backe für die Oma einen Kuchen.|Пирог — бабушка — испечь. — Я пеку пирог для бабушки.|A cake — Grandma — bake. — I'm baking a cake for Grandma.
 T|für die|für + die|Wir planen den Urlaub für ___ Familie. (unser)|unsere||Мы планируем отпуск для нашей семьи.|We're planning the holiday for our family.
 E|für die|für + das|Das Spielzeug ist für dem Kind.|dem|das|Игрушка для ребёнка.|The toy is for the child.
 P|für die|für + die|Danke für ___ Einladung!|die|der;den;dem|Спасибо за приглашение!|Thanks for the invitation!
@@ -42,8 +42,8 @@ O|für mich|für + Sie|ein Brief — Sie, Frau Lang|Hier ist ein Brief für Sie.
 E|für mich|für + mich|Hast du heute Zeit für mir?|mir|mich|У тебя сегодня есть время для меня?|Do you have time for me today?
 P|für mich|für + ihn|Der Kaffee ist für Herrn Braun. Der Kaffee ist für ___.|ihn|ihm;er;sein|Кофе для господина Брауна. Кофе для него.|The coffee is for Mr Braun. The coffee is for him.
 T|für mich|für + uns|Unser Nachbar arbeitet für ___. (wir)|uns||Наш сосед работает на нас.|Our neighbour works for us.
-P|für mich|für + Sie|Herr Doktor, das ist für ___.|Sie|Ihnen;Ihr;sie|Доктор, это для вас.|Doctor, this is for you.
-O|für mich|für + mich|Tee — ich — bitte|Einen Tee für mich, bitte.||Чай — я — пожалуйста. — Чай для меня, пожалуйста.|Tea — me — please. — A tea for me, please.
+P|für mich|für + Sie|Herr Doktor, das ist für ___.|Sie|Ihnen;Ihr;Ihre|Доктор, это для вас.|Doctor, this is for you.
+O|für mich|für + mich|Tee — ich — bitte|Einen Tee für mich, bitte.|Für mich einen Tee, bitte.;Für mich bitte einen Tee.;Bitte einen Tee für mich.|Чай — я — пожалуйста. — Чай для меня, пожалуйста.|Tea — me — please. — A tea for me, please.
 T|für mich|für + dich|Ich mache das nur für ___. (du)|dich||Я делаю это только для тебя.|I'm only doing this for you.
 P|wen|Für wen?|Für ___ ist das Geschenk?|wen|wem;wer;wessen|Для кого подарок?|Who is the present for?
 T|wen|Für wen?|Für ___ kochst du heute? — Für meine Freunde.|wen||Для кого ты сегодня готовишь? — Для друзей.|Who are you cooking for today? — For my friends.
@@ -54,9 +54,9 @@ T|wen|Für wen?|Für ___ ist der Kuchen? — Für dich! (wer)|wen||Для ког
 P|wen|Für wen?|Für wen ist der Brief? — Für ___ Chef.|den|dem;der;wen|Для кого письмо? — Для шефа.|Who's the letter for? — For the boss.
 E|wen|Für wen?|Für wer ist der Tee?|wer|wen|Для кого чай?|Who is the tea for?
 O|wen|Für wen?|kaufen — du — wer — die Schokolade?|Für wen kaufst du die Schokolade?||Покупать — ты — кто — шоколад? — Для кого ты покупаешь шоколад?|Buy — you — who — the chocolate? — Who are you buying the chocolate for?
-P|wen|Für wen?|Für ___ ist der Platz reserviert?|wen|wem;wer;was|Для кого зарезервировано место?|Who is the seat reserved for?
+P|wen|Für wen?|Für ___ ist der Platz reserviert?|wen|wem;wer;wessen|Для кого зарезервировано место?|Who is the seat reserved for?
 T|wen|Für wen?|Für ___ machst du das? — Für meinen Sohn.|wen||Для кого ты это делаешь? — Для сына.|Who are you doing that for? — For my son.
-P|für den|für + keinen|Ich habe heute keine Zeit für ___ Kaffee.|einen|einem;ein;einer|У меня сегодня нет времени на кофе.|I don't have time for a coffee today.
+P|für den|für + einen|Ich habe heute keine Zeit für ___ Kaffee.|einen|einem;ein;einer|У меня сегодня нет времени на кофе.|I don't have time for a coffee today.
 P|für mich|für + euch|Die Plätze sind für ___, Anna und Ben.|euch|ihr;eure;euer|Места для вас, Анна и Бен.|The seats are for you, Anna and Ben.
 """
 TAB = lambda h: table(["", "für + Akkusativ"], [["der", "<b>für den</b> Vater · für <b>einen</b> Freund · für <b>meinen</b> Sohn"], ["die / das / Plural", "<b>für die</b> Mutter · für das Kind · für die Kinder"], ["Pronomen", "<b>für mich</b> · dich · ihn · sie · es · uns · euch · sie / Sie"], ["Frage", "Für <b>wen</b>?"]])

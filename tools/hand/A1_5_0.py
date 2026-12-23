@@ -8,25 +8,25 @@ ELS = {
  "Präfixe": note("Частые <b>Präfixe</b>: an-, auf-, aus-, ein-, mit-, zu-, fern-, ab-, vor-. Приставка меняет смысл: einkaufen ≠ verkaufen.", "Häufige <b>Präfixe</b>: an-, auf-, aus-, ein-, mit-, zu-, fern-, ab-, vor-.", "Common prefixes (<b>Präfixe</b>): an-, auf-, aus-, ein-, mit-, zu-, fern-, ab-, vor-. The prefix changes the meaning."),
 }
 T = """
-P|auf|aufstehen|Ich stehe jeden Tag um sieben ___.|auf|an;aus;ein|Я встаю каждый день в семь.|I get up at seven every day.
+P|auf|aufstehen|Ich stehe jeden Tag um sieben ___.|auf|ab;aus;ein|Я встаю каждый день в семь.|I get up at seven every day.
 P|auf|einkaufen|Wir kaufen am Samstag ___.|ein|an;auf;mit|Мы делаем покупки в субботу.|We go shopping on Saturday.
 T|auf|anrufen|Ich rufe dich morgen ___. (anrufen)|an||Я позвоню тебе завтра.|I'll call you tomorrow.
-E|auf|aufstehen|Ich stehe um sechs an.|an|auf|Я встаю в шесть.|I get up at six.
-O|auf|fernsehen|abends — er — fernsehen|Er sieht abends fern.||Вечером — он — смотреть ТВ. — Вечером он смотрит телевизор.|In the evening — he — watch TV. — He watches TV in the evening.
-P|auf|aufräumen|Sie ___ ihr Zimmer auf.|räumt|aufräumt;räumen;aufräumen|Она убирает свою комнату.|She tidies her room.
+E|auf|aufstehen|Ich stehe um sechs aus.|aus|auf|Я встаю в шесть.|I get up at six.
+O|auf|fernsehen|abends — er — fernsehen|Er sieht abends fern.|Abends sieht er fern.|Вечером — он — смотреть ТВ. — Вечером он смотрит телевизор.|In the evening — he — watch TV. — He watches TV in the evening.
+P|auf|aufräumen|Lena ___ ihr Zimmer auf.|räumt|aufräumt;räumen;aufräumen|Лена убирает свою комнату.|Lena tidies her room.
 T|auf|mitkommen|Ich komme gern ___. (mitkommen)|mit||Я с удовольствием пойду с вами.|I'd love to come along.
-O|auf|einkaufen|im Supermarkt — wir — einkaufen|Wir kaufen im Supermarkt ein.||В супермаркете — мы — делать покупки. — Мы делаем покупки в супермаркете.|At the supermarket — we — shop. — We do our shopping at the supermarket.
+O|auf|einkaufen|im Supermarkt — wir — einkaufen|Wir kaufen im Supermarkt ein.|Im Supermarkt kaufen wir ein.|В супермаркете — мы — делать покупки. — Мы делаем покупки в супермаркете.|At the supermarket — we — shop. — We do our shopping at the supermarket.
 E|auf|anfangen|Der Kurs fängt um neun auf.|auf|an|Курс начинается в девять.|The course starts at nine.
-P|auf|abfahren|Der Zug fährt um 8:15 ___.|ab|an;auf;aus|Поезд отправляется в 8:15.|The train leaves at 8:15.
+P|auf|abfahren|Der Zug fährt um 8:15 ___.|ab|mit;auf;zu|Поезд отправляется в 8:15.|The train leaves at 8:15.
 T|auf|zumachen|Mach bitte die Tür ___. (zumachen)|zu||Закрой, пожалуйста, дверь.|Please close the door.
-O|auf|aufstehen|am Sonntag — ich — spät — aufstehen|Am Sonntag stehe ich spät auf.||В воскресенье — я — поздно — вставать. — В воскресенье я встаю поздно.|On Sunday — I — late — get up. — On Sundays I get up late.
+O|auf|aufstehen|am Sonntag — ich — spät — aufstehen|Am Sonntag stehe ich spät auf.|Ich stehe am Sonntag spät auf.|В воскресенье — я — поздно — вставать. — В воскресенье я встаю поздно.|On Sunday — I — late — get up. — On Sundays I get up late.
 P|auf|ankommen|Der Bus ___ um zehn an.|kommt|ankommt;kommen;ankommen|Автобус прибывает в десять.|The bus arrives at ten.
 P|Fragen|anrufen|Rufst du mich heute ___?|an|auf;mit;ein|Ты позвонишь мне сегодня?|Will you call me today?
 P|Fragen|ankommen|Wann ___ der Zug an?|kommt|ankommt;kommen;ankommen|Когда прибывает поезд?|When does the train arrive?
 T|Fragen|mitkommen|Kommst du ___? (mitkommen)|mit||Ты идёшь с нами?|Are you coming along?
-E|Fragen|aufstehen|Wann stehst du morgen ab?|ab|auf|Когда ты встаёшь?|When do you get up?
+E|Fragen|aufstehen|Wann stehst du morgen ab?|ab|auf|Когда ты завтра встаёшь?|When are you getting up tomorrow?
 O|Fragen|einkaufen|Frage: du — heute — einkaufen|Kaufst du heute ein?||Вопрос: ты — сегодня — делать покупки. — Ты сегодня идёшь за покупками?|Question: you — today — shop. — Are you going shopping today?
-P|Fragen|fernsehen|Siehst du oft ___?|fern|an;aus;zu|Ты часто смотришь телевизор?|Do you often watch TV?
+P|Fragen|fernsehen|Siehst du oft ___?|fern|an;aus;ein|Ты часто смотришь телевизор?|Do you often watch TV?
 T|Fragen|anfangen|Wann ___ der Film an? (anfangen)|fängt||Когда начинается фильм?|When does the film start?
 O|Fragen|aufräumen|Frage: ihr — die Küche — aufräumen|Räumt ihr die Küche auf?||Вопрос: вы — кухню — убирать. — Вы убираете кухню?|Question: you (all) — the kitchen — tidy. — Are you tidying the kitchen?
 E|Fragen|abholen|Holst du mich vom Bahnhof an?|an|ab|Ты заберёшь меня с вокзала?|Will you pick me up from the station?
@@ -37,16 +37,16 @@ P|zusammen|Modalverb + Infinitiv|Ich muss morgen früh ___.|aufstehen|stehe auf;
 P|zusammen|Modalverb + Infinitiv|Kannst du mich heute ___?|anrufen|rufst an;anrufst;an rufen|Ты можешь мне сегодня позвонить?|Can you call me today?
 T|zusammen|Modalverb + Infinitiv|Wir müssen heute noch ___. (einkaufen)|einkaufen||Нам сегодня ещё нужно сходить за покупками.|We still have to go shopping today.
 E|zusammen|Modalverb + Infinitiv|Du musst dein Zimmer aufräumst.|aufräumst|aufräumen|Тебе нужно убрать комнату.|You have to tidy your room.
-O|zusammen|Modalverb + Infinitiv|möchten — ich — heute — fernsehen|Ich möchte heute fernsehen.||Хотеть — я — сегодня — смотреть ТВ. — Я хочу сегодня посмотреть телевизор.|Would like — I — today — watch TV. — I'd like to watch TV today.
+O|zusammen|Modalverb + Infinitiv|möchten — ich — heute — fernsehen|Ich möchte heute fernsehen.|Heute möchte ich fernsehen.|Хотеть — я — сегодня — смотреть ТВ. — Я хочу сегодня посмотреть телевизор.|Would like — I — today — watch TV. — I'd like to watch TV today.
 P|zusammen|Modalverb + Infinitiv|Willst du ___?|mitkommen|kommst mit;mitkommst;kommen mit|Хочешь пойти с нами?|Do you want to come along?
 T|zusammen|Modalverb + Infinitiv|Du darfst heute lange ___. (aufbleiben)|aufbleiben||Тебе сегодня можно долго не ложиться.|You can stay up late today.
 O|zusammen|Modalverb + Infinitiv|müssen — er — die Kinder — abholen|Er muss die Kinder abholen.||Надо — он — детей — забрать. — Ему нужно забрать детей.|Must — he — the children — pick up. — He has to pick up the children.
 E|zusammen|Modalverb + Infinitiv|Ich kann dich morgen anrufe.|anrufe|anrufen|Я могу позвонить тебе завтра.|I can call you tomorrow.
 P|zusammen|Modalverb + Infinitiv|Wann sollen wir ___?|anfangen|fangen an;anfangen wir;fangt an|Когда нам начинать?|When should we start?
 T|zusammen|Modalverb + Infinitiv|Ich möchte dich zur Party ___. (einladen)|einladen||Я хочу пригласить тебя на вечеринку.|I'd like to invite you to the party.
-O|zusammen|Modalverb + Infinitiv|können — wir — jetzt — anfangen|Wir können jetzt anfangen.||Можем — мы — сейчас — начать. — Мы можем начинать.|Can — we — now — start. — We can start now.
+O|zusammen|Modalverb + Infinitiv|können — wir — jetzt — anfangen|Wir können jetzt anfangen.|Jetzt können wir anfangen.|Можем — мы — сейчас — начать. — Мы можем начинать.|Can — we — now — start. — We can start now.
 P|zusammen|Modalverb + Infinitiv|Du sollst das Licht ___.|ausmachen|machst aus;ausmachst;macht aus|Тебе нужно выключить свет.|You're supposed to turn off the light.
-P|Präfixe|an-|Ich ___ meine Mutter jeden Sonntag an.|rufe|mache;kaufe;stehe|Я звоню маме каждое воскресенье.|I call my mother every Sunday.
+P|Präfixe|an-|Ich ___ meine Mutter jeden Sonntag an.|rufe|kaufe;stehe;komme|Я звоню маме каждое воскресенье.|I call my mother every Sunday.
 P|Präfixe|ein-|Ich kaufe im Supermarkt ___.|ein|an;auf;mit|Я покупаю продукты в супермаркете.|I do my shopping at the supermarket.
 T|Präfixe|aus-|Mach bitte den Computer ___. (ausmachen)|aus||Выключи, пожалуйста, компьютер.|Please turn off the computer.
 E|Präfixe|ab-|Ich hole dich um fünf an.|an|ab|Я заберу тебя в пять.|I'll pick you up at five.

@@ -8,35 +8,35 @@ ELS = {
 }
 C = "weil;dass;ob"
 T = f"""
-P|wenn|Bedingung|___ es regnet, bleiben wir zu Hause.|Wenn|Weil;Dass;Ob|Если идёт дождь, мы остаёмся дома.|If it rains, we stay at home.
-P|wenn|jedes Mal|Ich lese, ___ die Kinder schlafen.|wenn|{C}|Я читаю, когда дети спят.|I read when the children are asleep.
+P|wenn|Bedingung|___ es regnet, bleiben wir zu Hause.|Wenn|Wann;Dass;Ob|Если идёт дождь, мы остаёмся дома.|If it rains, we stay at home.
+P|wenn|jedes Mal|Ich lese, ___ die Kinder schlafen.|wenn|wann;dass;ob|Я читаю, когда дети спят.|I read when the children are asleep.
 T|wenn|Bedingung|___ du Zeit hast, ruf mich an!||Если будет время, позвони мне!|If you have time, call me!
-E|wenn|Bedingung|Weil ich krank bin, gehe ich zum Arzt — das mache ich immer so.|Weil|Wenn|Когда я болею, я иду к врачу — я всегда так делаю.|When I'm ill, I go to the doctor — I always do that.
+E|wenn|jedes Mal|Immer wann ich krank bin, gehe ich zum Arzt.|wann|wenn|Каждый раз, когда я болею, я иду к врачу.|Whenever I'm ill, I go to the doctor.
 P|wenn|jedes Mal|___ ich nach Hause komme, trinke ich einen Tee.|Wenn|Weil;Dass;Ob|Когда я прихожу домой, я пью чай.|When I get home, I have a cup of tea.
 T|wenn|Bedingung|Wir gehen spazieren, ___ das Wetter schön ist.||Мы пойдём гулять, если будет хорошая погода.|We'll go for a walk if the weather is nice.
 P|wenn|Bedingung|___ du Hilfe brauchst, sag Bescheid.|Wenn|Weil;Dass;Ob|Если нужна помощь, скажи.|If you need help, let me know.
 E|wenn|jedes Mal|Ich bin immer müde, dass ich Nachtschicht habe.|dass|wenn|Я всегда уставший, когда работаю в ночную смену.|I'm always tired when I work the night shift.
-P|wenn|Bedingung|Ich komme mit, ___ ich nicht arbeiten muss.|wenn|{C}|Я пойду с вами, если мне не надо будет работать.|I'll come along if I don't have to work.
+P|wenn|Bedingung|Ich komme mit, ___ ich nicht arbeiten muss.|wenn|wann;dass;ob|Я пойду с вами, если мне не надо будет работать.|I'll come along if I don't have to work.
 T|wenn|jedes Mal|___ ich Kopfschmerzen habe, nehme ich eine Tablette.||Когда у меня болит голова, я принимаю таблетку.|When I have a headache, I take a tablet.
-P|wenn|Bedingung|Was machst du, ___ der Bus nicht kommt?|wenn|{C}|Что ты будешь делать, если автобус не придёт?|What will you do if the bus doesn't come?
-P|wenn|jedes Mal|___ die Schule zu Ende ist, holt Oma die Kinder ab.|Wenn|Weil;Dass;Ob|Когда заканчиваются уроки, бабушка забирает детей.|When school finishes, grandma picks up the children.
+P|wenn|Bedingung|Was machst du, ___ der Bus nicht kommt?|wenn|wann;dass;ob|Что ты будешь делать, если автобус не придёт?|What will you do if the bus doesn't come?
+P|wenn|jedes Mal|___ die Schule zu Ende ist, holt Oma die Kinder ab.|Wenn|Wann;Dass;Ob|Когда заканчиваются уроки, бабушка забирает детей.|When school finishes, grandma picks up the children.
 T|wenn|Bedingung|Du bekommst Rabatt, ___ du Student bist.||Ты получаешь скидку, если ты студент.|You get a discount if you're a student.
 E|wenn|Bedingung|Ob du willst, können wir morgen ins Kino gehen.|Ob|Wenn|Если хочешь, мы можем завтра пойти в кино.|If you like, we can go to the cinema tomorrow.
 P|wenn|jedes Mal|Er singt immer, ___ er duscht.|wenn|{C}|Он всегда поёт, когда принимает душ.|He always sings when he's in the shower.
 T|Ende|wenn … Verb|Wenn es morgen nicht ___, fahren wir an den See. (regnen)|regnet||Если завтра не будет дождя, поедем на озеро.|If it doesn't rain tomorrow, we'll go to the lake.
-P|Ende|wenn … Verb|Wenn ich Zeit ___, lese ich gern.|habe|hab;haben;hat|Когда у меня есть время, я люблю читать.|When I have time, I like reading.
-O|Ende|wenn … Verb|Bedingung: Du hast Fragen.|Ruf mich an, wenn du Fragen hast.||Условие: у тебя вопросы. — Позвони, если будут вопросы.|Condition: you have questions. — Call me if you have questions.
-O|Ende|wenn … Verb|Bedingung: Ich habe Urlaub.|Wenn ich Urlaub habe, fahre ich nach Polen.||Когда у меня отпуск, я еду в Польшу.|When I'm on holiday, I go to Poland.
+P|Ende|wenn … Verb|Wenn ich Zeit ___, lese ich gern.|habe|habt;haben;hat|Когда у меня есть время, я люблю читать.|When I have time, I like reading.
+O|Ende|wenn … Verb|Bedingung: Du hast Fragen.|Ruf mich an, wenn du Fragen hast.|Wenn du Fragen hast, ruf mich an.|Условие: у тебя вопросы. — Позвони, если будут вопросы.|Condition: you have questions. — Call me if you have questions.
+O|Ende|wenn … Verb|Bedingung: Ich habe Urlaub.|Wenn ich Urlaub habe, fahre ich nach Polen.|Ich fahre nach Polen, wenn ich Urlaub habe.|Когда у меня отпуск, я еду в Польшу.|When I'm on holiday, I go to Poland.
 P|Ende|wenn … Verb|Ich helfe dir, wenn du mich ___.|brauchst|brauchen;braucht;gebraucht|Я помогу тебе, если я тебе нужен.|I'll help you if you need me.
 T|Ende|wenn … Verb|Wenn du müde ___, geh ins Bett. (sein)|bist||Если ты устал, ложись спать.|If you're tired, go to bed.
-O|Ende|wenn … Verb|Bedingung: Das Wetter ist schön.|Wir grillen, wenn das Wetter schön ist.||Условие: хорошая погода. — Мы жарим шашлыки, если погода хорошая.|Condition: the weather is nice. — We have a barbecue if the weather is nice.
+O|Ende|wenn … Verb|Bedingung: Das Wetter ist schön.|Wir grillen, wenn das Wetter schön ist.|Wenn das Wetter schön ist, grillen wir.|Условие: хорошая погода. — Мы жарим шашлыки, если погода хорошая.|Condition: the weather is nice. — We have a barbecue if the weather is nice.
 P|Ende|wenn … Modalverb|Wenn du willst, ___ wir zusammen lernen.|können|könnt;kann;gekonnt|Если хочешь, можем поучиться вместе.|If you like, we can study together.
 T|Ende|wenn … Modalverb|Ich bleibe zu Hause, wenn ich arbeiten ___. (müssen)|muss||Я остаюсь дома, если мне нужно работать.|I stay at home if I have to work.
-O|Ende|wenn … Verb|Wann trinkst du Kaffee?|Ich trinke Kaffee, wenn ich müde bin.||Когда ты пьёшь кофе? — Когда устаю.|When do you drink coffee? — When I'm tired.
+O|Ende|wenn … Verb|Wann trinkst du Kaffee?|Ich trinke Kaffee, wenn ich müde bin.|Wenn ich müde bin, trinke ich Kaffee.|Когда ты пьёшь кофе? — Когда устаю.|When do you drink coffee? — When I'm tired.
 P|Ende|wenn … trennbar|Wenn der Zug ___, rufe ich dich an.|ankommt|kommt an;ankommen;angekommen|Когда поезд прибудет, я тебе позвоню.|When the train arrives, I'll call you.
 T|Ende|wenn … trennbar|Wenn du ___, bring bitte Brot mit. (einkaufen)|einkaufst||Если пойдёшь за покупками, принеси хлеба.|If you go shopping, bring some bread.
-O|Ende|wenn … Verb|Bedingung: Du hast Hunger.|Iss etwas, wenn du Hunger hast.||Условие: ты голоден. — Поешь, если голоден.|Condition: you're hungry. — Eat something if you're hungry.
-O|Ende|wenn … Verb|Bedingung: Es ist warm.|Ich gehe schwimmen, wenn es warm ist.||Я хожу плавать, когда тепло.|I go swimming when it's warm.
+O|Ende|wenn … Verb|Bedingung: Du hast Hunger.|Iss etwas, wenn du Hunger hast.|Wenn du Hunger hast, iss etwas.|Условие: ты голоден. — Поешь, если голоден.|Condition: you're hungry. — Eat something if you're hungry.
+O|Ende|wenn … Verb|Bedingung: Es ist warm.|Ich gehe schwimmen, wenn es warm ist.|Wenn es warm ist, gehe ich schwimmen.|Я хожу плавать, когда тепло.|I go swimming when it's warm.
 P|Ende|wenn … Verb|Wenn die Kinder ___, ist es endlich ruhig.|schlafen|schläft;geschlafen;schlafe|Когда дети спят, наконец тихо.|When the children are asleep, it's finally quiet.
 P|Hauptsatz|Wenn …, Verb …|Wenn es regnet, ___ wir zu Hause.|bleiben|wir bleiben;bleibt;geblieben|Если идёт дождь, мы остаёмся дома.|If it rains, we stay at home.
 P|Hauptsatz|Wenn …, Verb …|Wenn ich Zeit habe, ___ ich.|lese|ich lese;lesen;gelesen|Когда у меня есть время, я читаю.|When I have time, I read.
@@ -57,7 +57,7 @@ O|Hauptsatz|Wenn …, Verb …|Bedingung zuerst: Die Kinder schlafen.|Wenn die K
 T|Hauptsatz|Wenn …, Verb …|Wenn du nach Hause kommst, ___ wir. (essen)|essen||Когда ты придёшь домой, мы поедим.|When you get home, we'll eat.
 P|wenn|wenn / weil|Ich bleibe heute zu Hause, ___ ich krank bin. (Grund)|weil|wenn;dass;ob|Сегодня я остаюсь дома, потому что болею. (причина)|I'm staying at home today because I'm ill. (reason)
 P|wenn|wenn / weil|Ich bleibe immer zu Hause, ___ ich krank bin. (jedes Mal)|wenn|weil;dass;ob|Я всегда остаюсь дома, когда болею. (каждый раз)|I always stay at home when I'm ill. (every time)
-O|wenn|wenn|Frage: Was machst du am Wochenende?|Wenn es schön ist, fahre ich Rad.||Что ты делаешь на выходных? — Если погода хорошая, катаюсь на велосипеде.|What do you do at the weekend? — If it's nice, I go cycling.
+O|wenn|wenn|Frage: Was machst du am Wochenende?|Wenn es schön ist, fahre ich Rad.|Ich fahre Rad, wenn es schön ist.|Что ты делаешь на выходных? — Если погода хорошая, катаюсь на велосипеде.|What do you do at the weekend? — If it's nice, I go cycling.
 """
 TAB = lambda h: table(h, [["Ich lese,", "<b>wenn</b> die Kinder <b>schlafen</b>."], ["<b>Wenn</b> die Kinder <b>schlafen</b>,", "<b>lese</b> ich."], ["<b>Wenn</b> es <b>regnet</b>,", "<b>bleiben</b> wir zu Hause."]])
 def B(lang):

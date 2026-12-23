@@ -8,7 +8,7 @@ ELS = {
  "Plural": note("Множественное число (<b>Plural</b>) → <b>sie</b> + глагол во мн. ч.: Die Stühle sind neu. <b>Sie</b> sind bequem.", "<b>Plural</b> → sie + Verb im Plural: Sie sind bequem.", "Plural → <b>sie</b> + plural verb: Die Stühle sind neu. <b>Sie</b> sind bequem."),
 }
 T = """
-P|er|der → er|Der Tisch ist neu. ___ ist schön.|Er|Sie;Es;Der|Стол новый. Он красивый.|The table is new. It's nice.
+P|er|der → er|Der Tisch ist neu. ___ ist schön.|Er|Sie;Es;Ihn|Стол новый. Он красивый.|The table is new. It's nice.
 P|er|der → er|Wo ist der Schlüssel? — ___ liegt auf dem Tisch.|Er|Sie;Es;Ihn|Где ключ? — Он лежит на столе.|Where's the key? — It's on the table.
 T|er|der → er|Der Kühlschrank ist alt. ___ ist kaputt.|Er||Холодильник старый. Он сломан.|The fridge is old. It's broken.
 E|er|der → er|Der Schrank ist groß. Es ist aus Holz.|Es|Er|Шкаф большой. Он из дерева.|The wardrobe is big. It's made of wood.
@@ -18,7 +18,7 @@ T|er|der → er|Mein Bruder ist 20. ___ studiert in Kiel.|Er||Моему бра�
 E|er|der → er|Der Computer ist neu, aber sie ist langsam.|sie|er|Компьютер новый, но он медленный.|The computer is new, but it's slow.
 P|er|der → er|Der Balkon ist klein, aber ___ ist sonnig.|er|sie;es;der ist|Балкон маленький, но солнечный.|The balcony is small, but it's sunny.
 O|er|der → er|der Kaffee — kalt — er|Er ist kalt.||Кофе — холодный — он. — Он холодный.|The coffee — cold — it. — It's cold.
-P|er|der → er|Was kostet der Fernseher? — ___ kostet 300 Euro.|Er|Sie;Es;Das|Сколько стоит телевизор? — 300 евро.|How much is the TV? — It costs 300 euros.
+P|er|der → er|Was kostet der Fernseher? — ___ kostet 300 Euro.|Er|Sie;Es;Ihn|Сколько стоит телевизор? — 300 евро.|How much is the TV? — It costs 300 euros.
 T|er|der → er|Wo ist der Bahnhof? — ___ ist dort drüben.|Er||Где вокзал? — Вон там.|Where's the station? — It's over there.
 P|er|der → er|Der Garten ist schön. ___ ist sehr groß.|Er|Sie;Es;Ihn|Сад красивый. Он очень большой.|The garden is lovely. It's very big.
 P|sie|die → sie|Die Lampe ist alt. ___ ist hässlich.|Sie|Er;Es;Die ist|Лампа старая. Она некрасивая.|The lamp is old. It's ugly.
@@ -32,7 +32,7 @@ E|sie|die → sie|Die Jacke ist warm, aber es ist zu klein.|es|sie|Куртка 
 O|sie|die → sie|die Milch — frisch — sie|Sie ist frisch.||Молоко — свежее — оно. — Оно свежее.|The milk — fresh — it. — It's fresh.
 P|sie|die → sie|Die Tür ist offen. Mach ___ bitte zu!|sie|er;es;ihr|Дверь открыта. Закрой её, пожалуйста!|The door is open. Please close it!
 T|sie|die → sie|Wo ist die Brille? — ___ liegt im Bad.|Sie||Где очки? — В ванной.|Where are the glasses? — They're in the bathroom.
-P|sie|die → sie|Die Straße ist laut. ___ ist sehr lang.|Sie|Er;Es;Die|Улица шумная. Она очень длинная.|The street is noisy. It's very long.
+P|sie|die → sie|Die Straße ist laut. ___ ist sehr lang.|Sie|Er;Es;Ihr|Улица шумная. Она очень длинная.|The street is noisy. It's very long.
 P|es|das → es|Das Sofa ist bequem. ___ ist neu.|Es|Er;Sie;Das ist|Диван удобный. Он новый.|The sofa is comfortable. It's new.
 P|es|das → es|Wo ist das Bad? — ___ ist rechts.|Es|Er;Sie;Ihm|Где ванная? — Справа.|Where's the bathroom? — It's on the right.
 T|es|das → es|Das Zimmer ist hell. ___ hat zwei Fenster.|Es||Комната светлая. В ней два окна.|The room is bright. It has two windows.

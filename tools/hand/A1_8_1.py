@@ -18,7 +18,7 @@ O|mich|ich → mich|kennen — du — ich?|Kennst du mich?||Знать — ты 
 E|mich|ich → mich|Bitte ruf mir heute Abend an.|mir|mich|Позвони мне, пожалуйста, сегодня вечером.|Please call me this evening.
 P|mich|ich → mich|Der Hund mag ___ nicht.|mich|mir;ich;meinen|Собака меня не любит.|The dog doesn't like me.
 T|mich|ich → mich|Siehst du ___? Ich bin hier! (ich)|mich||Ты меня видишь? Я здесь!|Can you see me? I'm here!
-O|mich|du → dich|abholen — ich — du — morgen|Ich hole dich morgen ab.||Забрать — я — ты — завтра. — Я заберу тебя завтра.|Pick up — I — you — tomorrow. — I'll pick you up tomorrow.
+O|mich|du → dich|abholen — ich — du — morgen|Ich hole dich morgen ab.|Morgen hole ich dich ab.|Забрать — я — ты — завтра. — Я заберу тебя завтра.|Pick up — I — you — tomorrow. — I'll pick you up tomorrow.
 P|mich|du → dich|Wir besuchen ___ bald.|dich|dir;du;deinen|Мы скоро тебя навестим.|We'll visit you soon.
 P|ihn|er → ihn|Der Rock ist schön. Ich kaufe ___.|ihn|er;ihm;es|Юбка красивая. Я её куплю.|The skirt is nice. I'll buy it.
 P|ihn|sie → sie|Die Jacke ist toll. Ich nehme ___.|sie|ihr;ihn;es|Куртка классная. Я её возьму.|The jacket is great. I'll take it.
@@ -26,15 +26,15 @@ T|ihn|es → es|Das Buch ist gut. Ich lese ___ gerade. (es)|es||Книга хо�
 E|ihn|er → ihn|Der Kaffee ist kalt. Ich trinke er nicht.|er|ihn|Кофе холодный. Я его не буду пить.|The coffee is cold. I won't drink it.
 P|ihn|er → ihn|Kennst du Tom? — Ja, ich kenne ___ gut.|ihn|er;ihm;sein|Ты знаешь Тома? — Да, хорошо знаю.|Do you know Tom? — Yes, I know him well.
 T|ihn|er → ihn|Wo ist mein Schlüssel? Ich finde ___ nicht. (er)|ihn||Где мой ключ? Я не могу его найти.|Where's my key? I can't find it.
-O|ihn|sie → sie|anrufen — ich — Maria — heute|Ich rufe sie heute an.||Позвонить — я — Мария — сегодня. — Я позвоню ей сегодня.|Call — I — Maria — today. — I'll call her today.
+O|ihn|sie → sie|anrufen — ich — Maria — heute|Ich rufe sie heute an.|Heute rufe ich sie an.|Позвонить — я — Мария — сегодня. — Я позвоню ей сегодня.|Call — I — Maria — today. — I'll call her today.
 E|ihn|er → ihn|Der Film ist super. Hast du ihm gesehen?|ihm|ihn|Фильм супер. Ты его видел?|The film is great. Have you seen it?
 P|ihn|sie → sie|Wo ist die Brille? Ich brauche ___.|sie|ihr;ihn;es|Где очки? Они мне нужны.|Where are the glasses? I need them.
 T|ihn|er → ihn|Wie findest du den Pullover? — Ich finde ___ schön. (er)|ihn||Как тебе свитер? — По-моему, красивый.|What do you think of the jumper? — I think it's nice.
-O|ihn|er → ihn|besuchen — wir — Opa — morgen|Wir besuchen ihn morgen.||Навестить — мы — дедушка — завтра. — Мы навестим его завтра.|Visit — we — Grandpa — tomorrow. — We'll visit him tomorrow.
+O|ihn|er → ihn|besuchen — wir — Opa — morgen|Wir besuchen ihn morgen.|Morgen besuchen wir ihn.|Навестить — мы — дедушка — завтра. — Мы навестим его завтра.|Visit — we — Grandpa — tomorrow. — We'll visit him tomorrow.
 P|ihn|es → es|Das Auto ist alt. Wir verkaufen ___.|es|ihn;sie;ihm|Машина старая. Мы её продаём.|The car is old. We're selling it.
 P|ihn|er → ihn|Mein Bruder hat Geburtstag. Ich rufe ___ an.|ihn|ihm;er;sein|У брата день рождения. Я ему позвоню.|It's my brother's birthday. I'll call him.
-P|euch|wir → uns|Unsere Oma besucht ___ am Sonntag.|uns|wir;unser;euch|Бабушка навещает нас в воскресенье.|Our grandma visits us on Sunday.
-P|euch|ihr → euch|Ich sehe ___ morgen im Kurs.|euch|ihr;euer;uns|Увидимся завтра на курсе.|I'll see you (all) tomorrow in the course.
+P|euch|wir → uns|Unsere Oma besucht ___ am Sonntag.|uns|wir;unser;ihr|Бабушка навещает нас в воскресенье.|Our grandma visits us on Sunday.
+P|euch|ihr → euch|Ich sehe ___ morgen im Kurs.|euch|ihr;euer;eure|Увидимся завтра на курсе.|I'll see you (all) tomorrow in the course.
 T|euch|wir → uns|Kannst du ___ zum Bahnhof bringen? (wir)|uns||Ты можешь отвезти нас на вокзал?|Can you take us to the station?
 E|euch|ihr → euch|Ich lade ihr zu meiner Party ein.|ihr|euch|Я приглашаю вас на свою вечеринку.|I'm inviting you (all) to my party.
 P|euch|wir → uns|Der Lehrer fragt ___ viel.|uns|wir;unser;unsere|Учитель нас много спрашивает.|The teacher asks us a lot.
@@ -44,8 +44,8 @@ E|euch|wir → uns|Bitte besucht wir bald!|wir|uns|Пожалуйста, нав�
 P|euch|ihr → euch|Wir vermissen ___ sehr!|euch|ihr;euer;eure|Мы очень по вам скучаем!|We miss you (all) very much!
 T|euch|wir → uns|Ruft ___ bitte an! (wir)|uns||Позвоните нам, пожалуйста!|Please call us!
 O|euch|ihr → euch|einladen — wir — ihr — zum Essen|Wir laden euch zum Essen ein.||Пригласить — мы — вы — на обед. — Мы приглашаем вас на обед.|Invite — we — you (all) — to dinner. — We're inviting you to dinner.
-P|euch|wir → uns|Kennt ihr ___ noch?|uns|wir;unser;euch|Вы нас ещё помните?|Do you still remember us?
-P|Sie|Sie → Sie|Ich rufe ___ morgen an, Herr Wolf.|Sie|Ihnen;Ihr;ihn|Я позвоню вам завтра, господин Вольф.|I'll call you tomorrow, Mr Wolf.
+P|euch|wir → uns|Kennt ihr ___ noch?|uns|wir;unser;ihr|Вы нас ещё помните?|Do you still remember us?
+P|Sie|Sie → Sie|Ich rufe ___ morgen an, Herr Wolf.|Sie|Ihnen;Ihr;Ihre|Я позвоню вам завтра, господин Вольф.|I'll call you tomorrow, Mr Wolf.
 P|Sie|sie → sie|Die Kinder sind im Garten. Ich sehe ___.|sie|ihnen;ihr;euch|Дети в саду. Я их вижу.|The children are in the garden. I can see them.
 T|Sie|Sie → Sie|Darf ich ___ etwas fragen, Frau Kern? (Sie)|Sie||Можно вас кое о чём спросить, госпожа Керн?|May I ask you something, Mrs Kern?
 E|Sie|Sie → Sie|Wir besuchen Ihnen nächste Woche, Frau Bauer.|Ihnen|Sie|Мы навестим вас на следующей неделе, госпожа Бауэр.|We'll visit you next week, Mrs Bauer.
@@ -53,9 +53,9 @@ P|Sie|sie → sie|Die Schuhe sind bequem. Ich kaufe ___.|sie|ihnen;ihn;es|Туф
 T|Sie|sie → sie|Meine Eltern wohnen in Kiew. Ich besuche ___ im Sommer. (sie, Plural)|sie||Мои родители живут в Киеве. Летом я их навещу.|My parents live in Kyiv. I'll visit them in the summer.
 O|Sie|Sie → Sie|verstehen — ich — Sie — nicht|Ich verstehe Sie nicht.||Понимать — я — вы — не. — Я вас не понимаю.|Understand — I — you — not. — I don't understand you.
 E|Sie|sie → sie|Die Blumen sind schön. Ich gieße ihnen jeden Tag.|ihnen|sie|Цветы красивые. Я поливаю их каждый день.|The flowers are lovely. I water them every day.
-P|Sie|Sie → Sie|Kann ich ___ zum Bahnhof bringen, Herr Doktor?|Sie|Ihnen;Ihr;ihn|Можно отвезти вас на вокзал, доктор?|Can I take you to the station, doctor?
+P|Sie|Sie → Sie|Kann ich ___ zum Bahnhof bringen, Herr Doktor?|Sie|Ihnen;Ihr;Ihre|Можно отвезти вас на вокзал, доктор?|Can I take you to the station, doctor?
 T|Sie|sie → sie|Wo sind die Schlüssel? Ich suche ___. (sie)|sie||Где ключи? Я их ищу.|Where are the keys? I'm looking for them.
-O|Sie|sie → sie|abholen — ich — die Kinder — um vier|Ich hole sie um vier ab.||Забрать — я — дети — в четыре. — Я заберу их в четыре.|Pick up — I — the children — at four. — I'll pick them up at four.
+O|Sie|sie → sie|abholen — ich — die Kinder — um vier|Ich hole sie um vier ab.|Um vier hole ich sie ab.|Забрать — я — дети — в четыре. — Я заберу их в четыре.|Pick up — I — the children — at four. — I'll pick them up at four.
 P|Sie|Sie → Sie|Wir informieren ___ per E-Mail.|Sie|Ihnen;Ihr;Ihre|Мы сообщим вам по электронной почте.|We'll let you know by email.
 T|Sie|Sie → Sie|Ich höre ___ nicht gut, bitte sprechen Sie lauter. (Sie)|Sie||Я вас плохо слышу, говорите, пожалуйста, громче.|I can't hear you well, please speak louder.
 """

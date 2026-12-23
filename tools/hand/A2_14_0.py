@@ -99,7 +99,7 @@ def err(el, verb, text, wrong, right, ru, en): add("error", el, verb, ru, en, t=
 pick("darauf", "warten auf", "Wartest du auf den Bus? — Ja, ich warte schon lange ___.", "darauf", ["dafür", "auf ihn", "auf es"], "Ты ждёшь автобус? — Да, давно жду.", "Are you waiting for the bus? — Yes, I've been waiting for a long time.")
 pick("darauf", "sich freuen auf", "Freust du dich auf die Party? — Ja, ich freue mich sehr ___.", "darauf", ["daran", "davon", "auf sie"], "Ты ждёшь вечеринку? — Да, очень жду.", "Are you looking forward to the party? — Yes, very much.")
 typ("darauf", "Lust haben auf", "Hast du Lust auf Pizza? — Nein, ich habe keine Lust ___.", "darauf", "Хочешь пиццу? — Нет, не хочу.", "Do you feel like pizza? — No, I don't feel like it.")
-order("darauf", "sich vorbereiten auf", "Die Prüfung ist morgen.", "Ich bereite mich gut darauf vor.", "Экзамен завтра. — Я хорошо к нему готовлюсь.", "The exam is tomorrow. — I'm preparing well for it.", ["Darauf bereite ich mich gut vor."])
+order("darauf", "sich vorbereiten auf", "Die Prüfung ist morgen.", "Ich bereite mich gut darauf vor.", "Экзамен завтра. — Я хорошо к нему готовлюсь.", "The exam is tomorrow. — I'm preparing well for it.", ["Darauf bereite ich mich gut vor.", "Ich bereite mich darauf gut vor."])
 err("darauf", "sich freuen auf", "Das Konzert ist am Samstag. Ich freue mich schon dafür.", "dafür", "darauf", "Концерт в субботу. Я уже его жду.", "The concert is on Saturday. I'm already looking forward to it.")
 pick("darauf", "sich konzentrieren auf", "Ich habe viel Arbeit. Ich muss mich ___ konzentrieren.", "darauf", ["daran", "damit", "auf sie"], "У меня много работы. Мне нужно на ней сосредоточиться.", "I have a lot of work. I have to concentrate on it.")
 typ("darauf", "warten auf", "Wartet ihr auf das Essen? — Ja, wir warten ___.", "darauf", "Вы ждёте еду? — Да, ждём.", "Are you waiting for the food? — Yes, we're waiting for it.")
@@ -141,7 +141,7 @@ pick("davon", "träumen von", "Ein eigenes Haus! Ich träume schon lange ___.", 
 typ("davon", "hören von", "Hast du von dem Unfall gehört? — Nein, ich habe nichts ___ gehört.", "davon", "Ты слышал об аварии? — Нет, ничего не слышал.", "Did you hear about the accident? — No, I heard nothing about it.")
 order("davon", "halten von", "Der neue Film?", "Was hältst du davon?", "Новый фильм? — Что ты о нём думаешь?", "The new film? — What do you think of it?")
 err("davon", "sprechen von", "Hast du vom Fest gehört? — Ja, alle sprechen damit.", "damit", "davon", "Ты слышал о празднике? — Да, все о нём говорят.", "Have you heard about the party? — Yes, everyone is talking about it.")
-pick("davon", "halten von", "Der Chef hat eine neue Idee. Was hältst du ___?", "davon", ["darüber", "daran", "von ihm"], "У начальника новая идея. Что ты о ней думаешь?", "The boss has a new idea. What do you think of it?")
+pick("davon", "halten von", "Der Chef hat eine neue Idee. Was hältst du ___?", "davon", ["darüber", "daran", "von ihr"], "У начальника новая идея. Что ты о ней думаешь?", "The boss has a new idea. What do you think of it?")
 typ("davon", "wissen von", "Weißt du etwas von dem Plan? — Nein, ich weiß nichts ___.", "davon", "Ты что-нибудь знаешь о плане? — Нет, ничего не знаю.", "Do you know anything about the plan? — No, I know nothing about it.")
 order("davon", "träumen von", "Ein Hund?", "Meine Tochter träumt davon.", "Собака? — Моя дочь об этом мечтает.", "A dog? — My daughter dreams of it.", ["Davon träumt meine Tochter."])
 

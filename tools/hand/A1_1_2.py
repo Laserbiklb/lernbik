@@ -17,7 +17,7 @@ P|Wie heißen|Wie?|Wie ___ du? — Ich heiße Omar.|heißt|heißen;heiße;heiß|
 T|Wie heißen|Wie?|Wie ___ die Lehrerin? (heißen)|heißt||Как зовут учительницу?|What's the teacher's name?
 E|Wie heißen|Wie?|Wie heißt Sie, bitte?|heißt|heißen|Как вас зовут, пожалуйста?|What's your name, please?
 O|Wie heißen|Wie?|Frage: du — sein — alt — wie|Wie alt bist du?||Вопрос: ты — быть — старый — как. — Сколько тебе лет?|Question: you — be — old — how. — How old are you?
-P|Wie heißen|Wie?|___ ist Ihre Telefonnummer?|Wie|Was;Wer;Wo|Какой у вас номер телефона?|What's your phone number?
+P|Wie heißen|Wie?|___ ist Ihre Telefonnummer?|Wie|Woher;Wer;Wo|Какой у вас номер телефона?|What's your phone number?
 T|Wie heißen|Wie?|___ ist Ihr Name, bitte?|Wie||Как ваше имя, пожалуйста?|What's your name, please?
 P|Wie heißen|Wie?|___ geht's? — Super!|Wie|Was;Wer;Woher|Как дела? — Супер!|How's it going? — Great!
 P|Woher|Woher?|___ kommen Sie? — Aus Georgien.|Woher|Wo;Wohin;Wie|Откуда вы? — Из Грузии.|Where are you from? — Georgia.
@@ -33,9 +33,9 @@ P|Woher|Wo?|___ wohnen Sie? — In Lüneburg.|Wo|Woher;Wohin;Wer|Где вы ж�
 T|Woher|Wo?|___ wohnst du jetzt? — In Adendorf.|Wo||Где ты сейчас живёшь? — В Адендорфе.|Where do you live now? — In Adendorf.
 P|Woher|Woher?|___ kommt das Wort „Kaffee“?|Woher|Wo;Wer;Wie|Откуда слово «кофе»?|Where does the word "Kaffee" come from?
 P|Wer ist|Wer?|___ ist das? — Das ist Herr Schmidt.|Wer|Was;Wie;Woher|Кто это? — Это господин Шмидт.|Who's that? — That's Mr Schmidt.
-P|Wer ist|Wer?|Wer ___ das? — Das sind meine Kinder.|sind|ist;bist;seid|Кто это? — Это мои дети.|Who are they? — They're my children.
+P|Wer ist|Wer?|Wer ___ die Leute da? — Das sind meine Kollegen.|sind|ist;bist;seid|Кто эти люди? — Это мои коллеги.|Who are those people? — They're my colleagues.
 T|Wer ist|Wer?|___ ist die Frau da? — Meine Kollegin.|Wer||Кто та женщина? — Моя коллега.|Who's that woman? — My colleague.
-E|Wer ist|Wer?|Was ist Frau Neumann? — Unsere Lehrerin.|Was|Wer|Кто такая госпожа Нойман? — Наша учительница.|Who is Mrs Neumann? — Our teacher.
+E|Wer ist|Wer?|Was wohnt hier? — Familie Neumann.|Was|Wer|Кто здесь живёт? — Семья Нойман.|Who lives here? — The Neumann family.
 O|Wer ist|Wer?|Frage: das — sein — wer|Wer ist das?||Вопрос: это — быть — кто. — Кто это?|Question: that — be — who. — Who's that?
 P|Wer ist|Wer?|___ spricht hier Polnisch?|Wer|Was;Wie;Woher|Кто здесь говорит по-польски?|Who speaks Polish here?
 T|Wer ist|Wer?|___ bist du? — Ich bin Jonas.|Wer||Ты кто? — Я Йонас.|Who are you? — I'm Jonas.
@@ -65,15 +65,15 @@ def B(lang):
         return ("<p>Вопросы для знакомства: <b>Wie</b> (как), <b>Woher</b> (откуда), <b>Wer</b> (кто), <b>Was</b> (что). Вопросительное слово — первое, глагол — <b>второй</b>, потом подлежащее: Woher <b>kommen</b> Sie?</p>" + TAB(None),
                 ["W-слово + глагол + подлежащее.", "Имя → <b>Wie</b> heißen Sie? (не Was!)", "Откуда → <b>Woher</b>, где → Wo.", "Человек → <b>Wer</b>, вещь / язык / профессия → <b>Was</b>."],
                 [("Wie heißen Sie?", "Как вас зовут?"), ("Woher kommen Sie?", "Откуда вы?"), ("Wer ist das?", "Кто это?"), ("Was sprechen Sie?", "На каких языках вы говорите?")],
-                ["✗ <b>Was</b> heißt du? → ✓ <b>Wie</b> heißt du?", "✗ <b>Wo</b> kommst du? (откуда) → ✓ <b>Woher</b> …?", "✗ <b>Was</b> ist Frau Neumann? → ✓ <b>Wer</b> …?", "✗ Wie <b>heißt</b> Sie? → ✓ Wie <b>heißen</b> Sie?"])
+                ["✗ <b>Was</b> heißt du? → ✓ <b>Wie</b> heißt du?", "✗ <b>Wo</b> kommst du? (откуда) → ✓ <b>Woher</b> …?", "✗ <b>Was</b> wohnt hier? → ✓ <b>Wer</b> …?", "✗ Wie <b>heißt</b> Sie? → ✓ Wie <b>heißen</b> Sie?"])
     if lang == "de":
         return ("<p>Fragen zum Kennenlernen: <b>Wie</b>, <b>Woher</b>, <b>Wer</b>, <b>Was</b>. W-Wort auf Position 1, Verb auf Position 2: Woher kommen Sie?</p>" + TAB(None),
                 ["W-Wort + Verb + Subjekt.", "Name → <b>Wie</b> heißen Sie?", "<b>Woher</b> ≠ Wo.", "Person → Wer, Sache → Was."],
                 [("Wie heißen Sie?", ""), ("Woher kommen Sie?", ""), ("Wer ist das?", ""), ("Was sprechen Sie?", "")],
-                ["✗ <b>Was</b> heißt du? → ✓ <b>Wie</b> heißt du?", "✗ <b>Wo</b> kommst du? → ✓ <b>Woher</b> …?", "✗ <b>Was</b> ist Frau Neumann? → ✓ <b>Wer</b> …?", "✗ Wie <b>heißt</b> Sie? → ✓ Wie <b>heißen</b> Sie?"])
+                ["✗ <b>Was</b> heißt du? → ✓ <b>Wie</b> heißt du?", "✗ <b>Wo</b> kommst du? → ✓ <b>Woher</b> …?", "✗ <b>Was</b> wohnt hier? → ✓ <b>Wer</b> …?", "✗ Wie <b>heißt</b> Sie? → ✓ Wie <b>heißen</b> Sie?"])
     return ("<p>Questions for getting to know someone: <b>Wie</b> (how / what), <b>Woher</b> (where from), <b>Wer</b> (who), <b>Was</b> (what). The question word comes first, the verb <b>second</b>, then the subject: Woher <b>kommen</b> Sie?</p>" + TAB(None),
             ["W-word + verb + subject.", "Name → <b>Wie</b> heißen Sie? (not Was!)", "Where from → <b>Woher</b>, where → Wo.", "A person → <b>Wer</b>, a thing / language / job → <b>Was</b>."],
             [("Wie heißen Sie?", "What's your name?"), ("Woher kommen Sie?", "Where are you from?"), ("Wer ist das?", "Who's that?"), ("Was sprechen Sie?", "What languages do you speak?")],
-            ["✗ <b>Was</b> heißt du? → ✓ <b>Wie</b> heißt du?", "✗ <b>Wo</b> kommst du? (from) → ✓ <b>Woher</b> …?", "✗ <b>Was</b> ist Frau Neumann? → ✓ <b>Wer</b> …?", "✗ Wie <b>heißt</b> Sie? → ✓ Wie <b>heißen</b> Sie?"])
+            ["✗ <b>Was</b> heißt du? → ✓ <b>Wie</b> heißt du?", "✗ <b>Wo</b> kommst du? (from) → ✓ <b>Woher</b> …?", "✗ <b>Was</b> wohnt hier? → ✓ <b>Wer</b> …?", "✗ Wie <b>heißt</b> Sie? → ✓ Wie <b>heißen</b> Sie?"])
 
 RULE = rule(ELS, T, "Wie heißen Sie? · Woher kommen Sie?", {l: B(l) for l in ("ru", "de", "en")})

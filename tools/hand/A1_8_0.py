@@ -8,18 +8,18 @@ ELS = {
  "Soll ich": note("Предложить помощь / спросить, что делать → <b>Soll ich</b> …? Soll ich dir helfen?", "Angebot / Frage nach einem Auftrag → <b>Soll ich</b> …?", "Offering help / asking what to do → <b>Soll ich</b> …? Soll ich dir helfen?"),
 }
 T = """
-P|soll|ich soll|Ich ___ heute zum Arzt gehen.|soll|sollt;solle;sollst|Мне нужно (велено) сегодня пойти к врачу.|I'm supposed to go to the doctor today.
+P|soll|ich soll|Ich ___ heute zum Arzt gehen.|soll|sollt;sollen;sollst|Мне нужно (велено) сегодня пойти к врачу.|I'm supposed to go to the doctor today.
 P|soll|du sollst|Du ___ mehr Obst essen.|sollst|soll;sollt;sollen|Тебе следует есть больше фруктов.|You should eat more fruit.
 T|soll|er soll|Mein Mann ___ weniger arbeiten. (sollen)|soll||Моему мужу нужно меньше работать.|My husband is supposed to work less.
 E|soll|wir sollen|Wir sollt um acht Uhr da sein.|sollt|sollen|Нам надо быть там в восемь.|We're supposed to be there at eight.
 P|soll|ihr sollt|Kinder, ihr ___ leise sein!|sollt|sollen;soll;sollst|Дети, ведите себя тихо!|Kids, you're supposed to be quiet!
 T|soll|Sie sollen|Sie ___ dreimal am Tag eine Tablette nehmen. (sollen)|sollen||Вам нужно принимать таблетку три раза в день.|You should take one tablet three times a day.
-O|soll|sie soll|Anna — morgen — früher kommen|Anna soll morgen früher kommen.||Анна — завтра — прийти раньше. — Анне нужно прийти завтра пораньше.|Anna — tomorrow — come earlier. — Anna is supposed to come earlier tomorrow.
+O|soll|sie soll|Anna — morgen — früher kommen|Anna soll morgen früher kommen.|Morgen soll Anna früher kommen.|Анна — завтра — прийти раньше. — Анне нужно прийти завтра пораньше.|Anna — tomorrow — come earlier. — Anna is supposed to come earlier tomorrow.
 E|soll|er soll|Der Patient sollt viel schlafen.|sollt|soll|Пациенту нужно много спать.|The patient should sleep a lot.
 P|soll|man soll|Man ___ nicht so viel Zucker essen.|soll|sollt;sollst;sollen|Не стоит есть так много сахара.|You shouldn't eat so much sugar.
 T|soll|du sollst|Du ___ deine Mutter anrufen. (sollen)|sollst||Тебе нужно позвонить маме.|You're supposed to call your mother.
 P|soll|sie sollen|Die Schüler ___ die Hausaufgaben machen.|sollen|soll;sollt;sollst|Ученикам нужно сделать домашнее задание.|The pupils are supposed to do their homework.
-O|soll|wir sollen|wir — morgen — das Buch mitbringen|Wir sollen morgen das Buch mitbringen.||Мы — завтра — принести книгу. — Нам нужно завтра принести книгу.|We — tomorrow — bring the book. — We're supposed to bring the book tomorrow.
+O|soll|wir sollen|wir — morgen — das Buch mitbringen|Wir sollen morgen das Buch mitbringen.|Morgen sollen wir das Buch mitbringen.;Wir sollen das Buch morgen mitbringen.|Мы — завтра — принести книгу. — Нам нужно завтра принести книгу.|We — tomorrow — bring the book. — We're supposed to bring the book tomorrow.
 T|soll|ich soll|Was ___ ich jetzt machen? (sollen)|soll||Что мне теперь делать?|What am I supposed to do now?
 P|Infinitiv|Infinitiv am Ende|Sie sollen viel Wasser ___.|trinken|trinkt;getrunken;trinke|Вам нужно пить много воды.|You should drink a lot of water.
 P|Infinitiv|Infinitiv am Ende|Du sollst nicht so spät ___.|schlafen gehen|gehst schlafen;schläfst;geschlafen|Тебе не стоит так поздно ложиться.|You shouldn't go to bed so late.

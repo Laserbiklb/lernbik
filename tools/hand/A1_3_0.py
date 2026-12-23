@@ -31,7 +31,7 @@ T|Ja|Ja + Satz|Wohnen Sie hier? — Ja, ich ___ hier. (wohnen)|wohne||Вы зд�
 E|Ja|Ja + Satz|Bist du müde? — Ja, ich bist müde.|bist|bin|Ты устал? — Да, устал.|Are you tired? — Yes, I'm tired.
 O|Ja|Ja + Satz|Sprechen Sie Englisch? — ja — ich — Englisch — sprechen|Ja, ich spreche Englisch.||Вы говорите по-английски? — да — я — английский — говорить. — Да, я говорю по-английски.|Do you speak English? — yes — I — English — speak. — Yes, I speak English.
 P|Ja|Ja + Satz|Habt ihr Hunger? — Ja, wir ___ Hunger.|haben|habt;hat;habe|Вы голодны? — Да, мы голодны.|Are you hungry? — Yes, we're hungry.
-T|Ja|Ja + Satz|Ist die Wohnung teuer? — Ja, ___ ist teuer. (die Wohnung → …)|sie||Квартира дорогая? — Да, дорогая.|Is the flat expensive? — Yes, it's expensive.
+T|Ja|Ja + Satz|Ist die Wohnung teuer? — Ja, ___ ist teuer. (die Wohnung → …)|sie|die|Квартира дорогая? — Да, дорогая.|Is the flat expensive? — Yes, it's expensive.
 O|Ja|Ja + Satz|Kommst du mit? — ja — ich — gern — mitkommen|Ja, ich komme gern mit.||Пойдёшь с нами? — да — я — охотно — пойти. — Да, с удовольствием пойду.|Are you coming along? — yes — I — gladly — come along. — Yes, I'd love to come along.
 E|Ja|Ja + Satz|Hast du Zeit? — Ja, ich hast Zeit.|hast|habe|У тебя есть время? — Да, есть.|Do you have time? — Yes, I have time.
 P|Ja|Ja + Satz|Arbeitet Anna hier? — Ja, sie ___ hier.|arbeitet|arbeite;arbeiten;arbeitest|Анна здесь работает? — Да.|Does Anna work here? — Yes, she works here.
@@ -44,7 +44,7 @@ P|Nein|Nein + nicht|Wohnst du in Hamburg? — Nein, ich wohne ___ in Hamburg.|ni
 P|Nein|Nein + kein|Hast du ein Auto? — Nein, ich habe ___ Auto.|kein|nicht;keine;keinen|У тебя есть машина? — Нет.|Do you have a car? — No, I don't have a car.
 T|Nein|Nein + nicht|Ist die Wohnung groß? — Nein, sie ist ___ groß.|nicht||Квартира большая? — Нет, не большая.|Is the flat big? — No, it isn't big.
 E|Nein|Nein + kein|Hast du Kinder? — Nein, ich habe nicht Kinder.|nicht|keine|У тебя есть дети? — Нет.|Do you have children? — No, I don't have any children.
-O|Nein|Nein + nicht|Kommst du heute? — nein — ich — heute — nicht — kommen|Nein, ich komme heute nicht.||Ты придёшь сегодня? — нет — я — сегодня — не — прийти. — Нет, сегодня я не приду.|Are you coming today? — no — I — today — not — come. — No, I'm not coming today.
+O|Nein|Nein + nicht|Kommst du heute? — nein — ich — heute — nicht — kommen|Nein, ich komme heute nicht.|Nein, heute komme ich nicht.|Ты придёшь сегодня? — нет — я — сегодня — не — прийти. — Нет, сегодня я не приду.|Are you coming today? — no — I — today — not — come. — No, I'm not coming today.
 P|Nein|Nein|Sind Sie Frau Müller? — ___, ich bin Frau Schulz.|Nein|Ja;Doch;Nicht|Вы госпожа Мюллер? — Нет, я госпожа Шульц.|Are you Mrs Müller? — No, I'm Mrs Schulz.
 T|Nein|Nein + kein|Hast du einen Balkon? — Nein, ich habe ___ Balkon. (kein)|keinen||У тебя есть балкон? — Нет.|Do you have a balcony? — No, I don't have a balcony.
 E|Nein|Nein + nicht|Spielst du gut Tennis? — Nein, ich spiele kein gut.|kein|nicht|Ты хорошо играешь в теннис? — Нет, не хорошо.|Do you play tennis well? — No, not well.

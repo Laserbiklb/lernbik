@@ -50,7 +50,7 @@ T|könnte|ich|Ich ___ dir helfen, wenn du willst.||Я мог бы тебе по�
 P|könnte|sie (Sg.)|Meine Kollegin ___ den Bericht schreiben.|könnte|könnten;könntest;könntet|Моя коллега могла бы написать отчёт.|My colleague could write the report.
 E|könnte|ich|Könntest ich bitte zahlen?|Könntest|Könnte|Можно мне рассчитаться?|Could I pay, please?
 P|könnte|ich|___ ich einen Termin bei Dr. Schmidt bekommen?|Könnte|Könnten;Könntest;Könntet|Можно мне записаться к доктору Шмидту?|Could I get an appointment with Dr Schmidt?
-O|Ende|Könnten … Infinitiv|Bitte: Fenster schließen|Könnten Sie bitte das Fenster schließen?||Просьба: закрыть окно. — Не могли бы вы закрыть окно?|Request: close the window. — Could you close the window, please?
+O|Ende|Könnten … Infinitiv|Bitte: Fenster schließen|Könnten Sie bitte das Fenster schließen?|Könnten Sie das Fenster bitte schließen?|Просьба: закрыть окно. — Не могли бы вы закрыть окно?|Request: close the window. — Could you close the window, please?
 O|Ende|Könntest … Infinitiv|Bitte: mir helfen|Könntest du mir kurz helfen?||Просьба: помочь. — Не мог бы ты мне быстро помочь?|Request: help me. — Could you give me a quick hand?
 O|Ende|Könnten … Infinitiv|Bitte: langsamer sprechen|Könnten Sie etwas langsamer sprechen?||Просьба: медленнее. — Не могли бы вы говорить помедленнее?|Request: slower. — Could you speak a bit more slowly?
 O|Ende|Könntet … Infinitiv|Bitte an die Kinder: leiser sein|Könntet ihr bitte leiser sein?||Просьба к детям: тише. — Не могли бы вы быть потише?|Request to the children: quieter. — Could you be quieter, please?

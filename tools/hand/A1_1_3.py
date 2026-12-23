@@ -12,12 +12,12 @@ P|ich komme|-e|Ich ___ aus Polen.|komme|kommst;kommt;kommen|Я из Польши
 P|ich komme|-e|Ich ___ in Adendorf.|wohne|wohnst;wohnt;wohnen|Я живу в Адендорфе.|I live in Adendorf.
 T|ich komme|-e|Ich ___ Deutsch. (lernen)|lerne||Я учу немецкий.|I'm learning German.
 E|ich komme|-e|Ich trinkt gern Tee.|trinkt|trinke|Я люблю пить чай.|I like drinking tea.
-O|ich komme|-e|ich — bei Edeka — arbeiten|Ich arbeite bei Edeka.||Я — в Edeka — работать. — Я работаю в Edeka.|I — at Edeka — work. — I work at Edeka.
+O|ich komme|-e|ich — bei Edeka — arbeiten|Ich arbeite bei Edeka.|Bei Edeka arbeite ich.|Я — в Edeka — работать. — Я работаю в Edeka.|I — at Edeka — work. — I work at Edeka.
 P|ich komme|-e|Ich ___ gern Fußball.|spiele|spielst;spielt;spielen|Я люблю играть в футбол.|I like playing football.
 T|ich komme|-e|Ich ___ Ukrainisch und Russisch. (sprechen)|spreche||Я говорю по-украински и по-русски.|I speak Ukrainian and Russian.
 E|ich komme|-e|Ich kochen heute Suppe.|kochen|koche|Я сегодня варю суп.|I'm making soup today.
 P|ich komme|-e|Ich ___ dich nicht.|verstehe|verstehst;versteht;verstehen|Я тебя не понимаю.|I don't understand you.
-O|ich komme|-e|ich — jeden Tag — Deutsch — üben|Ich übe jeden Tag Deutsch.||Я — каждый день — немецкий — практиковать. — Я каждый день практикую немецкий.|I — every day — German — practise. — I practise German every day.
+O|ich komme|-e|ich — jeden Tag — Deutsch — üben|Ich übe jeden Tag Deutsch.|Jeden Tag übe ich Deutsch.;Deutsch übe ich jeden Tag.|Я — каждый день — немецкий — практиковать. — Я каждый день практикую немецкий.|I — every day — German — practise. — I practise German every day.
 T|ich komme|-e|Ich ___ Musik. (hören)|höre||Я слушаю музыку.|I'm listening to music.
 P|ich komme|-e|Ich ___ einen Kaffee.|trinke|trinkst;trinkt;trinken|Я пью кофе.|I'm drinking a coffee.
 P|du kommst|-st|Woher ___ du?|kommst|kommt;komme;kommen|Откуда ты?|Where are you from?
@@ -37,7 +37,7 @@ P|wir kommen|-en|Wir ___ aus Syrien.|kommen|kommt;komme;kommst|Мы из Сир�
 P|wir kommen|-en|Wir ___ seit Mai in Lüneburg.|wohnen|wohnt;wohnst;wohne|Мы живём в Люнебурге с мая.|We've lived in Lüneburg since May.
 T|wir kommen|-en|Wir ___ zusammen. (lernen)|lernen||Мы учимся вместе.|We study together.
 E|wir kommen|-en|Wir spielt heute Karten.|spielt|spielen|Сегодня мы играем в карты.|We're playing cards today.
-O|wir kommen|-en|wir — am Montag — Deutschkurs — haben|Wir haben am Montag Deutschkurs.||Мы — в понедельник — курс немецкого — иметь. — В понедельник у нас курс немецкого.|We — on Monday — German class — have. — We have German class on Monday.
+O|wir kommen|-en|wir — am Montag — Deutschkurs — haben|Wir haben am Montag Deutschkurs.|Am Montag haben wir Deutschkurs.|Мы — в понедельник — курс немецкого — иметь. — В понедельник у нас курс немецкого.|We — on Monday — German class — have. — We have German class on Monday.
 P|wir kommen|Sie -en|Woher ___ Sie, Frau Kaya?|kommen|kommt;kommst;komme|Откуда вы, госпожа Кая?|Where are you from, Mrs Kaya?
 T|wir kommen|Sie -en|Wie ___ Sie? (heißen)|heißen||Как вас зовут?|What's your name?
 E|wir kommen|Sie -en|Wo wohnt Sie, Herr Lang?|wohnt|wohnen|Где вы живёте, господин Ланг?|Where do you live, Mr Lang?

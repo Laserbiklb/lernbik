@@ -43,8 +43,8 @@ void main() {
             final n = t.answer.split(RegExp(r'\s+')).length;
             if (n < 3 || n > 9) bad('$w: $n words to order');
             for (final a in t.alts) {
-              final x = (a.toLowerCase().replaceAll(RegExp(r'[.!?]'), '').split(' ')..sort()).join(' ');
-              final y = (t.answer.toLowerCase().replaceAll(RegExp(r'[.!?]'), '').split(' ')..sort()).join(' ');
+              final x = (a.toLowerCase().replaceAll(RegExp(r'[.,!?]'), '').split(' ')..sort()).join(' ');
+              final y = (t.answer.toLowerCase().replaceAll(RegExp(r'[.,!?]'), '').split(' ')..sort()).join(' ');
               if (x != y) bad('$w: alternative "$a" has other words');
             }
           case 'error':

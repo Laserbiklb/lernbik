@@ -12,22 +12,22 @@ W = ["wo", "wann", "wie", "was", "ob", "dass"]
 def opts(a): return ";".join([x for x in W if x != a][:3])
 T = f"""
 P|wo|Wo ist der Drucker?|Wissen Sie, ___ der Drucker ist?|wo|{opts('wo')}|Вы не знаете, где принтер?|Do you know where the printer is?
-P|wo|Wo wohnt Frau Klein?|Können Sie mir sagen, ___ Frau Klein wohnt?|wo|{opts('wo')}|Не подскажете, где живёт госпожа Кляйн?|Could you tell me where Ms Klein lives?
+P|wo|Wo wohnt Frau Klein?|Können Sie mir sagen, ___ Frau Klein wohnt? — In der Bahnhofstraße.|wo|{opts('wo')}|Не подскажете, где живёт госпожа Кляйн? — На Банхофштрассе.|Could you tell me where Ms Klein lives? — In Bahnhofstraße.
 T|wo|Wo ist das Büro?|Ich weiß nicht, ___ das Büro ist.||Я не знаю, где офис.|I don't know where the office is.
 E|wo|Wo kann ich parken?|Wissen Sie, was ich hier parken kann?|was|wo|Вы не знаете, где здесь можно припарковаться?|Do you know where I can park here?
-P|wo|Wo arbeitet er?|Weißt du, ___ dein Bruder arbeitet?|wo|{opts('wo')}|Ты не знаешь, где работает твой брат?|Do you know where your brother works?
+P|wo|Wo arbeitet er?|Weißt du, ___ dein Bruder arbeitet? — Bei der Post.|wo|{opts('wo')}|Ты не знаешь, где работает твой брат? — На почте.|Do you know where your brother works? — At the post office.
 T|wo|Wo finde ich Ordner?|Können Sie mir sagen, ___ ich neue Ordner finde?||Не подскажете, где найти новые папки?|Could you tell me where I can find new folders?
 P|wo|Wo liegt der Schlüssel?|Ich habe vergessen, ___ der Schlüssel liegt.|wo|{opts('wo')}|Я забыл, где лежит ключ.|I've forgotten where the key is.
 E|wo|Wo ist die Toilette?|Entschuldigung, wissen Sie, ob die Toilette ist?|ob|wo|Извините, вы не знаете, где туалет?|Excuse me, do you know where the toilet is?
-P|wo|Wo hält der Bus?|Sag mir bitte, ___ der Bus hält.|wo|{opts('wo')}|Скажи, пожалуйста, где останавливается автобус.|Please tell me where the bus stops.
+P|wo|Wo hält der Bus?|Sag mir bitte, ___ der Bus hält. — Dort an der Ecke.|wo|{opts('wo')}|Скажи, пожалуйста, где останавливается автобус. — Вон там, на углу.|Please tell me where the bus stops. — Over there on the corner.
 T|wo|Wo ist mein Handy?|Weißt du, ___ mein Handy ist?||Ты не знаешь, где мой телефон?|Do you know where my phone is?
-P|wann|Wann beginnt die Besprechung?|Wissen Sie, ___ die Besprechung beginnt?|wann|{opts('wann')}|Вы не знаете, когда начинается совещание?|Do you know when the meeting starts?
+P|wann|Wann beginnt die Besprechung?|Wissen Sie, ___ die Besprechung beginnt? — Um zehn.|wann|{opts('wann')}|Вы не знаете, когда начинается совещание? — В десять.|Do you know when the meeting starts? — At ten.
 P|wann|Wann kommt der Techniker?|Können Sie mir sagen, ___ der Techniker kommt?|wann|{opts('wann')}|Не подскажете, когда придёт техник?|Could you tell me when the technician is coming?
 T|wann|Wann hat er Urlaub?|Ich weiß nicht, ___ er Urlaub hat.||Я не знаю, когда у него отпуск.|I don't know when he's on holiday.
 E|wann|Wann fährt der Zug?|Weißt du, wo der Zug fährt? — Um 9 Uhr.|wo|wann|Ты не знаешь, когда идёт поезд? — В 9 часов.|Do you know when the train leaves? — At 9.
 P|wann|Wann ist das Büro geöffnet?|Ich möchte wissen, ___ das Büro geöffnet ist.|wann|{opts('wann')}|Я хотел бы узнать, когда открыт офис.|I'd like to know when the office is open.
 T|wann|Wann ist die Pause?|Weißt du, ___ wir Pause haben?||Ты не знаешь, когда у нас перерыв?|Do you know when we have a break?
-P|wann|Wann bekomme ich das Geld?|Können Sie mir sagen, ___ ich das Geld bekomme?|wann|{opts('wann')}|Не подскажете, когда я получу деньги?|Could you tell me when I'll get the money?
+P|wann|Wann bekomme ich das Geld?|Können Sie mir sagen, ___ ich das Geld bekomme? — Nächste Woche.|wann|{opts('wann')}|Не подскажете, когда я получу деньги? — На следующей неделе.|Could you tell me when I'll get the money? — Next week.
 E|wann|Wann kommt die Post?|Ich weiß nicht, wie die Post kommt. — Meistens um elf.|wie|wann|Я не знаю, когда приходит почта. — Обычно в одиннадцать.|I don't know when the post comes. — Usually at eleven.
 P|wann|Wann endet der Kurs?|Wissen Sie schon, ___ der Kurs endet?|wann|{opts('wann')}|Вы уже знаете, когда заканчивается курс?|Do you already know when the course ends?
 T|wann|Wann fängt die Schicht an?|Sag mir bitte, ___ die Schicht anfängt.||Скажи, пожалуйста, когда начинается смена.|Please tell me when the shift starts.
@@ -45,7 +45,7 @@ P|was|Was ist passiert?|Weißt du, ___ passiert ist?|was|{opts('was')}|Ты не
 P|was|Was kostet der Kurs?|Können Sie mir sagen, ___ der Kurs kostet?|was|{opts('was')}|Не подскажете, сколько стоит курс?|Could you tell me what the course costs?
 T|was|Was bedeutet das Wort?|Ich weiß nicht, ___ das Wort bedeutet.||Я не знаю, что значит это слово.|I don't know what the word means.
 E|was|Was möchtest du trinken?|Sag mir, wo du trinken möchtest. — Einen Tee, bitte.|wo|was|Скажи, что ты будешь пить. — Чай, пожалуйста.|Tell me what you'd like to drink. — A tea, please.
-P|was|Wer ist der Chef?|Wissen Sie, ___ hier der Chef ist?|wer|wen;was;ob|Вы не знаете, кто здесь начальник?|Do you know who the boss is here?
+P|was|Wer ist der Chef?|Wissen Sie, ___ hier der Chef ist?|wer|wen;wem;wessen|Вы не знаете, кто здесь начальник?|Do you know who the boss is here?
 T|was|Warum ist er nicht da?|Weißt du, ___ er heute nicht da ist?|warum|wieso;weshalb|Ты не знаешь, почему его сегодня нет?|Do you know why he isn't here today?
 P|was|Was muss ich mitbringen?|Ich möchte wissen, ___ ich mitbringen muss.|was|{opts('was')}|Я хотел бы знать, что мне взять с собой.|I'd like to know what I need to bring.
 E|was|Welche Taste ist das?|Können Sie mir sagen, was Taste ich drücken muss?|was|welche|Не подскажете, какую клавишу нажать?|Could you tell me which key I have to press?

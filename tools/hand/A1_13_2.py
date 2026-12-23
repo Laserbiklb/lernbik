@@ -43,13 +43,13 @@ O|besser|gut|Pizza: gut — Pasta: noch besser|Pasta ist besser als Pizza.||Пи
 E|besser|viel|Anna liest vieler als ich.|vieler|mehr|Анна читает больше меня.|Anna reads more than me.
 P|besser|gut|Welcher Laptop ist ___, der alte oder der neue?|besser|guter;gutter;mehr gut|Какой ноутбук лучше, старый или новый?|Which laptop is better, the old one or the new one?
 T|besser|gut|Geht es dir heute ___? (gut)|besser||Тебе сегодня лучше?|Are you feeling better today?
-O|besser|gern|Tee: gern — Saft: noch lieber|Ich trinke lieber Saft.||Чай — люблю, сок — ещё больше. — Я лучше выпью сок.|Tea: like — juice: like more. — I prefer juice.
+O|besser|gern|Tee: gern — Saft: noch lieber|Ich trinke lieber Saft.|Saft trinke ich lieber.|Чай — люблю, сок — ещё больше. — Я лучше выпью сок.|Tea: like — juice: like more. — I prefer juice.
 P|besser|viel|Kinder schlafen ___ als Erwachsene.|mehr|vieler;viel;am meisten als|Дети спят больше, чем взрослые.|Children sleep more than adults.
 P|wie|so … wie|Tom ist so groß ___ sein Vater.|wie|als;so;dann|Том такой же высокий, как его отец.|Tom is as tall as his father.
 P|wie|so … wie|Die Jacke ist so ___ wie der Mantel.|teuer|teurer;teure;am teuersten|Куртка такая же дорогая, как пальто.|The jacket is as expensive as the coat.
-T|wie|so … wie|Mein Zimmer ist ___ groß wie dein Zimmer.|so||Моя комната такая же большая, как твоя.|My room is as big as yours.
+T|wie|so … wie|Mein Zimmer ist ___ groß wie dein Zimmer.|so|genauso;ebenso|Моя комната такая же большая, как твоя.|My room is as big as yours.
 E|wie|so … wie|Hamburg ist nicht so groß als Berlin.|als|wie|Гамбург не такой большой, как Берлин.|Hamburg isn't as big as Berlin.
-O|wie|so … wie|Anna 30 — Ben 30|Anna ist so alt wie Ben.||Анне 30 — Бену 30. — Анна такого же возраста, как Бен.|Anna 30 — Ben 30. — Anna is as old as Ben.
+O|wie|so … wie|Anna 30 — Ben 30|Anna ist so alt wie Ben.|Ben ist so alt wie Anna.|Анне 30 — Бену 30. — Анна такого же возраста, как Бен.|Anna 30 — Ben 30. — Anna is as old as Ben.
 P|wie|nicht so … wie|Der Bus ist nicht so schnell ___ der Zug.|wie|als;so;dass|Автобус не такой быстрый, как поезд.|The bus isn't as fast as the train.
 E|wie|so … wie|Das Brot ist so frischer wie gestern.|frischer|frisch|Хлеб такой же свежий, как вчера.|The bread is as fresh as yesterday.
 T|wie|so … wie|Er spricht so gut ___ ein Deutscher.|wie||Он говорит так же хорошо, как немец.|He speaks as well as a German.

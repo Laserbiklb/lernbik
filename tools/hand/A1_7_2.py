@@ -51,7 +51,7 @@ T|aus|aus + dem|Sie kommt gerade ___ Haus. (aus + das Haus)|aus dem||Она ка
 E|aus|aus + Land|Meine Kollegin kommt von der Türkei.|von|aus|Моя коллега из Турции.|My colleague is from Turkey.
 P|aus|nach + Stadt|Wir fahren morgen ___ Hamburg.|nach|zu;in der;zum|Завтра мы едем в Гамбург.|We're going to Hamburg tomorrow.
 T|aus|nach Hause|Ich gehe jetzt ___ Hause.|nach||Я сейчас иду домой.|I'm going home now.
-O|aus|nach + Land|Spanien — wir — im Sommer — fliegen|Wir fliegen im Sommer nach Spanien.||Испания — мы — летом — лететь. — Летом мы летим в Испанию.|Spain — we — in summer — fly. — We're flying to Spain in the summer.
+O|aus|nach + Land|Spanien — wir — im Sommer — fliegen|Wir fliegen im Sommer nach Spanien.|Im Sommer fliegen wir nach Spanien.|Испания — мы — летом — лететь. — Летом мы летим в Испанию.|Spain — we — in summer — fly. — We're flying to Spain in the summer.
 E|aus|nach Hause|Wann kommst du zu Hause?|zu|nach|Когда ты придёшь домой?|When are you coming home?
 P|aus|aus + dem|Trinkst du ___ Flasche?|aus der|aus die;von der;mit der|Ты пьёшь из бутылки?|Are you drinking out of the bottle?
 T|aus|aus + Land|Woher kommst du? — ___ dem Iran.|Aus||Откуда ты? — Из Ирана.|Where are you from? — Iran.

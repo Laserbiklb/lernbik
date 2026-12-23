@@ -14,36 +14,36 @@ T|in|in + Dativ|Ich wohne ___ Stadtzentrum. (in + das)|im||Я живу в цен
 E|in|in + Dativ|Das Buch liegt in die Tasche.|die|der|Книга лежит в сумке.|The book is in the bag.
 P|in|in + Dativ|Wo ist die Milch? — ___ Kühlschrank.|Im|In der;In den;In die|Где молоко? — В холодильнике.|Where's the milk? — In the fridge.
 T|in|in + Dativ|Wir sitzen ___ Café. (in + das)|im||Мы сидим в кафе.|We're sitting in the café.
-O|in|in + Dativ|Wo? — der Garten — die Katze|Die Katze ist im Garten.||Где? — сад — кошка. — Кошка в саду.|Where? — the garden — the cat. — The cat is in the garden.
+O|in|in + Dativ|Wo? — der Garten — die Katze|Die Katze ist im Garten.|Im Garten ist die Katze.|Где? — сад — кошка. — Кошка в саду.|Where? — the garden — the cat. — The cat is in the garden.
 E|in|in + Dativ|Ich arbeite in einen Supermarkt.|einen|einem|Я работаю в супермаркете.|I work in a supermarket.
 P|in|in + Dativ|Er ist noch ___ Schule.|in der|im;in die;in den|Он ещё в школе.|He's still at school.
-T|in|in + Dativ|Die Jacke hängt ___ Schrank. (in + der)|im||Куртка висит в шкафу.|The jacket is hanging in the wardrobe.
+T|in|in + Dativ|Die Jacke hängt ___ Schrank. (in + der Schrank)|im||Куртка висит в шкафу.|The jacket is hanging in the wardrobe.
 P|in|in + Dativ|Wir wohnen ___ Lüneburg.|in|im;in der;in den|Мы живём в Люнебурге.|We live in Lüneburg.
-O|in|in + Dativ|Wo? — die Stadt — wir — sein|Wir sind in der Stadt.||Где? — город — мы — быть. — Мы в городе.|Where? — the town — we — be. — We're in town.
+O|in|in + Dativ|Wo? — die Stadt — wir — sein|Wir sind in der Stadt.|In der Stadt sind wir.|Где? — город — мы — быть. — Мы в городе.|Where? — the town — we — be. — We're in town.
 P|in|in + Dativ|Das Geld ist ___ Portemonnaie.|im|in der;in das;in den|Деньги в кошельке.|The money is in the purse.
 P|an|an + Dativ|Das Bild hängt ___ Wand.|an der|am;an die;an den|Картина висит на стене.|The picture is hanging on the wall.
 P|an|an + Dativ|Ich sitze ___ Fenster.|am|an der;an den;an das|Я сижу у окна.|I'm sitting by the window.
-T|an|an + Dativ|Wir treffen uns ___ Bahnhof. (an + der)|am||Встретимся у вокзала.|Let's meet at the station.
+T|an|an + Dativ|Wir treffen uns ___ Bahnhof. (an + der Bahnhof)|am||Встретимся у вокзала.|Let's meet at the station.
 E|an|an + Dativ|Der Spiegel hängt an die Tür.|die|der|Зеркало висит на двери.|The mirror is hanging on the door.
-P|an|an + Dativ|Im Sommer sind wir oft ___ Meer.|am|an der;an das;im|Летом мы часто на море.|In summer we're often at the seaside.
-O|an|an + Dativ|Wo? — die Haltestelle — er — warten|Er wartet an der Haltestelle.||Где? — остановка — он — ждать. — Он ждёт на остановке.|Where? — the bus stop — he — wait. — He's waiting at the bus stop.
-T|an|an + Dativ|Der Kalender hängt ___ Wand. (an + die)|an der||Календарь висит на стене.|The calendar is hanging on the wall.
+P|an|an + Dativ|Im Sommer sind wir oft ___ Meer.|am|an der;an das;in der|Летом мы часто на море.|In summer we're often at the seaside.
+O|an|an + Dativ|Wo? — die Haltestelle — er — warten|Er wartet an der Haltestelle.|An der Haltestelle wartet er.|Где? — остановка — он — ждать. — Он ждёт на остановке.|Where? — the bus stop — he — wait. — He's waiting at the bus stop.
+T|an|an + Dativ|Der Kalender hängt ___ Wand. (an + die Wand)|an der||Календарь висит на стене.|The calendar is hanging on the wall.
 E|an|an + Dativ|Wir sitzen an den Tisch und essen.|den|dem|Мы сидим за столом и едим.|We're sitting at the table eating.
 P|an|an + Dativ|Das Café ist direkt ___ Fluss.|am|an der;an den;auf dem|Кафе прямо у реки.|The café is right by the river.
-T|an|an + Dativ|Wir machen Urlaub ___ See. (an + der See)|am||Мы отдыхаем на озере.|We're holidaying at the lake.
-O|an|an + Dativ|Wo? — der Computer — ich — sitzen|Ich sitze am Computer.||Где? — компьютер — я — сидеть. — Я сижу за компьютером.|Where? — the computer — I — sit. — I'm sitting at the computer.
+T|an|an + Dativ|Wir machen Urlaub ___ Bodensee. (an + der Bodensee)|am||Мы отдыхаем на Боденском озере.|We're holidaying at Lake Constance.
+O|an|an + Dativ|Wo? — der Computer — ich — sitzen|Ich sitze am Computer.|Am Computer sitze ich.|Где? — компьютер — я — сидеть. — Я сижу за компьютером.|Where? — the computer — I — sit. — I'm sitting at the computer.
 P|an|an + Dativ|Ein Zettel klebt ___ Tür.|an der|am;an die;an den|На двери приклеена записка.|There's a note stuck on the door.
 P|auf|auf + Dativ|Das Handy liegt ___ Tisch.|auf dem|auf den;auf der;im|Телефон лежит на столе.|The phone is on the table.
-P|auf|auf + Dativ|Die Katze schläft ___ Sofa.|auf dem|auf das;auf der;am|Кошка спит на диване.|The cat is sleeping on the sofa.
+P|auf|auf + Dativ|Die Katze schläft ___ Sofa.|auf dem|auf das;auf der;auf den|Кошка спит на диване.|The cat is sleeping on the sofa.
 T|auf|auf + Dativ|Die Kinder spielen ___ Straße. (die)|auf der||Дети играют на улице.|The children are playing in the street.
 E|auf|auf + Dativ|Die Teller stehen auf den Tisch.|den|dem|Тарелки стоят на столе.|The plates are on the table.
 P|auf|auf + Dativ|Wir kaufen Obst ___ Markt.|auf dem|auf den;auf der;im|Мы покупаем фрукты на рынке.|We buy fruit at the market.
-O|auf|auf + Dativ|Wo? — der Boden — die Tasche — liegen|Die Tasche liegt auf dem Boden.||Где? — пол — сумка — лежать. — Сумка лежит на полу.|Where? — the floor — the bag — lie. — The bag is on the floor.
+O|auf|auf + Dativ|Wo? — der Boden — die Tasche — liegen|Die Tasche liegt auf dem Boden.|Auf dem Boden liegt die Tasche.|Где? — пол — сумка — лежать. — Сумка лежит на полу.|Where? — the floor — the bag — lie. — The bag is on the floor.
 T|auf|auf + Dativ|Das Buch liegt ___ Bett. (das)|auf dem||Книга лежит на кровати.|The book is on the bed.
 E|auf|auf + Dativ|Viele Leute stehen auf die Straße.|die|der|Много людей стоит на улице.|Lots of people are standing in the street.
 P|auf|auf + Dativ|Die Vase steht ___ Kommode.|auf der|auf die;auf dem;an die|Ваза стоит на комоде.|The vase is on the chest of drawers.
-T|auf|auf + Dativ|Ich bin ___ Post. (die)|auf der||Я на почте.|I'm at the post office.
-O|auf|auf + Dativ|Wo? — der Balkon — wir — frühstücken|Wir frühstücken auf dem Balkon.||Где? — балкон — мы — завтракать. — Мы завтракаем на балконе.|Where? — the balcony — we — have breakfast. — We have breakfast on the balcony.
+T|auf|auf + Dativ|Ich bin ___ Post. (die)|auf der|in der|Я на почте.|I'm at the post office.
+O|auf|auf + Dativ|Wo? — der Balkon — wir — frühstücken|Wir frühstücken auf dem Balkon.|Auf dem Balkon frühstücken wir.|Где? — балкон — мы — завтракать. — Мы завтракаем на балконе.|Where? — the balcony — we — have breakfast. — We have breakfast on the balcony.
 P|auf|auf + Dativ|Mein Auto steht ___ Parkplatz.|auf dem|auf den;auf der;im|Моя машина стоит на парковке.|My car is in the car park.
 P|neben|neben + Dativ|Das Café ist neben ___ Bank.|der|die;dem;den|Кафе рядом с банком.|The café is next to the bank.
 P|neben|unter + Dativ|Der Hund liegt unter ___ Tisch.|dem|den;der;das|Собака лежит под столом.|The dog is lying under the table.
@@ -51,11 +51,11 @@ T|neben|über + Dativ|Das Regal hängt über ___ Schreibtisch. (der)|dem||Пол
 E|neben|vor + Dativ|Das Auto steht vor das Haus.|das|dem|Машина стоит перед домом.|The car is in front of the house.
 P|neben|hinter + Dativ|Der Spielplatz ist hinter ___ Rathaus.|dem|das;den;der|Детская площадка за ратушей.|The playground is behind the town hall.
 T|neben|neben + Dativ|Ich wohne neben ___ Supermarkt. (der)|dem||Я живу рядом с супермаркетом.|I live next to the supermarket.
-O|neben|zwischen + Dativ|Wo? — die Apotheke — die Bäckerei und die Post|Die Apotheke ist zwischen der Bäckerei und der Post.||Где? — аптека — пекарня и почта. — Аптека между пекарней и почтой.|Where? — the chemist — the bakery and the post office. — The chemist is between the bakery and the post office.
+O|neben|zwischen + Dativ|Wo? — die Apotheke — die Bäckerei und die Post|Die Apotheke ist zwischen der Bäckerei und der Post.|Zwischen der Bäckerei und der Post ist die Apotheke.|Где? — аптека — пекарня и почта. — Аптека между пекарней и почтой.|Where? — the chemist — the bakery and the post office. — The chemist is between the bakery and the post office.
 E|neben|unter + Dativ|Die Schuhe stehen unter die Bank.|die|der|Туфли стоят под скамейкой.|The shoes are under the bench.
 P|neben|vor + Dativ|Wir warten vor ___ Kino.|dem|das;den;der|Мы ждём перед кинотеатром.|We're waiting in front of the cinema.
 T|neben|hinter + Dativ|Die Bushaltestelle ist hinter ___ Kirche. (die)|der||Остановка за церковью.|The bus stop is behind the church.
-O|neben|neben + Dativ|Wo? — das Bett — der Schrank — stehen|Der Schrank steht neben dem Bett.||Где? — кровать — шкаф — стоять. — Шкаф стоит рядом с кроватью.|Where? — the bed — the wardrobe — stand. — The wardrobe is next to the bed.
+O|neben|neben + Dativ|Wo? — das Bett — der Schrank — stehen|Der Schrank steht neben dem Bett.|Neben dem Bett steht der Schrank.|Где? — кровать — шкаф — стоять. — Шкаф стоит рядом с кроватью.|Where? — the bed — the wardrobe — stand. — The wardrobe is next to the bed.
 P|neben|über + Dativ|Wir wohnen über ___ Bäckerei.|der|die;dem;den|Мы живём над пекарней.|We live above the bakery.
 P|neben|Wo?|___ ist mein Handy? — Unter dem Kissen.|Wo|Wohin;Woher;Wann|Где мой телефон? — Под подушкой.|Where's my phone? — Under the pillow.
 T|neben|zwischen + Dativ|Das Kind sitzt zwischen ___ Eltern. (die, Plural)|den||Ребёнок сидит между родителями.|The child is sitting between the parents.

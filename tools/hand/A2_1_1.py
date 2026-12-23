@@ -19,7 +19,7 @@ P|-ieren|informieren|Hast du dich über den Kurs ___?|informiert|geinformiert;in
 E|-ieren|probieren|Ich habe den Kuchen geprobiert.|geprobiert|probiert|Я попробовал пирог.|I tried the cake.
 P|-ieren|organisieren|Wer hat die Party ___?|organisiert|georganisiert;organisieren;organisierte|Кто организовал вечеринку?|Who organised the party?
 T|-ieren|diskutieren|Wir haben über das Thema ___. (diskutieren)|diskutiert||Мы обсуждали эту тему.|We discussed the topic.
-P|be-|bezahlen|Hast du die Rechnung schon ___?|bezahlt|gebezahlt;bezahlen;gezahlt|Ты уже оплатил счёт?|Have you paid the bill yet?
+P|be-|bezahlen|Hast du die Rechnung schon ___?|bezahlt|gebezahlt;bezahlen;bezahlte|Ты уже оплатил счёт?|Have you paid the bill yet?
 P|be-|bekommen|Ich habe einen Brief ___.|bekommen|gebekommen;bekommt;gekommen|Я получил письмо.|I got a letter.
 T|be-|besuchen|Wir haben unsere Oma ___. (besuchen)|besucht||Мы навестили бабушку.|We visited our grandma.
 E|be-|bestellen|Ich habe eine Pizza gebestellt.|gebestellt|bestellt|Я заказал пиццу.|I ordered a pizza.
@@ -57,9 +57,9 @@ P|trennbar|ankommen|Wann ist der Zug ___?|angekommen|ankommt;geankommen;ankommen
 T|trennbar|fernsehen|Wir haben den ganzen Abend ___. (fernsehen)|ferngesehen||Мы весь вечер смотрели телевизор.|We watched TV all evening.
 E|trennbar|aufräumen|Hast du dein Zimmer geaufgeräumt?|geaufgeräumt|aufgeräumt|Ты убрал свою комнату?|Have you tidied your room?
 P|trennbar|mitbringen|Was hast du ___?|mitgebracht|mitbracht;gemitbracht;mitgebringt|Что ты принёс?|What did you bring?
-O|-ieren|Partizip|Gestern: lange telefonieren|Gestern habe ich lange telefoniert.||Вчера: долго говорить по телефону. — Вчера я долго говорил по телефону.|Yesterday: talk on the phone for ages. — Yesterday I talked on the phone for ages.
-O|ver-|Partizip|Schlüssel? vergessen!|Ich habe den Schlüssel vergessen.||Ключ? Забыл! — Я забыл ключ.|The key? Forgotten! — I've forgotten the key.
-O|be-|Partizip|Rechnung: bezahlen|Ich habe die Rechnung bezahlt.||Счёт: оплатить. — Я оплатил счёт.|The bill: pay. — I've paid the bill.
+O|-ieren|Partizip|Gestern: lange telefonieren|Gestern habe ich lange telefoniert.|Ich habe gestern lange telefoniert.|Вчера: долго говорить по телефону. — Вчера я долго говорил по телефону.|Yesterday: talk on the phone for ages. — Yesterday I talked on the phone for ages.
+O|ver-|Partizip|Schlüssel? vergessen!|Ich habe den Schlüssel vergessen.|Den Schlüssel habe ich vergessen.|Ключ? Забыл! — Я забыл ключ.|The key? Forgotten! — I've forgotten the key.
+O|be-|Partizip|Rechnung: bezahlen|Ich habe die Rechnung bezahlt.|Die Rechnung habe ich bezahlt.|Счёт: оплатить. — Я оплатил счёт.|The bill: pay. — I've paid the bill.
 """
 TAB = lambda h: table(h[:3], [["-ieren", "studieren", "<b>studiert</b>"], ["be-", "bezahlen", "<b>bezahlt</b>"], ["ver-", "verlassen", "<b>verlassen</b>"], ["er- / ent-", "erleben / entscheiden", "<b>erlebt</b> / <b>entschieden</b>"], ["ein- (trennbar)", "einkaufen", "ein<b>ge</b>kauft"]])
 def B(lang):
@@ -69,7 +69,7 @@ def B(lang):
                 "<b>be-</b>, <b>ver-</b>, <b>er-</b>, ent-, emp-, zer-, ge- (bezahlt, verlassen, erlebt, entschieden, gehört). "
                 "С отделяемыми приставками (ein-, an-, auf-, ab-, mit- …, тип «trennbar») ge- никуда не девается — оно встаёт <b>внутрь</b>: ein<b>ge</b>kauft.</p>" + TAB(t),
                 ["Глагол кончается на -ieren? → без ge-: studiert.", "Начинается с be-, ver-, er-, ent-, emp-, zer-, ge-? → без ge-: bezahlt, vergessen.",
-                 "Приставка отделяемая (ich kaufe <b>ein</b>)? → ge- внутрь: ein<b>ge</b>kauft.", "Окончание -t или -en — как у обычного глагола: (ge)kauft → bezahlt, (ge)gessen → vergessen."],
+                 "Приставка отделяемая (ich kaufe <b>ein</b>)? → ge- внутрь: ein<b>ge</b>kauft.", "Окончание -t или -en — как у глагола без приставки: (ge)zahlt → bezahlt, (ge)standen → verstanden."],
                 [("Ich habe Deutsch studiert.", "Я изучал немецкий."), ("Er hat sein Land verlassen.", "Он покинул свою страну."),
                  ("Ich habe viel erlebt.", "Я многое пережил."), ("Ich habe im Supermarkt eingekauft.", "Я сделал покупки в супермаркете.")],
                 ["✗ <b>ge</b>passiert → ✓ passiert", "✗ <b>ge</b>bestellt → ✓ bestellt", "✗ <b>ge</b>vergessen → ✓ vergessen", "✗ <b>ge</b>aufgeräumt / aufräumt → ✓ auf<b>ge</b>räumt"])

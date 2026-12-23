@@ -14,7 +14,7 @@ T|dem|ein → einem|Sie wohnt mit ___ Freund zusammen. (ein)|einem||Она жи�
 E|dem|der → dem|Ich gehe mit den Hund spazieren.|den|dem|Я гуляю с собакой.|I'm taking the dog for a walk.
 P|dem|mein → meinem|Ich fahre mit ___ Bruder in den Urlaub.|meinem|meinen;mein;meiner|Я еду в отпуск с братом.|I'm going on holiday with my brother.
 T|dem|der → dem|Er telefoniert mit ___ Arzt. (der)|dem||Он говорит по телефону с врачом.|He's on the phone to the doctor.
-O|dem|ein → einem|Kaffee — ein Kollege — trinken|Ich trinke Kaffee mit einem Kollegen.||Кофе — коллега — пить. — Я пью кофе с коллегой.|Coffee — a colleague — drink. — I'm having coffee with a colleague.
+O|dem|ein → einem|Kaffee — ein Kollege — trinken|Ich trinke Kaffee mit einem Kollegen.|Ich trinke mit einem Kollegen Kaffee.;Mit einem Kollegen trinke ich Kaffee.|Кофе — коллега — пить. — Я пью кофе с коллегой.|Coffee — a colleague — drink. — I'm having coffee with a colleague.
 E|dem|das → dem|Das Kind spielt mit das Auto.|das|dem|Ребёнок играет с машинкой.|The child is playing with the toy car.
 P|dem|dein → deinem|Gehst du mit ___ Vater ins Kino?|deinem|deinen;dein;deiner|Ты идёшь в кино с папой?|Are you going to the cinema with your dad?
 T|dem|mein → meinem|Ich helfe ___ Opa im Garten. (mein)|meinem||Я помогаю дедушке в саду.|I help my grandad in the garden.
@@ -62,17 +62,17 @@ P|Wem|Antwort|Wem schenkst du die Blumen? — ___ Mutter.|Meiner|Meine;Meinem;Me
 TAB = lambda h: table(["", "Nominativ", "Dativ"], [["der", "der / ein / mein", "<b>dem</b> / <b>einem</b> / <b>meinem</b>"], ["das", "das / ein / mein", "<b>dem</b> / <b>einem</b> / <b>meinem</b>"], ["die", "die / eine / meine", "<b>der</b> / <b>einer</b> / <b>meiner</b>"], ["Plural", "die / meine Kinder", "<b>den</b> / <b>meinen</b> Kinder<b>n</b>"]])
 def B(lang):
     if lang == "ru":
-        return ("<p>Dativ отвечает на вопрос <b>Wem?</b> (кому?) и стоит после mit, bei, zu, von и др. Артикли меняются: der/das → <b>dem</b>, die → <b>der</b>, множественное → <b>den</b> + <b>-n</b> у слова. "
+        return ("<p>Dativ отвечает на вопрос <b>Wem?</b> (кому?) и стоит после mit, bei, zu, von и др. Артикли меняются: der/das → <b>dem</b>, die → <b>der</b>, множественное → <b>den</b> + <b>-n</b> у слова (кроме мн. ч. на -s: mit den Autos). Некоторые слова мужского рода получают -n и в единственном числе: mit dem Kollegen, mit dem Nachbarn. "
                 "То же с ein / mein / dein: einem, einer, meinem, meiner.</p>" + TAB(None),
                 ["Мужской и средний → <b>-m</b>: dem, einem, meinem.", "Женский → <b>-r</b>: der, einer, meiner.", "Много → <b>den</b> … <b>-n</b>: mit den Kinder<b>n</b>.", "Вопрос: <b>Wem?</b> / <b>Mit wem?</b>"],
                 [("mit dem Bus", "на автобусе"), ("mit der Kollegin", "с коллегой"), ("mit einem Freund", "с другом"), ("mit den Kindern", "с детьми")],
                 ["✗ mit <b>den</b> Hund → ✓ mit <b>dem</b> Hund", "✗ mit <b>die</b> Lehrerin → ✓ mit <b>der</b> Lehrerin", "✗ mit den <b>Freunde</b> → ✓ mit den <b>Freunden</b>", "✗ Mit <b>wen</b>? → ✓ Mit <b>wem</b>?"])
     if lang == "de":
-        return ("<p>Der Dativ antwortet auf <b>Wem?</b> und steht nach mit, bei, zu, von … der/das → <b>dem</b>, die → <b>der</b>, Plural → <b>den</b> + <b>-n</b>. Genauso: einem, einer, meinem, meiner.</p>" + TAB(None),
+        return ("<p>Der Dativ antwortet auf <b>Wem?</b> und steht nach mit, bei, zu, von … der/das → <b>dem</b>, die → <b>der</b>, Plural → <b>den</b> + <b>-n</b> (außer Plural auf -s: mit den Autos). Einige maskuline Nomen bekommen auch im Singular -n: mit dem Kollegen. Genauso: einem, einer, meinem, meiner.</p>" + TAB(None),
                 ["Maskulin / Neutrum → <b>-m</b>.", "Feminin → <b>-r</b>.", "Plural → <b>den</b> … <b>-n</b>.", "<b>Wem?</b> / <b>Mit wem?</b>"],
                 [("mit dem Bus", ""), ("mit der Kollegin", ""), ("mit einem Freund", ""), ("mit den Kindern", "")],
                 ["✗ mit <b>den</b> Hund → ✓ mit <b>dem</b> Hund", "✗ mit <b>die</b> Lehrerin → ✓ mit <b>der</b> Lehrerin", "✗ mit den <b>Freunde</b> → ✓ mit den <b>Freunden</b>", "✗ Mit <b>wen</b>? → ✓ Mit <b>wem</b>?"])
-    return ("<p>The dative answers <b>Wem?</b> (to whom?) and comes after mit, bei, zu, von and others. The articles change: der/das → <b>dem</b>, die → <b>der</b>, plural → <b>den</b> + <b>-n</b> on the noun. "
+    return ("<p>The dative answers <b>Wem?</b> (to whom?) and comes after mit, bei, zu, von and others. The articles change: der/das → <b>dem</b>, die → <b>der</b>, plural → <b>den</b> + <b>-n</b> on the noun (except plurals in -s: mit den Autos). Some masculine nouns add -n in the singular too: mit dem Kollegen, mit dem Nachbarn. "
             "Same with ein / mein / dein: einem, einer, meinem, meiner.</p>" + TAB(None),
             ["Masculine and neuter → <b>-m</b>: dem, einem, meinem.", "Feminine → <b>-r</b>: der, einer, meiner.", "Plural → <b>den</b> … <b>-n</b>: mit den Kinder<b>n</b>.", "The question: <b>Wem?</b> / <b>Mit wem?</b>"],
             [("mit dem Bus", "by bus"), ("mit der Kollegin", "with the colleague"), ("mit einem Freund", "with a friend"), ("mit den Kindern", "with the children")],

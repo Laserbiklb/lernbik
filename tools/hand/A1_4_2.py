@@ -10,7 +10,7 @@ ELS = {
 T = """
 P|spricht|e → i|Er ___ gut Deutsch.|spricht|sprecht;sprechet;sprech|Он хорошо говорит по-немецки.|He speaks German well.
 P|spricht|e → i|Was ___ du zum Frühstück?|isst|esst;essest;ist|Что ты ешь на завтрак?|What do you have for breakfast?
-T|spricht|e → i|Sie ___ mir das Buch. (geben)|gibt||Она даёт мне книгу.|She gives me the book.
+T|spricht|e → i|Anna ___ mir das Buch. (geben)|gibt||Анна даёт мне книгу.|Anna gives me the book.
 E|spricht|e → i|Er nehmt den Bus.|nehmt|nimmt|Он едет на автобусе.|He takes the bus.
 P|spricht|e → i|___ du mir bitte?|Hilfst|Helfst;Hilft;Helft|Ты мне поможешь?|Will you help me?
 T|spricht|e → i|Mein Sohn ___ gern Pizza. (essen)|isst||Мой сын любит пиццу.|My son likes eating pizza.
@@ -24,7 +24,7 @@ P|wir|ohne Wechsel|Wo ___ ich dich morgen?|treffe|triffe;trifft;triffst|Где �
 P|spricht|e → i|Er ___ dich morgen am Bahnhof.|trifft|treffet;trefft;triffst|Он встретит тебя завтра на вокзале.|He'll meet you at the station tomorrow.
 P|liest|e → ie|Er ___ die Zeitung.|liest|lest;lesst;lies|Он читает газету.|He reads the newspaper.
 P|liest|e → ie|___ du den Bus da?|Siehst|Sehst;Sieht;Seht|Ты видишь вон тот автобус?|Can you see the bus over there?
-T|liest|e → ie|Sie ___ jeden Abend ein Buch. (lesen)|liest||Она каждый вечер читает книгу.|She reads a book every evening.
+T|liest|e → ie|Meine Mutter ___ jeden Abend ein Buch. (lesen)|liest||Моя мама каждый вечер читает книгу.|My mother reads a book every evening.
 E|liest|e → ie|Er seht gern Fußball.|seht|sieht|Он любит смотреть футбол.|He likes watching football.
 O|liest|e → ie|mein Opa — die Zeitung — lesen|Mein Opa liest die Zeitung.||Мой дедушка — газета — читать. — Дедушка читает газету.|My grandad — the newspaper — read. — My grandad reads the newspaper.
 P|liest|e → ie|Was ___ du heute Abend? — Einen Film.|siehst|sehst;sieht;sehe|Что ты будешь смотреть вечером? — Фильм.|What are you watching tonight? — A film.

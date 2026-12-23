@@ -14,7 +14,7 @@ P|gern|gern|Mein Opa liest sehr ___.|gern|gernst;lieb;gerner|Мой дедушк
 E|gern|gern|Ich tanze sehr gerner.|gerner|gern|Я люблю танцевать.|I like dancing.
 O|gern|gern|ich — schwimmen — gern|Ich schwimme gern.||Я — плавать — люблю. — Я люблю плавать.|I — swim — like. — I like swimming.
 P|gern|gern|Wir kochen ___ zusammen.|gern|gernen;lieb;gernst|Мы любим готовить вместе.|We like cooking together.
-T|gern|gern|Was machst du ___ in deiner Freizeit?|gern||Что ты любишь делать в свободное время?|What do you like doing in your free time?
+P|gern|gern|Was machst du ___ in deiner Freizeit?|gern|gerner;gernst;lieb|Что ты любишь делать в свободное время?|What do you like doing in your free time?
 O|gern|gern|Anna — tanzen — gern|Anna tanzt gern.||Анна — танцевать — любит. — Анна любит танцевать.|Anna — dance — like. — Anna likes dancing.
 E|gern|gern|Ich trinke gernst Tee.|gernst|gern|Я люблю пить чай.|I like drinking tea.
 P|gern|gern|Fährst du ___ Fahrrad?|gern|gernst;lieb;gerner|Ты любишь кататься на велосипеде?|Do you like cycling?
@@ -32,32 +32,32 @@ O|nicht gern|nicht gern|Tom — fliegen — nicht gern|Tom fliegt nicht gern.||�
 E|nicht gern|nicht gern|Sie wartet nein gern.|nein|nicht|Она не любит ждать.|She doesn't like waiting.
 P|nicht gern|nicht gern|Ich gehe nicht ___ zum Arzt.|gern|lieber;am liebsten;gernst|Я не люблю ходить к врачу.|I don't like going to the doctor.
 O|nicht gern|nicht gern|wir — einkaufen — nicht gern|Wir kaufen nicht gern ein.||Мы — делать покупки — не любим. — Мы не любим ходить по магазинам.|We — shop — don't like. — We don't like shopping.
-T|nicht gern|nicht gern|Ich telefoniere ___ gern. (nicht)|nicht||Я не люблю говорить по телефону.|I don't like talking on the phone.
+T|nicht gern|nicht gern|Ich telefoniere ___ gern. (−)|nicht||Я не люблю говорить по телефону.|I don't like talking on the phone.
 P|lieber|lieber|Ich trinke gern Tee, aber ___ Kaffee.|lieber|gerner;liebster;mehr gern|Я люблю чай, но кофе больше.|I like tea, but I prefer coffee.
 P|lieber|lieber|Fährst du ___ mit dem Bus oder mit dem Rad?|lieber|gerner;liebster;mehr gern|Ты предпочитаешь автобус или велосипед?|Do you prefer the bus or the bike?
 T|lieber|lieber|Ich gehe gern ins Kino, aber noch ___ ins Theater.|lieber||Я люблю кино, но театр ещё больше.|I like the cinema, but I like the theatre even more.
 E|lieber|lieber|Ich esse gerner Reis als Nudeln.|gerner|lieber|Я больше люблю рис, чем макароны.|I prefer rice to pasta.
-O|lieber|lieber|Tee oder Kaffee? — ich — Tee — lieber|Ich trinke lieber Tee.||Чай или кофе? — я — чай — лучше. — Я лучше выпью чай.|Tea or coffee? — I — tea — rather. — I'd rather have tea.
+O|lieber|lieber|Tee oder Kaffee? — ich — Tee — lieber|Ich trinke lieber Tee.|Tee trinke ich lieber.|Чай или кофе? — я — чай — лучше. — Я лучше выпью чай.|Tea or coffee? — I — tea — rather. — I'd rather have tea.
 P|lieber|lieber|Wir bleiben heute ___ zu Hause. Es regnet.|lieber|gerner;liebsten;gernst|Сегодня мы лучше останемся дома. Идёт дождь.|We'd rather stay at home today. It's raining.
 T|lieber|lieber|Was machst du ___: lesen oder fernsehen?|lieber||Что ты больше любишь: читать или смотреть телевизор?|What do you prefer: reading or watching TV?
 O|lieber|lieber|Meer oder Berge? — wir — ans Meer — fahren — lieber|Wir fahren lieber ans Meer.||Море или горы? — мы — на море — ехать — лучше. — Мы лучше поедем на море.|Sea or mountains? — we — to the sea — go — rather. — We'd rather go to the seaside.
-E|lieber|lieber|Er spielt mehr gern Tennis als Fußball.|mehr|lieber|Он больше любит теннис, чем футбол.|He prefers tennis to football.
+E|lieber|lieber|Er spielt gerner Tennis als Fußball.|gerner|lieber|Он больше любит теннис, чем футбол.|He prefers tennis to football.
 P|lieber|lieber|Ich schreibe nicht gern Mails, ich telefoniere ___.|lieber|gerner;am lieber;liebsten|Я не люблю писать письма, лучше позвоню.|I don't like writing emails, I'd rather phone.
 O|lieber|lieber … als|Bus oder Zug? — sie — Zug — lieber|Sie fährt lieber mit dem Zug.||Автобус или поезд? — она — поезд — лучше. — Она предпочитает поезд.|Bus or train? — she — train — rather. — She prefers the train.
-T|lieber|lieber|Ich esse Fleisch, aber Fisch esse ich ___.|lieber||Я ем мясо, но рыбу люблю больше.|I eat meat, but I prefer fish.
+T|lieber|lieber|Ich esse gern Fleisch, aber Fisch esse ich ___. (gern → ?)|lieber||Я люблю мясо, но рыбу люблю больше.|I like meat, but I prefer fish.
 P|lieber|lieber|Möchtest du ___ Wasser oder Saft?|lieber|gerner;liebst;gernst|Ты бы лучше воды или сока?|Would you rather have water or juice?
 P|am liebsten|am liebsten|___ trinke ich Saft.|Am liebsten|Am lieber;Liebsten;Am gernsten|Больше всего я люблю сок.|I like juice best of all.
 P|am liebsten|am liebsten|Was isst du ___?|am liebsten|am lieber;am gernsten;liebste|Что ты любишь есть больше всего?|What do you like eating most?
 T|am liebsten|am liebsten|Ich spiele gern Tennis, lieber Fußball und ___ Basketball.|am liebsten||Я люблю теннис, больше — футбол, а больше всего — баскетбол.|I like tennis, I prefer football and I like basketball best.
 E|am liebsten|am liebsten|Am gernsten lese ich Krimis.|gernsten|liebsten|Больше всего я люблю читать детективы.|I like reading crime novels best.
-O|am liebsten|am liebsten|Lieblingsessen: Pizza — ich — am liebsten|Am liebsten esse ich Pizza.||Любимая еда: пицца — я — больше всего. — Больше всего я люблю пиццу.|Favourite food: pizza — I — best. — I like pizza best.
+O|am liebsten|am liebsten|Lieblingsessen: Pizza — ich — am liebsten|Am liebsten esse ich Pizza.|Ich esse am liebsten Pizza.|Любимая еда: пицца — я — больше всего. — Больше всего я люблю пиццу.|Favourite food: pizza — I — best. — I like pizza best.
 P|am liebsten|am liebsten|Im Urlaub schlafe ich ___ lange.|am liebsten|am lieber;liebster;am gernsten|В отпуске больше всего я люблю долго спать.|On holiday what I like best is sleeping in.
-T|am liebsten|am liebsten|Wohin fährst du ___ in den Urlaub?|am liebsten||Куда ты больше всего любишь ездить в отпуск?|Where do you like going on holiday most?
-O|am liebsten|am liebsten|Lieblingsfarbe: Blau — er — am liebsten — trägt|Er trägt am liebsten Blau.||Любимый цвет: синий — он — больше всего — носит. — Больше всего он любит носить синее.|Favourite colour: blue — he — best — wears. — He likes wearing blue best.
+P|am liebsten|am liebsten|Wohin fährst du ___ in den Urlaub?|am liebsten|am lieber;am gernsten;liebste|Куда ты больше всего любишь ездить в отпуск?|Where do you like going on holiday most?
+O|am liebsten|am liebsten|Lieblingsfarbe: Blau — er — am liebsten — trägt|Er trägt am liebsten Blau.|Am liebsten trägt er Blau.|Любимый цвет: синий — он — больше всего — носит. — Больше всего он любит носить синее.|Favourite colour: blue — he — best — wears. — He likes wearing blue best.
 E|am liebsten|am liebsten|Wir gehen am lieber in den Park.|lieber|liebsten|Больше всего мы любим ходить в парк.|We like going to the park best.
 P|am liebsten|am liebsten|Was machst du ___ am Wochenende?|am liebsten|am lieber;liebsten;am gernsten|Что ты больше всего любишь делать на выходных?|What do you like doing best at the weekend?
 T|am liebsten|am liebsten|Ich trinke gern Tee, lieber Kakao, aber ___ heiße Schokolade.|am liebsten||Я люблю чай, больше какао, а больше всего — горячий шоколад.|I like tea, I prefer cocoa, but I like hot chocolate best.
-O|am liebsten|am liebsten|Lieblingsfach: Mathe — die Kinder — am liebsten — lernen|Die Kinder lernen am liebsten Mathe.||Любимый предмет: математика — дети — больше всего — учить. — Дети больше всего любят математику.|Favourite subject: maths — the children — best — learn. — The children like maths best.
+O|am liebsten|am liebsten|Lieblingsfach: Mathe — die Kinder — am liebsten — lernen|Die Kinder lernen am liebsten Mathe.|Am liebsten lernen die Kinder Mathe.|Любимый предмет: математика — дети — больше всего — учить. — Дети больше всего любят математику.|Favourite subject: maths — the children — best — learn. — The children like maths best.
 """
 TAB = lambda h: table(h[:2], [["+", "Ich esse <b>gern</b> Fisch."], ["−", "Ich koche <b>nicht gern</b>."], ["++", "Ich trinke <b>lieber</b> Kaffee (als Tee)."], ["+++", "<b>Am liebsten</b> trinke ich Saft."]])
 def B(lang):

@@ -11,13 +11,13 @@ P|dass|ich denke, dass|Ich denke, ___ das Internet nützlich ist.|dass|das;weil;
 P|dass|ich finde, dass|Ich finde, ___ Fernsehen langweilig ist.|dass|das;weil;wenn|Я считаю, что телевидение скучное.|I find that TV is boring.
 T|dass|ich glaube, dass|Ich glaube, ___ er heute nicht kommt.||Я думаю, что он сегодня не придёт.|I believe he isn't coming today.
 E|dass|ich weiß, dass|Ich weiß, ob du recht hast.|ob|dass|Я знаю, что ты прав.|I know that you're right.
-P|dass|es ist wichtig, dass|Es ist wichtig, ___ Kinder genug schlafen.|dass|das;weil;ob|Важно, чтобы дети высыпались.|It's important that children get enough sleep.
+P|dass|es ist wichtig, dass|Es ist wichtig, ___ Kinder genug schlafen.|dass|das;weil;denn|Важно, чтобы дети высыпались.|It's important that children get enough sleep.
 T|dass|ich hoffe, dass|Ich hoffe, ___ das Wetter morgen schön ist.||Надеюсь, что завтра будет хорошая погода.|I hope the weather is nice tomorrow.
 P|dass|er sagt, dass|Er sagt, ___ er keine Zeit hat.|dass|das;weil;ob|Он говорит, что у него нет времени.|He says he has no time.
 E|dass|ich finde, dass|Ich finde, weil Handys zu teuer sind.|weil|dass|Я считаю, что телефоны слишком дорогие.|I think that mobiles are too expensive.
 P|dass|ich bin sicher, dass|Ich bin sicher, ___ du die Prüfung schaffst.|dass|das;ob;wenn|Я уверен, что ты сдашь экзамен.|I'm sure that you'll pass the exam.
 T|dass|es ist schön, dass|Es ist schön, ___ du da bist.||Здорово, что ты здесь.|It's nice that you're here.
-P|dass|ich freue mich, dass|Ich freue mich, ___ ihr kommt.|dass|das;ob;wenn|Я рад, что вы придёте.|I'm glad you're coming.
+P|dass|ich freue mich, dass|Ich freue mich, ___ ihr kommt.|dass|das;ob;was|Я рад, что вы придёте.|I'm glad you're coming.
 P|dass|meinst du, dass|Meinst du, ___ das eine gute Idee ist?|dass|das;weil;wenn|Ты думаешь, что это хорошая идея?|Do you think that's a good idea?
 T|dass|schade, dass|Schade, ___ du nicht mitkommen kannst.||Жаль, что ты не можешь пойти.|It's a pity you can't come along.
 E|dass|ich hoffe, dass|Ich hoffe, wenn es dir gut geht.|wenn|dass|Надеюсь, что у тебя всё хорошо.|I hope you're well.
@@ -47,7 +47,7 @@ E|das|das / dass|Dass Wetter ist heute schön.|Dass|Das|Сегодня хоро�
 T|das|das / dass|Ich hoffe, ___ das Paket heute kommt.|dass||Надеюсь, что посылка придёт сегодня.|I hope the parcel comes today.
 P|das|das / dass|Das Kind, ___ dort spielt, ist mein Sohn.|das|dass;der;die|Ребёнок, который там играет, — мой сын.|The child playing over there is my son.
 E|das|das / dass|Es ist gut, das du hier bist.|das|dass|Хорошо, что ты здесь.|It's good that you're here.
-P|das|das / dass|Hast du gehört, ___ Anna ein Baby bekommen hat?|dass|das;ob;wenn|Ты слышал, что у Анны родился ребёнок?|Have you heard that Anna has had a baby?
+P|das|das / dass|Hast du gehört, ___ Anna ein Baby bekommen hat?|dass|das;weil;wenn|Ты слышал, что у Анны родился ребёнок?|Have you heard that Anna has had a baby?
 T|das|das / dass|Ich weiß, ___ du das kannst.|dass||Я знаю, что ты это можешь.|I know you can do it.
 P|das|das / dass|Ich nehme ___ Fahrrad, nicht das Auto.|das|dass;den;der|Я возьму велосипед, а не машину.|I'll take the bike, not the car.
 E|das|das / dass|Er hat gesagt, das er später kommt.|das|dass|Он сказал, что придёт позже.|He said he'd come later.

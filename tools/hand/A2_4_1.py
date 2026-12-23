@@ -14,54 +14,54 @@ P|konnte|können|Früher ___ ich kein Deutsch sprechen.|konnte|könnte;kann;konn
 P|konnte|können|Gestern ___ er nicht kommen, er war krank.|konnte|könnte;kann;konntest|Вчера он не смог прийти, он болел.|He couldn't come yesterday, he was ill.
 T|konnte|können|Als Kind ___ ich gut schwimmen. (können)|konnte||В детстве я хорошо плавал.|As a child I could swim well.
 E|konnte|können|Ich könnte gestern nicht schlafen.|könnte|konnte|Вчера я не мог уснуть.|I couldn't sleep yesterday.
-P|konnte|können|Wir ___ den Bus nicht mehr erreichen.|konnten|könnten;können;konnte|Мы уже не успели на автобус.|We couldn't catch the bus any more.
-T|konnte|können|Leider ___ sie nicht zur Party kommen. (können)|konnte||К сожалению, она не смогла прийти на вечеринку.|Unfortunately she couldn't come to the party.
-P|konnte|können|___ du die Aufgabe lösen?|Konntest|Konnte;Könntest;Kannst|Ты смог решить задачу?|Were you able to solve the task?
+P|konnte|können|Gestern ___ wir den Bus nicht mehr erreichen.|konnten|könnten;können;konnte|Вчера мы уже не успели на автобус.|Yesterday we couldn't catch the bus any more.
+T|konnte|können|Leider ___ Anna gestern nicht zur Party kommen. (können)|konnte||К сожалению, Анна вчера не смогла прийти на вечеринку.|Unfortunately Anna couldn't come to the party yesterday.
+P|konnte|können|___ du die Aufgabe gestern lösen?|Konntest|Konnte;Konntet;Kannst|Ты смог вчера решить задачу?|Were you able to solve the task yesterday?
 E|konnte|können|Wir kannten das Problem schnell lösen.|kannten|konnten|Мы быстро смогли решить проблему.|We were able to solve the problem quickly.
-P|konnte|können|Im Urlaub ___ ich endlich lange schlafen.|konnte|könnte;kann;konnten|В отпуске я наконец мог долго спать.|On holiday I could finally sleep late.
+P|konnte|können|Im letzten Urlaub ___ ich endlich lange schlafen.|konnte|könnte;kann;konnten|В прошлом отпуске я наконец мог долго спать.|On my last holiday I could finally sleep late.
 P|musste|müssen|Früher ___ ich eine Uniform tragen.|musste|müsste;muss;mussten|Раньше мне приходилось носить форму.|I used to have to wear a uniform.
 P|musste|müssen|Gestern ___ wir lange warten.|mussten|musste;müssten;müssen|Вчера нам пришлось долго ждать.|Yesterday we had to wait a long time.
-T|musste|müssen|Ich ___ heute früh aufstehen. (müssen)|musste||Сегодня мне пришлось рано встать.|I had to get up early today.
+T|musste|müssen|Ich ___ gestern früh aufstehen. (müssen)|musste||Вчера мне пришлось рано встать.|I had to get up early yesterday.
 E|musste|müssen|Er müsste letzte Woche viel arbeiten.|müsste|musste|На прошлой неделе ему пришлось много работать.|He had to work a lot last week.
-P|musste|müssen|___ du lange beim Arzt warten?|Musstest|Musste;Müsstest;Musst|Тебе пришлось долго ждать у врача?|Did you have to wait long at the doctor's?
-T|musste|müssen|Die Kinder ___ um acht im Bett sein. (müssen)|mussten||Дети должны были быть в постели в восемь.|The children had to be in bed at eight.
-P|musste|müssen|Wegen des Staus ___ sie den Zug nehmen.|musste|müsste;muss;mussten|Из-за пробки ей пришлось ехать на поезде.|Because of the traffic jam she had to take the train.
+P|musste|müssen|___ du gestern lange beim Arzt warten?|Musstest|Musste;Musstet;Musst|Тебе вчера пришлось долго ждать у врача?|Did you have to wait long at the doctor's yesterday?
+T|musste|müssen|Früher ___ die Kinder um acht im Bett sein. (müssen)|mussten||Раньше детям нужно было быть в постели в восемь.|The children used to have to be in bed at eight.
+P|musste|müssen|Wegen des Staus ___ meine Frau gestern den Zug nehmen.|musste|müsste;muss;mussten|Из-за пробки моей жене вчера пришлось ехать на поезде.|Because of the traffic jam my wife had to take the train yesterday.
 E|musste|müssen|Wir muss gestern Überstunden machen.|muss|mussten|Вчера нам пришлось работать сверхурочно.|We had to work overtime yesterday.
-P|musste|müssen|In der Schule ___ ich jeden Tag Hausaufgaben machen.|musste|müsste;muss;musstest|В школе мне каждый день приходилось делать домашку.|At school I had to do homework every day.
+P|musste|müssen|Als Schüler ___ ich jeden Tag Hausaufgaben machen.|musste|müsste;muss;musstest|Когда я был школьником, мне каждый день приходилось делать домашку.|As a pupil I had to do homework every day.
 P|wollte|wollen|Als Kind ___ ich Pilot werden.|wollte|wollen;will;wolltest|В детстве я хотел стать пилотом.|As a child I wanted to be a pilot.
 P|wollte|wollen|Wir ___ ans Meer fahren, aber es hat geregnet.|wollten|wollte;wollen;wolltet|Мы хотели поехать на море, но шёл дождь.|We wanted to go to the seaside, but it rained.
 T|wollte|wollen|Er ___ dich gestern anrufen. (wollen)|wollte||Он хотел тебе вчера позвонить.|He wanted to call you yesterday.
 E|wollte|wollen|Ich will gestern ins Kino gehen, aber ich hatte keine Zeit.|will|wollte|Вчера я хотел пойти в кино, но не было времени.|I wanted to go to the cinema yesterday, but I had no time.
 P|wollte|wollen|Was ___ du als Kind werden?|wolltest|wollte;willst;wolltet|Кем ты хотел стать в детстве?|What did you want to be as a child?
-T|wollte|wollen|Meine Eltern ___ immer in Deutschland leben. (wollen)|wollten||Мои родители всегда хотели жить в Германии.|My parents always wanted to live in Germany.
-P|wollte|wollen|Sie ___ eigentlich Ärztin werden.|wollte|wollen;will;wollten|Вообще-то она хотела стать врачом.|She actually wanted to become a doctor.
+T|wollte|wollen|Meine Eltern ___ schon als Kinder in Deutschland leben. (wollen)|wollten||Мои родители ещё в детстве хотели жить в Германии.|My parents already wanted to live in Germany as children.
+P|wollte|wollen|Meine Schwester ___ eigentlich Ärztin werden, aber jetzt ist sie Lehrerin.|wollte|wollen;will;wolltest|Вообще-то моя сестра хотела стать врачом, но теперь она учительница.|My sister actually wanted to become a doctor, but now she's a teacher.
 E|wollte|wollen|Ihr wolltest doch früher kommen!|wolltest|wolltet|Вы же хотели прийти раньше!|You wanted to come earlier!
-P|wollte|wollen|Ich ___ dir nur kurz Hallo sagen.|wollte|will;wollen;wolltest|Я просто хотел быстро поздороваться.|I just wanted to say hello quickly.
+P|wollte|wollen|Ich ___ dir nur kurz Hallo sagen.|wollte|wollen;wolltest;wolltet|Я просто хотел быстро поздороваться.|I just wanted to say hello quickly.
 P|durfte|dürfen|Als Kind ___ ich nicht allein in die Stadt fahren.|durfte|dürfte;darf;durften|В детстве мне нельзя было одному ездить в город.|As a child I wasn't allowed to go into town alone.
 P|durfte|dürfen|Früher ___ man im Restaurant rauchen.|durfte|dürfte;darf;durften|Раньше в ресторане можно было курить.|You used to be allowed to smoke in restaurants.
-T|durfte|dürfen|Im Krankenhaus ___ er keinen Besuch bekommen. (dürfen)|durfte||В больнице ему нельзя было принимать посетителей.|In hospital he wasn't allowed visitors.
+T|durfte|dürfen|Letzte Woche im Krankenhaus ___ er keinen Besuch bekommen. (dürfen)|durfte||На прошлой неделе в больнице ему нельзя было принимать посетителей.|Last week in hospital he wasn't allowed visitors.
 E|durfte|dürfen|Wir dürften früher nicht lange fernsehen.|dürften|durften|Раньше нам нельзя было долго смотреть телевизор.|We weren't allowed to watch TV for long before.
 P|durfte|dürfen|___ du als Kind Süßigkeiten essen?|Durftest|Durfte;Dürftest;Darfst|Тебе в детстве разрешали есть сладкое?|Were you allowed to eat sweets as a child?
-T|durfte|dürfen|Die Kinder ___ bis zehn Uhr aufbleiben. (dürfen)|durften||Детям разрешили не спать до десяти.|The children were allowed to stay up until ten.
+T|durfte|dürfen|Gestern ___ die Kinder bis zehn Uhr aufbleiben. (dürfen)|durften||Вчера детям разрешили не спать до десяти.|Yesterday the children were allowed to stay up until ten.
 P|durfte|dürfen|Ich ___ gestern früher nach Hause gehen.|durfte|dürfte;darf;durften|Вчера мне разрешили уйти домой пораньше.|I was allowed to go home earlier yesterday.
 E|durfte|dürfen|Er darf gestern nicht mitkommen.|darf|durfte|Вчера ему нельзя было пойти с нами.|He wasn't allowed to come along yesterday.
-P|sollte|sollen|Ich ___ dich von Anna grüßen.|sollte|sollen;soll;solltest|Анна просила передать тебе привет.|Anna asked me to say hello to you.
-P|sollte|sollen|Der Arzt hat gesagt, ich ___ weniger rauchen.|sollte|soll;sollen;solltest|Врач сказал, что мне следует меньше курить.|The doctor said I should smoke less.
-T|sollte|sollen|Wir ___ um neun im Büro sein. (sollen)|sollten||Мы должны были быть в офисе в девять.|We were supposed to be at the office at nine.
+P|sollte|sollen|Ich ___ dich von Anna grüßen.|sollte|sollen;solltest;solltet|Анна просила передать тебе привет.|Anna asked me to say hello to you.
+P|sollte|sollen|Der Arzt hat gesagt, ich ___ weniger rauchen.|sollte|sollen;solltest;solltet|Врач сказал, что мне следует меньше курить.|The doctor said I should smoke less.
+T|sollte|sollen|Gestern ___ wir um neun im Büro sein. (sollen)|sollten||Вчера мы должны были быть в офисе в девять.|Yesterday we were supposed to be at the office at nine.
 E|sollte|sollen|Du solltet doch Brot kaufen!|solltet|solltest|Ты же должен был купить хлеба!|You were supposed to buy bread!
-P|sollte|sollen|Was ___ ich mitbringen? Ich habe es vergessen.|sollte|soll;sollten;solltest|Что я должен был принести? Я забыл.|What was I supposed to bring? I've forgotten.
+P|sollte|sollen|Was ___ ich mitbringen? Ich habe es vergessen.|sollte|sollten;solltest;solltet|Что я должен был принести? Я забыл.|What was I supposed to bring? I've forgotten.
 T|sollte|sollen|Der Zug ___ um acht ankommen, aber er hatte Verspätung. (sollen)|sollte||Поезд должен был прибыть в восемь, но опоздал.|The train was supposed to arrive at eight, but it was late.
 P|sollte|sollen|Ihr ___ doch anrufen!|solltet|sollte;solltest;sollten|Вы же должны были позвонить!|You were supposed to call!
 P|Endung|du|Warum ___ du nicht kommen? (können)|konntest|konnte;konntet;konnten|Почему ты не смог прийти?|Why couldn't you come?
 P|Endung|ihr|___ ihr lange warten? (müssen)|Musstet|Musste;Musstest;Mussten|Вам пришлось долго ждать?|Did you have to wait long?
-T|Endung|wir|Wir ___ früh losfahren. (wollen)|wollten||Мы хотели выехать рано.|We wanted to leave early.
+T|Endung|wir|Wir ___ gestern früh losfahren. (wollen)|wollten||Вчера мы хотели выехать рано.|We wanted to leave early yesterday.
 E|Endung|du|Du musste gestern arbeiten, oder?|musste|musstest|Тебе вчера пришлось работать, да?|You had to work yesterday, didn't you?
 P|Endung|sie (Pl.)|Die Gäste ___ nicht länger bleiben. (können)|konnten|konnte;konntet;konntest|Гости не смогли остаться дольше.|The guests couldn't stay any longer.
 T|Endung|ihr|Was ___ ihr als Kinder nicht machen? (dürfen)|durftet||Что вам нельзя было делать в детстве?|What weren't you allowed to do as children?
 E|Endung|ich|Ich wolltet dir helfen.|wolltet|wollte|Я хотел тебе помочь.|I wanted to help you.
-O|Endung|Präteritum|Früher: Uniform tragen (müssen)|Früher musste ich eine Uniform tragen.||Раньше: носить форму. — Раньше мне приходилось носить форму.|In the past: wear a uniform. — I used to have to wear a uniform.
-O|Endung|Präteritum|Gestern: nicht kommen (können)|Gestern konnte er nicht kommen.||Вчера: не прийти. — Вчера он не смог прийти.|Yesterday: not come. — Yesterday he couldn't come.
-O|Endung|Präteritum|Als Kind: Pilot werden (wollen)|Als Kind wollte ich Pilot werden.||В детстве: стать пилотом. — В детстве я хотел стать пилотом.|As a child: become a pilot. — As a child I wanted to be a pilot.
+O|Endung|Präteritum|Früher: Uniform tragen (müssen)|Früher musste ich eine Uniform tragen.|Ich musste früher eine Uniform tragen.|Раньше: носить форму. — Раньше мне приходилось носить форму.|In the past: wear a uniform. — I used to have to wear a uniform.
+O|Endung|Präteritum|Gestern: nicht kommen (können)|Gestern konnte er nicht kommen.|Er konnte gestern nicht kommen.|Вчера: не прийти. — Вчера он не смог прийти.|Yesterday: not come. — Yesterday he couldn't come.
+O|Endung|Präteritum|Als Kind: Pilot werden (wollen)|Als Kind wollte ich Pilot werden.|Ich wollte als Kind Pilot werden.|В детстве: стать пилотом. — В детстве я хотел стать пилотом.|As a child: become a pilot. — As a child I wanted to be a pilot.
 """
 TAB = lambda h: table(h, [["können", "<b>konnte</b>", "konntest", "konnten"], ["müssen", "<b>musste</b>", "musstest", "mussten"], ["wollen", "<b>wollte</b>", "wolltest", "wollten"], ["dürfen", "<b>durfte</b>", "durftest", "durften"], ["sollen", "<b>sollte</b>", "solltest", "sollten"]])
 def B(lang):

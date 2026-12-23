@@ -14,7 +14,7 @@ P|Artikel|letztes Wort|___ Schlafzimmer ist klein. (schlafen + das Zimmer)|Das|D
 T|Artikel|letztes Wort|___ Bushaltestelle ist dort. (der Bus + die Haltestelle)|Die||Автобусная остановка там.|The bus stop is over there.
 E|Artikel|letztes Wort|Der Wohnzimmer ist hell.|Der|Das|Гостиная светлая.|The living room is bright.
 P|Artikel|letztes Wort|Wo ist ___ Zahnbürste? (der Zahn + die Bürste)|die|der;das;den|Где зубная щётка?|Where's the toothbrush?
-T|Artikel|letztes Wort|Ich trinke ___ Orangensaft. (die Orange + der Saft, Akk)|einen||Я пью апельсиновый сок.|I'm drinking an orange juice.
+T|Artikel|letztes Wort|Ich trinke ___ Orangensaft. (die Orange + der Saft, Akk)|einen|den|Я пью апельсиновый сок.|I'm drinking an orange juice.
 E|Artikel|letztes Wort|Die Kleiderschrank ist voll.|Die|Der|Шкаф для одежды полный.|The wardrobe is full.
 P|Artikel|letztes Wort|___ Fußballspiel beginnt um acht. (der Fußball + das Spiel)|Das|Der;Die;Den|Футбольный матч начинается в восемь.|The football match starts at eight.
 P|Artikel|letztes Wort|Ich brauche ___ Waschmaschine. (waschen + die Maschine)|eine|einen;ein;einer|Мне нужна стиральная машина.|I need a washing machine.
@@ -33,7 +33,7 @@ P|Nomen|Nomen + Nomen|Ein Zimmer für Kinder ist ein ___.|Kinderzimmer|Zimmerkin
 T|Nomen|Nomen + Nomen|die Hand + der Schuh = der ___|Handschuh||рука + обувь = перчатка|hand + shoe = glove
 O|Nomen|Nomen + Nomen|die Stadt + das Zentrum — wir wohnen|Wir wohnen im Stadtzentrum.||Город + центр — мы живём. — Мы живём в центре города.|Town + centre — we live. — We live in the town centre.
 P|Nomen|Nomen + Nomen|Ein Brot mit Käse ist ein ___.|Käsebrot|Brotkäse;Käsbrot;Käse-Brote|Хлеб с сыром — это бутерброд с сыром.|Bread with cheese is a cheese sandwich.
-T|Nomen|Nomen + Nomen|das Wort + das Buch = das ___|Wörterbuch||слово + книга = словарь|word + book = dictionary
+T|Nomen|Nomen + Nomen|die Wörter + das Buch = das ___|Wörterbuch||слова + книга = словарь|words + book = dictionary
 T|Artikel|letztes Wort|Wie teuer ist ___ Busfahrkarte? (der Bus + die Fahrkarte)|die||Сколько стоит автобусный билет?|How much is the bus ticket?
 P|Nomen|Nomen + Nomen|Ein Glas für Wein ist ein ___.|Weinglas|Glaswein;Weingläser;Weinesglas|Бокал для вина — это винный бокал.|A glass for wine is a wine glass.
 P|Verb|Verbstamm|schreiben + der Tisch = der ___|Schreibtisch|Schreibentisch;Tischschreib;Schreibetisch|писать + стол = письменный стол|write + table = desk
@@ -45,7 +45,7 @@ T|Verb|Verbstamm|parken + der Platz = der ___|Parkplatz||парковать + м
 O|Verb|Verbstamm|wohnen + das Zimmer — ist schön|Das Wohnzimmer ist schön.||Жить + комната — красивая. — Гостиная красивая.|Live + room — is nice. — The living room is nice.
 P|Verb|Verbstamm|Hier dürfen Sie parken: Das ist ein ___.|Parkplatz|Parkenplatz;Platzpark;Parkeplatz|Здесь можно парковаться: это парковка.|You can park here: it's a car park.
 E|Verb|Verbstamm|Wir brauchen eine neue Waschenmaschine.|Waschenmaschine|Waschmaschine|Нам нужна новая стиральная машина.|We need a new washing machine.
-T|Verb|Verbstamm|lesen + die Brille = die ___|Lesebrille||читать + очки = очки для чтения|read + glasses = reading glasses
+T|Verb|Verbstamm|backen + der Ofen = der ___|Backofen||печь (выпекать) + печь = духовка|bake + oven = oven
 P|Verb|Verbstamm|Ein Tisch zum Spielen ist ein ___.|Spieltisch|Spielentisch;Tischspiel;Spieletische|Стол для игр — это игровой стол.|A table for playing is a games table.
 O|Verb|Verbstamm|kochen + das Buch — ich lese|Ich lese ein Kochbuch.||Готовить + книга — я читаю. — Я читаю кулинарную книгу.|Cook + book — I'm reading. — I'm reading a cookbook.
 P|Adjektiv|Adjektiv + Nomen|kühl + der Schrank = der ___|Kühlschrank|Kühlerschrank;Schrankkühl;Kühleschrank|прохладный + шкаф = холодильник|cool + cupboard = fridge
@@ -67,18 +67,18 @@ def B(lang):
         return ("<p>Немцы склеивают слова в одно: <b>Kompositum</b>. Главное слово — <b>последнее</b>, первое его уточняет: Apfelsaft — это сок (из яблок). "
                 "Поэтому и <b>Artikel</b> берётся от последнего слова. Первая часть может быть существительным (<b>Nomen</b>), основой глагола без -en (<b>Verb</b>) или прилагательным без окончания (<b>Adjektiv</b>). "
                 "Иногда между частями появляется -s- или -n-: Geburtstag<b>s</b>party, Tomate<b>n</b>saft.</p>" + TAB(t),
-                ["Последнее слово = что это + какой артикль.", "Первое слово = какое / для чего / из чего.", "Глагол → без -en: schlaf<s>en</s>zimmer → Schlafzimmer.", "Пишется слитно и с большой буквы: der Kühlschrank."],
+                ["Последнее слово = что это + какой артикль.", "Первое слово = какое / для чего / из чего.", "Глагол → без -en: schlaf<s>en</s>zimmer → Schlafzimmer (иногда остаётся -e-: Lesebrille).", "Пишется слитно и с большой буквы: der Kühlschrank."],
                 [("die Haustür", "входная дверь"), ("der Schreibtisch", "письменный стол"), ("der Kühlschrank", "холодильник"), ("das Kinderzimmer", "детская комната")],
                 ["✗ <b>Der</b> Wohnzimmer → ✓ <b>Das</b> Wohnzimmer (das Zimmer)", "✗ <b>Schreiben</b>tisch → ✓ <b>Schreib</b>tisch", "✗ <b>Große</b>stadt → ✓ <b>Groß</b>stadt", "✗ Saftapfel (= яблоко) ≠ ✓ Apfelsaft (= сок)"])
     if lang == "de":
         return ("<p>Ein <b>Kompositum</b> verbindet Wörter zu einem. Das <b>letzte</b> Wort ist die Hauptsache, das erste erklärt es: Apfelsaft ist ein Saft. "
                 "Deshalb kommt auch der <b>Artikel</b> vom letzten Wort. Vorn steht ein <b>Nomen</b>, ein <b>Verb</b>stamm (ohne -en) oder ein <b>Adjektiv</b> (ohne Endung). "
                 "Manchmal steht -s- oder -n- dazwischen: Geburtstag<b>s</b>party, Tomate<b>n</b>saft.</p>" + TAB(t),
-                ["Letztes Wort = was es ist + Artikel.", "Erstes Wort = was für ein / wofür.", "Verb → ohne -en: Schlafzimmer.", "Zusammen und groß: der Kühlschrank."],
+                ["Letztes Wort = was es ist + Artikel.", "Erstes Wort = was für ein / wofür.", "Verb → ohne -en: Schlafzimmer (manchmal bleibt -e-: Lesebrille).", "Zusammen und groß: der Kühlschrank."],
                 [("die Haustür", ""), ("der Schreibtisch", ""), ("der Kühlschrank", ""), ("das Kinderzimmer", "")],
                 ["✗ <b>Der</b> Wohnzimmer → ✓ <b>Das</b> Wohnzimmer", "✗ <b>Schreiben</b>tisch → ✓ <b>Schreib</b>tisch", "✗ <b>Große</b>stadt → ✓ <b>Groß</b>stadt", "✗ Saftapfel ≠ ✓ Apfelsaft"])
     return ("<p>German glues words together into one: a <b>Kompositum</b>. The <b>last</b> word is the main thing, the first describes it: Apfelsaft is juice (from apples). "
-            "So the <b>Artikel</b> (article) also comes from the last word. The first part can be a noun (<b>Nomen</b>), a verb stem without -en (<b>Verb</b>) or an adjective with no ending (<b>Adjektiv</b>). "
+            "So the <b>Artikel</b> (article) also comes from the last word. The first part can be a noun (<b>Nomen</b>), a verb stem without -en (<b>Verb</b>; sometimes an -e- stays: Lesebrille) or an adjective with no ending (<b>Adjektiv</b>). "
             "Sometimes -s- or -n- goes in between: Geburtstag<b>s</b>party, Tomate<b>n</b>saft.</p>" + TAB(t),
             ["Last word = what it is + which article.", "First word = what kind / what for / made of what.", "Verb → drop -en: Schlafzimmer.", "Written as one word with a capital: der Kühlschrank."],
             [("die Haustür", "front door"), ("der Schreibtisch", "desk"), ("der Kühlschrank", "fridge"), ("das Kinderzimmer", "children's room")],

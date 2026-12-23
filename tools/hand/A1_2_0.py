@@ -30,7 +30,7 @@ P|er arbeitet|-et|Was ___ der Kaffee?|kostet|kost;kosten;koste|Сколько с
 T|er arbeitet|-et|Er ___ heute bis fünf. (arbeiten)|arbeitet||Он сегодня работает до пяти.|He's working until five today.
 E|er arbeitet|-et|Sie findt den Schlüssel nicht.|findt|findet|Она не может найти ключ.|She can't find the key.
 P|er arbeitet|-s → -t|Er ___ Ahmet.|heißt|heißet;heißst;heiß|Его зовут Ахмет.|His name is Ahmet.
-O|er arbeitet|-et|der Lehrer — die Grammatik — erklären → erklärt|Der Lehrer erklärt die Grammatik.||Учитель — грамматика — объяснять. — Учитель объясняет грамматику.|The teacher — the grammar — explain. — The teacher explains the grammar.
+O|er kommt|-t|der Lehrer — die Grammatik — erklären → erklärt|Der Lehrer erklärt die Grammatik.||Учитель — грамматика — объяснять. — Учитель объясняет грамматику.|The teacher — the grammar — explain. — The teacher explains the grammar.
 P|er arbeitet|-s → -t|Lisa ___ jeden Tag.|tanzt|tanzet;tanzst;tanz|Она танцует каждый день.|She dances every day.
 T|er arbeitet|-et|Das Kind ___ ein Bild. (zeichnen)|zeichnet||Ребёнок рисует картинку.|The child is drawing a picture.
 P|er arbeitet|-et|Er ___ einen Brief. (beantworten)|beantwortet|beantwortt;beantworten;beantworte|Он отвечает на письмо.|He's answering a letter.
@@ -63,17 +63,17 @@ TAB = lambda h: table(["", "kommen", "arbeiten", "sein", "haben"], [["er / sie /
 def B(lang):
     if lang == "ru":
         return ("<p>Для <b>er / sie / es</b> (он, она, оно — и любое существительное в ед. ч.: Anna, mein Vater, das Kind) к основе добавляем <b>-t</b>: er kommt. "
-                "Если основа на -t или -d → <b>-et</b> (er arbeitet). Для <b>sie</b> (они) и вежливого <b>Sie</b> → <b>-en</b>, как инфинитив: sie kommen. sein и haben — неправильные: ist / sind, hat / haben.</p>" + TAB(None),
+                "Если основа на -t или -d → <b>-et</b> (er arbeitet); так же после согласного + m/n: er zeichnet, er öffnet. Для <b>sie</b> (они) и вежливого <b>Sie</b> → <b>-en</b>, как инфинитив: sie kommen. sein и haben — неправильные: ist / sind, hat / haben.</p>" + TAB(None),
                 ["Один человек / вещь → <b>-t</b>: Anna wohnt, das Kind spielt.", "arbeiten, finden, warten, kosten → <b>-et</b>.", "Несколько / Sie → <b>-en</b>: Tom und Anna lernen.", "er ist, er hat · sie sind, sie haben."],
                 [("Er kommt aus der Türkei.", "Он из Турции."), ("Sie arbeitet bei Siemens.", "Она работает в Siemens."), ("Meine Eltern wohnen in Kiew.", "Мои родители живут в Киеве."), ("Anna hat zwei Kinder.", "У Анны двое детей.")],
                 ["✗ Maria <b>lernen</b> → ✓ Maria <b>lernt</b>", "✗ er <b>arbeit</b> → ✓ er <b>arbeitet</b>", "✗ Meine Eltern <b>wohnt</b> → ✓ … <b>wohnen</b>", "✗ Er <b>trinkst</b> → ✓ Er <b>trinkt</b>"])
     if lang == "de":
-        return ("<p><b>er / sie / es</b> (und Singular-Nomen) → Stamm + <b>-t</b>: er kommt. Stamm auf -t / -d → <b>-et</b>: er arbeitet. <b>sie</b> (Plural) / <b>Sie</b> → <b>-en</b>: sie kommen. sein / haben: ist, sind, hat, haben.</p>" + TAB(None),
+        return ("<p><b>er / sie / es</b> (und Singular-Nomen) → Stamm + <b>-t</b>: er kommt. Stamm auf -t / -d → <b>-et</b>: er arbeitet (auch: er zeichnet, er öffnet). <b>sie</b> (Plural) / <b>Sie</b> → <b>-en</b>: sie kommen. sein / haben: ist, sind, hat, haben.</p>" + TAB(None),
                 ["Singular → <b>-t</b>.", "-t / -d → <b>-et</b>.", "Plural / Sie → <b>-en</b>.", "er ist, er hat · sie sind, sie haben."],
                 [("Er kommt aus der Türkei.", ""), ("Sie arbeitet bei Siemens.", ""), ("Meine Eltern wohnen in Kiew.", ""), ("Anna hat zwei Kinder.", "")],
                 ["✗ Maria <b>lernen</b> → ✓ Maria <b>lernt</b>", "✗ er <b>arbeit</b> → ✓ er <b>arbeitet</b>", "✗ Meine Eltern <b>wohnt</b> → ✓ … <b>wohnen</b>", "✗ Er <b>trinkst</b> → ✓ Er <b>trinkt</b>"])
     return ("<p>For <b>er / sie / es</b> (he, she, it — and any singular noun: Anna, mein Vater, das Kind) add <b>-t</b> to the stem: er kommt. "
-            "If the stem ends in -t or -d → <b>-et</b> (er arbeitet). For <b>sie</b> (they) and polite <b>Sie</b> → <b>-en</b>, like the infinitive: sie kommen. sein and haben are irregular: ist / sind, hat / haben.</p>" + TAB(None),
+            "If the stem ends in -t or -d → <b>-et</b> (er arbeitet); the same after a consonant + m/n: er zeichnet, er öffnet. For <b>sie</b> (they) and polite <b>Sie</b> → <b>-en</b>, like the infinitive: sie kommen. sein and haben are irregular: ist / sind, hat / haben.</p>" + TAB(None),
             ["One person / thing → <b>-t</b>: Anna wohnt, das Kind spielt.", "arbeiten, finden, warten, kosten → <b>-et</b>.", "Several / Sie → <b>-en</b>: Tom und Anna lernen.", "er ist, er hat · sie sind, sie haben."],
             [("Er kommt aus der Türkei.", "He's from Turkey."), ("Sie arbeitet bei Siemens.", "She works at Siemens."), ("Meine Eltern wohnen in Kiew.", "My parents live in Kyiv."), ("Anna hat zwei Kinder.", "Anna has two children.")],
             ["✗ Maria <b>lernen</b> → ✓ Maria <b>lernt</b>", "✗ er <b>arbeit</b> → ✓ er <b>arbeitet</b>", "✗ Meine Eltern <b>wohnt</b> → ✓ … <b>wohnen</b>", "✗ Er <b>trinkst</b> → ✓ Er <b>trinkt</b>"])

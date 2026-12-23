@@ -49,15 +49,15 @@ P|Wie viel|Wann?|___ hast du Geburtstag? — Im Mai.|Wann|Wo;Wie;Was|Когда 
 P|Wer|Wer?|___ ist das? — Das ist meine Lehrerin.|Wer|Was;Wo;Wie|Кто это? — Это моя учительница.|Who's that? — That's my teacher.
 P|Wer|Warum?|___ kommst du nicht? — Ich bin krank.|Warum|Wer;Wo;Was|Почему ты не придёшь? — Я болен.|Why aren't you coming? — I'm ill.
 T|Wer|Wer?|___ spricht Englisch? — Tom.|Wer||Кто говорит по-английски? — Том.|Who speaks English? — Tom.
-E|Wer|Wer?|Was ist der Mann da? — Mein Nachbar.|Was|Wer|Кто тот мужчина? — Мой сосед.|Who's that man? — My neighbour.
+E|Wer|Wer?|Was kocht heute? — Mein Nachbar.|Was|Wer|Кто сегодня готовит? — Мой сосед.|Who's cooking today? — My neighbour.
 O|Wer|Wer?|Frage: heute — kochen — wer|Wer kocht heute?||Вопрос: сегодня — готовить — кто. — Кто сегодня готовит?|Question: today — cook — who. — Who's cooking today?
 P|Wer|Warum?|___ lernst du Deutsch? — Für die Arbeit.|Warum|Wer;Wo;Wann|Почему ты учишь немецкий? — Для работы.|Why are you learning German? — For work.
-T|Wer|Warum?|___ bist du so müde? — Ich habe schlecht geschlafen.|Warum||Почему ты такой уставший? — Я плохо спал.|Why are you so tired? — I slept badly.
+T|Wer|Warum?|___ bist du so müde? — Ich habe schlecht geschlafen.|Warum|Wieso;Weshalb|Почему ты такой уставший? — Я плохо спал.|Why are you so tired? — I slept badly.
 E|Wer|Wer?|Wer sind die Leute da? — Das ist meine Eltern.|ist|sind|Кто эти люди? — Это мои родители.|Who are those people? — They're my parents.
 O|Wer|Warum?|Frage: du — warum — lachen|Warum lachst du?||Вопрос: ты — почему — смеяться. — Почему ты смеёшься?|Question: you — why — laugh. — Why are you laughing?
 P|Wer|Wer?|___ hat Zeit am Freitag?|Wer|Was;Wann;Wie|У кого есть время в пятницу?|Who has time on Friday?
 T|Wer|Wer?|___ ist dein Lieblingssänger?|Wer||Кто твой любимый певец?|Who's your favourite singer?
-P|Wer|Welche?|___ Sprachen sprichst du?|Welche|Wer;Wie viel;Welches|На каких языках ты говоришь?|Which languages do you speak?
+P|Wer|Welche?|___ Sprachen sprichst du?|Welche|Wer;Welcher;Welches|На каких языках ты говоришь?|Which languages do you speak?
 """
 TAB = lambda h: table(["W-Wort", "Frage"], [["Was", "<b>Was kostet</b> das? · Was machst du?"], ["Wo / Woher / Wohin", "<b>Wo</b> wohnst du? · Woher kommst du? · Wohin fährst du?"], ["Wie / Wie viel / Wie viele / Wann", "<b>Wie</b> heißt du? · <b>Wie viel</b> kostet das? · Wie viele Kinder? · Wann kommst du?"], ["Wer / Warum / Welche", "<b>Wer</b> ist das? · Warum? · Welche Sprachen?"]])
 def B(lang):
@@ -66,16 +66,16 @@ def B(lang):
                 "Важно не путать: <b>Wo</b> — где, <b>Woher</b> — откуда, <b>Wohin</b> — куда; <b>Wie viel</b> — сколько (денег, времени), <b>Wie viele</b> — сколько (штук).</p>" + TAB(None),
                 ["W-слово + <b>глагол</b> + подлежащее: Was <b>machst</b> du?", "Где? → Wo. Откуда? → Woher. Куда? → Wohin.", "Wie viel Geld? / Wie viele Kinder?", "Wer — кто, Was — что, Wann — когда, Warum — почему."],
                 [("Wo wohnst du?", "Где ты живёшь?"), ("Woher kommen Sie?", "Откуда вы?"), ("Was kostet das?", "Сколько это стоит?"), ("Wie viele Zimmer hat die Wohnung?", "Сколько комнат в квартире?")],
-                ["✗ <b>Wohin</b> liegt der Bahnhof? → ✓ <b>Wo</b> …?", "✗ <b>Wo</b> kommt er? (откуда) → ✓ <b>Woher</b> …?", "✗ Wie <b>viel</b> Kinder → ✓ Wie <b>viele</b> Kinder", "✗ <b>Was</b> ist der Mann? → ✓ <b>Wer</b> …?"])
+                ["✗ <b>Wohin</b> liegt der Bahnhof? → ✓ <b>Wo</b> …?", "✗ <b>Wo</b> kommt er? (откуда) → ✓ <b>Woher</b> …?", "✗ Wie <b>viel</b> Kinder → ✓ Wie <b>viele</b> Kinder", "✗ <b>Was</b> kocht heute? → ✓ <b>Wer</b> …?"])
     if lang == "de":
         return ("<p>W-Fragen: W-Wort auf Position 1, <b>Verb auf Position 2</b>, dann Subjekt: Wo wohnst du? Wo / Woher / Wohin; Wie viel / Wie viele; Wer / Was / Wann / Warum.</p>" + TAB(None),
                 ["W-Wort + <b>Verb</b> + Subjekt.", "Wo? Woher? Wohin?", "Wie viel Geld? / Wie viele Kinder?", "Wer, Was, Wann, Warum."],
                 [("Wo wohnst du?", ""), ("Woher kommen Sie?", ""), ("Was kostet das?", ""), ("Wie viele Zimmer hat die Wohnung?", "")],
-                ["✗ <b>Wohin</b> liegt der Bahnhof? → ✓ <b>Wo</b> …?", "✗ <b>Wo</b> kommt er? → ✓ <b>Woher</b> …?", "✗ Wie <b>viel</b> Kinder → ✓ Wie <b>viele</b> Kinder", "✗ <b>Was</b> ist der Mann? → ✓ <b>Wer</b> …?"])
+                ["✗ <b>Wohin</b> liegt der Bahnhof? → ✓ <b>Wo</b> …?", "✗ <b>Wo</b> kommt er? → ✓ <b>Woher</b> …?", "✗ Wie <b>viel</b> Kinder → ✓ Wie <b>viele</b> Kinder", "✗ <b>Was</b> kocht heute? → ✓ <b>Wer</b> …?"])
     return ("<p>A W-question starts with a question word, <b>straight after it comes the verb</b>, then the subject: <b>Wo wohnst</b> du? The answer is information, not yes/no. "
             "Don't mix up: <b>Wo</b> — where, <b>Woher</b> — where from, <b>Wohin</b> — where to; <b>Wie viel</b> — how much, <b>Wie viele</b> — how many.</p>" + TAB(None),
             ["W-word + <b>verb</b> + subject: Was <b>machst</b> du?", "Where? → Wo. Where from? → Woher. Where to? → Wohin.", "Wie viel Geld? / Wie viele Kinder?", "Wer — who, Was — what, Wann — when, Warum — why."],
             [("Wo wohnst du?", "Where do you live?"), ("Woher kommen Sie?", "Where are you from?"), ("Was kostet das?", "How much is that?"), ("Wie viele Zimmer hat die Wohnung?", "How many rooms does the flat have?")],
-            ["✗ <b>Wohin</b> liegt der Bahnhof? → ✓ <b>Wo</b> …?", "✗ <b>Wo</b> kommt er? (from) → ✓ <b>Woher</b> …?", "✗ Wie <b>viel</b> Kinder → ✓ Wie <b>viele</b> Kinder", "✗ <b>Was</b> ist der Mann? → ✓ <b>Wer</b> …?"])
+            ["✗ <b>Wohin</b> liegt der Bahnhof? → ✓ <b>Wo</b> …?", "✗ <b>Wo</b> kommt er? (from) → ✓ <b>Woher</b> …?", "✗ Wie <b>viel</b> Kinder → ✓ Wie <b>viele</b> Kinder", "✗ <b>Was</b> kocht heute? → ✓ <b>Wer</b> …?"])
 
 RULE = rule(ELS, T, "Was kostet das? · Wo liegt …?", {l: B(l) for l in ("ru", "de", "en")})

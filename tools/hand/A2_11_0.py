@@ -86,7 +86,7 @@ b.err("den", "Akk m", "Der Mann, der ich im Hotel getroffen habe, kommt aus Wien
 b.pick("den", "Akk m", "Ich suche den Ausweis, ___ ich gestern noch hatte.", "den", ["der", "dem", "das"], "Я ищу удостоверение, которое у меня ещё вчера было.", "I'm looking for the ID card I still had yesterday.")
 b.typ("den", "Akk m", "Der Katalog, ___ du mir gegeben hast, ist sehr interessant.", "den", "Каталог, который ты мне дал, очень интересный.", "The catalogue you gave me is very interesting.")
 b.pick("den", "Akk m", "Das ist der Kollege, ___ ich sehr mag.", "den", ["der", "dem", "die"], "Это коллега, которого я очень люблю.", "That's the colleague I really like.")
-b.err("den", "Akk m", "Hier ist mein Schlafsack, der du mir geliehen hast.", "der", "den", "Вот мой спальник, который ты мне одолжил.", "Here is my sleeping bag that you lent me.")
+b.err("den", "Akk m", "Danke für den Schlafsack, der du mir geliehen hast.", "der", "den", "Спасибо за спальник, который ты мне одолжил.", "Thanks for the sleeping bag that you lent me.")
 b.pick("den", "Akk m", "Der Ausflug, ___ wir gemacht haben, war super.", "den", ["der", "das", "die"], "Экскурсия, которую мы совершили, была супер.", "The trip we went on was great.")
 b.typ("den", "Akk m", "Ist das der Flug, ___ du online gebucht hast?", "den", "Это тот рейс, который ты забронировал онлайн?", "Is that the flight you booked online?")
 b.pick("den", "Akk m", "Der Wagen, ___ wir gemietet haben, ist kaputt.", "den", ["der", "dem", "das"], "Машина, которую мы взяли напрокат, сломалась.", "The car we rented has broken down.")

@@ -8,37 +8,37 @@ ELS = {
  "heiße": note("Представиться: Ich <b>heiße</b> Anna. / Mein Name ist Anna. / Ich bin Anna.", "Sich vorstellen: Ich <b>heiße</b> … / Mein Name ist … / Ich bin …", "Introducing yourself: Ich <b>heiße</b> Anna. / Mein Name ist Anna. / Ich bin Anna."),
 }
 T = """
-O|Subjekt|Subjekt – Verb|ich — aus Polen — kommen|Ich komme aus Polen.||Я — из Польши — приезжать. — Я из Польши.|I — from Poland — come. — I'm from Poland.
+O|Subjekt|Subjekt – Verb|ich — aus Polen — kommen|Ich komme aus Polen.|Aus Polen komme ich.|Я — из Польши — приезжать. — Я из Польши.|I — from Poland — come. — I'm from Poland.
 P|Subjekt|Verb Position 2|Ich ___ in Lüneburg.|wohne|wohnen;wohnst;wohnt|Я живу в Люнебурге.|I live in Lüneburg.
 O|Subjekt|Subjekt – Verb|wir — Deutsch — lernen|Wir lernen Deutsch.||Мы — немецкий — учить. — Мы учим немецкий.|We — German — learn. — We're learning German.
 T|Subjekt|Verb Position 2|Maria ___ Englisch und Deutsch. (sprechen)|spricht||Мария говорит по-английски и по-немецки.|Maria speaks English and German.
 P|Subjekt|Subjekt – Verb|Mein Mann ___ Koch.|ist|sind;bin;bist|Мой муж — повар.|My husband is a cook.
-O|Subjekt|Subjekt – Verb|der Kurs — um neun Uhr — beginnen|Der Kurs beginnt um neun Uhr.||Курс — в девять — начинаться. — Курс начинается в девять.|The course — at nine — start. — The course starts at nine.
+O|Subjekt|Subjekt – Verb|der Kurs — um neun Uhr — beginnen|Der Kurs beginnt um neun Uhr.|Um neun Uhr beginnt der Kurs.|Курс — в девять — начинаться. — Курс начинается в девять.|The course — at nine — start. — The course starts at nine.
 E|Subjekt|Verb Position 2|Ich wohnen in Hamburg.|wohnen|wohne|Я живу в Гамбурге.|I live in Hamburg.
-O|Subjekt|Subjekt – Verb|meine Freundin — in Berlin — arbeiten|Meine Freundin arbeitet in Berlin.||Моя подруга — в Берлине — работать. — Моя подруга работает в Берлине.|My friend — in Berlin — work. — My friend works in Berlin.
+O|Subjekt|Subjekt – Verb|meine Freundin — in Berlin — arbeiten|Meine Freundin arbeitet in Berlin.|In Berlin arbeitet meine Freundin.|Моя подруга — в Берлине — работать. — Моя подруга работает в Берлине.|My friend — in Berlin — work. — My friend works in Berlin.
 P|Subjekt|Verb Position 2|Wir ___ zwei Kinder.|haben|hat;habt;habe|У нас двое детей.|We have two children.
 T|Subjekt|Verb Position 2|Ich ___ 34 Jahre alt. (sein)|bin||Мне 34 года.|I'm 34 years old.
 O|Subjekt|Subjekt – Verb|ich — verheiratet — sein|Ich bin verheiratet.||Я — женат — быть. — Я женат / замужем.|I — married — be. — I'm married.
 E|Subjekt|Verb Position 2|Er sprechen gut Deutsch.|sprechen|spricht|Он хорошо говорит по-немецки.|He speaks German well.
 P|Subjekt|Verb Position 2|Ich ___ gern Musik.|höre|hören;hörst;hört|Я люблю слушать музыку.|I like listening to music.
 P|Inversion|Verb Position 2|Heute ___ ich keine Zeit.|habe|ich habe;hat;haben|Сегодня у меня нет времени.|Today I have no time.
-O|Inversion|Verb Position 2|jetzt — ich — in Lüneburg — wohnen|Jetzt wohne ich in Lüneburg.||Сейчас — я — в Люнебурге — жить. — Сейчас я живу в Люнебурге.|Now — I — in Lüneburg — live. — Now I live in Lüneburg.
+O|Inversion|Verb Position 2|jetzt — ich — in Lüneburg — wohnen|Jetzt wohne ich in Lüneburg.|Ich wohne jetzt in Lüneburg.;In Lüneburg wohne ich jetzt.|Сейчас — я — в Люнебурге — жить. — Сейчас я живу в Люнебурге.|Now — I — in Lüneburg — live. — Now I live in Lüneburg.
 P|Inversion|Verb Position 2|In Deutschland ___ ich seit einem Jahr.|bin|ich bin;sein;bist|В Германии я уже год.|I've been in Germany for a year.
 T|Inversion|Verb Position 2|Hier ___ ich. (arbeiten)|arbeite||Здесь я работаю.|This is where I work.
 E|Inversion|Verb Position 2|Jetzt lernst ich Deutsch.|lernst|lerne|Сейчас я учу немецкий.|Now I'm learning German.
-O|Inversion|Verb Position 2|in Polen — meine Eltern — wohnen|In Polen wohnen meine Eltern.||В Польше — мои родители — жить. — Мои родители живут в Польше.|In Poland — my parents — live. — My parents live in Poland.
+O|Inversion|Verb Position 2|in Polen — meine Eltern — wohnen|In Polen wohnen meine Eltern.|Meine Eltern wohnen in Polen.|В Польше — мои родители — жить. — Мои родители живут в Польше.|In Poland — my parents — live. — My parents live in Poland.
 P|Inversion|Verb Position 2|Zu Hause ___ wir Russisch.|sprechen|wir sprechen;spricht;sprecht|Дома мы говорим по-русски.|At home we speak Russian.
 T|Inversion|Verb Position 2|Morgen ___ meine Schwester. (kommen)|kommt||Завтра приедет моя сестра.|My sister is coming tomorrow.
-O|Inversion|Verb Position 2|in der Freizeit — ich — gern — lesen|In der Freizeit lese ich gern.||В свободное время — я — охотно — читать. — В свободное время я люблю читать.|In my free time — I — gladly — read. — In my free time I like reading.
+O|Inversion|Verb Position 2|in der Freizeit — ich — gern — lesen|In der Freizeit lese ich gern.|Ich lese in der Freizeit gern.;Ich lese gern in der Freizeit.;Gern lese ich in der Freizeit.|В свободное время — я — охотно — читать. — В свободное время я люблю читать.|In my free time — I — gladly — read. — In my free time I like reading.
 P|Inversion|Verb Position 2|Abends ___ er oft Fußball.|spielt|er spielt;spielen;spielst|По вечерам он часто играет в футбол.|In the evenings he often plays football.
 E|Inversion|Verb Position 2|Im Kurs sind ich neu.|sind|bin|На курсе я новенький.|I'm new in the course.
-O|Inversion|Verb Position 2|seit zwei Jahren — wir — hier — leben|Seit zwei Jahren leben wir hier.||Два года — мы — здесь — жить. — Уже два года мы живём здесь.|For two years — we — here — live. — We've lived here for two years.
+O|Inversion|Verb Position 2|seit zwei Jahren — wir — hier — leben|Seit zwei Jahren leben wir hier.|Wir leben seit zwei Jahren hier.;Hier leben wir seit zwei Jahren.|Два года — мы — здесь — жить. — Уже два года мы живём здесь.|For two years — we — here — live. — We've lived here for two years.
 P|Inversion|Verb Position 2|Leider ___ ich nicht gut Deutsch.|spreche|ich spreche;spricht;sprechen|К сожалению, я плохо говорю по-немецки.|Unfortunately I don't speak German well.
 P|aus|kommen aus|Ich komme ___ der Ukraine.|aus|in;von;nach|Я из Украины.|I'm from Ukraine.
-P|aus|wohnen in|Ich wohne ___ Lüneburg.|in|aus;nach;bei|Я живу в Люнебурге.|I live in Lüneburg.
+P|aus|wohnen in|Ich wohne ___ Lüneburg.|in|aus;nach;von|Я живу в Люнебурге.|I live in Lüneburg.
 T|aus|kommen aus|Anna kommt ___ Spanien.|aus||Анна из Испании.|Anna is from Spain.
 E|aus|kommen aus|Ich komme von Syrien.|von|aus|Я из Сирии.|I'm from Syria.
-O|aus|kommen aus|er — aus der Türkei — kommen|Er kommt aus der Türkei.||Он — из Турции — приезжать. — Он из Турции.|He — from Turkey — come. — He's from Turkey.
+O|aus|kommen aus|er — aus der Türkei — kommen|Er kommt aus der Türkei.|Aus der Türkei kommt er.|Он — из Турции — приезжать. — Он из Турции.|He — from Turkey — come. — He's from Turkey.
 P|aus|kommen aus|Woher kommst du? — ___ Polen.|Aus|In;Von;Nach|Откуда ты? — Из Польши.|Where are you from? — Poland.
 T|aus|wohnen in|Wir wohnen jetzt ___ Hamburg.|in||Сейчас мы живём в Гамбурге.|We live in Hamburg now.
 E|aus|wohnen in|Meine Eltern wohnen aus Kiew.|aus|in|Мои родители живут в Киеве.|My parents live in Kyiv.
@@ -50,7 +50,7 @@ P|heiße|heißen|Ich ___ Dmytro.|heiße|heißt;heißen;heiß|Меня зовут
 P|heiße|Name|Mein Name ___ Anna Klein.|ist|bin;sind;bist|Меня зовут Анна Кляйн.|My name is Anna Klein.
 T|heiße|heißen|Ich ___ Ben. (heißen)|heiße||Меня зовут Бен.|My name is Ben.
 E|heiße|heißen|Ich heißt Lisa.|heißt|heiße|Меня зовут Лиза.|My name is Lisa.
-O|heiße|Name|mein Name — Tom Berg — sein|Mein Name ist Tom Berg.||Моё имя — Том Берг — быть. — Меня зовут Том Берг.|My name — Tom Berg — be. — My name is Tom Berg.
+O|heiße|Name|mein Name — Tom Berg — sein|Mein Name ist Tom Berg.|Tom Berg ist mein Name.|Моё имя — Том Берг — быть. — Меня зовут Том Берг.|My name — Tom Berg — be. — My name is Tom Berg.
 P|heiße|sein|Hallo, ich ___ Sara.|bin|ist;sind;bist|Привет, я Сара.|Hi, I'm Sara.
 T|heiße|Name|Mein ___ ist Ali.|Name||Меня зовут Али.|My name is Ali.
 E|heiße|Name|Mein Name heiße Petra.|heiße|ist|Меня зовут Петра.|My name is Petra.

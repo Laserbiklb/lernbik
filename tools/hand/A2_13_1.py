@@ -24,7 +24,7 @@ def body(lang):
               ("die Bewerbung + das Foto = das Bewerbungsfoto", "фото для резюме"),
               ("die Sonne + die Brille = die Sonnenbrille", "солнечные очки")]
         mist = ["✗ <b>das</b> Kontogebühr (как das Konto) → ✓ <b>die</b> Kontogebühr (как die Gebühr)",
-                "✗ der Gebühr<b>konto</b> — значение меняется: главное слово всегда последнее.",
+                "✗ das Gebühr<b>konto</b> — значение меняется: главное слово всегда последнее.",
                 "✗ Arbeitvertrag → ✓ Arbeit<b>s</b>vertrag"]
     elif lang == "de":
         rule = ("<p>Deutsche Nomen kann man zu einem langen Wort zusammensetzen. Wichtig ist das <b>letzte</b> Wort (das Grundwort): "

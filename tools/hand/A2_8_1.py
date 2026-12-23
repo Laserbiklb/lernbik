@@ -6,7 +6,7 @@ ELS = {
  "auf": note("warten / sich freuen (на будущее) <b>auf</b> + Akk.", "warten / sich freuen (auf Zukünftiges) <b>auf</b> + Akk.", "warten / sich freuen (looking forward) <b>auf</b> + acc."),
  "für": note("sich interessieren <b>für</b> + Akk.", "sich interessieren <b>für</b> + Akk.", "sich interessieren <b>für</b> + acc."),
  "an": note("denken <b>an</b> + Akk, teilnehmen <b>an</b> + Dat.", "denken <b>an</b> + Akk, teilnehmen <b>an</b> + Dat.", "denken <b>an</b> + acc., teilnehmen <b>an</b> + dat."),
- "um": note("sich bewerben <b>um</b> + Akk.", "sich bewerben <b>um</b> + Akk.", "sich bewerben <b>um</b> + acc."),
+ "um": note("sich bewerben <b>um</b> + Akk. (но на объявление: sich auf eine Stelle / Anzeige bewerben).", "sich bewerben <b>um</b> + Akk. (auch: sich auf eine Stelle / Anzeige bewerben).", "sich bewerben <b>um</b> + acc. (also: sich auf eine Stelle / Anzeige bewerben)."),
  "mit": note("sprechen / telefonieren / sich treffen <b>mit</b> + Dat.", "sprechen / telefonieren / sich treffen <b>mit</b> + Dat.", "sprechen / telefonieren / sich treffen <b>mit</b> + dat."),
  "von": note("träumen <b>von</b> + Dat.", "träumen <b>von</b> + Dat.", "träumen <b>von</b> + dat."),
 }
@@ -20,10 +20,10 @@ T|über|sprechen über|Worüber sprecht ihr? — ___ die Arbeit.|Über||О чё�
 P|über|sich informieren über|Im Internet informiere ich mich ___ Versicherungen.|über|für;von;an|В интернете я узнаю о страховках.|I look up information about insurance online.
 E|über|sich ärgern über|Er ärgert sich immer an das Wetter.|an|über|Он всегда злится из-за погоды.|He's always annoyed about the weather.
 P|auf|warten auf|Ich warte ___ den Bus.|auf|für;an;über|Я жду автобус.|I'm waiting for the bus.
-P|auf|sich freuen auf|Wir freuen uns ___ die Ferien.|auf|über;für;an|Мы с нетерпением ждём каникул.|We're looking forward to the holidays.
+P|auf|sich freuen auf|Wir freuen uns ___ die Ferien.|auf|von;für;an|Мы с нетерпением ждём каникул.|We're looking forward to the holidays.
 T|auf|warten auf|Warte bitte ___ mich!|auf||Подожди меня, пожалуйста!|Please wait for me!
 E|auf|warten auf|Wir warten schon lange für das Essen.|für|auf|Мы уже давно ждём еду.|We've been waiting for the food for a long time.
-P|auf|sich freuen auf|Freust du dich ___ das Wochenende?|auf|über;für;mit|Ты ждёшь выходных?|Are you looking forward to the weekend?
+P|auf|sich freuen auf|Freust du dich ___ das Wochenende?|auf|von;für;mit|Ты ждёшь выходных?|Are you looking forward to the weekend?
 T|auf|sich freuen auf|Ich freue mich schon ___ deinen Besuch.|auf||Я уже жду твоего приезда.|I'm already looking forward to your visit.
 P|auf|warten auf|Er wartet ___ eine Antwort von der Firma.|auf|für;von;an|Он ждёт ответа от фирмы.|He's waiting for an answer from the company.
 E|auf|sich freuen auf|Ich freue mich über den Urlaub nächste Woche.|über|auf|Я жду отпуска на следующей неделе.|I'm looking forward to the holiday next week.
@@ -42,20 +42,20 @@ P|an|denken an|Er denkt nur ___ seine Arbeit.|an|über;von;für|Он думае�
 T|an|teilnehmen an|Viele Leute nehmen ___ der Veranstaltung teil.|an||Многие участвуют в мероприятии.|Many people are taking part in the event.
 E|an|denken an|Ich denke jeden Tag über dich.|über|an|Я думаю о тебе каждый день.|I think of you every day.
 P|an|teilnehmen an|Sie möchte ___ einem Integrationskurs teilnehmen.|an|in;bei;zu|Она хочет участвовать в интеграционном курсе.|She'd like to take part in an integration course.
-P|um|sich bewerben um|Ich bewerbe mich ___ eine Stelle als Koch.|um|für;auf;an|Я подаю заявку на место повара.|I'm applying for a job as a cook.
+P|um|sich bewerben um|Ich bewerbe mich ___ eine Stelle als Koch.|um|an;über;mit|Я подаю заявку на место повара.|I'm applying for a job as a cook.
 T|um|sich bewerben um|Er hat sich ___ einen Ausbildungsplatz beworben.|um||Он подал заявку на место профобучения.|He's applied for a training place.
-E|um|sich bewerben um|Sie bewirbt sich für ein Praktikum.|für|um|Она подаёт заявку на практику.|She's applying for an internship.
-P|um|sich bewerben um|Hast du dich schon ___ die Wohnung beworben?|um|für;an;über|Ты уже подал заявку на квартиру?|Have you already applied for the flat?
+E|um|sich bewerben um|Sie bewirbt sich an ein Praktikum.|an|um|Она подаёт заявку на практику.|She's applying for an internship.
+P|um|sich bewerben um|Hast du dich schon ___ die Wohnung beworben?|um|an;über;mit|Ты уже подал заявку на квартиру?|Have you already applied for the flat?
 T|um|sich bewerben um|Wir bewerben uns ___ einen Platz im Kindergarten.|um||Мы подаём заявку на место в детском саду.|We're applying for a place at the nursery.
-P|um|sich bewerben um|Viele Leute bewerben sich ___ diese Stelle.|um|für;auf;von|Многие подают заявки на это место.|Many people are applying for this job.
-P|mit|sprechen mit|Ich spreche ___ meiner Chefin.|mit|zu;an;bei|Я говорю со своей начальницей.|I'm talking to my boss.
+P|um|sich bewerben um|Viele Leute bewerben sich ___ diese Stelle.|um|an;über;von|Многие подают заявки на это место.|Many people are applying for this job.
+P|mit|sprechen mit|Ich spreche ___ meiner Chefin.|mit|an;bei;auf|Я говорю со своей начальницей.|I'm talking to my boss.
 P|mit|telefonieren mit|Sie telefoniert jeden Abend ___ ihrer Mutter.|mit|an;zu;von|Она каждый вечер говорит по телефону с мамой.|She talks to her mother on the phone every evening.
 T|mit|sich treffen mit|Ich treffe mich heute ___ Freunden.|mit||Сегодня я встречаюсь с друзьями.|I'm meeting friends today.
 E|mit|sprechen mit|Kann ich bitte zu Herrn Weber sprechen?|zu|mit|Можно поговорить с господином Вебером?|Can I speak to Mr Weber, please?
 P|mit|sich treffen mit|Wann triffst du dich ___ deinem Bruder?|mit|an;bei;zu|Когда ты встречаешься с братом?|When are you meeting your brother?
 T|mit|telefonieren mit|Mit wem telefonierst du? — ___ meinem Vater.|Mit||С кем ты говоришь по телефону? — С папой.|Who are you on the phone to? — My father.
 E|mit|telefonieren mit|Er telefoniert oft an seiner Freundin.|an|mit|Он часто созванивается со своей девушкой.|He often talks to his girlfriend on the phone.
-P|mit|sprechen mit|Ich muss ___ dem Vermieter sprechen.|mit|an;zu;von|Мне нужно поговорить с арендодателем.|I need to talk to the landlord.
+P|mit|sprechen mit|Ich muss ___ dem Vermieter sprechen.|mit|an;zu;auf|Мне нужно поговорить с арендодателем.|I need to talk to the landlord.
 P|von|träumen von|Ich träume ___ einem eigenen Haus.|von|über;an;auf|Я мечтаю о своём доме.|I dream of a house of my own.
 T|von|träumen von|Sie träumt ___ einer Reise nach Japan.|von||Она мечтает о поездке в Японию.|She dreams of a trip to Japan.
 E|von|träumen von|Mein Sohn träumt über einem Hund.|über|von|Мой сын мечтает о собаке.|My son dreams of having a dog.

@@ -9,18 +9,18 @@ ELS = {
 }
 o = lambda a: ";".join(x for x in ["und", "oder", "aber", "denn"] if x != a)
 T = f"""
-P|und|und|Ich trinke Kaffee ___ meine Frau trinkt Tee.|und|{o('und')}|Я пью кофе, а моя жена пьёт чай.|I drink coffee and my wife drinks tea.
+P|und|und|Ich trinke Kaffee ___ esse dazu ein Brötchen.|und|{o('und')}|Я пью кофе и ем к нему булочку.|I drink coffee and eat a roll with it.
 P|und|und|Wir gehen einkaufen ___ dann kochen wir.|und|{o('und')}|Мы идём за покупками, а потом готовим.|We go shopping and then we cook.
 T|und|und|Ich heiße Anna ___ ich komme aus Polen.|und||Меня зовут Анна, и я из Польши.|My name is Anna and I'm from Poland.
 E|und|und|Er spielt Fußball oder sie spielt Tennis. (beide spielen)|oder|und|Он играет в футбол, а она — в теннис.|He plays football and she plays tennis.
 P|und|und|Ich stehe um sieben auf ___ frühstücke.|und|{o('und')}|Я встаю в семь и завтракаю.|I get up at seven and have breakfast.
-T|und|und|Mein Bruder wohnt in Berlin ___ meine Schwester wohnt in Hamburg.|und||Брат живёт в Берлине, а сестра — в Гамбурге.|My brother lives in Berlin and my sister lives in Hamburg.
+T|und|und|Mein Bruder wohnt in Berlin ___ meine Schwester wohnt in Hamburg.|und|aber|Брат живёт в Берлине, а сестра — в Гамбурге.|My brother lives in Berlin and my sister lives in Hamburg.
 P|und|und|Sie hat zwei Kinder ___ einen Hund.|und|{o('und')}|У неё двое детей и собака.|She has two children and a dog.
 O|und|und|Wir essen. Dann gehen wir spazieren.|Wir essen und dann gehen wir spazieren.||Мы едим. Потом гуляем. — Мы едим, а потом идём гулять.|We eat. Then we go for a walk. — We eat and then we go for a walk.
-P|und|und|Es ist warm ___ die Sonne scheint.|und|{o('und')}|Тепло, и светит солнце.|It's warm and the sun is shining.
-T|und|und|Ich lerne Deutsch ___ mein Mann lernt Englisch.|und||Я учу немецкий, а мой муж — английский.|I'm learning German and my husband is learning English.
+P|und|und|Es ist warm ___ wir gehen schwimmen.|und|{o('und')}|Тепло, и мы идём купаться.|It's warm and we're going swimming.
+T|und|und|Ich lerne Deutsch ___ mein Mann lernt Englisch.|und|aber|Я учу немецкий, а мой муж — английский.|I'm learning German and my husband is learning English.
 E|und|und|Ich kaufe Brot aber Milch.|aber|und|Я покупаю хлеб и молоко.|I'm buying bread and milk.
-P|und|und|Er kocht ___ ich räume auf.|und|{o('und')}|Он готовит, а я убираю.|He cooks and I tidy up.
+P|und|und|Er kocht ___ ich helfe ihm dabei.|und|{o('und')}|Он готовит, и я ему помогаю.|He cooks and I help him.
 P|oder|oder|Möchtest du Kaffee ___ Tee?|oder|{o('oder')}|Ты хочешь кофе или чай?|Would you like coffee or tea?
 P|oder|oder|Wir fahren mit dem Bus ___ wir gehen zu Fuß.|oder|{o('oder')}|Мы поедем на автобусе или пойдём пешком.|We'll take the bus or we'll walk.
 T|oder|oder|Kommst du heute ___ morgen?|oder||Ты придёшь сегодня или завтра?|Are you coming today or tomorrow?
@@ -28,7 +28,7 @@ E|oder|oder|Möchten Sie bar und mit Karte bezahlen?|und|oder|Вы хотите 
 P|oder|oder|Ist das dein Handy ___ ist das meins?|oder|{o('oder')}|Это твой телефон или мой?|Is that your phone or mine?
 T|oder|oder|Wir gehen ins Kino ___ wir bleiben zu Hause.|oder||Мы пойдём в кино или останемся дома.|We'll go to the cinema or we'll stay at home.
 P|oder|oder|Trinkst du Wasser ___ Saft?|oder|{o('oder')}|Ты пьёшь воду или сок?|Do you drink water or juice?
-O|oder|oder|Kino? Theater? — Was möchtest du?|Gehen wir ins Kino oder ins Theater?||Кино? Театр? — Пойдём в кино или в театр?|Cinema? Theatre? — Shall we go to the cinema or the theatre?
+O|oder|oder|Kino? Theater? — Was möchtest du?|Gehen wir ins Kino oder ins Theater?|Gehen wir ins Theater oder ins Kino?|Кино? Театр? — Пойдём в кино или в театр?|Cinema? Theatre? — Shall we go to the cinema or the theatre?
 P|oder|oder|Du kannst mich anrufen ___ eine Nachricht schreiben.|oder|{o('oder')}|Ты можешь мне позвонить или написать сообщение.|You can call me or write me a message.
 T|oder|oder|Sprechen Sie Englisch ___ Französisch?|oder||Вы говорите по-английски или по-французски?|Do you speak English or French?
 E|oder|oder|Ist der Kuchen für mich denn für dich?|denn|oder|Пирог для меня или для тебя?|Is the cake for me or for you?
@@ -40,7 +40,7 @@ E|aber|aber|Er ist nett, und er spricht sehr wenig.|und|aber|Он милый, н
 P|aber|aber|Das Wetter ist kalt, ___ die Sonne scheint.|aber|{o('aber')}|Холодно, но светит солнце.|It's cold but the sun is shining.
 T|aber|aber|Ich spreche Englisch, ___ nicht so gut.|aber||Я говорю по-английски, но не очень хорошо.|I speak English, but not very well.
 P|aber|aber|Der Kurs ist anstrengend, ___ interessant.|aber|{o('aber')}|Курс тяжёлый, но интересный.|The course is hard work but interesting.
-O|aber|aber|Das Hotel ist billig. Es ist laut.|Das Hotel ist billig, aber es ist laut.||Отель дешёвый. Он шумный. — Отель дешёвый, но шумный.|The hotel is cheap. It's noisy. — The hotel is cheap but it's noisy.
+O|aber|aber|Das Hotel ist billig. Es ist laut.|Das Hotel ist billig, aber es ist laut.|Das Hotel ist laut, aber es ist billig.|Отель дешёвый. Он шумный. — Отель дешёвый, но шумный.|The hotel is cheap. It's noisy. — The hotel is cheap but it's noisy.
 P|aber|aber|Ich habe Hunger, ___ der Kühlschrank ist leer.|aber|{o('aber')}|Я голоден, но холодильник пуст.|I'm hungry but the fridge is empty.
 E|aber|aber|Ich mag Fisch, oder Fleisch mag ich nicht.|oder|aber|Я люблю рыбу, а мясо не люблю.|I like fish, but I don't like meat.
 T|aber|aber|Das Auto ist alt, ___ es fährt gut.|aber||Машина старая, но ездит хорошо.|The car is old but it runs well.
@@ -59,7 +59,7 @@ T|denn|denn|Er lacht, ___ der Film ist lustig.|denn||Он смеётся, пот
 P|denn|Wortstellung|Ich komme nicht, denn ich ___ keine Zeit.|habe|haben;hat;gehabt|Я не приду, потому что у меня нет времени.|I'm not coming because I have no time.
 P|aber|Wortstellung|Ich möchte kommen, aber ich ___ arbeiten.|muss|müssen;musst;gemusst|Я хочу прийти, но мне нужно работать.|I want to come but I have to work.
 O|denn|Wortstellung|Ich bleibe hier. Mein Auto ist kaputt.|Ich bleibe hier, denn mein Auto ist kaputt.||Я остаюсь здесь. Моя машина сломана. — Я остаюсь, потому что машина сломана.|I'm staying here. My car is broken. — I'm staying here because my car is broken.
-O|und|Wortstellung|Ich koche. Du deckst den Tisch.|Ich koche und du deckst den Tisch.||Я готовлю. Ты накрываешь на стол. — Я готовлю, а ты накрываешь на стол.|I'll cook. You lay the table. — I'll cook and you lay the table.
+O|und|Wortstellung|Ich koche. Du deckst den Tisch.|Ich koche und du deckst den Tisch.|Du deckst den Tisch und ich koche.|Я готовлю. Ты накрываешь на стол. — Я готовлю, а ты накрываешь на стол.|I'll cook. You lay the table. — I'll cook and you lay the table.
 """
 TAB = lambda h: table(h[:2], [["und", "Ich koche <b>und</b> du <b>deckst</b> den Tisch."], ["oder", "Wir fahren mit dem Bus <b>oder</b> wir <b>gehen</b> zu Fuß."], ["aber", "Ich komme, <b>aber</b> ich <b>habe</b> wenig Zeit."], ["denn", "Ich komme nicht, <b>denn</b> ich <b>bin</b> krank."]])
 def B(lang):
