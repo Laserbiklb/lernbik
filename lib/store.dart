@@ -4,6 +4,7 @@ import 'dart:math';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/foundation.dart';
+import 'package:flutter/widgets.dart' show AppLifecycleListener;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'firebase_options.dart';
@@ -123,6 +124,7 @@ class AppState extends ChangeNotifier {
   String? pendingGroup; // group id from an opened link
 
   final _subs = <StreamSubscription>[];
+  AppLifecycleListener? _life;
 
   void notify() => notifyListeners();
 
@@ -131,6 +133,8 @@ class AppState extends ChangeNotifier {
 
   Future<void> init() async {
     prefs = await SharedPreferences.getInstance();
+    // Back from the background: take in what changed elsewhere meanwhile; going away: send what waits.
+    _life ??= AppLifecycleListener(onResume: learn.resume, onHide: learn.flush);
     lang = prefs.getString('lang') ?? _deviceLang();
     Word.lang = lang;
     key = prefs.getString('key') ?? '';
@@ -214,6 +218,7 @@ class AppState extends ChangeNotifier {
   /// Log out on this phone (the account stays and opens again with the same name).
   Future<void> logout() async {
     _cancel();
+    learn.detach();
     key = '';
     nick = '';
     gid = '';

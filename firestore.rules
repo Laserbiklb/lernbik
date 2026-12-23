@@ -15,9 +15,14 @@ service cloud.firestore {
       allow get: if signedIn();
       allow create: if signedIn() && request.resource.data.key is string && request.resource.data.key.size() == 16;
     }
-    // Wortkreis progress (written by the Wortkreis page).
+    // Learning progress {v: 2, m: 3, ts, json}. Only app versions that merge copies may write
+    // (m == 3), and ts never goes back, so an old copy can't replace a newer one. Old app versions
+    // and the old Wortkreis page can still read.
     match /wk/{key} {
-      allow get, create, update: if signedIn() && key.size() == 16 && small();
+      allow get: if signedIn() && key.size() == 16;
+      allow create: if signedIn() && key.size() == 16 && small() && request.resource.data.m == 3;
+      allow update: if signedIn() && key.size() == 16 && small() && request.resource.data.m == 3
+        && request.resource.data.ts >= resource.data.get('ts', 0);
     }
 
     match /groups/{gid} {
